@@ -1,0 +1,1444 @@
+{
+ "intent": "i23984",
+ "phase": "fp",
+ "vantage": "github-actions",
+ "target": "4.240.92.88",
+ "checked_at": "2026-12-15T03:03:54.345370Z",
+ "sink": "8d318e82-1acd-4ea8-bc28-1b0b40061afa",
+ "unknown_ports": [
+  1405,
+  1414,
+  1415,
+  3002,
+  3003,
+  3007,
+  3010,
+  3122,
+  3460,
+  4066,
+  4067,
+  5001,
+  5002,
+  5004,
+  5005,
+  5006,
+  5007,
+  5011,
+  5111,
+  5333,
+  5555,
+  6006,
+  6010,
+  6011,
+  6018,
+  6019,
+  6021,
+  6022,
+  6023,
+  6024,
+  7000,
+  7001,
+  7002,
+  7007,
+  7008,
+  7010,
+  7011,
+  7052,
+  7053,
+  7078,
+  7080,
+  7099,
+  8237,
+  8238,
+  8239,
+  8240,
+  8241,
+  8242,
+  8501,
+  8502,
+  9000,
+  21115,
+  21116,
+  21117,
+  21118,
+  21119
+ ],
+ "quick": {
+  "1414": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /</pre>\n</body>\n</html>\n",
+    "headers": {
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "cross-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "x-request-id": "1797303837908-lao1vb",
+     "content-security-policy": "default-src 'none'",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "139",
+     "date": "Tue, 15 Dec 2026 03:03:57 GMT",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "3003": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "nginx/1.29.8",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "InfyU Track",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"utf-8\" />\n  <link rel=\"icon\" href=\"/favicon.png\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n  <meta name=\"theme-color\" content=\"#000000\" />\n  <meta name=\"description\" content=\"Web site created using Vite\" />\n  <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n  <link rel=\"manifest\" href=\"/manifest.json\" />\n  <link href=\"https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700\" rel=\"stylesheet\" />\n\n  <title>InfyU Track</title>\n  <script type=\"module\" crossorigin src=\"/assets/index-DCLtC1O9.js\"></script>\n  <link rel=\"stylesheet\" crossorigin href=\"/assets/index-BI6s7bQm.css\">\n</head>\n\n<body>\n  <noscript>You need to enable JavaScript to run this app.</noscript>\n  <div id=\"root\"></div>\n\n  <!-- Vite will automatically inject the bundled script here -->\n</body>\n\n</html>\n",
+    "headers": {
+     "server": "nginx/1.29.8",
+     "date": "Tue, 15 Dec 2026 03:03:57 GMT",
+     "content-type": "text/html",
+     "content-length": "876",
+     "last-modified": "Sat, 18 Apr 2026 13:29:03 GMT",
+     "connection": "close",
+     "etag": "\"69e3871f-36c\"",
+     "cache-control": "no-cache, no-store, must-revalidate",
+     "pragma": "no-cache",
+     "expires": "0",
+     "accept-ranges": "bytes"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "1415": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "",
+    "body_head": "d\r\n404 Not Found\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "date": "Tue, 15 Dec 2026 03:03:57 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "3010": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "HRMS",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"/infyu2.jpeg\" />\n    <!-- <link href=\"https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap\" rel=\"stylesheet\" /> -->\n\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"theme-color\" content=\"#000000\" />\n    <meta\n      name=\"description\"\n      content=\"Web site created using create-react-app\"\n    />\n    <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n    <!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/\n    -->\n    <link rel=\"manifest\" href=\"/manifest.json\" />\n    <!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\n      Only files inside the `public` folder can be referenced from the HTML.\n\n      Unlike \"/favicon.ico\" or \"favicon.ico\", \"/favicon.ico\" will\n      work correctly both with client-side routing and a non-root public URL.\n      Learn how to configure a non-root public URL by running `npm r",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "*",
+     "access-control-allow-headers": "*",
+     "content-type": "text/html; charset=utf-8",
+     "accept-ranges": "bytes",
+     "content-length": "1835",
+     "etag": "W/\"72b-E47YFl9wY69lH4jaSxNX6SOMW44\"",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:03:57 GMT",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "3007": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "nginx/1.27.5",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Excalidraw | Hand-drawn look & feel \u2022 Collaborative \u2022 Secure",
+    "body_head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><title>Excalidraw | Hand-drawn look & feel \u2022 Collaborative \u2022 Secure</title><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover,shrink-to-fit=no\"/><meta name=\"referrer\" content=\"origin\"/><meta name=\"mobile-web-app-capable\" content=\"yes\"/><meta name=\"theme-color\" content=\"#121212\"/><meta name=\"title\" content=\"Excalidraw \u2014 Collaborative whiteboarding made easy\"/><meta name=\"description\" content=\"Excalidraw is a virtual collaborative whiteboard tool that lets you easily sketch diagrams that have a hand-drawn feel to them.\"/><meta name=\"image\" content=\"https://excalidraw.com/og-image-3.png\"/><meta property=\"og:site_name\" content=\"Excalidraw\"/><meta property=\"og:type\" content=\"website\"/><meta property=\"og:url\" content=\"https://excalidraw.com\"/><meta property=\"og:title\" content=\"Excalidraw \u2014 Collaborative whiteboarding made easy\"/><meta property=\"og:image:alt\" content=\"Excalidraw logo\"/><meta property=\"og:description\" content=\"Excalidraw is a virtual collaborative whiteboard tool that lets you easily sketch diagrams that have a hand-drawn feel to them.\"/><m",
+    "headers": {
+     "server": "nginx/1.27.5",
+     "date": "Tue, 15 Dec 2026 03:03:57 GMT",
+     "content-type": "text/html",
+     "content-length": "4195",
+     "last-modified": "Tue, 29 Apr 2025 03:56:03 GMT",
+     "connection": "close",
+     "etag": "\"68104dd3-1063\"",
+     "accept-ranges": "bytes"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "3002": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "HRMS",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"/infyu2.jpeg\" />\n    <!-- <link href=\"https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap\" rel=\"stylesheet\" /> -->\n\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"theme-color\" content=\"#000000\" />\n    <meta\n      name=\"description\"\n      content=\"Web site created using create-react-app\"\n    />\n    <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n    <!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/\n    -->\n    <link rel=\"manifest\" href=\"/manifest.json\" />\n    <!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\n      Only files inside the `public` folder can be referenced from the HTML.\n\n      Unlike \"/favicon.ico\" or \"favicon.ico\", \"/favicon.ico\" will\n      work correctly both with client-side routing and a non-root public URL.\n      Learn how to configure a non-root public URL by running `npm r",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "*",
+     "access-control-allow-headers": "*",
+     "content-type": "text/html; charset=utf-8",
+     "accept-ranges": "bytes",
+     "content-length": "1835",
+     "etag": "W/\"72b-E47YFl9wY69lH4jaSxNX6SOMW44\"",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:03:57 GMT",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "3122": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "Werkzeug/3.0.3 Python/3.10.19",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"fruits\":[\"apple\",\"banana\",\"cherry\",\"kiwi\",\"mango\",\"muskmelon\",\"orange\",\"papaya\",\"pear\",\"plum\",\"pomegranate\",\"sweetlime\",\"tomato\",\"watermelon\"],\"status\":\"Infyzer server running\",\"version\":\"2.0-2026.10\"}\n",
+    "headers": {
+     "server": "Werkzeug/3.0.3 Python/3.10.19",
+     "date": "Tue, 15 Dec 2026 03:03:57 GMT",
+     "content-type": "application/json",
+     "content-length": "204",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "4066": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 401 Unauthorized",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"error\":{\"code\":\"unauthorized\",\"message\":\"Valid API credentials are required\"}}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:03:57 GMT",
+     "content-length": "80",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "4067": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 401 Unauthorized",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"error\":{\"code\":\"unauthorized\",\"message\":\"Valid API credentials are required\"}}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:03:57 GMT",
+     "server": "uvicorn",
+     "content-length": "80",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "1405": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "InfyU Labs \u2014 Innovating the Future of Agriculture",
+    "body_head": "3dd4\r\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n<title>InfyU Labs \u2014 Innovating the Future of Agriculture</title>\n<meta name=\"description\" content=\"InfyU Labs analyzes fruits and vegetables non-destructively to find discrepancies, nutrient content and chemical composition \u2014 powered by NIR spectroscopy, IoT and explainable AI.\" />\n<link rel=\"canonical\" href=\"https://www.infyulabs.com/\" />\n<meta name=\"theme-color\" content=\"#06080C\" />\n<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"media/icon-32.png\" />\n<link rel=\"apple-touch-icon\" href=\"media/icon-180.png\" />\n<meta property=\"og:type\" content=\"website\" />\n<meta property=\"og:site_name\" content=\"InfyU Labs\" />\n<meta property=\"og:title\" content=\"InfyU Labs \u2014 Innovating the Future of Agriculture\" />\n<meta property=\"og:description\" content=\"InfyU Labs analyzes fruits and vegetables non-destructively to find discrepancies, nutrient content and chemical composition \u2014 powered by NIR spectroscopy, IoT and explainable AI.\" />\n<meta property=\"og:url\" content=\"https://www.infyulabs.com/\" />\n<meta property=\"og:image\" content=\"https://www.inf",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:03:57 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "3460": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=UTF-8",
+    "title": "ML-Ops Upload Portal",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>ML-Ops Upload Portal</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n    <link href=\"https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap\" rel=\"stylesheet\">\n    <style>\n        :root {\n            --bg-primary: #0a0a0f;\n            --bg-secondary: #12121a;\n            --bg-tertiary: #1a1a25;\n            --accent-primary: #00d4aa;\n            --accent-secondary: #00ffcc;\n            --accent-glow: rgba(0, 212, 170, 0.3);\n            --text-primary: #ffffff;\n            --text-secondary: #a0a0b0;\n            --text-muted: #606070;\n            --border-color: #2a2a35;\n            --success: #00d4aa;\n            --error: #ff4757;\n            --warning: #ffa502;\n        }\n\n        * {\n            margin: 0;\n            padding: 0;\n            box-sizing: border-box;\n        }\n\n        body {\n            font-family: 'Outfit', sans-serif;\n            background: var(--bg-",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "accept-ranges": "bytes",
+     "cache-control": "public, max-age=0",
+     "last-modified": "Wed, 10 Dec 2025 06:18:12 GMT",
+     "etag": "W/\"93d1-19b06e90454\"",
+     "content-type": "text/html; charset=UTF-8",
+     "content-length": "37841",
+     "date": "Tue, 15 Dec 2026 03:03:57 GMT",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "5011": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "139",
+     "date": "Tue, 15 Dec 2026 03:04:02 GMT",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "5007": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "139",
+     "date": "Tue, 15 Dec 2026 03:04:02 GMT",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "5005": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "Werkzeug/3.1.5 Python/3.12.3",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Milk Spectra API (SCC + Fat)",
+    "body_head": "\n<!doctype html>\n<html>\n<head>\n  <meta charset=\"utf-8\"/>\n  <title>Milk Spectra API (SCC + Fat)</title>\n  <style>\n    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial; margin: 24px; }\n    code, pre { background:#f6f8fa; padding: 10px; border-radius: 8px; display:block; overflow:auto; }\n    .card { border:1px solid #e5e7eb; border-radius: 14px; padding: 16px; margin-bottom: 16px; }\n    .muted { color:#6b7280; }\n  </style>\n</head>\n<body>\n  <h2>Milk Spectra API</h2>\n\n  <div class=\"card\">\n    <b>Endpoints</b>\n    <ul>\n      <li><code>POST /scc</code> \u2014 SCC class</li>\n      <li><code>POST /fat</code> \u2014 Fat regression</li>\n      <li><code>GET /health</code></li>\n    </ul>\n  </div>\n\n  <div class=\"card\">\n    <b>Payload</b>\n<pre>{\n  \"sample_id\": \"C10_Halogen_Cow_milk_01_Jan.xlsx__1\",\n  \"spectra\": [288 numbers] OR [[288 numbers], [288 numbers], ...],\n  \"meta\": {\"device\":\"Halogen\",\"animal\":\"Cow\"}\n}</pre>\n  </div>\n\n  <div class=\"card\">\n    <b>Loaded Models</b>\n    <div class=\"muted\">SCC: models/scc_model.joblib</div>\n    <div class=\"muted\">FAT: models/f_model.joblib</div>\n  </div>\n</body>\n</html>",
+    "headers": {
+     "server": "Werkzeug/3.1.5 Python/3.12.3",
+     "date": "Tue, 15 Dec 2026 03:04:02 GMT",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "1125",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "5333": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "Werkzeug/2.3.7 Python/3.12.3",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "",
+    "body_head": "{\"dry_matter\": \"App running\"}",
+    "headers": {
+     "server": "Werkzeug/2.3.7 Python/3.12.3",
+     "date": "Tue, 15 Dec 2026 03:04:02 GMT",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "29",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "5555": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /</pre>\n</body>\n</html>\n",
+    "headers": {
+     "content-security-policy": "default-src 'none'",
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "same-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "same-origin",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "vary": "Origin, Accept-Encoding",
+     "access-control-allow-credentials": "true",
+     "access-control-expose-headers": "set-cookie",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "139",
+     "date": "Tue, 15 Dec 2026 03:04:02 GMT",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "6006": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "MBRT WebApp",
+    "body_head": "29b\r\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>MBRT WebApp</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap\" rel=\"stylesheet\" />\n    <script type=\"module\" crossorigin src=\"/assets/index-B9oJ_Xq3.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-Cw8aWCZk.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:04:02 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "6010": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "InfyU HRMS",
+    "body_head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" type=\"image/png\" sizes=\"64x64\" href=\"/icon-64.png\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/icon-32.png\"/><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"/><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin/><link href=\"https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap\" rel=\"stylesheet\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><meta name=\"theme-color\" content=\"#6C50BF\"/><meta name=\"description\" content=\"InfyU HRMS \u2014 attendance, leave, payroll and team chat\"/><link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png\"/><meta name=\"apple-mobile-web-app-capable\" content=\"yes\"/><meta name=\"apple-mobile-web-app-status-bar-style\" content=\"default\"/><meta name=\"apple-mobile-web-app-title\" content=\"InfyU HRMS\"/><link rel=\"manifest\" href=\"/manifest.json\"/><title>InfyU HRMS</title><script defer=\"defer\" src=\"/static/js/main.2e2e85f5.js\"></script><link href=\"/static/css/main.23c2225c.css\" rel=\"stylesheet\"></head><body><noscript>You need to enable JavaS",
+    "headers": {
+     "content-length": "1268",
+     "content-disposition": "inline; filename=\"index.html\"",
+     "accept-ranges": "bytes",
+     "etag": "\"f5b79a734c71fee50690e6c747d1deb3d554d58c\"",
+     "content-type": "text/html; charset=utf-8",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:04:02 GMT",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "5004": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "S3 Cloud Uploader",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>S3 Cloud Uploader</title>\n  <link href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css\" rel=\"stylesheet\">\n  <style>\n    * {\n      margin: 0;\n      padding: 0;\n      box-sizing: border-box;\n    }\n\n    body {\n      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;\n      min-height: 100vh;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      padding: 20px;\n    }\n\n    .container {\n      background: rgba(255, 255, 255, 0.95);\n      backdrop-filter: blur(10px);\n      border-radius: 24px;\n      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);\n      width: 100%;\n      max-width: 500px;\n      padding: 40px;\n      text-align: center;\n      border: 1px solid rgba(255, 255, 255, 0.2);\n    }\n\n    .header {\n      margin-bottom: 40px;\n    }\n\n    .header h1 {\n      color: #2d3748;\n      font-size: 2.5rem;\n      font-weight: 700;\n      margin-bottom: 8px;\n      background: linear-gradient(135de",
+    "headers": {
+     "x-powered-by": "Express",
+     "accept-ranges": "bytes",
+     "cache-control": "public, max-age=0",
+     "last-modified": "Mon, 15 Sep 2025 11:37:58 GMT",
+     "etag": "W/\"675c-1994d2adb80\"",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "26460",
+     "date": "Tue, 15 Dec 2026 03:04:02 GMT",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "5006": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "Werkzeug/2.3.7 Python/3.12.3",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Resazurin ONNX WebApp",
+    "body_head": "<!doctype html>\n<html>\n<head>\n  <meta charset=\"utf-8\" />\n  <title>Resazurin ONNX WebApp</title>\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n  <style>\n    body { font-family: Arial, sans-serif; margin: 24px; }\n    .card { border: 1px solid #ddd; border-radius: 10px; padding: 16px; max-width: 980px; }\n    .row { display: flex; gap: 16px; flex-wrap: wrap; }\n    textarea { width: 100%; min-height: 110px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }\n    button { padding: 10px 14px; cursor: pointer; }\n    pre { background: #f7f7f7; padding: 12px; border-radius: 8px; overflow: auto; }\n    .small { color: #666; font-size: 13px; }\n  </style>\n</head>\n<body>\n  <h2>Resazurin Color Prediction (ONNX - plainprob)</h2>\n\n  <div class=\"card\">\n    <div class=\"small\">\n      <div><b>Model:</b> /home/azureuser/webapp_onnx/webapp_onnx/models/android_best_204_ExtraTrees_20260130_124427_plainprob.onnx</div>\n      <div><b>Input:</b> input (204 features)</div>\n      <div><b>Outputs:</b> label=label, prob=probabilities</div>\n      <div><b>Classes:</b> [&#39;Blue&#39;, &#39;Pink&#39;, &#39;Purple&#39;, &#39;White&#39;]</div>\n      <div><b>Predictions made:</b> 0</",
+    "headers": {
+     "server": "Werkzeug/2.3.7 Python/3.12.3",
+     "date": "Tue, 15 Dec 2026 03:04:02 GMT",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "2764",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "5002": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "Werkzeug/3.1.3 Python/3.10.18",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "\ud83c\udf3e Sensor Analytics API - Dashboard",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>\ud83c\udf3e Sensor Analytics API - Dashboard</title>\n    <!-- Google Fonts -->\n    <link href=\"https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap\" rel=\"stylesheet\">\n    <!-- Chart.js with fallback -->\n    <script src=\"https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.js\"></script>\n    <script>\n        // Fallback CDN for Chart.js\n        if (!window.Chart) {\n            const script = document.createElement('script');\n            script.src = 'https://unpkg.com/chart.js@4.4.0/dist/chart.umd.js';\n            script.onload = function() {\n                console.log('Chart.js loaded from fallback CDN');\n            };\n            script.onerror = function() {\n                console.error('Chart.js failed to load from both CDNs');\n            };\n            document.head.appendChild(script);\n        }\n    </script>\n    <!-- Feather Icons -->\n    <script src=\"https://unpkg.com/feather-icons\"></script>\n    <style>\n        /* Enhanced theme variables */\n      ",
+    "headers": {
+     "server": "Werkzeug/3.1.3 Python/3.10.18",
+     "date": "Tue, 15 Dec 2026 03:04:02 GMT",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "61182",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "5001": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:03:57 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   },
+   "https": {
+    "err": "TimeoutError('_ssl.c:994: The handshake operation timed out')"
+   }
+  },
+  "6011": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /</pre>\n</body>\n</html>\n",
+    "headers": {
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "cross-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "x-request-id": "1797303847087-17733e",
+     "content-security-policy": "default-src 'none'",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "139",
+     "date": "Tue, 15 Dec 2026 03:04:07 GMT",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "6018": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"success\":false,\"error\":\"Route not found\"}",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "43",
+     "etag": "W/\"2b-4CN5TUeRrr6HBtAIJeAzOwFN1nM\"",
+     "date": "Tue, 15 Dec 2026 03:04:07 GMT",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "6021": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "access-control-expose-headers": "Content-Length,Content-Type",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "139",
+     "date": "Tue, 15 Dec 2026 03:04:07 GMT",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "6022": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "App releases \u2014 Admin",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, viewport-fit=cover\" />\n    <meta name=\"theme-color\" content=\"#0c4a6e\" />\n    <title>App releases \u2014 Admin</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script type=\"module\" crossorigin src=\"/assets/index-7-913agY.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-7yS3bvKs.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n",
+    "headers": {
+     "content-length": "804",
+     "content-disposition": "inline; filename=\"index.html\"",
+     "accept-ranges": "bytes",
+     "etag": "\"99095d87490771b7cf305a3d551060a1f7bcf535\"",
+     "content-type": "text/html; charset=utf-8",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:04:07 GMT",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "6023": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"success\":false,\"message\":\"Route not found: /\"}",
+    "headers": {
+     "content-security-policy": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests",
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "same-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "access-control-allow-origin": "http://4.240.92.88:6024",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "48",
+     "etag": "W/\"30-ajwr0sUkRZxum2HD2VmV8q+VOB8\"",
+     "date": "Tue, 15 Dec 2026 03:04:07 GMT",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "6019": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=UTF-8",
+    "title": "PromptGPT Chat",
+    "body_head": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>PromptGPT Chat</title>\n    <link\n      rel=\"preconnect\"\n      href=\"https://fonts.googleapis.com\"\n    />\n    <link\n      rel=\"preconnect\"\n      href=\"https://fonts.gstatic.com\"\n      crossorigin\n    />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=Sora:wght@700;800&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <style>\n      :root {\n        --bg: #0b1220;\n        --panel: #121a2b;\n        --panel-light: #182236;\n        --text: #e5e7eb;\n        --muted: #94a3b8;\n        --primary: #3b82f6;\n        --border: #24324a;\n        --user: #1f3a66;\n        --assistant: #1f5138;\n      }\n\n      * {\n        box-sizing: border-box;\n      }\n\n      html,\n      body {\n        height: 100%;\n        margin: 0;\n        font-family: \"Segoe UI\", Tahoma, Geneva, Verdana, sans-serif;\n        background: var(--bg);\n        color: var(--text);\n        overflow: hidden;\n      }\n\n      .app {\n        display: flex;\n        height: 100vh;\n        overflow: hidden;\n      }\n\n      .sidebar {\n        width: 300px;\n        background: var",
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "no-cache, no-store, must-revalidate",
+     "last-modified": "Thu, 07 May 2026 04:22:10 GMT",
+     "etag": "W/\"276648-16363-2026-05-07T04:22:10.056Z\"",
+     "content-length": "16363",
+     "content-type": "text/html; charset=UTF-8",
+     "date": "Tue, 15 Dec 2026 03:04:07 GMT",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "6024": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Smart Folder Sync",
+    "body_head": "2e3\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap\" rel=\"stylesheet\" />\n    <title>Smart Folder Sync</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-CJBbS3UZ.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DazccQ-d.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:04:07 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "7001": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"success\":false,\"message\":\"Route not found\",\"code\":\"NOT_FOUND\"}",
+    "headers": {
+     "content-security-policy": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests",
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "same-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "ratelimit-policy": "200;w=60",
+     "ratelimit-limit": "200",
+     "ratelimit-remaining": "199",
+     "ratelimit-reset": "60",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "64",
+     "etag": "W/\"40-G5Gon8H/lDVZTZz+qN/9d7Laxjo\"",
+     "date": "Tue, 15 Dec 2026 03:04:07 GMT",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "7002": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Milk ATM",
+    "body_head": "336\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Milk ATM</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script>\n      if (localStorage.getItem(\"theme\") === \"dark\") document.documentElement.classList.add(\"dark\");\n    </script>\n    <script type=\"module\" crossorigin src=\"/assets/index-CrGFTAsG.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DUCnpUO_.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:04:07 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "5111": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:04:02 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   },
+   "https": {
+    "err": "TimeoutError('_ssl.c:994: The handshake operation timed out')"
+   }
+  },
+  "7007": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"error\":\"NOT_FOUND\",\"message\":\"Route not found\"}",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "49",
+     "etag": "W/\"31-IiOUulZya/fVof9/tcSEf2mI5/M\"",
+     "date": "Tue, 15 Dec 2026 03:04:09 GMT",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "7008": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "ctc-admin",
+    "body_head": "1c8\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>ctc-admin</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-DAwx56iZ.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-BtoI7qd9.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:04:11 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "7010": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "139",
+     "date": "Tue, 15 Dec 2026 03:04:11 GMT",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "7011": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "InfyU Combined Client Dashboard",
+    "body_head": "313\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>InfyU Combined Client Dashboard</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Sans:wght@500;600;700&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script type=\"module\" crossorigin src=\"/assets/index-CCRlekQT.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-6HJCyCn5.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:04:11 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "7052": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "139",
+     "date": "Tue, 15 Dec 2026 03:04:11 GMT",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "7080": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:04:11 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "7053": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Grain Client",
+    "body_head": "2d1\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Grain Client</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Outfit:wght@380;460;560;650&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script type=\"module\" crossorigin src=\"/assets/index-hTIQzGxK.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DkSo-gqm.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:04:11 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "7078": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:04:11 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "7099": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:04:11 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "8237": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:04:12 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "8238": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"success\":true,\"message\":\"Cattle Traits Measurement API\",\"docs\":\"/api/v1/docs\",\"health\":\"/api/v1/health\"}",
+    "headers": {
+     "content-security-policy": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests",
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "cross-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "vary": "Origin, Accept-Encoding",
+     "access-control-allow-credentials": "true",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "106",
+     "etag": "W/\"6a-a83SPPQ7ni2OB+aTe7nkEHVjzQE\"",
+     "date": "Tue, 15 Dec 2026 03:04:13 GMT",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "8239": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "BovMeasure Portal",
+    "body_head": "359\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon.svg\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>BovMeasure Portal</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script type=\"module\" crossorigin src=\"/assets/index-BVWjSBth.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-B6rFNSfJ.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:04:13 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "7000": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"message\":\"ML API is running Perfect**\"}\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:04:07 GMT",
+     "connection": "close",
+     "content-type": "application/json",
+     "content-length": "42"
+    }
+   },
+   "https": {
+    "err": "TimeoutError('_ssl.c:994: The handshake operation timed out')"
+   }
+  },
+  "8240": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:04:15 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "8242": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:04:15 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "8241": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:04:15 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "9000": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Nginx UI",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n\t<meta charset=\"UTF-8\"/>\n\t<link href=\"./favicon.ico\" rel=\"icon\">\n\t<meta content=\"width=device-width,initial-scale=1.0,user-scalable=0\" name=\"viewport\">\n\t<style>\n    body {\n      height: auto !important;\n      min-height: 100%;\n    }\n    body.dark {\n      background-color: #141414;\n      color: #fff;\n    }\n    #app {\n      height: 100vh;\n    }\n\t</style>\n\t<title>Nginx UI</title>\n  <script type=\"module\" crossorigin src=\"./assets/index-H9RTEFtI.js\"></script>\n  <link rel=\"modulepreload\" crossorigin href=\"./assets/ace-editor-DWFZK64z.js\">\n  <link rel=\"stylesheet\" crossorigin href=\"./assets/index-hnaXAp9K.css\">\n</head>\n<body>\n<div id=\"app\"></div>\n</body>\n</html>\n",
+    "headers": {
+     "accept-ranges": "bytes",
+     "content-length": "704",
+     "content-type": "text/html; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:04:16 GMT",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "SSLError(1, '[SSL] record layer failure (_ssl.c:1011)')"
+   }
+  },
+  "21118": {
+   "banner": "",
+   "http": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "https": {
+    "err": "SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')"
+   }
+  },
+  "21119": {
+   "banner": "",
+   "http": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "https": {
+    "err": "SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')"
+   }
+  },
+  "8501": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "TornadoServer/6.5.2",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Streamlit",
+    "body_head": "<!--\n Copyright (c) Streamlit Inc. (2018-2022) Snowflake Inc. (2022-2025)\n\n Licensed under the Apache License, Version 2.0 (the \"License\");\n you may not use this file except in compliance with the License.\n You may obtain a copy of the License at\n\n     http://www.apache.org/licenses/LICENSE-2.0\n\n Unless required by applicable law or agreed to in writing, software\n distributed under the License is distributed on an \"AS IS\" BASIS,\n WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n See the License for the specific language governing permissions and\n limitations under the License.\n-->\n\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta\n      name=\"viewport\"\n      content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"\n    />\n    <link rel=\"shortcut icon\" href=\"./favicon.png\" />\n    <link\n      rel=\"preload\"\n      href=\"./static/media/SourceSansVF-Upright.ttf.BsWL4Kly.woff2\"\n      as=\"font\"\n      type=\"font/woff2\"\n      crossorigin\n    />\n\n    <title>Streamlit</title>\n\n    <!-- initialize window.prerenderReady to false and then set to true in React app when app is ready for indexing -->\n    <script>\n      window.prerenderRead",
+    "headers": {
+     "server": "TornadoServer/6.5.2",
+     "content-type": "text/html",
+     "date": "Tue, 15 Dec 2026 03:04:16 GMT",
+     "accept-ranges": "bytes",
+     "etag": "\"4d441a2df12d4f87f55712530d33120b11155bb6d446f470074103069e98193ae1dba9d5f04ccf10a2bb5ffd7be786feef089e9d40495c1bc69b62063cd228d7\"",
+     "last-modified": "Thu, 04 Dec 2025 10:05:16 GMT",
+     "cache-control": "no-cache",
+     "content-length": "1522",
+     "vary": "Accept-Encoding",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "TimeoutError('_ssl.c:994: The handshake operation timed out')"
+   }
+  },
+  "8502": {
+   "banner": "",
+   "http": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "TornadoServer/6.5.2",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Streamlit",
+    "body_head": "<!--\n Copyright (c) Streamlit Inc. (2018-2022) Snowflake Inc. (2022-2025)\n\n Licensed under the Apache License, Version 2.0 (the \"License\");\n you may not use this file except in compliance with the License.\n You may obtain a copy of the License at\n\n     http://www.apache.org/licenses/LICENSE-2.0\n\n Unless required by applicable law or agreed to in writing, software\n distributed under the License is distributed on an \"AS IS\" BASIS,\n WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n See the License for the specific language governing permissions and\n limitations under the License.\n-->\n\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta\n      name=\"viewport\"\n      content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"\n    />\n    <link rel=\"shortcut icon\" href=\"./favicon.png\" />\n    <link\n      rel=\"preload\"\n      href=\"./static/media/SourceSansVF-Upright.ttf.BsWL4Kly.woff2\"\n      as=\"font\"\n      type=\"font/woff2\"\n      crossorigin\n    />\n\n    <title>Streamlit</title>\n\n    <!-- initialize window.prerenderReady to false and then set to true in React app when app is ready for indexing -->\n    <script>\n      window.prerenderRead",
+    "headers": {
+     "server": "TornadoServer/6.5.2",
+     "content-type": "text/html",
+     "date": "Tue, 15 Dec 2026 03:04:16 GMT",
+     "accept-ranges": "bytes",
+     "etag": "\"4d441a2df12d4f87f55712530d33120b11155bb6d446f470074103069e98193ae1dba9d5f04ccf10a2bb5ffd7be786feef089e9d40495c1bc69b62063cd228d7\"",
+     "last-modified": "Thu, 04 Dec 2025 09:35:37 GMT",
+     "cache-control": "no-cache",
+     "content-length": "1522",
+     "vary": "Accept-Encoding",
+     "connection": "close"
+    }
+   },
+   "https": {
+    "err": "TimeoutError('_ssl.c:994: The handshake operation timed out')"
+   }
+  },
+  "21115": {
+   "banner": "",
+   "http": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "https": {
+    "err": "TimeoutError('_ssl.c:994: The handshake operation timed out')"
+   }
+  },
+  "21116": {
+   "banner": "",
+   "http": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "https": {
+    "err": "TimeoutError('_ssl.c:994: The handshake operation timed out')"
+   }
+  },
+  "21117": {
+   "banner": "",
+   "http": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "https": {
+    "err": "TimeoutError('_ssl.c:994: The handshake operation timed out')"
+   }
+  }
+ },
+ "deep": {},
+ "checkhost": {},
+ "errors": [
+  "sink:q21119:<HTTPError 429: 'Too Many Requests'>",
+  "sink:q8501:<HTTPError 429: 'Too Many Requests'>",
+  "sink:q8502:<HTTPError 429: 'Too Many Requests'>"
+ ]
+}
