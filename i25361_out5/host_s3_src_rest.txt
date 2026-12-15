@@ -1,0 +1,101 @@
+PROMPT> app.post('/api/upload', upload.single('file'), async (req, res) => {
+    const tempFilePath = req.file?.path;
+    
+    try {
+        if (!req.file) {
+            return res.status(400).json({ error: 'No file provided' });
+        }
+
+        const filePath = req.body.path || '';
+        // Build the full key with base path
+        let key = req.file.originalname;
+        if (filePath) key = `${filePath}/${key}`;
+        if (BASE_UPLOAD_PATH) key = `${BASE_UPLOAD_PATH}/${key}`;
+
+        console.log(`📁 Starting upload: ${req.file.originalname} (${formatBytes(req.file.size)})`);
+        
+        await uploadToS3(tempFilePath, key, req.file.mimetype);
+        
+        console.log(`✅ Upload complete: ${key}`);
+
+        res.json({ 
+            success: true, 
+            message: `File uploaded successfully`,
+            key: key,
+            size: req.file.size
+        });
+    } catch (error) {
+        console.error('Upload error:', error);
+        res.status(500).json({ error: error.message });
+    } finally {
+        // Always clean up temp file
+        if (tempFilePath) cleanupTempFile(tempFilePath);
+    }
+});
+
+// Upload multiple files (for folder upload)
+app.post('/api/upload-multiple', upload.array('files', 10000), async (req, res) => {
+    const tempFiles = req.files?.map(f => f.path) || [];
+    
+    try {
+        if (!req.files || req.files.length === 0) {
+            return res.status(400).json({ error: 'No files provided' });
+        }
+
+        const basePath = req.body.basePath || '';
+        const relativePaths = JSON.parse(req.body.relativePaths || '[]');
+        
+        console.log(`📁 Starting upload of ${req.files.length} files...`);
+        
+        const results = [];
+        
+        // Upload files sequentially to avoid memory issues with large files
+        for (let index = 0; index < req.files.length; index++) {
+            const file = req.files[index];
+            const relativePath = relativePaths[index] || file.originalname;
+            
+            // Build the full key with base path
+            let key = relativePath;
+            if (basePath) key = `${basePath}/${key}`;
+            if (BASE_UPLOAD_PATH) key = `${BASE_UPLOAD_PATH}/${key}`;
+
+            try {
+                await uploadToS3(file.path, key, file.mimetype);
+                results.push({ name: file.originalname, key: key, size: file.size, status: 'success' });
+                
+                // Clean up temp file after successful upload
+                cleanupTempFile(file.path);
+            } catch (uploadError) {
+                console.error(`❌ Failed to upload ${file.originalname}:`, uploadError.message);
+                results.push({ name: file.originalname, key: key, status: 'failed', error: uploadError.message });
+                cleanupTempFile(file.path);
+            }
+        }
+
+        const successCount = results.filter(r => r.status === 'success').length;
+        const failedCount = results.filter(r => r.status === 'failed').length;
+
+        console.log(`✅ Upload complete: ${successCount} succeeded, ${failedCount} failed`);
+
+        res.json({ 
+            success: failedCount === 0,
+            message: `${successCount} files uploaded successfully${failedCount > 0 ? `, ${failedCount} failed` : ''}`,
+            files: results
+        });
+    } catch (error) {
+        console.error('Upload error:', error);
+        res.status(500).json({ error: error.message });
+    } finally {
+        // Clean up any remaining temp files
+        tempFiles.forEach(cleanupTempFile);
+    }
+});
+
+// List files in bucket (optional - for verification)
+app.get('/api/files', async (req, res) => {
+    try {
+        const prefix = req.query.prefix || '';
+        
+        const command = new ListObjectsV2Command({
+            Bucket: BUCKET_NAME,
+            Prefix: prefix,

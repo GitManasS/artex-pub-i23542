@@ -1,0 +1,275 @@
+PROMPT> ### Alcohol UV New api 40-110
+    from endpoints.line_reader_mirror import line_reader_bp as line_reader_bp
+else:
+    from endpoints.line_reader import line_reader_bp as line_reader_bp
+
+# New isolated TPC check (separate from legacy /palm/testo, /cotton/testo)
+from endpoints.tpcheck import tpcheck_api_bp
+# New-device TPC check (parallel to /tpcheck; does not replace it)
+from endpoints.tpcheck_new import tpcheck_new_api_bp
+
+app = Flask(__name__)
+
+# Register blueprint
+app.register_blueprint(palm_oil_al_bp)
+app.register_blueprint(palm_oil_tl_bp)
+app.register_blueprint(cotton_oil_tl_bp)
+
+app.register_blueprint(palm_cotton_merged_bp)
+
+app.register_blueprint(palm_vs_cotton_oil_bp)
+app.register_blueprint(palm_clean_vs_noise_bp)
+app.register_blueprint(cotton_clean_vs_noise_bp)
+app.register_blueprint(noise_palm_cotton_bp)
+
+# registration for grains
+app.register_blueprint(wheat_1_bp)
+app.register_blueprint(wheat_2_bp)
+app.register_blueprint(rice_bp)
+app.register_blueprint(bajra_bp)
+
+# registration for MBRT
+app.register_blueprint(mbrt_error_bp)
+app.register_blueprint(mbrt_regression_bp)
+app.register_blueprint(mbrt_20min_classifier_bp)
+app.register_blueprint(mbrt_8min_classifier_bp)
+
+# Registration for Alcohol
+# app.register_blueprint(alcohol_quality_adultration_bp)
+# TEMP: temp_alcohol_endpoint.py (68/70/72 rule). Switch back: import alcohol_2 above.
+app.register_blueprint(alcohol_quality_adultration_v4_bp)
+# app.register_blueprint(alcohol_quality_adultration_v5_bp)
+app.register_blueprint(alcohol_fsp_bp)
+
+# Registration for strip line reader
+app.register_blueprint(line_reader_bp)
+
+# New isolated TPC check
+app.register_blueprint(tpcheck_api_bp)
+# New-device TPC check (keeps /tpcheck intact)
+app.register_blueprint(tpcheck_new_api_bp)
+
+
+@app.route("/", methods=["GET"])
+def health_check():
+    return {"message": "ML API is running Perfect**"}
+
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=5000, debug=True)### UV New endpoints routes
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_vs_cotton_oil.py:7:# from flask import Blueprint, request, jsonify 
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_vs_cotton_oil.py:53:# palm_vs_cotton_bp = Blueprint("palm_vs_cotton_oil", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_vs_cotton_oil.py:106:# @palm_vs_cotton_bp.route("/palm_vs_cotton", methods=["POST"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_vs_cotton_oil.py:109:#         data = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_vs_cotton_oil.py:174:from flask import Blueprint, request, jsonify 
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_vs_cotton_oil.py:255:palm_vs_cotton_bp = Blueprint("palm_vs_cotton_oil", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_vs_cotton_oil.py:321:@palm_vs_cotton_bp.route("/palm_vs_cotton", methods=["POST"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_vs_cotton_oil.py:324:        data = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/grains_rice.py:2:# from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/grains_rice.py:14:# grains_rice_bp = Blueprint("grains_rice", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/grains_rice.py:31:# @grains_rice_bp.route("/grains/rice", methods=["POST"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/grains_rice.py:34:#         data = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/grains_rice.py:70:from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/grains_rice.py:82:grains_rice_bp = Blueprint("grains_rice", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/grains_rice.py:100:@grains_rice_bp.route("/grains/rice", methods=["POST"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/grains_rice.py:103:        data = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/grains_bajra.py:3:from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/grains_bajra.py:11:grains_bajra_bp = Blueprint("grains_bajra", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/grains_bajra.py:28:@grains_bajra_bp.route("/grains/bajra", methods=["POST"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/grains_bajra.py:31:        data = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/tpcheck.py:11:from flask import Blueprint, jsonify, request
+/home/azureuser/Alcohol-Test-UV-New/endpoints/tpcheck.py:18:tpcheck_api_bp = Blueprint("tpcheck_api", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/tpcheck.py:22:@tpcheck_api_bp.route("/tpcheck/predict", methods=["POST"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/tpcheck.py:25:        data = request.get_json(silent=True)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/tpcheck.py:42:@tpcheck_api_bp.route("/tpcheck/status", methods=["GET"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/tpcheck.py:50:@tpcheck_api_bp.route("/tpcheck/reload", methods=["POST"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/grains_wheat_2.py:6:from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/grains_wheat_2.py:14:grains_wheat_2_bp = Blueprint("grains_wheat_2", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/grains_wheat_2.py:34:        data = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/mbrt_error.py:1:from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/mbrt_error.py:10:mbrt_bp = Blueprint("mbrt_api", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/mbrt_error.py:35:@mbrt_bp.route("/mbrt/error", methods=["POST"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/mbrt_error.py:38:        payload = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/tpcheck_new.py:17:from flask import Blueprint, jsonify, request
+/home/azureuser/Alcohol-Test-UV-New/endpoints/tpcheck_new.py:24:tpcheck_new_api_bp = Blueprint("tpcheck_new_api", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/tpcheck_new.py:28:@tpcheck_new_api_bp.route("/tpcheck-new/predict", methods=["POST"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/tpcheck_new.py:31:        data = request.get_json(silent=True)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/tpcheck_new.py:48:@tpcheck_new_api_bp.route("/tpcheck-new/status", methods=["GET"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/tpcheck_new.py:56:@tpcheck_new_api_bp.route("/tpcheck-new/reload", methods=["POST"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/mbrt_8min.py:6:# from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/mbrt_8min.py:20:# mbrt_8min_bp = Blueprint("mbrt_8min_classification", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/mbrt_8min.py:70:#     payload = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/mbrt_8min.py:151:from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/mbrt_8min.py:165:mbrt_8min_bp = Blueprint("mbrt_8min_classification", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/mbrt_8min.py:223:    payload = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/noise_palm_cotton.py:2:from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/noise_palm_cotton.py:10:noise_palm_cotton_bp = Blueprint("noise_palm_cotton", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/noise_palm_cotton.py:27:@noise_palm_cotton_bp.route("/noise_palm_cotton", methods=["POST"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/noise_palm_cotton.py:30:        data = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/mbrt_20min.py:6:from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/mbrt_20min.py:14:mbrt_20min_bp = Blueprint("mbrt_20min_classification", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/mbrt_20min.py:68:    payload = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/alcohol.py:2:# from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/alcohol.py:12:# # Blueprint
+/home/azureuser/Alcohol-Test-UV-New/endpoints/alcohol.py:14:# alcohol_bp = Blueprint("alcohol_multi_strength_analysis", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/alcohol.py:79:# @alcohol_bp.route("/alcohol/analyze", methods=["POST"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/alcohol.py:82:#         data = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/cotton_oil_tl.py:10:# from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/cotton_oil_tl.py:100:# cotton_tl_bp = Blueprint("cotton_oil", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/cotton_oil_tl.py:134:# @cotton_tl_bp.route("/cotton/testo", methods=["POST"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/cotton_oil_tl.py:137:#         data = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/cotton_oil_tl.py:196:from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/cotton_oil_tl.py:318:# Blueprint
+/home/azureuser/Alcohol-Test-UV-New/endpoints/cotton_oil_tl.py:320:cotton_tl_bp = Blueprint("cotton_oil", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/cotton_oil_tl.py:367:@cotton_tl_bp.route("/cotton/testo", methods=["POST"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/cotton_oil_tl.py:370:        data = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/grains_wheat_1.py:5:from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/grains_wheat_1.py:13:grains_wheat_1_bp = Blueprint("grains_wheat_1", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/grains_wheat_1.py:33:        data = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_clean_vs_noise.py:2:from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_clean_vs_noise.py:10:palm_clean_vs_noise_bp = Blueprint("palm_clean_vs_noise", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_clean_vs_noise.py:27:@palm_clean_vs_noise_bp.route("/palm_clean_vs_noise", methods=["POST"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_clean_vs_noise.py:30:        data = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/alcohol_3.py:3:# from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/alcohol_3.py:16:# alcohol_3_bp = Blueprint("alcohol_multi_strength_analysis_v5", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/alcohol_3.py:140:#         data = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/alcohol_3.py:200:from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/alcohol_3.py:213:alcohol_3_bp = Blueprint("alcohol_multi_strength_analysis_v5", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/alcohol_3.py:337:        data = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/mbrt_regression.py:1:from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/mbrt_regression.py:7:mbrt_regression_bp = Blueprint("mbrt_regression", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/mbrt_regression.py:69:@mbrt_regression_bp.route("/mbrt/regression", methods=["POST"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/mbrt_regression.py:71:    payload = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/cotton_clean_vs_noise.py:2:from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/cotton_clean_vs_noise.py:10:cotton_clean_vs_noise_bp = Blueprint("cotton_clean_vs_noise", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/cotton_clean_vs_noise.py:27:@cotton_clean_vs_noise_bp.route("/cotton_clean_vs_noise", methods=["POST"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/cotton_clean_vs_noise.py:30:        data = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/line_reader_mirror.py:19:from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/line_reader_mirror.py:238:line_reader_bp = Blueprint("line_reader_mirror", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/line_reader_mirror.py:241:@line_reader_bp.route("/line_reader", methods=["POST"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/line_reader_mirror.py:244:        data = request.get_json(silent=True)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/line_reader.py:9:#   (positions pooled across multiple reference strips), NOT re-derived per request.
+/home/azureuser/Alcohol-Test-UV-New/endpoints/line_reader.py:43:from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/line_reader.py:715:line_reader_bp = Blueprint("line_reader", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/line_reader.py:724:@line_reader_bp.route("/line_reader", methods=["POST"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/line_reader.py:727:        data = request.get_json(silent=True)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_oil_tl.py:5:from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_oil_tl.py:130:# Blueprint
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_oil_tl.py:132:palm_tl_bp = Blueprint("palm_oil_tl", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_oil_tl.py:181:@palm_tl_bp.route("/palm/testo", methods=["POST"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_oil_tl.py:184:        data = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/alcohol_fsp.py:1:from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/alcohol_fsp.py:15:alcohol_fsp_bp = Blueprint("fsp_analysis", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/alcohol_fsp.py:245:@alcohol_fsp_bp.route('/alcohol/fsp', methods=['POST'])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/alcohol_fsp.py:248:        data = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/temp_alcohol_endpoint.py:9:from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/temp_alcohol_endpoint.py:20:alcohol_bp = Blueprint("alcohol_temp_2sample_rule", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/temp_alcohol_endpoint.py:322:@alcohol_bp.route("/alcohol/analyze", methods=["POST"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/temp_alcohol_endpoint.py:325:        data = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/alcohol_2.py:1:from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/alcohol_2.py:11:alcohol_bp = Blueprint("alcohol_multi_strength_analysis_v4", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/alcohol_2.py:178:@alcohol_bp.route("/alcohol/analyze", methods=["POST"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/alcohol_2.py:181:        data = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_cotton_merged.py:3:from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_cotton_merged.py:11:palm_cotton_merged_bp = Blueprint("palm_cotton_merged", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_cotton_merged.py:28:@palm_cotton_merged_bp.route("/palm_cotton_merged", methods=["POST"])
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_cotton_merged.py:31:        data = request.get_json()
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_oil_al.py:2:from flask import Blueprint, request, jsonify
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_oil_al.py:11:palm_al_bp = Blueprint("palm_oil_al", __name__)
+/home/azureuser/Alcohol-Test-UV-New/endpoints/palm_oil_al.py:28:@palm_al_bp.route("/palm/atal_go", methods=["POST"])
+### potato 55-115
+    X=np.array(X[:]).astype(float).reshape(1, -1)
+    X2=savgol_filter(X,27,3,1)[:,:200]
+    model_file = 'protein_pipeline_v2.joblib'
+    model = joblib.load(model_file)
+    return model.predict(X2)
+   
+app = Flask(__name__)
+
+@app.route('/', methods=['GET', 'POST'])
+def potato_nir():
+    
+    return json.dumps({'dry_matter': "App running"})
+
+@app.route('/potato', methods=['GET', 'POST'])
+def potato_prediction_nir():
+    request_made = request.get_json()
+    input = np.asarray(list(map(float, request_made["spectrum"].split(' '))))
+    DM=round(potato(input).flat[0], 2)
+    dry_matter = str(DM)
+    sg=specificGravity(DM)/100
+    type = red_potato_type3(input)[0]
+    starch=str(round(17.565 + (0.912* (DM - 24.821)),2))
+    potato_type="Non Sugar"
+    sg=str(round(sg,4))
+    if type>=0.0008:
+        potato_type="Non Sugar"
+    elif type<0.000678:
+        potato_type="Sugar"
+    else:
+        potato_type="ID"    
+    
+    return json.dumps({'dry_matter': dry_matter, 'type': potato_type,'starch':starch,'specific gravity':sg})
+
+@app.route('/moong-powder', methods=['GET', 'POST'])
+
+def moong_prediction_nir():
+    request_made = request.get_json()
+    input = np.asarray(list(map(float, request_made["spectrum"].split(' '))))
+    protein_content = str(round(moong(input).flat[0], 2)-1.00)
+    
+    return json.dumps({'proteint_content': protein_content})
+
+    
+from flask import Flask, request, jsonify
+if __name__ == '__main__':
+    app.run(host="0.0.0.0",port=5333)
+    
+    
+
+
+
+
+    
+    
+### Infyzer 60-100
+@app.errorhandler(Exception)
+def _server_error(e):
+    if isinstance(e, HTTPException):
+        return _http_err(e)
+    return jsonify({"error": "prediction_failed", "detail": str(e)}), 500
+
+
+# ----------------------------- health -----------------------------
+@app.route("/", methods=["GET", "POST"])
+def home():
+    return jsonify({"status": "Infyzer server running", "version": API_VERSION,
+                    "fruits": sorted(v2.AVAILABLE.keys())})
+
+
+# ========================= NIR routes (v2 models) =========================
+@app.route("/apple-prediction-nir", methods=["GET", "POST"])
+def apple_prediction_nir():
+    p = v2.predict_all("apple", _spectrum())
+    return jsonify({"brix": _s(p.get("brix")), "ph": "null",
+                    "firmness": _s(p.get("firmness")), "starch": _s(p.get("starch"))})
+
+
+@app.route("/mango-prediction-nir", methods=["GET", "POST"])
+def mango_prediction_nir():
+    p = v2.predict_all("mango", _spectrum())
+    ph = p.get("ph")
+    ph_out = "Scan again from different point" if (ph is not None and ph > 7.0) else ph
+    return jsonify({"brix": _s(p.get("brix")), "ph": _s(ph_out),
+                    "shelf_life": "null", "firmness": _s(p.get("firmness"))})
+
+
+@app.route("/banana-prediction-nir", methods=["GET", "POST"])
+def banana_prediction_nir():
+    p = v2.predict_all("banana", _spectrum())
+    return jsonify({"brix": _s(p.get("brix")), "ph": "null",
+                    "shelf_life": "null", "firmness": _s(p.get("firmness"))})
+
+
+@app.route("/orange-prediction-nir", methods=["GET", "POST"])
+def orange_prediction_nir():
+    p = v2.predict_all("orange", _spectrum())

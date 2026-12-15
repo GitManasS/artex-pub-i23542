@@ -1,0 +1,272 @@
+### webapp_scc 240-290
+  </div>
+</body>
+</html>
+"""
+
+@app.route("/", methods=["GET"])
+def index():
+    return render_template_string(INDEX_HTML, scc_path=SCC_MODEL_PATH, fat_path=FAT_MODEL_PATH)
+
+@app.route("/health", methods=["GET"])
+def health():
+    return jsonify({
+        "ok": True,
+        "scc_loaded": SCC_BUNDLE is not None,
+        "fat_loaded": FAT_BUNDLE is not None,
+        "scc_model_path": SCC_MODEL_PATH,
+        "fat_model_path": FAT_MODEL_PATH,
+    })
+
+@app.route("/scc", methods=["POST"])
+def scc_api():
+    try:
+        payload = request.get_json(force=True)
+        arr = to_2d_288(payload.get("spectra"))
+        return jsonify(predict_scc(arr, meta=payload.get("meta"), sample_id=payload.get("sample_id"))), 200
+    except Exception as e:
+        return jsonify({"ok": False, "endpoint": "/scc", "error": str(e)}), 400
+
+@app.route("/fat", methods=["POST"])
+def fat_api():
+    try:
+        payload = request.get_json(force=True)
+        arr = to_2d_288(payload.get("spectra"))
+        return jsonify(predict_fat(arr, meta=payload.get("meta"), sample_id=payload.get("sample_id"))), 200
+    except Exception as e:
+        return jsonify({"ok": False, "endpoint": "/fat", "error": str(e)}), 400
+
+if __name__ == "__main__":
+    load_models()
+    print("✅ Loaded SCC model:", SCC_MODEL_PATH)
+    print("✅ Loaded FAT model:", FAT_MODEL_PATH)
+    app.run(host=APP_HOST, port=APP_PORT, debug=True)
+### webapp_onnx 405-470
+        "timestamp": datetime.now().isoformat()
+    }
+
+
+# -----------------------
+# Routes
+# -----------------------
+@app.route("/", methods=["GET"])
+def index():
+    return render_template(
+        "index_onnx.html",
+        model_info=model_info,
+        prediction_count=len(prediction_history)
+    )
+
+
+@app.route("/api/v2/predict", methods=["POST"])
+def predict():
+    try:
+        data = request.get_json(force=True, silent=False)
+        sensor_data = _validate_rgb_payload(data)
+
+        result = predict_one(sensor_data)
+        result["success"] = True
+        result["sensor_data"] = sensor_data
+
+        prediction_history.append(result)
+        if len(prediction_history) > 200:
+            prediction_history.pop(0)
+
+        return jsonify(result)
+
+    except ValueError as e:
+        return jsonify({"success": False, "error": str(e)}), 400
+    except Exception as e:
+        return jsonify({"success": False, "error": f"Prediction failed: {e}"}), 500
+
+
+@app.route("/history", methods=["GET"])
+def history():
+    return jsonify({
+        "success": True,
+        "count": len(prediction_history),
+        "history": prediction_history[-50:]
+    })
+
+
+@app.route("/model_info", methods=["GET"])
+def get_model_info():
+    return jsonify({
+        "success": True,
+        "model_info": model_info
+    })
+
+
+@app.route("/health", methods=["GET"])
+def health():
+    return jsonify({
+        "status": "healthy",
+        "model_loaded": sess is not None,
+        "onnx_path": str(ONNX_MODEL_PATH),
+        "predictions_made": len(prediction_history),
+        "timestamp": datetime.now().isoformat()
+    })
+
+
+### Alcohol-Test app.py
+# Flask API for Pass/Fail classification
+from flask import Flask, request, jsonify
+import numpy as np
+from scipy.signal import savgol_filter
+import joblib
+import os
+
+app = Flask(__name__)
+
+# Load saved models
+model_all = joblib.load('mlp_clf_sg_disjoint.joblib')
+model_150 = joblib.load('mlp_clf_150_sg_disjoint.joblib')
+
+def apply_sg(spectrum, top150=False):
+    """Apply Savitzky-Golay filter to raw spectrum."""
+    arr = np.array(spectrum).reshape(1, -1)
+    if top150:
+        arr = arr[:, :150]
+    return savgol_filter(arr, window_length=27, polyorder=3, deriv=0, axis=1)
+
+@app.route('/predict_all', methods=['POST'])
+def predict_all():
+    data = request.get_json()
+    spectrum = data['spectrum']
+    features = apply_sg(spectrum, top150=False)
+    pred = model_all.predict(features)[0]
+    return jsonify({'prediction': int(pred)})
+
+@app.route('/predict_top150', methods=['POST'])
+def predict_top150():
+    data = request.get_json()
+    spectrum = data['spectrum']
+    features = apply_sg(spectrum, top150=True)
+    pred = model_150.predict(features)[0]
+    return jsonify({'prediction': int(pred)})
+
+if __name__ == '__main__':
+    port = int(os.getenv('PORT', 5001))
+    app.run(host='0.0.0.0', port=port)
+### Alcohol UV v2 110-230
+        "band_high": high,
+        "delta_from_threshold": score - threshold
+    }
+
+# ---------- Routes ----------
+
+@app.route("/api/health", methods=["GET"])
+def health():
+    # Optional query to preview band behavior: ?band=0.02
+    try:
+        band = float(request.args.get("band", BORDERLINE_BAND))
+    except Exception:
+        band = BORDERLINE_BAND
+    half = max(0.0, band)/2.0
+    return jsonify({
+        "status": "ok",
+        "version": "v3",
+        "rule": "Score = 0.6*NDI′(67,68)+0.3*NDI′(66,69)+0.1*NDI_raw(67,68)",
+        "threshold": THRESHOLD,
+        "borderline_band": band,
+        "borderline_window": {"low": THRESHOLD - half, "high": THRESHOLD + half},
+        "hysteresis_legacy": {"low": HYSTERESIS[0], "high": HYSTERESIS[1]},
+        "sg": {"window": SG_WINDOW, "poly": SG_POLY, "deriv": SG_DERIV},
+        "scipy": HAVE_SG
+    }), 200
+
+@app.route("/api/predict", methods=["POST"])
+def predict():
+    """
+    Request JSON:
+      {
+        "spectral_data": [...],              # required
+        "sample_id": "optional",
+        "calibration_shift": 0.0,            # optional
+        "borderline_band": 0.02,             # optional (v3). If omitted, uses default BORDERLINE_BAND.
+        "use_hysteresis": false               # optional (v2 legacy). If true, overrides with HYSTERESIS window.
+      }
+    """
+    try:
+        payload = request.get_json(force=True, silent=False)
+        raw = payload.get("spectral_data", None)
+        sample_id = payload.get("sample_id", None)
+        calib = float(payload.get("calibration_shift", 0.0))
+        use_hyst = bool(payload.get("use_hysteresis", False))
+
+        # v3 band width (ignored if use_hysteresis=True)
+        band = payload.get("borderline_band", BORDERLINE_BAND)
+        try:
+            band = float(band)
+        except Exception:
+            band = BORDERLINE_BAND
+
+        if not isinstance(raw, list) or len(raw) == 0:
+            return jsonify({"error": "Missing or empty 'spectral_data' list"}), 400
+
+        raw = [float(x) for x in raw]
+        feats = _ensemble_score(raw, calibration_shift=calib)
+        score = feats["score"]
+
+        # Decision
+        if use_hyst:
+            # Legacy v2 window -> tri-state (PASS/FAIL/BORDERLINE) using explicit low/high
+            low, high = HYSTERESIS
+            if score >= high:
+                pred = "PASS"
+            elif score <= low:
+                pred = "FAIL"
+            else:
+                pred = "BORDERLINE"
+            decision = {
+                "prediction": pred,
+                "threshold": THRESHOLD,
+                "band_low": low,
+                "band_high": high,
+                "delta_from_threshold": score - THRESHOLD,
+                "mode": "v2_hysteresis"
+            }
+        else:
+            decision = _decision(score, THRESHOLD, band)
+            decision["mode"] = "v3_borderline"
+
+        out = {
+            "prediction": decision["prediction"],
+            "features": feats,
+            "score": score,
+            "decision": decision
+        }
+        if sample_id is not None:
+            out["sample_id"] = str(sample_id)
+        return jsonify(out), 200
+
+    except ValueError as ve:
+        return jsonify({"error": str(ve)}), 400
+    except Exception as e:
+        return jsonify({"error": "Internal error", "detail": str(e)}), 500
+
+@app.route("/api/predict-consignment", methods=["POST"])
+def predict_consignment():
+    """
+    Request:
+      {
+        "spectra": [[...], [...], ...],      # required
+        "calibration_shift": 0.0,            # optional
+        "borderline_band": 0.02,             # optional (v3)
+        "use_hysteresis": false              # optional (v2 legacy)
+      }
+    Returns prediction using robust median aggregation of 'score' across scans.
+    """
+    try:
+        payload = request.get_json(force=True, silent=False)
+        spectra = payload.get("spectra", None)
+        calib = float(payload.get("calibration_shift", 0.0))
+        use_hyst = bool(payload.get("use_hysteresis", False))
+
+        band = payload.get("borderline_band", BORDERLINE_BAND)
+        try:
+            band = float(band)
+        except Exception:
+            band = BORDERLINE_BAND
+
+        if not isinstance(spectra, list) or len(spectra) == 0:

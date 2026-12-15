@@ -1,0 +1,196 @@
+PROMPT> ### grainspectra 100-180
+        if hyb and hyb in meta:
+            row["hybrid_with_moisture"] = {"cv_r2": meta[hyb].get("cv_r2"), "cv_rmse": meta[hyb].get("cv_rmse")}
+        out.append(row)
+    return out
+
+
+@app.get("/metadata")
+def metadata():
+    return load_metadata()
+
+
+@app.post("/predict", response_model=PredictResponse)
+def do_predict(req: PredictRequest):
+    if req.spectrum is None and req.spectra is None:
+        raise HTTPException(422, "Provide 'spectrum' (256 floats) or 'spectra' (n x 256).")
+    X = np.array([req.spectrum]) if req.spectrum is not None else np.array(req.spectra)
+    if X.ndim != 2 or X.shape[1] != N_BANDS:
+        raise HTTPException(422, f"Each spectrum needs exactly {N_BANDS} bands.")
+    key = (req.grain, req.parameter)
+    if key not in _STATUS:
+        raise HTTPException(422, f"Unsupported grain/parameter. Available: {available()}")
+    grade_only = _STATUS[key] == "grade-only"
+    if grade_only:
+        per_scan, val, m, warning = [], None, {}, None
+    else:
+        try:
+            per_scan = predict(X, req.grain, req.parameter)
+        except ValueError as e:
+            raise HTTPException(422, str(e))
+        meta = load_metadata()["models"]
+        mkey = [k for k, v in meta.items() if v["grain"].lower().startswith(req.grain)
+                and v["target"] == req.parameter][0]
+        m = meta[mkey]
+        val = float(np.mean(per_scan))
+        lo, hi = m["target_range"]
+        warning = None
+        if not (lo - 1.5 <= val <= hi + 1.5):
+            warning = f"Prediction {val:.1f} outside calibrated range [{lo:.1f}-{hi:.1f}]; treat as extrapolation."
+    basis = "as-is (wet). oil_db = oil_asis/(100-moisture)*100" if req.parameter == "oil" else None
+    wet_flag = wet_prob = value_db = moist_est = None
+    SAFE_STORAGE = {"rice": 14.0, "wheat": 14.0, "jowar": 13.5}
+    # cereals: self-contained moisture awareness (their moisture IS spectrally measurable)
+    if req.grain in SAFE_STORAGE:
+        if req.parameter == "moisture":
+            moist_est = val
+        else:  # e.g. rice/protein — auto-run the grain moisture model on the same scans
+            moist_est = round(float(np.mean(predict(X, req.grain, "moisture"))), 2)
+        thr = SAFE_STORAGE[req.grain]
+        if moist_est is not None and moist_est > thr:
+            wet_flag = True
+            warning = (warning + " | " if warning else "") + \
+                f"High-moisture lot ({moist_est:.1f}% > {thr}% safe-storage): consider drying before storage/trade."
+        else:
+            wet_flag = False
+    if req.grain == "mustard":
+        wc = mustard_wet_check(X)
+        wet_flag, wet_prob = wc["wet_flag"], wc["wet_probability"]
+        if wet_flag and req.moisture is None:
+            warning = (warning + " | " if warning else "") + \
+                "Wet lot suspected (>18%% moisture): dry & rescan, or supply meter moisture for corrected values."
+        if req.moisture is not None:
+            if req.parameter == "protein":
+                val = round(float(np.mean(predict(X, "mustard", "protein_hybrid", moisture=req.moisture))), 2)
+            if req.parameter == "oil":
+                val = round(float(np.mean(predict(X, "mustard", "oil_asis_hybrid", moisture=req.moisture))), 2)
+                value_db = round(float(np.mean(predict(X, "mustard", "oil_db", moisture=req.moisture))), 2)
+            if req.moisture > 18:
+                warning = (warning + " | " if warning else "") + \
+                    "Moisture >18%%: outside validated range; values advisory."
+    gr = grade_check(X, _GRADE_MAP[key]) if key in _GRADE_MAP else None
+    return PredictResponse(grain=req.grain, parameter=req.parameter,
+                           value=round(val, 2) if val is not None else None,
+                           grade_label=gr["grade_label"] if gr else None,
+                           grade_flag=gr["grade_flag"] if gr else None,
+                           grade_probability=gr["grade_probability"] if gr else None,
+                           basis=basis, per_scan=[round(float(p), 2) for p in per_scan],
+                           n_scans=len(per_scan), model_status=_STATUS[key],
+                           expected_cv_r2=m.get("cv_r2"), value_dry_basis=value_db,
+                           wet_flag=wet_flag, wet_probability=wet_prob,
+                           moisture_estimate=moist_est, warning=warning)
+### milkscreen app 55-115
+    device_session: Session
+    units: List[Unit]
+    labels: List[int] = Field(..., description="1=PASS, 0=FAIL for each unit (>=2 of each)")
+    register_device: bool = True
+def _clean(d): return {k: (v if not hasattr(v, "tolist") else v.tolist()) for k, v in d.items() if k not in ("cap_ref", "dark_ref")}
+@app.get("/health")
+def health(): return dict(status="ok", package_version=MODEL.card.get("package_release", __version__), model_version=MODEL.version, model_family=MODEL.family, policy_mode=MODEL.policy.get("mode"), policy_version=MODEL.policy_version, pass_gate=MODEL.pass_gate, fail_gate=MODEL.fail_gate, binary_percentile=MODEL.policy.get("percentile"), available_policies=sorted(MODEL.policies), master_device=MODEL.master_device, calibrated_devices=sorted(MODEL.device_offsets),
+                          dilution_check=dict(enabled=MODEL.dilution_enabled, decided_by=MODEL.dilution.get("decided_by"), adulteration=MODEL.adu, band_nm=MODEL.dilution.get("band_nm"), devices_with_cutoff=sorted(d for d in set(MODEL.device_offsets) | {MODEL.master_device} if MODEL.dilution_cutoff(d) is not None)),
+                          neutraliser_check=MODEL.neut, session_anchor=MODEL.anchor)
+@app.get("/model_card")
+def model_card(): return MODEL.model_card()
+@app.get("/devices")
+def devices(): return MODEL.devices()
+@app.post("/qc/session")
+def qc_session(session: Session):
+    """Validate a session's references (dark + Cap) BEFORE scanning milk. Call after capturing/adding reference scans."""
+    try: q = qc_references(session.cap, session.dark, MODEL.device_profiles.get(session.device_id))
+    except ERR as e: raise HTTPException(400, str(e))
+    calibrated = session.device_id == MODEL.master_device or session.device_id in MODEL.device_offsets
+    return dict(device_id=session.device_id, calibrated=calibrated, ok=q["ok"] and calibrated, flags=q["flags"] + ([] if calibrated else [f"device '{session.device_id}' is not calibrated"]),
+                cap_peak=q["cap_peak"], cap_cv=q["cap_cv"], dark_median=q["dark_median"], dark_hump_ratio=q["dark_hump_ratio"],
+                cap_window=MODEL.device_profiles.get(session.device_id, {}).get("cap_peak_range"), n_cap=len(session.cap), n_dark=len(session.dark), model_version=MODEL.version)
+@app.post("/predict")
+def predict(req: PredictRequest):
+    try:
+        anch = MODEL.anchor_from_controls([c.dict() for c in req.session.controls], req.session.cap, req.session.dark, req.session.device_id, req.session.offset) if req.session.controls else None
+        return _clean(MODEL.score(req.unit.scans, req.session.cap, req.session.dark, req.session.device_id, req.session.offset, req.unit.sample_id, req.unit.measured_acidity, anch))
+    except ERR as e: raise HTTPException(400, str(e))
+@app.post("/predict_batch")
+def predict_batch(req: BatchRequest):
+    try:
+        anch = MODEL.anchor_from_controls([c.dict() for c in req.session.controls], req.session.cap, req.session.dark, req.session.device_id, req.session.offset) if req.session.controls else None
+        res = [_clean(MODEL.score(u.scans, req.session.cap, req.session.dark, req.session.device_id, req.session.offset, u.sample_id, u.measured_acidity, anch)) for u in req.units]
+    except ERR as e: raise HTTPException(400, str(e))
+    dec = [r["decision"] for r in res]
+    summary = {k: dec.count(k) for k in ("PASS", "FAIL", "REFER")}; summary["suspected_adulteration"] = sum(1 for r in res if r.get("fail_type") == "suspected_adulteration"); summary["suspected_neutraliser"] = sum(1 for r in res if r.get("fail_type") == "suspected_neutraliser")
+    return dict(n=len(res), summary=summary, results=res)
+@app.post("/calibrate/paired")
+def calibrate_paired(req: PairedCalibration):
+    if MODEL.family != "m3": raise HTTPException(400, "paired offset commissioning applies to the m3 model family only; the %s family needs device-mean commissioning (not yet supported)" % MODEL.family)
+    try: r = offset_from_paired(MODEL, [u.scans for u in req.master_units], req.master_session.cap, req.master_session.dark, [u.scans for u in req.device_units], req.device_session.cap, req.device_session.dark)
+    except ERR as e: raise HTTPException(400, str(e))
+    if req.register_device: MODEL.register_device(req.device_id, r["offset"], profile=profile_from_cap_peak(r["device_cap_peak"], dilution_cutoff=r.get("dilution_cutoff"), dilution_centre=r.get("dilution_centre")), meta=dict(method="paired", n_pairs=r["n_pairs"], paired_score_corr=r["paired_score_corr"], band_offset=r.get("band_offset")))
+    out = dict(r); centre = out.pop("dilution_centre", None)
+    return dict(device_id=req.device_id, registered=req.register_device, model_version=MODEL.version, adulteration_centre_stored=bool(centre and req.register_device), **out)
+@app.post("/calibrate/controls")
+def calibrate_controls(req: ControlCalibration):
+    if MODEL.family != "m3": raise HTTPException(400, "control-based offset commissioning applies to the m3 model family only")
+    try: r = offset_from_controls(MODEL, [u.scans for u in req.units], req.device_session.cap, req.device_session.dark, req.labels)
+    except ERR as e: raise HTTPException(400, str(e))
+    if req.register_device: MODEL.register_device(req.device_session.device_id, r["offset"], profile=profile_from_cap_peak(r["device_cap_peak"]), meta=dict(method="controls", n_controls=r["n_controls"]))
+    return dict(device_id=req.device_session.device_id, registered=req.register_device, model_version=MODEL.version, **r)
+### grain client api 115-175
+    parameter: str = Field("moisture")
+    spectrum: Optional[List[float]] = None
+    spectra: Optional[List[List[float]]] = None
+    machine_id: Optional[str] = None
+
+
+app = FastAPI(title="GrainSpectra Client-Site API", version=VERSION,
+              description="One reference calibration, N enrolled devices, auto identification.")
+
+
+@app.get("/health")
+def health():
+    return {"status": "ok", "version": VERSION, "reference_device": REG["reference_device"],
+            "devices": {d: e["role"] for d, e in REG["devices"].items() if e.get("status") == "active"}}
+
+
+@app.get("/devices")
+def devices():
+    out = {}
+    for dev, e in REG["devices"].items():
+        out[dev] = {k: e.get(k) for k in ("role", "display", "status", "enrolled", "count_band",
+                                          "map_id", "map_validation_loso", "aliases")}
+    return {"reference_device": REG["reference_device"],
+            "ambiguous_machine_ids": REG.get("ambiguous_machine_ids", []), "devices": out}
+
+
+@app.get("/capabilities")
+def capabilities():
+    return {"models": META["models"],
+            "notes": ["jowar refused pending day-3 validation + reference recheck",
+                      "moisture provisional (2-day calibration); protein experimental"]}
+
+
+@app.post("/predict")
+def do_predict(req: PredictRequest):
+    grain = req.grain.strip().lower()
+    parameter = req.parameter.strip().lower()
+    if grain == "jowar":
+        raise HTTPException(422, "Jowar is not served yet: its calibration days disagree (~2%) and one "
+                                 "reference is under recheck. Collect day-3 with fresh references.")
+    if (grain, parameter) not in MODELS:
+        raise HTTPException(422, f"Unsupported grain/parameter. Available: {sorted('%s/%s' % k for k in MODELS)}")
+    if req.spectrum is None and req.spectra is None:
+        raise HTTPException(422, "Provide 'spectrum' (256 floats) or 'spectra' (n x 256).")
+    X = np.array([req.spectrum]) if req.spectrum is not None else np.array(req.spectra, dtype=float)
+    if X.ndim != 2 or X.shape[1] != N_BANDS:
+        raise HTTPException(422, f"Each spectrum needs exactly {N_BANDS} bands.")
+    if float(np.abs(X).max()) < 50:
+        raise HTTPException(422, "Input looks like PREPROCESSED FEATURES, not raw counts. Send raw spectra; "
+                                 "preprocessing and device maps are applied server-side.")
+    keep = [i for i, r in enumerate(X) if not frame_truncated(r)]
+    dropped = int(len(X) - len(keep))
+    if not keep:
+        raise HTTPException(422, "All scans failed truncation screening (readouts died mid-spectrum) - re-scan.")
+    Xk = X[keep]
+    feats = preprocess(Xk)
+    declared = resolve_declared(req.machine_id)
+    detected, scores, margin = detect_device(Xk, feats, grain)
+    warn = []
+    device = detected
+    if declared and declared != detected:

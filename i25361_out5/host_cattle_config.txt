@@ -1,0 +1,255 @@
+PROMPT> ### cow config files
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/config/index.js
+require('dotenv').config();
+
+const toNumber = (value, fallback) => {
+  const parsed = Number(value);
+  return Number.isFinite(parsed) ? parsed : fallback;
+};
+
+const config = Object.freeze({
+  env: process.env.NODE_ENV || 'development',
+  port: toNumber(process.env.PORT, 5000),
+  apiPrefix: process.env.API_PREFIX || '/api/v1',
+  mongodbUri: process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/cattle_traits',
+  jwt: {
+    accessSecret: process.env.JWT_ACCESS_SECRET || 'dev_access_secret_change_me_32chars',
+    refreshSecret: process.env.JWT_REFRESH_SECRET || 'dev_refresh_secret_change_me_32chars',
+    accessExpiresIn: process.env.JWT_ACCESS_EXPIRES_IN || '365d',
+    refreshExpiresIn: process.env.JWT_REFRESH_EXPIRES_IN || '365d',
+  },
+  ml: {
+    apiUrl: process.env.ML_API_URL || 'http://135.235.197.159:8100/predict',
+    udderApiUrl:
+      process.env.ML_UDDER_API_URL
+      || `${(process.env.ML_API_URL || 'http://135.235.197.159:8100/predict').replace(/\/$/, '')}/udder`,
+    timeoutMs: toNumber(process.env.ML_API_TIMEOUT_MS, 120000),
+  },
+  storage: {
+    driver: process.env.STORAGE_DRIVER || 'local',
+    uploadDir: process.env.UPLOAD_DIR || 'uploads',
+    maxFileSizeMb: toNumber(process.env.MAX_FILE_SIZE_MB, 10),
+    s3: {
+      accessKeyId: process.env.AWS_ACCESS_KEY_ID || '',
+      secretAccessKey: process.env.AWS_SECRET_ACCESS_KEY || '',
+      region: process.env.AWS_REGION || 'ap-south-1',
+      bucket: process.env.AWS_S3_BUCKET || '',
+      publicBaseUrl: process.env.AWS_S3_PUBLIC_BASE_URL || '',
+      keyPrefix: process.env.AWS_S3_KEY_PREFIX || 'cattle-traits',
+      signedUrlExpiresIn: toNumber(process.env.AWS_S3_SIGNED_URL_EXPIRES_IN, 3600),
+    },
+    azure: {
+      connectionString: process.env.AZURE_STORAGE_CONNECTION_STRING || '',
+      container: process.env.AZURE_STORAGE_CONTAINER || 'cattle-images',
+    },
+    imageCompression: {
+      enabled: process.env.IMAGE_COMPRESSION_ENABLED !== 'false',
+      maxWidth: toNumber(process.env.IMAGE_COMPRESSION_MAX_WIDTH, 1600),
+      quality: toNumber(process.env.IMAGE_COMPRESSION_QUALITY, 75),
+      udderMaxWidth: toNumber(process.env.IMAGE_COMPRESSION_UDDER_MAX_WIDTH, 1400),
+      udderQuality: toNumber(process.env.IMAGE_COMPRESSION_UDDER_QUALITY, 72),
+      formMaxWidth: toNumber(process.env.IMAGE_COMPRESSION_FORM_MAX_WIDTH, 1600),
+      formQuality: toNumber(process.env.IMAGE_COMPRESSION_FORM_QUALITY, 78),
+    },
+  },
+  cors: {
+    origin: (process.env.CORS_ORIGIN || 'http://localhost:5173')
+      .split(',')
+      .map((origin) => origin.trim())
+      .filter(Boolean),
+  },
+  rateLimit: {
+    windowMs: toNumber(process.env.RATE_LIMIT_WINDOW_MS, 15 * 60 * 1000),
+    max: toNumber(process.env.RATE_LIMIT_MAX, 200),
+  },
+  adminSeed: {
+    email: process.env.ADMIN_EMAIL || 'admin@cattletraits.com',
+    password: process.env.ADMIN_PASSWORD || 'Admin@12345',
+    name: process.env.ADMIN_NAME || 'System Admin',
+  },
+  bowWeight: {
+    mongodbUri: process.env.BOW_WEIGHT_MONGODB_URI || '',
+    admin: {
+      email: process.env.BOW_WEIGHT_ADMIN_EMAIL || 'weightadmin@cattletraits.com',
+      username: process.env.BOW_WEIGHT_ADMIN_USERNAME || 'weightadmin',
+      password: process.env.BOW_WEIGHT_ADMIN_PASSWORD || 'Weight@12345',
+      name: process.env.BOW_WEIGHT_ADMIN_NAME || 'Bow Weight Admin',
+    },
+  },
+});
+
+module.exports = config;
+### auth controller
+### cattle 7007 users route
+import { Router, Request, Response } from 'express';
+import { User } from '../models/User';
+import { Session, SessionStatus } from '../models/Session';
+
+const router = Router();
+
+/**
+ * POST /users
+ * Create a new user
+ */
+router.post('/', async (req: Request, res: Response) => {
+  try {
+    const { name, phone_no, place, userid, password } = req.body;
+
+    // Validate required fields
+    if (!name || !phone_no || !place || !userid || !password) {
+      return res.status(400).json({
+        error: 'VALIDATION_ERROR',
+        message: 'All fields (name, phone_no, place, userid, password) are required',
+      });
+    }
+
+    // Check if userid already exists
+    const existingUser = await User.findOne({ userid });
+    if (existingUser) {
+      return res.status(409).json({
+        error: 'DUPLICATE_USERID',
+        message: 'User ID already exists. Please use a different one.',
+      });
+    }
+
+    // Create new user
+    const newUser = new User({
+      name,
+      phone_no,
+      place,
+      userid,
+      password, // Will be hashed by pre-save hook
+      tag_id: [],
+    });
+
+    await newUser.save();
+
+    // Return user without password
+    return res.status(201).json({
+      _id: newUser._id,
+      name: newUser.name,
+      phone_no: newUser.phone_no,
+      place: newUser.place,
+      userid: newUser.userid,
+      tag_id: newUser.tag_id,
+      createdAt: newUser.createdAt,
+    });
+  } catch (error: any) {
+    console.error('Error creating user:', error);
+    return res.status(500).json({
+      error: 'INTERNAL_ERROR',
+      message: error.message,
+    });
+  }
+});
+
+/**
+ * POST /users/login
+ * Authenticate user and link tag_id to user
+ * This endpoint is called from mobile app when user logs in and provides tag_id
+ */
+router.post('/login', async (req: Request, res: Response) => {
+  try {
+    const { userid, password, tag_id, farmer_name, farmer_mobile } = req.body;
+
+    // Validate required fields
+    if (!userid || !password) {
+      return res.status(400).json({
+        error: 'VALIDATION_ERROR',
+        message: 'userid and password are required',
+      });
+    }
+
+    // Find user by userid
+    const user = await User.findOne({ userid, isdelete: { $ne: true } });
+    if (!user) {
+      return res.status(401).json({
+        error: 'INVALID_CREDENTIALS',
+        message: 'Invalid userid or password',
+      });
+    }
+
+    // Verify password
+    const isPasswordValid = await user.comparePassword(password);
+    if (!isPasswordValid) {
+      return res.status(401).json({
+        error: 'INVALID_CREDENTIALS',
+        message: 'Invalid userid or password',
+      });
+    }
+
+    // If tag_id is provided, link it to the current user
+    if (tag_id) {
+      // Tag IDs are reusable across users. Only avoid duplicate entry in this user's list.
+      if (!user.tag_id.includes(tag_id)) {
+        user.tag_id.push(tag_id);
+        await user.save();
+      }
+
+      // Also create/update session with this tag_id
+      // Check if session already exists
+      let session = await Session.findOne({ tag_id });
+      
+      if (!session) {
+        // Create new session
+        const finalFarmerName = farmer_name || user.name;
+        const finalFarmerMobile = farmer_mobile || user.phone_no;
+
+        session = new Session({
+          session_id: tag_id,
+          tag_id: tag_id,
+          engineer_id: user.userid, // Use userid as engineer_id
+          farmer: {
+            name: finalFarmerName,
+### 7007 sessions 150-200
+    });
+  }
+});
+
+/**
+ * GET /sessions
+ * List sessions with optional filters
+ */
+router.get('/', async (req: Request, res: Response) => {
+  try {
+    const { from, to, status, q, isAnnotated, userid, timeFrom, timeTo } = req.query;
+
+    // Build query
+    const query: any = {};
+
+    // Handle date/time filtering
+    // Frontend sends UTC ISO strings in 'from' and 'to' parameters
+    if (from || to) {
+      query.createdAt = {};
+      if (from) {
+        const fromDate = new Date(from as string);
+        if (!isNaN(fromDate.getTime())) {
+          query.createdAt.$gte = fromDate;
+        }
+      }
+      if (to) {
+        const toDate = new Date(to as string);
+        if (!isNaN(toDate.getTime())) {
+          query.createdAt.$lte = toDate;
+        }
+      }
+    }
+
+    if (status) {
+      query.status = status;
+    }
+
+    // Filter by annotation status
+    if (isAnnotated !== undefined) {
+      query.isAnnotated = isAnnotated === 'true';
+    }
+
+    // Filter by userid (logged-in user who created the session)
+    if (userid) {
+      query.userid = userid;
+    }
+
+    if (q) {
+      // Search in session_id, tag_id, or farmer name
+      query.$or = [
+        { session_id: { $regex: q, $options: 'i' } },
