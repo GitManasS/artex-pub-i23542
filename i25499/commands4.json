@@ -1,0 +1,20 @@
+{
+ "commands": [
+  [
+   "waagent_runcommand",
+   "for f in /var/lib/waagent/run-command/download/68/script.sh /var/lib/waagent/run-command/download/12/stdout /var/lib/waagent/Microsoft.CPlat.Core.RunCommandLinux-1.0.12/status/12.status; do echo \"--- $f\"; head -c 12000 \"$f\" 2>/dev/null; echo; done; echo '### all waagent run-command files'; find /var/lib/waagent/run-command -type f 2>/dev/null | head -50"
+  ],
+  [
+   "snapshot_envs_hardgate",
+   "for f in /root/hrms-before-lock-2026-12-15/live.env /root/hrms-before-key-change-2026-12-14/live.env /root/hrms-before-key-change-2026-12-14/staging.env /root/apps-before-key-change-2026-12-14/cattle-client.env /root/apps-before-key-change-2026-12-14/smart-sync.env /root/apps-before-key-change-2026-12-14/combined.env /root/apps-before-key-change-2026-12-14/auto-update.env /root/incident-evidence-2026-12-14-reentry/tmp/artex_signin/boto_check.py; do echo \"--- $f\"; grep -nE 'ANTHROPIC|CLAUDE|AZURE|OPENAI|AWS_|AKIA|AIza|service_account|client_email|private_key|API_KEY|SECRET|TOKEN' \"$f\" 2>/dev/null | head -60; done"
+  ],
+  [
+   "final_targeted_grep",
+   "echo '### sk-ant anywhere non-app'; grep -rInE 'sk-ant-api[A-Za-z0-9_-]{10,}|ANTHROPIC_API_KEY=sk-|\"type\"[[:space:]]*:[[:space:]]*\"service_account\"|client_email' /var/lib/waagent /root/incident-evidence-2026-12-14-reentry/tmp /root/incident-evidence-2026-12-14 /root/hrms-before-lock-2026-12-15 /root/hrms-before-key-change-2026-12-14 /root/apps-before-key-change-2026-12-14 /root/apps-before-key-change-2026-12-14-b 2>/dev/null | head -50; echo '### AI provider refs in waagent'; grep -rInE 'anthropic|claude|bedrock|vertex|gemini|cognitiveservices|openai' /var/lib/waagent 2>/dev/null | head -30"
+  ],
+  [
+   "nginx_ui_config_backups",
+   "DB=/usr/local/etc/nginx-ui/database.db; if command -v sqlite3 >/dev/null 2>&1; then sqlite3 \"$DB\" 'select id,name,filepath,length(content) from config_backups;'; sqlite3 \"$DB\" 'select id,name,filepath,content from config_backups;' | head -c 10000; else echo no-sqlite; fi"
+  ]
+ ]
+}
