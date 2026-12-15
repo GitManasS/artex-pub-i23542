@@ -1,2 +1,277 @@
 /home/runner/work/artex-pub-i23542/artex-pub-i23542/i23984/i23984_hostloot2.py:7: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   'checked_at':datetime.datetime.utcnow().isoformat()+'Z','sink':SINK,
+{
+ "config_links": [
+  "../",
+  "db.js",
+  "logger.js",
+  "nodemailer.js",
+  "swagger.js"
+ ],
+ "secret_hits": [
+  "default.backup.disabled",
+  "default.backup.sites-available.disabled",
+  "default.bak.20261007-101004",
+  "default.bak.disabled"
+ ],
+ "host_files": {
+  "/hrms/.env.example": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 5321,
+   "head": "# ============================================================\n# HRMS Portal \u2014 backend environment variables\n# Copy to `.env` and fill in values. Variables marked REQUIRED\n# must be set or the server "
+  },
+  "/hrms/ecosystem.config.cjs": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 1153,
+   "head": "/**\n * PM2 ecosystem config for HRMS backend.\n * Use: pm2 start ecosystem.config.cjs\n *\n * VIEW LOGS (run from backened folder or use --cwd):\n *   pm2 logs                    \u2014 live logs (all apps)\n *"
+  },
+  "/hrms/Dockerfile": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 126,
+   "head": "FROM node:18-alpine\n\nWORKDIR /usr/src/app\n\nCOPY package*.json ./\n\nRUN npm install\n\nCOPY . .\n\nEXPOSE 5000\n\nCMD [\"npm\", \"start\"]"
+  },
+  "/hrms/Jenkinsfile": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 1739,
+   "head": "pipeline {\n    agent any\n\n    environment {\n        DOCKER_IMAGE = 'hrms-backend'\n        DOCKER_CONTAINER_NAME = 'hrms-backend-container'\n        GIT_REPO_PATH = 'github.com/Infyu-Labs/HRMS-PORTAL-Ba"
+  },
+  "/hrms/README.md": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 88664,
+   "head": "# HRMS Portal\n\n> **Version:** 1.0.0\n> **OpenAPI Spec:** 3.0\n> **Base URL (Local):** `http://localhost:8000`\n\nA full\u2013stack Human Resource Management System (HRMS) backend and frontend.\n\n---\n\n## Table o"
+  },
+  "/hrms/RELEASE_NOTES.md": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 4743,
+   "head": "# Release Notes \u2014 Taiga QA Fix Pass (HRMS V2)\n\n**Branch:** `fix/taiga-remaining-2026-06-20`\n**Date:** 2026-06-20\n**Scope:** Resolution of the full Taiga QA backlog for HRMS V2 (281 reported issues), a"
+  },
+  "/hrms/server.js": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 42376,
+   "head": "const express = require(\"express\");\nconst mongoose = require(\"mongoose\");\nconst bodyParser = require(\"body-parser\");\nconst cors = require(\"cors\");\nconst dotenv = require(\"dotenv\");\nconst http = requir"
+  },
+  "/hrms/autoCheckoutService.js": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 4863,
+   "head": "const cron = require(\"node-cron\");\nconst Attendance = require(\"./models/Attendance\");\nconst Employee = require(\"./models/Employee\");\nconst {\n  finalizeAttendanceWorkingHours,\n  buildStatusMessage,\n  g"
+  },
+  "/hrms/core": {
+   "status": "HTTP/1.1 403 Forbidden",
+   "len": 162,
+   "head": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+  },
+  "/hrms/uploads/": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 161,
+   "head": "<html>\r\n<head><title>Index of /hrms/uploads/</title></head>\r\n<body>\r\n<h1>Index of /hrms/uploads/</h1><hr><pre><a href=\"../\">../</a>\r\n</pre><hr></body>\r\n</html>\r\n"
+  },
+  "/hrms/scripts/": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 1482,
+   "head": "<html>\r\n<head><title>Index of /hrms/scripts/</title></head>\r\n<body>\r\n<h1>Index of /hrms/scripts/</h1><hr><pre><a href=\"../\">../</a>\r\n<a href=\"indexKnowledge.js\">indexKnowledge.js</a>                  "
+  },
+  "/hrms/utils/": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 7086,
+   "head": "<html>\r\n<head><title>Index of /hrms/utils/</title></head>\r\n<body>\r\n<h1>Index of /hrms/utils/</h1><hr><pre><a href=\"../\">../</a>\r\n<a href=\"attendanceBreakHelper.js\">attendanceBreakHelper.js</a>        "
+  },
+  "/hrms/services/": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 984,
+   "head": "<html>\r\n<head><title>Index of /hrms/services/</title></head>\r\n<body>\r\n<h1>Index of /hrms/services/</h1><hr><pre><a href=\"../\">../</a>\r\n<a href=\"chatbot/\">chatbot/</a>                                  "
+  },
+  "/hrms/routes/": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 6700,
+   "head": "<html>\r\n<head><title>Index of /hrms/routes/</title></head>\r\n<body>\r\n<h1>Index of /hrms/routes/</h1><hr><pre><a href=\"../\">../</a>\r\n<a href=\"FeedbackFormRoute.js\">FeedbackFormRoute.js</a>              "
+  },
+  "/hrms/config/": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 616,
+   "head": "<html>\r\n<head><title>Index of /hrms/config/</title></head>\r\n<body>\r\n<h1>Index of /hrms/config/</h1><hr><pre><a href=\"../\">../</a>\r\n<a href=\"db.js\">db.js</a>                                            "
+  },
+  "/hrms/docs/": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 276,
+   "head": "<html>\r\n<head><title>Index of /hrms/docs/</title></head>\r\n<body>\r\n<h1>Index of /hrms/docs/</h1><hr><pre><a href=\"../\">../</a>\r\n<a href=\"HRMS-API-SPEC.md\">HRMS-API-SPEC.md</a>                          "
+  },
+  "/hrms/knowledge/": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 559,
+   "head": "<html>\r\n<head><title>Index of /hrms/knowledge/</title></head>\r\n<body>\r\n<h1>Index of /hrms/knowledge/</h1><hr><pre><a href=\"../\">../</a>\r\n<a href=\"AttendancePortal_Validation.md\">AttendancePortal_Valid"
+  },
+  "/hrms/public/": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 272,
+   "head": "<html>\r\n<head><title>Index of /hrms/public/</title></head>\r\n<body>\r\n<h1>Index of /hrms/public/</h1><hr><pre><a href=\"../\">../</a>\r\n<a href=\"company/\">company/</a>                                      "
+  },
+  "/hrms/config/default.json": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 162,
+   "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+  },
+  "/hrms/config/production.json": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 162,
+   "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+  },
+  "/hrms/config/custom-environment-variables.json": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 162,
+   "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+  },
+  "/hrms/config/db.js": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 374,
+   "head": "const mongoose = require('mongoose');\nrequire('dotenv').config();\n\nconst connectDB = async () => {\n  try {\n    await mongoose.connect(process.env.MONGODB_URI, {\n      useNewUrlParser: true,\n      useU"
+  },
+  "/hrms/config/index.js": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 162,
+   "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+  },
+  "/hrms/config/aws.js": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 162,
+   "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+  },
+  "/hrms/config/ai.js": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 162,
+   "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+  },
+  "/hrms/config/secrets.js": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 162,
+   "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+  },
+  "/host/home/azureuser/hrms-v2/backend/.env.example": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 5321,
+   "head": "# ============================================================\n# HRMS Portal \u2014 backend environment variables\n# Copy to `.env` and fill in values. Variables marked REQUIRED\n# must be set or the server "
+  },
+  "/host/home/azureuser/hrms-v2/backend/ecosystem.config.cjs": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 1153,
+   "head": "/**\n * PM2 ecosystem config for HRMS backend.\n * Use: pm2 start ecosystem.config.cjs\n *\n * VIEW LOGS (run from backened folder or use --cwd):\n *   pm2 logs                    \u2014 live logs (all apps)\n *"
+  },
+  "/host/home/azureuser/hrms-v2/backend/ecosystem.config.js": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 162,
+   "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+  },
+  "/host/home/azureuser/hrms-v2/ecosystem.config.js": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 162,
+   "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+  },
+  "/host/home/azureuser/hrms-v2/ecosystem.config.cjs": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 162,
+   "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+  },
+  "/host/home/azureuser/ecosystem.config.js": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 162,
+   "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+  },
+  "/host/home/azureuser/.pm2/dump.pm2": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 476573,
+   "head": "[\n  {\n    \"version\": \"N/A\",\n    \"exit_code\": 0,\n    \"node_version\": \"18.20.8\",\n    \"unstable_restarts\": 0,\n    \"restart_time\": 0,\n    \"created_at\": 1764318673327,\n    \"axm_dynamic\": {},\n    \"axm_optio"
+  },
+  "/host/home/azureuser/hrms-v2/backend/.env": {
+   "status": "HTTP/1.1 403 Forbidden",
+   "len": 162,
+   "head": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+  },
+  "/host/home/azureuser/hrms-v2/backend/config/": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 678,
+   "head": "<html>\r\n<head><title>Index of /host/home/azureuser/hrms-v2/backend/config/</title></head>\r\n<body>\r\n<h1>Index of /host/home/azureuser/hrms-v2/backend/config/</h1><hr><pre><a href=\"../\">../</a>\r\n<a href"
+  },
+  "/host/home/azureuser/hrms-v2/": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 418,
+   "head": "<html>\r\n<head><title>Index of /host/home/azureuser/hrms-v2/</title></head>\r\n<body>\r\n<h1>Index of /host/home/azureuser/hrms-v2/</h1><hr><pre><a href=\"../\">../</a>\r\n<a href=\"backend/\">backend/</a>      "
+  },
+  "/host/home/azureuser/": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 11968,
+   "head": "<html>\r\n<head><title>Index of /host/home/azureuser/</title></head>\r\n<body>\r\n<h1>Index of /host/home/azureuser/</h1><hr><pre><a href=\"../\">../</a>\r\n<a href=\"Airflow-Dags/\">Airflow-Dags/</a>            "
+  },
+  "/hrms/config/logger.js": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 1743,
+   "head": "const levels = { error: 0, warn: 1, info: 2, debug: 3 };\nconst current = levels[(process.env.LOG_LEVEL || \"info\").toLowerCase()] ?? levels.info;\n\nfunction format(level, msg, meta) {\n  const ts = new D"
+  },
+  "/hrms/config/nodemailer.js": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 305,
+   "head": "const nodemailer = require('nodemailer');\n\nconst transporter = nodemailer.createTransport({\n    service: 'gmail',\n    host: \"smtp.gmail.com\",\n    port: 587,\n    secure: false,  \n    auth: {\n      user"
+  },
+  "/hrms/config/swagger.js": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 747,
+   "head": "const swaggerJSDoc = require('swagger-jsdoc');\nconst swaggerUi = require('swagger-ui-express');\n\nconst options = {\n  definition: {\n    openapi: '3.0.0',\n    info: {\n      title: 'HRMS Portal API',\n   "
+  },
+  "/host/tmp/artex-mv3.txt": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 162,
+   "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+  }
+ },
+ "rename": {
+  "scratch_save": {
+   "status": "HTTP/1.1 200 OK",
+   "body": "{\"name\":\"artex-mv.txt\",\"content\":\"artex-mv-1\\n\",\"filepath\":\"/etc/nginx/conf.d/artex-mv.txt\",\"modified_at\":\"2026-12-15T03:57:30.055826033Z\",\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"/conf.d\",\"sync_overwrite\":false}"
+  },
+  "scratch_rename": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "body": "{\"code\":500,\"message\":\"Server Error\"}",
+   "err": null
+  },
+  "scratch_readback": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "body": "{\"code\":500,\"message\":\"Server Error\"}"
+  },
+  "scratch_escape": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "body": "{\"code\":500,\"message\":\"Server Error\"}",
+   "err": null
+  },
+  "escape_read": {
+   "status": "HTTP/1.1 404 Not Found",
+   "body": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+  }
+ },
+ "env_read_head": "",
+ "cleanup": {
+  "artex-mv.txt": {
+   "status": "HTTP/1.1 200 OK",
+   "body": "{\"name\":\"artex-mv.txt\",\"content\":\"\",\"filepath\":\"/etc/nginx/conf.d/artex-mv.txt\",\"modified_at\":\"2026-12-15T03:57:32.176980394Z\",\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"/conf.d\",\"sync_overwrite\":false}"
+  },
+  "artex-mv2.txt": {
+   "status": "HTTP/1.1 404 Not Found",
+   "body": "{\"message\":\"file not found\"}"
+  },
+  "artex-hrms.env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "body": "{\"message\":\"file not found\"}"
+  },
+  "nginx_conf": {
+   "status": "HTTP/1.1 200 OK",
+   "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "date": "Tue, 15 Dec 2026 03:57:34 GMT",
+    "content-length": "247",
+    "connection": "close"
+   },
+   "length": 247,
+   "body": "{\"name\":\"artex-i23984.conf\",\"content\":\"# removed by artex i23984\\n\",\"filepath\":\"/etc/nginx/conf.d/artex-i23984.conf\",\"modified_at\":\"2026-12-15T03:57:34.721140693Z\",\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"/conf.d\",\"sync_overwrite\":false}"
+  },
+  "reload": {
+   "/api/nginx/reload": "HTTP/1.1 200 OK"
+  }
+ }
+}
