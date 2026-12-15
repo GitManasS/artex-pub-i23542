@@ -1,4 +1,4 @@
-import base64, json, re, socket, tarfile, time, uuid
+import base64, json, os, re, socket, tarfile, time, uuid
 from datetime import datetime, timezone
 from pathlib import Path
 
