@@ -1,0 +1,181 @@
+PROMPT> ### 4066 /
+{"error":{"code":"unauthorized","message":"Valid API credentials are required"}}
+HTTP 401
+
+### 4067 /
+{"error":{"code":"unauthorized","message":"Valid API credentials are required"}}
+HTTP 401
+
+### 5001 /
+<!doctype html>
+<html lang=en>
+<title>404 Not Found</title>
+<h1>Not Found</h1>
+<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>
+
+HTTP 404
+
+### 5002 /health
+{"active_models":9,"api_stats":{"errors_total":132046,"predictions_total":48709,"requests_total":54209,"uptime":"356 days, 23:01:32"},"endpoint_stats":{"alcoholmilk":{"avg_processing_time":4.5007860457816715,"errors":40,"last_request":"Mon, 14 Dec 2026 16:23:23 GMT","predictions":44563,"requests":44603,"total_processing_time":200748.55999999988},"cottonoil":{"avg_processing_time":53.888545454545486,"errors":40,"last_request":"Mon, 14 Dec 2026 16:23:16 GMT","predictions":59,"requests":99,"total_processing_time":5334.966000000003},"grain":{"avg_processing_time":0.8338333333333333,"errors":6,"last_request":"Mon, 14 Dec 2026 16:23:02 GMT","predictions":0,"requests":6,"total_processing_time":5.003},"mbrt":{"avg_processing_time":215.90847619047625,"errors":31,"last_request":"Mon, 14 Dec 2026 16:22:15 GMT","predictions":53,"requests":84,"total_processing_time":18136.312000000005},"palmoil":{"avg_processing_time":3.9789800000000017,"errors":50,"last_request":"Mon, 14 Dec 2026 16:23:10 GMT","predictions":0,"requests":50,"total_processing_time":198.9490000000001},"predict":{"avg_processing_time":6.832681818181819,"errors":86,"last_request":"Mon, 14 Dec 2026 16:23:30 GMT","predictions":2,"req
+### 5005 /
+
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>Milk Spectra API (SCC + Fat)</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial; margin: 24px; }
+    code, pre { background:#f6f8fa; padding: 10px; border-radius: 8px; display:block; overflow:auto; }
+    .card { border:1px solid #e5e7eb; border-radius: 14px; padding: 16px; margin-bottom: 16px; }
+    .muted { color:#6b7280; }
+  </style>
+</head>
+<body>
+  <h2>Milk Spectra API</h2>
+
+  <div class="card">
+    <b>Endpoints</b>
+    <ul>
+      <li><code>POST /scc</code> — SCC class</li>
+      <li><code>POST /fat</code> — Fat regression</li>
+      <li><code>GET /health</code></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <b>Payload</b>
+<pre>{
+  "sample_id": "C10_Halogen_Cow_milk_01_Jan.xlsx__1",
+  "spectra": [288 numbers] OR [[288 numbers], [288 numbers], ...],
+  "meta": {"device":"Halogen","animal":"Cow"}
+}</pre>
+  </div>
+
+  <div class="card">
+    <b>Loaded Models</b>
+    <div class="muted">SCC: models/scc_model.joblib</div>
+    <div class="muted">FAT: models/f_model.joblib</div>
+  </div>
+</body>
+</html>
+HTTP 200
+
+### 5006 /
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Resazurin ONNX WebApp</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; }
+    .card { border: 1px solid #ddd; border-radius: 10px; padding: 16px; max-width: 980px; }
+    .row { display: flex; gap: 16px; flex-wrap: wrap; }
+    textarea { width: 100%; min-height: 110px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    button { padding: 10px 14px; cursor: pointer; }
+    pre { background: #f7f7f7; padding: 12px; border-radius: 8px; overflow: auto; }
+    .small { color: #666; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <h2>Resazurin Color Prediction (ONNX - plainprob)</h2>
+
+  <div class="card">
+    <div class="small">
+      <div><b>Model:</b> /home/azureuser/webapp_onnx/webapp_onnx/models/android_best_204_ExtraTrees_20260130_124427_plainprob.onnx</div>
+      <div><b>Input:</b> input (204 features)</div>
+      <div><b>Outputs:</b> label=label, prob=probabilities</div>
+      <div><b>Classes:</b> [&#39;Blue&#39;, &#39;Pink&#39;, &#39;Purple&#39;, &#39;White&#39;]</div>
+      <div><b>Predictions made:</b> 0</
+### 5111 /health
+<!doctype html>
+<html lang=en>
+<title>404 Not Found</title>
+<h1>Not Found</h1>
+<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>
+
+HTTP 404
+
+### 5333 /
+{"dry_matter": "App running"}
+HTTP 200
+
+### 5555 /
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot GET /</pre>
+</body>
+</html>
+
+HTTP 404
+
+### 6018 /health
+{"status":"ok"}
+HTTP 200
+
+### 6021 /
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot GET /</pre>
+</body>
+</html>
+
+HTTP 404
+
+### 7001 /
+{"success":false,"message":"Route not found","code":"NOT_FOUND"}
+HTTP 404
+
+### 7010 /api/health
+{"ok":true,"service":"combined-dashboard-backend","time":"2026-12-15T06:38:34.317Z","sync":{"milkocheck":{"records":6655,"sourceTotal":6655,"lastSyncAt":"2026-12-15T06:37:49.504Z","lastFullAt":"2026-12-15T05:26:34.452Z","lastError":null,"syncing":false,"version":887},"tpcheck":{"records":4204,"sourceTotal":4248,"lastSyncAt":"2026-12-15T06:37:53.348Z","lastFullAt":"2026-12-15T05:24:26.934Z","lastError":null,"syncing":false,"version":887}}}
+HTTP 200
+
+### 7052 /api/health
+{"status":1,"service":"grain-client-dashboard"}
+HTTP 200
+
+### 8237 /health
+{"status":"ok","version":"3.1.0"}
+HTTP 200
+
+### 8240 /health
+{"status":"ok","version":"3.3.1","scope":"mustard only","configurations":{"low":"mustard","high":"mustard (native models)"}}
+HTTP 200
+
+### 8241 /health
+{"status":"ok","version":"3.5.0","configurations":{"low":"all grains","high":"mustard (native models)"}}
+HTTP 200
+
+### 8242 /health
+{"status":"ok","package_version":"2.8.0-rc3","model_version":"milkscreen-M3-1.1.1","model_family":"m3","policy_mode":"binary","policy_version":"1.5.0","pass_gate":0.0659,"fail_gate":0.0659,"binary_percentile":86.4,"available_policies":["balanced","binary","bounded_miss","fail_safe"],"master_device":"D1","calibrated_devices":["D2","D3"],"dilution_check":{"enabled":true,"decided_by":"classifier","adulteration":{"available":true,"method":"ridge on device-centred absorbance","alpha":1000.0,"false_alarm_target_pct":0.2,"threshold":-0.079,"n_watered":320,"n_plain":1029,"devices":["D1","D2","D3"],"sessions":["01Sep","02Sep","03Sep","07Sep","08Sep","09Sep","12Sep","14Sep","15Sep","16Sep","17Sep","18Aug","18Sep","22Sep","23Sep","24Aug","24Sep","25Aug","25Sep","26Sep","31Aug"],"adulteration_sessions":["14Sep","15Sep","16Sep","17Sep","18Sep"],"validation":{"method":"leave-one-session-out: centres, model and threshold rebuilt without the scored session","units":1349,"false_alarm_rate":0.0049,"sensitivity_all":0.688,"sensitivity_heavy_40_60":0.975,"detected_by_water_pct":{"10":[16,80],"20":[48,80],"40":[78,80],"60":[78,80]},"precision_if_intake_watered":{"0.1":0.957,"0.05":0.914,"0.02":0.804,"0
+### 7078 /health
+{"status":"ok","version":"client-2.0.0 (scalable registry, 2026-10-16)","reference_device":"ASHVIN","devices":{"ASHVIN":"reference","ANSHUL":"mapped"}}
+HTTP 200
+
+### 7080 /health
+{"status":"ok","version":"2.0.0"}
+HTTP 200
+
+### 7099 /health
+{"status":"ok","version":"2.0.0"}
+HTTP 200
+
+### 8501 /healthz
+ok
+HTTP 200
+
+### 8502 /healthz
+ok
+HTTP 200
+

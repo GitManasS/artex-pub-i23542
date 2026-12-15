@@ -1,0 +1,33 @@
+PROMPT> ##### /home/azureuser/Milk_API_Updated_29Oct2026/milk_api
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/app/main.py:158:    application = FastAPI(title="Kyoth Milk Model API", version="1.1.0", lifespan=lifespan,
+-- sinks --
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/scripts/build_inventory.py:84:    with args.output.open("x") as handle:
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/scripts/create_env.py:20:        fd = os.open(args.output, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/scripts/create_env.py:23:    with os.fdopen(fd, "w") as handle:
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/scripts/healthcheck.py:12:    with urlopen(request, timeout=3) as response:
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/scripts/verify_local_http.py:16:import subprocess
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/scripts/verify_local_http.py:18:import tempfile
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/scripts/verify_local_http.py:64:    with tempfile.TemporaryFile() as logs:
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/scripts/verify_local_http.py:65:        server = subprocess.Popen([sys.executable, "-B", "-m", "uvicorn", "app.main:app", "--host", "127.0.0.1",
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/scripts/verify_local_http.py:72:                with urlopen(Request(base + path, data=data, headers=headers), timeout=180) as response:
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/scripts/verify_local_http.py:141:            except subprocess.TimeoutExpired:
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/scripts/call_api.py:48:                parser.error("Prediction modes require --input <request.json>")
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/scripts/call_api.py:59:        with build_opener(NoRedirect()).open(request, timeout=args.timeout) as response:
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/scripts/call_api.py:64:            with args.output.open("x") as handle:
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/tests/test_independent_replay.py:75:    shutil.copytree(PACKAGE/'app/artifacts', destination)
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/tests/test_independent_replay.py:76:    with (destination/'final_models.json').open('a') as handle:
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/tests/test_independent_replay.py:385:    import httpx
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/tests/test_independent_replay.py:390:        transport = httpx.ASGITransport(app=application)
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/tests/test_independent_replay.py:391:        async with httpx.AsyncClient(transport=transport, base_url='http://local-replay',
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/app/vendor/predict_regression.py:69:        with args.metadata.open(newline="") as handle:
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/app/vendor/predict_regression.py:85:    with args.output.open("w", newline="") as handle:
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/app/engine.py:117:        with (self.artifact_dir / "species_validation.csv").open(newline="") as handle:
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/app/engine.py:121:        with (self.artifact_dir / "fsp_validation.csv").open(newline="") as handle:
+##### /home/azureuser/Kyoth_Milk_API_Mock_Updated_29Oct2026
+/home/azureuser/Kyoth_Milk_API_Mock_Updated_29Oct2026/app/main.py:123:    application = FastAPI(title="Kyoth Milk Production API", version="1.1.0",
+-- sinks --
+/home/azureuser/Kyoth_Milk_API_Mock_Updated_29Oct2026/tests/test_compatibility.py:28:            "raw": ROOT / "examples/raw_small_mock_request.json"}
+/home/azureuser/Kyoth_Milk_API_Mock_Updated_29Oct2026/app/mock.py:80:        descriptor = os.open(tmp, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+/home/azureuser/Kyoth_Milk_API_Mock_Updated_29Oct2026/app/mock.py:81:        with os.fdopen(descriptor, "w", encoding="utf8") as file:
+/home/azureuser/Kyoth_Milk_API_Mock_Updated_29Oct2026/app/main.py:15:from fastapi.responses import FileResponse, JSONResponse
+/home/azureuser/Kyoth_Milk_API_Mock_Updated_29Oct2026/app/main.py:251:        return FileResponse(BASE_DIR / "app" / "static" / "index.html",
