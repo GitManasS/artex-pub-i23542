@@ -1,0 +1,792 @@
+/home/runner/work/artex-pub-i23542/artex-pub-i23542/i23984/i23984_recon.py:7: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  'checked_at':datetime.datetime.utcnow().isoformat()+'Z','sink':SINK,'results':{},'errors':[]}
+{
+ "count": 102,
+ "summary": {
+  "9000 /api/sites": {
+   "status": "HTTP/1.1 403 Forbidden",
+   "len": 34,
+   "err": null,
+   "hints": []
+  },
+  "9000 /api/settings": {
+   "status": "HTTP/1.1 403 Forbidden",
+   "len": 34,
+   "err": null,
+   "hints": []
+  },
+  "9000 /api/nginx/config": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 23,
+   "err": null,
+   "hints": []
+  },
+  "9000 /": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 704,
+   "err": null,
+   "hints": []
+  },
+  "9000 /api/streams": {
+   "status": "HTTP/1.1 403 Forbidden",
+   "len": 34,
+   "err": null,
+   "hints": []
+  },
+  "9000 /api/install": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 29,
+   "err": null,
+   "hints": []
+  },
+  "9000 /api/config": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 23,
+   "err": null,
+   "hints": []
+  },
+  "9000 /api/backup": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 23,
+   "err": null,
+   "hints": []
+  },
+  "9000 /api/users": {
+   "status": "HTTP/1.1 403 Forbidden",
+   "len": 34,
+   "err": null,
+   "hints": []
+  },
+  "9000 /api/system/info": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 23,
+   "err": null,
+   "hints": []
+  },
+  "9000 /api/auth/login": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 23,
+   "err": null,
+   "hints": []
+  },
+  "3460 /api/status": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 149,
+   "err": null,
+   "hints": []
+  },
+  "3460 /config.js": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 148,
+   "err": null,
+   "hints": []
+  },
+  "9000 /api/settings/cert": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 23,
+   "err": null,
+   "hints": []
+  },
+  "3460 /.env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 143,
+   "err": null,
+   "hints": []
+  },
+  "9000 /api/nginx/status": {
+   "status": "HTTP/1.1 403 Forbidden",
+   "len": 34,
+   "err": null,
+   "hints": []
+  },
+  "3460 /api/config": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 149,
+   "err": null,
+   "hints": []
+  },
+  "3460 /upload": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 145,
+   "err": null,
+   "hints": []
+  },
+  "3460 /": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 37841,
+   "err": null,
+   "hints": [
+    "/api/upload-multiple"
+   ]
+  },
+  "9000 /assets/index-H9RTEFtI.js": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 302302,
+   "err": null,
+   "hints": []
+  },
+  "3460 /api/upload": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 149,
+   "err": null,
+   "hints": []
+  },
+  "5004 /api/config": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 149,
+   "err": null,
+   "hints": []
+  },
+  "3460 /health": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 145,
+   "err": null,
+   "hints": []
+  },
+  "5004 /.env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 143,
+   "err": null,
+   "hints": []
+  },
+  "5004 /config.js": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 148,
+   "err": null,
+   "hints": []
+  },
+  "5004 /env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 142,
+   "err": null,
+   "hints": []
+  },
+  "5004 /api/status": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 149,
+   "err": null,
+   "hints": []
+  },
+  "5004 /": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 26460,
+   "err": null,
+   "hints": [
+    "/upload",
+    "/upload-multiple"
+   ]
+  },
+  "5004 /health": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 145,
+   "err": null,
+   "hints": []
+  },
+  "6022 /api/status": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 804,
+   "err": null,
+   "hints": [
+    "/assets/index-7-913agY.js",
+    "/assets/index-7yS3bvKs.css"
+   ]
+  },
+  "6022 /": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 804,
+   "err": null,
+   "hints": [
+    "/assets/index-7-913agY.js",
+    "/assets/index-7yS3bvKs.css"
+   ]
+  },
+  "6022 /api/config": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 804,
+   "err": null,
+   "hints": [
+    "/assets/index-7-913agY.js",
+    "/assets/index-7yS3bvKs.css"
+   ]
+  },
+  "6022 /health": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 804,
+   "err": null,
+   "hints": [
+    "/assets/index-7-913agY.js",
+    "/assets/index-7yS3bvKs.css"
+   ]
+  },
+  "6022 /.env": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 804,
+   "err": null,
+   "hints": [
+    "/assets/index-7-913agY.js",
+    "/assets/index-7yS3bvKs.css"
+   ]
+  },
+  "6024 /api/status": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 751,
+   "err": null,
+   "hints": [
+    "/assets/index-CJBbS3UZ.js",
+    "/assets/index-DazccQ-d.css",
+    "/vite.svg"
+   ]
+  },
+  "6024 /": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 751,
+   "err": null,
+   "hints": [
+    "/assets/index-CJBbS3UZ.js",
+    "/assets/index-DazccQ-d.css",
+    "/vite.svg"
+   ]
+  },
+  "6024 /api/config": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 751,
+   "err": null,
+   "hints": [
+    "/assets/index-CJBbS3UZ.js",
+    "/assets/index-DazccQ-d.css",
+    "/vite.svg"
+   ]
+  },
+  "6024 /.env": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 751,
+   "err": null,
+   "hints": [
+    "/assets/index-CJBbS3UZ.js",
+    "/assets/index-DazccQ-d.css",
+    "/vite.svg"
+   ]
+  },
+  "6024 /health": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 751,
+   "err": null,
+   "hints": [
+    "/assets/index-CJBbS3UZ.js",
+    "/assets/index-DazccQ-d.css",
+    "/vite.svg"
+   ]
+  },
+  "8239 /": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 869,
+   "err": null,
+   "hints": [
+    "/assets/index-B6rFNSfJ.css",
+    "/assets/index-BVWjSBth.js",
+    "/favicon.svg"
+   ]
+  },
+  "8239 /api/config": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 869,
+   "err": null,
+   "hints": [
+    "/assets/index-B6rFNSfJ.css",
+    "/assets/index-BVWjSBth.js",
+    "/favicon.svg"
+   ]
+  },
+  "8239 /api/status": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 869,
+   "err": null,
+   "hints": [
+    "/assets/index-B6rFNSfJ.css",
+    "/assets/index-BVWjSBth.js",
+    "/favicon.svg"
+   ]
+  },
+  "8239 /.env": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 869,
+   "err": null,
+   "hints": [
+    "/assets/index-B6rFNSfJ.css",
+    "/assets/index-BVWjSBth.js",
+    "/favicon.svg"
+   ]
+  },
+  "3002 /api/status": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 1835,
+   "err": null,
+   "hints": [
+    "/favicon.ico",
+    "/infyu2.jpeg",
+    "/logo192.png",
+    "/manifest.json",
+    "/static/js/bundle.js"
+   ]
+  },
+  "3002 /api/config": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 1835,
+   "err": null,
+   "hints": [
+    "/favicon.ico",
+    "/infyu2.jpeg",
+    "/logo192.png",
+    "/manifest.json",
+    "/static/js/bundle.js"
+   ]
+  },
+  "8239 /health": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 869,
+   "err": null,
+   "hints": [
+    "/assets/index-B6rFNSfJ.css",
+    "/assets/index-BVWjSBth.js",
+    "/favicon.svg"
+   ]
+  },
+  "3002 /.env": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 1835,
+   "err": null,
+   "hints": [
+    "/favicon.ico",
+    "/infyu2.jpeg",
+    "/logo192.png",
+    "/manifest.json",
+    "/static/js/bundle.js"
+   ]
+  },
+  "3002 /health": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 1835,
+   "err": null,
+   "hints": [
+    "/favicon.ico",
+    "/infyu2.jpeg",
+    "/logo192.png",
+    "/manifest.json",
+    "/static/js/bundle.js"
+   ]
+  },
+  "3003 /api/status": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 876,
+   "err": null,
+   "hints": [
+    "/assets/index-BI6s7bQm.css",
+    "/assets/index-DCLtC1O9.js",
+    "/favicon.png",
+    "/logo192.png",
+    "/manifest.json"
+   ]
+  },
+  "3003 /api/config": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 876,
+   "err": null,
+   "hints": [
+    "/assets/index-BI6s7bQm.css",
+    "/assets/index-DCLtC1O9.js",
+    "/favicon.png",
+    "/logo192.png",
+    "/manifest.json"
+   ]
+  },
+  "3003 /.env": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 876,
+   "err": null,
+   "hints": [
+    "/assets/index-BI6s7bQm.css",
+    "/assets/index-DCLtC1O9.js",
+    "/favicon.png",
+    "/logo192.png",
+    "/manifest.json"
+   ]
+  },
+  "3003 /health": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 876,
+   "err": null,
+   "hints": [
+    "/assets/index-BI6s7bQm.css",
+    "/assets/index-DCLtC1O9.js",
+    "/favicon.png",
+    "/logo192.png",
+    "/manifest.json"
+   ]
+  },
+  "3007 /api/config": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 153,
+   "err": null,
+   "hints": []
+  },
+  "3007 /.env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 153,
+   "err": null,
+   "hints": []
+  },
+  "3007 /health": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 153,
+   "err": null,
+   "hints": []
+  },
+  "3007 /api/status": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 153,
+   "err": null,
+   "hints": []
+  },
+  "6019 /": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 16363,
+   "err": null,
+   "hints": []
+  },
+  "6019 /api/status": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 0,
+   "err": null,
+   "hints": []
+  },
+  "6019 /api/config": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 0,
+   "err": null,
+   "hints": []
+  },
+  "6019 /.env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 0,
+   "err": null,
+   "hints": []
+  },
+  "6019 /health": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 0,
+   "err": null,
+   "hints": []
+  },
+  "6010 /api/status": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 1268,
+   "err": null,
+   "hints": [
+    "/apple-touch-icon.png",
+    "/icon-32.png",
+    "/icon-64.png",
+    "/manifest.json",
+    "/static/css/main.23c2225c.css",
+    "/static/js/main.2e2e85f5.js"
+   ]
+  },
+  "6010 /api/config": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 1268,
+   "err": null,
+   "hints": [
+    "/apple-touch-icon.png",
+    "/icon-32.png",
+    "/icon-64.png",
+    "/manifest.json",
+    "/static/css/main.23c2225c.css",
+    "/static/js/main.2e2e85f5.js"
+   ]
+  },
+  "6010 /health": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 1268,
+   "err": null,
+   "hints": [
+    "/apple-touch-icon.png",
+    "/icon-32.png",
+    "/icon-64.png",
+    "/manifest.json",
+    "/static/css/main.23c2225c.css",
+    "/static/js/main.2e2e85f5.js"
+   ]
+  },
+  "6010 /.env": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 1268,
+   "err": null,
+   "hints": [
+    "/apple-touch-icon.png",
+    "/icon-32.png",
+    "/icon-64.png",
+    "/manifest.json",
+    "/static/css/main.23c2225c.css",
+    "/static/js/main.2e2e85f5.js"
+   ]
+  },
+  "7011 /": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 799,
+   "err": null,
+   "hints": [
+    "/assets/index-6HJCyCn5.css",
+    "/assets/index-CCRlekQT.js"
+   ]
+  },
+  "7011 /api/status": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 799,
+   "err": null,
+   "hints": [
+    "/assets/index-6HJCyCn5.css",
+    "/assets/index-CCRlekQT.js"
+   ]
+  },
+  "7011 /api/config": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 799,
+   "err": null,
+   "hints": [
+    "/assets/index-6HJCyCn5.css",
+    "/assets/index-CCRlekQT.js"
+   ]
+  },
+  "7011 /.env": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 799,
+   "err": null,
+   "hints": [
+    "/assets/index-6HJCyCn5.css",
+    "/assets/index-CCRlekQT.js"
+   ]
+  },
+  "7011 /health": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 799,
+   "err": null,
+   "hints": [
+    "/assets/index-6HJCyCn5.css",
+    "/assets/index-CCRlekQT.js"
+   ]
+  },
+  "7008 /": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 468,
+   "err": null,
+   "hints": [
+    "/assets/index-BtoI7qd9.css",
+    "/assets/index-DAwx56iZ.js",
+    "/vite.svg"
+   ]
+  },
+  "7008 /api/status": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 468,
+   "err": null,
+   "hints": [
+    "/assets/index-BtoI7qd9.css",
+    "/assets/index-DAwx56iZ.js",
+    "/vite.svg"
+   ]
+  },
+  "7008 /api/config": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 468,
+   "err": null,
+   "hints": [
+    "/assets/index-BtoI7qd9.css",
+    "/assets/index-DAwx56iZ.js",
+    "/vite.svg"
+   ]
+  },
+  "7008 /.env": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 468,
+   "err": null,
+   "hints": [
+    "/assets/index-BtoI7qd9.css",
+    "/assets/index-DAwx56iZ.js",
+    "/vite.svg"
+   ]
+  },
+  "6023 /api/status": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 58,
+   "err": null,
+   "hints": []
+  },
+  "7008 /health": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 468,
+   "err": null,
+   "hints": [
+    "/assets/index-BtoI7qd9.css",
+    "/assets/index-DAwx56iZ.js",
+    "/vite.svg"
+   ]
+  },
+  "6023 /api/config": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 58,
+   "err": null,
+   "hints": []
+  },
+  "6023 /.env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 52,
+   "err": null,
+   "hints": []
+  },
+  "6023 /health": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 54,
+   "err": null,
+   "hints": []
+  },
+  "3122 /api/status": {
+   "status": "HTTP/1.1 404 NOT FOUND",
+   "len": 33,
+   "err": null,
+   "hints": []
+  },
+  "3122 /api/config": {
+   "status": "HTTP/1.1 404 NOT FOUND",
+   "len": 33,
+   "err": null,
+   "hints": []
+  },
+  "3122 /.env": {
+   "status": "HTTP/1.1 404 NOT FOUND",
+   "len": 33,
+   "err": null,
+   "hints": []
+  },
+  "3122 /health": {
+   "status": "HTTP/1.1 404 NOT FOUND",
+   "len": 33,
+   "err": null,
+   "hints": []
+  },
+  "3122 /fruits": {
+   "status": "HTTP/1.1 404 NOT FOUND",
+   "len": 33,
+   "err": null,
+   "hints": []
+  },
+  "5333 /api/status": {
+   "status": "HTTP/1.1 404 NOT FOUND",
+   "len": 207,
+   "err": null,
+   "hints": []
+  },
+  "5333 /api/config": {
+   "status": "HTTP/1.1 404 NOT FOUND",
+   "len": 207,
+   "err": null,
+   "hints": []
+  },
+  "5333 /health": {
+   "status": "HTTP/1.1 404 NOT FOUND",
+   "len": 207,
+   "err": null,
+   "hints": []
+  },
+  "5333 /.env": {
+   "status": "HTTP/1.1 404 NOT FOUND",
+   "len": 207,
+   "err": null,
+   "hints": []
+  },
+  "5005 /": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 1125,
+   "err": null,
+   "hints": []
+  },
+  "5005 /api/status": {
+   "status": "HTTP/1.1 404 NOT FOUND",
+   "len": 207,
+   "err": null,
+   "hints": []
+  },
+  "5005 /api/config": {
+   "status": "HTTP/1.1 404 NOT FOUND",
+   "len": 207,
+   "err": null,
+   "hints": []
+  },
+  "5005 /.env": {
+   "status": "HTTP/1.1 404 NOT FOUND",
+   "len": 207,
+   "err": null,
+   "hints": []
+  },
+  "5005 /health": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 153,
+   "err": null,
+   "hints": []
+  },
+  "5006 /api/status": {
+   "status": "HTTP/1.1 404 NOT FOUND",
+   "len": 207,
+   "err": null,
+   "hints": []
+  },
+  "5006 /": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 2764,
+   "err": null,
+   "hints": [
+    "/predict"
+   ]
+  },
+  "5006 /api/config": {
+   "status": "HTTP/1.1 404 NOT FOUND",
+   "len": 207,
+   "err": null,
+   "hints": []
+  },
+  "5006 /.env": {
+   "status": "HTTP/1.1 404 NOT FOUND",
+   "len": 207,
+   "err": null,
+   "hints": []
+  },
+  "5006 /health": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 223,
+   "err": null,
+   "hints": []
+  },
+  "5002 /api/status": {
+   "status": "HTTP/1.1 404 NOT FOUND",
+   "len": 31,
+   "err": null,
+   "hints": []
+  },
+  "5002 /api/config": {
+   "status": "HTTP/1.1 404 NOT FOUND",
+   "len": 31,
+   "err": null,
+   "hints": []
+  },
+  "5002 /.env": {
+   "status": "HTTP/1.1 404 NOT FOUND",
+   "len": 31,
+   "err": null,
+   "hints": []
+  },
+  "5002 /health": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 3087,
+   "err": null,
+   "hints": []
+  }
+ }
+}
