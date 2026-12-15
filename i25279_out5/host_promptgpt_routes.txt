@@ -1,0 +1,22 @@
+PROMPT> > > > > ### routes
+17:app.get("/health", (req, res) => {
+### root
+{"success":false,"error":"Route not found"}
+HTTP 404
+### health
+{"status":"ok"}
+HTTP 200
+### proc env
+username=azureuser
+pm_exec_path=/home/azureuser/promptgpt/promptgpt_backend/server.js
+pm_cwd=/home/azureuser/promptgpt/promptgpt_backend
+pm_out_log_path=/home/azureuser/.pm2/logs/promptgpt-backend-out.log
+pm_err_log_path=/home/azureuser/.pm2/logs/promptgpt-backend-error.log
+pm_pid_path=/home/azureuser/.pm2/pids/promptgpt-backend-25.pid
+PWD=/home/azureuser/promptgpt/promptgpt_backend
+LOGNAME=azureuser
+HOME=/home/azureuser
+USER=azureuser
+PATH=/home/azureuser/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+OLDPWD=/home/azureuser/promptgpt
+PM2_HOME=/home/azureuser/.pm2
