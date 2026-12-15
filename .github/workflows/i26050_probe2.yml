@@ -1,0 +1,16 @@
+name: i26050-promptgpt-probe2
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe PromptGPT 6018
+        shell: bash
+        run: bash i26050_probe2.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: i26050-probe2
+          path: i26050_probe2.txt
+          retention-days: 7
