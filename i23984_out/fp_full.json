@@ -5970,6 +5970,1039 @@
      "connection": "close"
     }
    }
+  },
+  "7002": {
+   "weblogic /console/login/LoginForm.jsp": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Milk ATM",
+    "body_head": "336\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Milk ATM</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script>\n      if (localStorage.getItem(\"theme\") === \"dark\") document.documentElement.classList.add(\"dark\");\n    </script>\n    <script type=\"module\" crossorigin src=\"/assets/index-CrGFTAsG.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DUCnpUO_.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:06:54 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "weblogic /console": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Milk ATM",
+    "body_head": "336\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Milk ATM</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script>\n      if (localStorage.getItem(\"theme\") === \"dark\") document.documentElement.classList.add(\"dark\");\n    </script>\n    <script type=\"module\" crossorigin src=\"/assets/index-CrGFTAsG.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DUCnpUO_.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:06:55 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "weblogic /wls-wsat/CoordinatorPortType": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Milk ATM",
+    "body_head": "336\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Milk ATM</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script>\n      if (localStorage.getItem(\"theme\") === \"dark\") document.documentElement.classList.add(\"dark\");\n    </script>\n    <script type=\"module\" crossorigin src=\"/assets/index-CrGFTAsG.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DUCnpUO_.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:06:55 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   }
+  },
+  "7007": {
+   "weblogic /console/login/LoginForm.jsp": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"error\":\"NOT_FOUND\",\"message\":\"Route not found\"}",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "49",
+     "etag": "W/\"31-IiOUulZya/fVof9/tcSEf2mI5/M\"",
+     "date": "Tue, 15 Dec 2026 03:06:56 GMT",
+     "connection": "close"
+    }
+   },
+   "weblogic /console": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"error\":\"NOT_FOUND\",\"message\":\"Route not found\"}",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "49",
+     "etag": "W/\"31-IiOUulZya/fVof9/tcSEf2mI5/M\"",
+     "date": "Tue, 15 Dec 2026 03:06:57 GMT",
+     "connection": "close"
+    }
+   },
+   "weblogic /wls-wsat/CoordinatorPortType": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"error\":\"NOT_FOUND\",\"message\":\"Route not found\"}",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "49",
+     "etag": "W/\"31-IiOUulZya/fVof9/tcSEf2mI5/M\"",
+     "date": "Tue, 15 Dec 2026 03:06:57 GMT",
+     "connection": "close"
+    }
+   }
+  },
+  "7008": {
+   "weblogic /console/login/LoginForm.jsp": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "ctc-admin",
+    "body_head": "1c8\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>ctc-admin</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-DAwx56iZ.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-BtoI7qd9.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:06:58 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "weblogic /console": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "ctc-admin",
+    "body_head": "1c8\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>ctc-admin</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-DAwx56iZ.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-BtoI7qd9.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:06:58 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "weblogic /wls-wsat/CoordinatorPortType": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "ctc-admin",
+    "body_head": "1c8\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>ctc-admin</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-DAwx56iZ.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-BtoI7qd9.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:06:59 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   }
+  },
+  "7010": {
+   "weblogic /console/login/LoginForm.jsp": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /console/login/LoginForm.jsp</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "166",
+     "date": "Tue, 15 Dec 2026 03:07:00 GMT",
+     "connection": "close"
+    }
+   },
+   "weblogic /console": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /console</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "146",
+     "date": "Tue, 15 Dec 2026 03:07:00 GMT",
+     "connection": "close"
+    }
+   },
+   "weblogic /wls-wsat/CoordinatorPortType": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /wls-wsat/CoordinatorPortType</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "167",
+     "date": "Tue, 15 Dec 2026 03:07:01 GMT",
+     "connection": "close"
+    }
+   }
+  },
+  "7011": {
+   "weblogic /console/login/LoginForm.jsp": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "InfyU Combined Client Dashboard",
+    "body_head": "313\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>InfyU Combined Client Dashboard</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Sans:wght@500;600;700&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script type=\"module\" crossorigin src=\"/assets/index-CCRlekQT.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-6HJCyCn5.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:07:01 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "weblogic /console": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "InfyU Combined Client Dashboard",
+    "body_head": "313\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>InfyU Combined Client Dashboard</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Sans:wght@500;600;700&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script type=\"module\" crossorigin src=\"/assets/index-CCRlekQT.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-6HJCyCn5.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:07:02 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "weblogic /wls-wsat/CoordinatorPortType": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "InfyU Combined Client Dashboard",
+    "body_head": "313\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>InfyU Combined Client Dashboard</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Sans:wght@500;600;700&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script type=\"module\" crossorigin src=\"/assets/index-CCRlekQT.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-6HJCyCn5.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:07:02 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   }
+  },
+  "7052": {
+   "generic /health": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /health</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "145",
+     "date": "Tue, 15 Dec 2026 03:07:03 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /healthz</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "146",
+     "date": "Tue, 15 Dec 2026 03:07:04 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /status</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "145",
+     "date": "Tue, 15 Dec 2026 03:07:04 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/status</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "149",
+     "date": "Tue, 15 Dec 2026 03:07:05 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /version</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "146",
+     "date": "Tue, 15 Dec 2026 03:07:05 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /_ping</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "144",
+     "date": "Tue, 15 Dec 2026 03:07:06 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /server-status</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "152",
+     "date": "Tue, 15 Dec 2026 03:07:06 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /info</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "143",
+     "date": "Tue, 15 Dec 2026 03:07:06 GMT",
+     "connection": "close"
+    }
+   }
+  },
+  "7053": {
+   "generic /health": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Grain Client",
+    "body_head": "2d1\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Grain Client</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Outfit:wght@380;460;560;650&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script type=\"module\" crossorigin src=\"/assets/index-hTIQzGxK.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DkSo-gqm.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:07:07 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Grain Client",
+    "body_head": "2d1\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Grain Client</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Outfit:wght@380;460;560;650&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script type=\"module\" crossorigin src=\"/assets/index-hTIQzGxK.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DkSo-gqm.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:07:08 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Grain Client",
+    "body_head": "2d1\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Grain Client</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Outfit:wght@380;460;560;650&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script type=\"module\" crossorigin src=\"/assets/index-hTIQzGxK.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DkSo-gqm.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:07:08 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Grain Client",
+    "body_head": "2d1\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Grain Client</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Outfit:wght@380;460;560;650&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script type=\"module\" crossorigin src=\"/assets/index-hTIQzGxK.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DkSo-gqm.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:07:09 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Grain Client",
+    "body_head": "2d1\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Grain Client</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Outfit:wght@380;460;560;650&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script type=\"module\" crossorigin src=\"/assets/index-hTIQzGxK.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DkSo-gqm.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:07:09 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Grain Client",
+    "body_head": "2d1\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Grain Client</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Outfit:wght@380;460;560;650&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script type=\"module\" crossorigin src=\"/assets/index-hTIQzGxK.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DkSo-gqm.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:07:09 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Grain Client",
+    "body_head": "2d1\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Grain Client</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Outfit:wght@380;460;560;650&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script type=\"module\" crossorigin src=\"/assets/index-hTIQzGxK.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DkSo-gqm.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:07:10 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Grain Client",
+    "body_head": "2d1\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Grain Client</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Outfit:wght@380;460;560;650&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script type=\"module\" crossorigin src=\"/assets/index-hTIQzGxK.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DkSo-gqm.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:07:10 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   }
+  },
+  "7078": {
+   "generic /health": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"status\":\"ok\",\"version\":\"client-2.0.0 (scalable registry, 2026-10-16)\",\"reference_device\":\"ASHVIN\",\"devices\":{\"ASHVIN\":\"reference\",\"ANSHUL\":\"mapped\"}}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:10 GMT",
+     "server": "uvicorn",
+     "content-length": "151",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:12 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:12 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:13 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:13 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:14 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:14 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:15 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   }
+  },
+  "7080": {
+   "generic /health": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"status\":\"ok\",\"version\":\"2.0.0\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:16 GMT",
+     "server": "uvicorn",
+     "content-length": "33",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:16 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:19 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:19 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:19 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:20 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:20 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:21 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   }
+  },
+  "7099": {
+   "generic /health": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"status\":\"ok\",\"version\":\"2.0.0\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:21 GMT",
+     "server": "uvicorn",
+     "content-length": "33",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:25 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:25 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:26 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:26 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:27 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:27 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:28 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   }
+  },
+  "8237": {
+   "k8s /api": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:28 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "k8s /apis": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:28 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "k8s /api/v1/namespaces": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:29 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "k8s /healthz": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"detail\":\"Not Found\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:07:29 GMT",
+     "server": "uvicorn",
+     "content-length": "22",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   }
   }
  },
  "checkhost": {
@@ -6197,6 +7230,17 @@
   "sink:d6022:<HTTPError 429: 'Too many requests'>",
   "sink:d6023:<HTTPError 429: 'Too many requests'>",
   "sink:d6024:<HTTPError 429: 'Too many requests'>",
-  "sink:d7000:<HTTPError 429: 'Too many requests'>"
+  "sink:d7000:<HTTPError 429: 'Too many requests'>",
+  "sink:d7001:<HTTPError 429: 'Too many requests'>",
+  "sink:d7002:<HTTPError 429: 'Too many requests'>",
+  "sink:d7007:<HTTPError 429: 'Too many requests'>",
+  "sink:d7008:<HTTPError 429: 'Too many requests'>",
+  "sink:d7010:<HTTPError 429: 'Too many requests'>",
+  "sink:d7011:<HTTPError 429: 'Too many requests'>",
+  "sink:d7052:<HTTPError 429: 'Too many requests'>",
+  "sink:d7053:<HTTPError 429: 'Too many requests'>",
+  "sink:d7078:<HTTPError 429: 'Too many requests'>",
+  "sink:d7080:<HTTPError 429: 'Too many requests'>",
+  "sink:d7099:<HTTPError 429: 'Too many requests'>"
  ]
 }
