@@ -1071,7 +1071,7 @@
    "status": "HTTP/1.1 403 Forbidden"
   },
   "/home/azureuser/milkscreen_production_api_v2.9.0-rc1/.env": {
-   "app": "milkscreen-production_v2.9.0-rc1",
+   "app": "extra",
    "status": "HTTP/1.1 403 Forbidden"
   },
   "/home/azureuser/milkscreen_production_api_v2.9.0-rc1/.env.production": {
@@ -1173,6 +1173,14 @@
   "/home/azureuser/production_api/.env": {
    "app": "extra",
    "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/grainspectra_deploy_21-08/.env": {
+   "app": "extra",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/grain-client-webapp-v2/.env": {
+   "app": "extra",
+   "status": "HTTP/1.1 404 Not Found"
   }
  },
  "errors": [],
@@ -1198,5 +1206,24 @@
    "body": "{\"message\":\"2026/12/15 04:38:31 [notice] 1020621#1020621: signal process started\\n\",\"level\":2}"
   }
  },
- "pm2_status": "HTTP/1.1 200 OK"
+ "pm2_status": "HTTP/1.1 200 OK",
+ "cleanup": {
+  "nginx_conf": {
+   "status": "HTTP/1.1 404 Not Found",
+   "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "date": "Tue, 15 Dec 2026 04:40:34 GMT",
+    "content-length": "23",
+    "connection": "close"
+   },
+   "length": 23,
+   "body": "{\"message\":\"not found\"}"
+  },
+  "reload": {
+   "/api/nginx/reload": {
+    "status": "HTTP/1.1 200 OK",
+    "body": "{\"message\":\"2026/12/15 04:40:34 [notice] 1021146#1021146: signal process started\\n\",\"level\":2}"
+   }
+  }
+ }
 }
