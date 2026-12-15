@@ -1,0 +1,116 @@
+{
+ "started": "2026-12-15T13:42:12.010286+00:00",
+ "steps": {
+  "sdk_user_create": {
+   "status": 201,
+   "headers": {
+    "Server": "nginx/1.24.0 (Ubuntu)",
+    "Date": "Tue, 15 Dec 2026 13:42:12 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "751",
+    "Connection": "keep-alive",
+    "Content-Security-Policy": "default-src 'self';script-src 'self';style-src 'self' 'unsafe-inline';img-src 'self' data: https:;connect-src 'self' http://localhost:3000 http://localhost:3001 http://localhost:3002 https://sklink-api.skidos.com;font-src 'self' https: data:;object-src 'none';frame-ancestors 'self';base-uri 'self';form-action 'self';script-src-attr 'none';upgrade-insecure-requests",
+    "Cross-Origin-Opener-Policy": "same-origin",
+    "Cross-Origin-Resource-Policy": "same-origin",
+    "Origin-Agent-Cluster": "?1",
+    "Referrer-Policy": "same-origin",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+    "X-Content-Type-Options": "nosniff",
+    "X-DNS-Prefetch-Control": "off",
+    "X-Download-Options": "noopen",
+    "X-Frame-Options": "SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "none",
+    "X-XSS-Protection": "0",
+    "Vary": "Origin, Accept-Encoding",
+    "ETag": "W/\"2ef-f3AQfH7KGLxD99iXBs8UkpQyghs\""
+   },
+   "body": "{\"status\":1,\"message\":\"User data collected successfully\",\"data\":{\"luid\":\"artxi27013user\",\"clientId\":\"64b000000000000000000001\",\"firstName\":\"Artex\",\"email\":\"artx-i27013@example.invalid\",\"emailOptIn\":false,\"smsOptIn\":false,\"pushOptIn\":false,\"whatsappOptIn\":false,\"webPushOptIn\":false,\"inAppOptIn\":false,\"uninstall\":false,\"firstSessionDate\":\"2026-12-15T13:42:12.678Z\",\"totalSessions\":1,\"lastInteractionDate\":\"2026-12-15T13:42:12.678Z\",\"lastSeen\":\"2026-12-15T13:42:12.678Z\",\"deviceType\":\"web\",\"isReachable\":true,\"activeDeviceCount\":0,\"status\":\"active\",\"previousCuids\":[],\"customAttributes\":{},\"_id\":\"6b2143b496ddde503b0cf02a\",\"mergedIdentities\":[],\"consentHistory\":[],\"createdAt\":\"2026-12-15T13:42:12.688Z\",\"updatedAt\":\"2026-12-15T13:42:12.688Z\",\"__v\":0}}"
+  },
+  "journey_create": {
+   "status": 401,
+   "headers": {
+    "Server": "nginx/1.24.0 (Ubuntu)",
+    "Date": "Tue, 15 Dec 2026 13:42:12 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "38",
+    "Connection": "keep-alive",
+    "Content-Security-Policy": "default-src 'self';script-src 'self';style-src 'self' 'unsafe-inline';img-src 'self' data: https:;connect-src 'self' http://localhost:3000 http://localhost:3001 http://localhost:3002 https://sklink-api.skidos.com;font-src 'self' https: data:;object-src 'none';frame-ancestors 'self';base-uri 'self';form-action 'self';script-src-attr 'none';upgrade-insecure-requests",
+    "Cross-Origin-Opener-Policy": "same-origin",
+    "Cross-Origin-Resource-Policy": "same-origin",
+    "Origin-Agent-Cluster": "?1",
+    "Referrer-Policy": "same-origin",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+    "X-Content-Type-Options": "nosniff",
+    "X-DNS-Prefetch-Control": "off",
+    "X-Download-Options": "noopen",
+    "X-Frame-Options": "SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "none",
+    "X-XSS-Protection": "0",
+    "Vary": "Origin, Accept-Encoding",
+    "Access-Control-Allow-Credentials": "true",
+    "Access-Control-Expose-Headers": "set-cookie",
+    "ETag": "W/\"26-N6WLkyFOTYZ2VHNiETR1+c8Mf6I\""
+   },
+   "body": "{\"status\":0,\"message\":\"Invalid token\"}"
+  },
+  "journey_id_parse_err": "KeyError('data')",
+  "skipped": "no journey id",
+  "public_nginxui_config_base_try0": {
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'i27013.artx.local\\', port=443): Max retries exceeded with url: /i27013-nginxui/api/config_base_path (Caused by NameResolutionError(\"HTTPSConnection(host=\\'i27013.artx.local\\', port=443): Failed to resolve \\'i27013.artx.local\\' ([Errno -3] Temporary failure in name resolution)\"))'))"
+  },
+  "public_nginxui_config_base_try1": {
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'i27013.artx.local\\', port=443): Max retries exceeded with url: /i27013-nginxui/api/config_base_path (Caused by NameResolutionError(\"HTTPSConnection(host=\\'i27013.artx.local\\', port=443): Failed to resolve \\'i27013.artx.local\\' ([Errno -3] Temporary failure in name resolution)\"))'))"
+  },
+  "public_nginxui_config_base_try2": {
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'i27013.artx.local\\', port=443): Max retries exceeded with url: /i27013-nginxui/api/config_base_path (Caused by NameResolutionError(\"HTTPSConnection(host=\\'i27013.artx.local\\', port=443): Failed to resolve \\'i27013.artx.local\\' ([Errno -3] Temporary failure in name resolution)\"))'))"
+  },
+  "public_nginxui_config_base_try3": {
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'i27013.artx.local\\', port=443): Max retries exceeded with url: /i27013-nginxui/api/config_base_path (Caused by NameResolutionError(\"HTTPSConnection(host=\\'i27013.artx.local\\', port=443): Failed to resolve \\'i27013.artx.local\\' ([Errno -3] Temporary failure in name resolution)\"))'))"
+  },
+  "public_nginxui_config_base_try4": {
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'i27013.artx.local\\', port=443): Max retries exceeded with url: /i27013-nginxui/api/config_base_path (Caused by NameResolutionError(\"HTTPSConnection(host=\\'i27013.artx.local\\', port=443): Failed to resolve \\'i27013.artx.local\\' ([Errno -3] Temporary failure in name resolution)\"))'))"
+  },
+  "public_nginxui_config_base_try5": {
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'i27013.artx.local\\', port=443): Max retries exceeded with url: /i27013-nginxui/api/config_base_path (Caused by NameResolutionError(\"HTTPSConnection(host=\\'i27013.artx.local\\', port=443): Failed to resolve \\'i27013.artx.local\\' ([Errno -3] Temporary failure in name resolution)\"))'))"
+  },
+  "public_airflow_version_try0": {
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'i27013.artx.local\\', port=443): Max retries exceeded with url: /i27013-airflow-api/api/v2/version (Caused by NameResolutionError(\"HTTPSConnection(host=\\'i27013.artx.local\\', port=443): Failed to resolve \\'i27013.artx.local\\' ([Errno -3] Temporary failure in name resolution)\"))'))"
+  },
+  "public_airflow_version_try1": {
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'i27013.artx.local\\', port=443): Max retries exceeded with url: /i27013-airflow-api/api/v2/version (Caused by NameResolutionError(\"HTTPSConnection(host=\\'i27013.artx.local\\', port=443): Failed to resolve \\'i27013.artx.local\\' ([Errno -3] Temporary failure in name resolution)\"))'))"
+  },
+  "public_airflow_version_try2": {
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'i27013.artx.local\\', port=443): Max retries exceeded with url: /i27013-airflow-api/api/v2/version (Caused by NameResolutionError(\"HTTPSConnection(host=\\'i27013.artx.local\\', port=443): Failed to resolve \\'i27013.artx.local\\' ([Errno -3] Temporary failure in name resolution)\"))'))"
+  },
+  "public_airflow_version_try3": {
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'i27013.artx.local\\', port=443): Max retries exceeded with url: /i27013-airflow-api/api/v2/version (Caused by NameResolutionError(\"HTTPSConnection(host=\\'i27013.artx.local\\', port=443): Failed to resolve \\'i27013.artx.local\\' ([Errno -3] Temporary failure in name resolution)\"))'))"
+  },
+  "public_airflow_version_try4": {
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'i27013.artx.local\\', port=443): Max retries exceeded with url: /i27013-airflow-api/api/v2/version (Caused by NameResolutionError(\"HTTPSConnection(host=\\'i27013.artx.local\\', port=443): Failed to resolve \\'i27013.artx.local\\' ([Errno -3] Temporary failure in name resolution)\"))'))"
+  },
+  "public_airflow_version_try5": {
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'i27013.artx.local\\', port=443): Max retries exceeded with url: /i27013-airflow-api/api/v2/version (Caused by NameResolutionError(\"HTTPSConnection(host=\\'i27013.artx.local\\', port=443): Failed to resolve \\'i27013.artx.local\\' ([Errno -3] Temporary failure in name resolution)\"))'))"
+  },
+  "public_servelogs_logroot_try0": {
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'i27013.artx.local\\', port=443): Max retries exceeded with url: /i27013-logs/log/ (Caused by NameResolutionError(\"HTTPSConnection(host=\\'i27013.artx.local\\', port=443): Failed to resolve \\'i27013.artx.local\\' ([Errno -3] Temporary failure in name resolution)\"))'))"
+  },
+  "public_servelogs_logroot_try1": {
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'i27013.artx.local\\', port=443): Max retries exceeded with url: /i27013-logs/log/ (Caused by NameResolutionError(\"HTTPSConnection(host=\\'i27013.artx.local\\', port=443): Failed to resolve \\'i27013.artx.local\\' ([Errno -3] Temporary failure in name resolution)\"))'))"
+  },
+  "public_servelogs_logroot_try2": {
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'i27013.artx.local\\', port=443): Max retries exceeded with url: /i27013-logs/log/ (Caused by NameResolutionError(\"HTTPSConnection(host=\\'i27013.artx.local\\', port=443): Failed to resolve \\'i27013.artx.local\\' ([Errno -3] Temporary failure in name resolution)\"))'))"
+  },
+  "public_servelogs_logroot_try3": {
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'i27013.artx.local\\', port=443): Max retries exceeded with url: /i27013-logs/log/ (Caused by NameResolutionError(\"HTTPSConnection(host=\\'i27013.artx.local\\', port=443): Failed to resolve \\'i27013.artx.local\\' ([Errno -3] Temporary failure in name resolution)\"))'))"
+  },
+  "public_servelogs_logroot_try4": {
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'i27013.artx.local\\', port=443): Max retries exceeded with url: /i27013-logs/log/ (Caused by NameResolutionError(\"HTTPSConnection(host=\\'i27013.artx.local\\', port=443): Failed to resolve \\'i27013.artx.local\\' ([Errno -3] Temporary failure in name resolution)\"))'))"
+  },
+  "public_servelogs_logroot_try5": {
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'i27013.artx.local\\', port=443): Max retries exceeded with url: /i27013-logs/log/ (Caused by NameResolutionError(\"HTTPSConnection(host=\\'i27013.artx.local\\', port=443): Failed to resolve \\'i27013.artx.local\\' ([Errno -3] Temporary failure in name resolution)\"))'))"
+  }
+ },
+ "infyutrack_token_sha256": "4b3abe48748509474a2662879d16161750ad32a07264408589f5b66edb240fd1",
+ "journey_id": null,
+ "finished": "2026-12-15T13:43:15.293551+00:00"
+}
