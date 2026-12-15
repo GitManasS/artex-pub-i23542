@@ -1,12 +1,18 @@
 /home/runner/work/artex-pub-i23542/artex-pub-i23542/i23984/i23984_nginx.py:8: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   'checked_at':datetime.datetime.utcnow().isoformat()+'Z','sink':SINK,'login':{},'authed':{},'chunks':{},'errors':[]}
 {
- "token": false,
+ "token": true,
  "login": {
-  "status": "HTTP/1.1 400 Bad Request",
-  "body": "{\"scope\":\"middleware\",\"code\":40001,\"message\":\"decryption failed\"}"
+  "status": "HTTP/1.1 200 OK",
+  "body": "{\"message\":\"ok\",\"code\":200,\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3MzkyMDU5LCJuYmYiOjE3OTczMDU2NTksImlhdCI6MTc5NzMwNTY1OSwianRpIjoiMSJ9.Gd_Y_XC1NJU99UYtbRyweIBMATNlX6w3OMZVbGhtEPw\"}"
  },
- "authed": {},
+ "authed": {
+  "/api/settings": {
+   "raw": "HTTP/1.1 200 OK",
+   "bearer": "HTTP/1.1 403 Forbidden",
+   "x": "HTTP/1.1 403 Forbidden"
+  }
+ },
  "chunks": {
   "/assets/config-CvWxSwok.js": "HTTP/1.1 200 OK",
   "/assets/ConfigList-izo0_NOD.js": "HTTP/1.1 200 OK",

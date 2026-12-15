@@ -2,13 +2,51 @@
  "intent": "i23984",
  "phase": "nginx",
  "target": "4.240.92.88",
- "checked_at": "2026-12-15T03:31:57.060579Z",
- "sink": "2b2616d0-a079-4e2c-9177-92eec9736868",
+ "checked_at": "2026-12-15T03:34:18.717439Z",
+ "sink": "58166057-b446-4c48-98e6-82d52ffb0fd2",
  "login": {
-  "status": "HTTP/1.1 400 Bad Request",
-  "body": "{\"scope\":\"middleware\",\"code\":40001,\"message\":\"decryption failed\"}"
+  "status": "HTTP/1.1 200 OK",
+  "body": "{\"message\":\"ok\",\"code\":200,\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3MzkyMDU5LCJuYmYiOjE3OTczMDU2NTksImlhdCI6MTc5NzMwNTY1OSwianRpIjoiMSJ9.Gd_Y_XC1NJU99UYtbRyweIBMATNlX6w3OMZVbGhtEPw\"}"
  },
- "authed": {},
+ "authed": {
+  "/api/settings": {
+   "raw": {
+    "status": "HTTP/1.1 200 OK",
+    "body": "",
+    "length": 0,
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:34:20 GMT",
+     "content-length": "0",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "bearer": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "body": "{\"message\":\"Authorization failed\"}",
+    "length": 34,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:34:20 GMT",
+     "content-length": "34",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "x": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "body": "{\"message\":\"Authorization failed\"}",
+    "length": 34,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:34:21 GMT",
+     "content-length": "34",
+     "connection": "close"
+    },
+    "err": null
+   }
+  }
+ },
  "chunks": {
   "/assets/config-CvWxSwok.js": {
    "status": "HTTP/1.1 200 OK",
@@ -37,5 +75,10 @@
   }
  },
  "errors": [],
- "token_present": false
+ "public_key_resp": {
+  "status": "HTTP/1.1 200 OK",
+  "body": "{\"public_key\":\"-----BEGIN RSA PUBLIC KEY-----\\nMIIBCgKCAQEAwcOzVb6COtEifA34mXe38nYHJwajVdL5yM6Pc/Y2Gvp9f/3b581e\\n+rIAv/lKBmsM6w0VqDU6wP+ID6pY1H8Yp5cOciR+G/WF1VyDbuxFOJPdD/025klU\\nd3cDuN7sFh7+GLSCEkrf4L/lNKNDMvfVJeopHAejoMc+blkUi5tRh27dXW/SnXfm\\nyH9oCMPBpfMrS/Ulm5NxtO39IpGCukUfLgRvszOvtVdIxMRFWPPyTdbR/kt8YfZU\\nagYP9PY2YXoOKAa1LCDLs5dPOE9u1fv9+PUSVIznYcPoCTRuZILGGA3ayPWxoWvE\\ngguBWwVlXYNoiqzggf4SKzGux4EhLlTKuwIDAQAB\\n-----END RSA PUBLIC KEY-----\\n\"}"
+ },
+ "token_present": true,
+ "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3MzkyMDU5LCJuYmYiOjE3OTczMDU2NTksImlhdCI6MTc5NzMwNTY1OSwianRpIjoiMSJ9.Gd_Y_XC1NJU99UYtbRyweIBMATNlX6w3OMZVbGhtEPw"
 }
