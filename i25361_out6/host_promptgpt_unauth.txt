@@ -1,0 +1,192 @@
+PROMPT> ### ask controller
+const { answerWithRagMongo } = require("../services/rag.mongo.service");
+
+async function postAsk(req, res) {
+  try {
+    const { question } = req.body || {};
+
+    if (!question || typeof question !== "string") {
+      return res.status(400).json({
+        success: false,
+        error: "Request body must include a non-empty string field 'question'."
+      });
+    }
+
+    const result = await answerWithRagMongo(question);
+
+    if (result.success === false) {
+      return res.status(400).json(result);
+    }
+
+    return res.status(200).json(result);
+  } catch (error) {
+    console.error("POST /api/ask error:", error);
+    const status = error?.status || 500;
+    return res.status(status >= 400 && status < 600 ? status : 500).json({
+      success: false,
+      error: error?.message || "Failed to process question."
+    });
+  }
+}
+
+module.exports = {
+  postAsk
+};
+### chat controller
+const { generateChatCompletion, trimHistory } = require("../services/openai.service");
+const { estimateRequestCost } = require("../utils/cost.util");
+const { readChunks } = require("../services/knowledge.store");
+const { retrieveForQuery } = require("../services/retrieval.service");
+
+const RAG_ENABLED = process.env.RAG_ENABLED !== "false";
+
+async function postChat(req, res) {
+  try {
+    const { message, messages = [] } = req.body || {};
+
+    if (!message || typeof message !== "string") {
+      return res.status(400).json({
+        success: false,
+        error: "Request body must include a non-empty 'message' string."
+      });
+    }
+
+    const updatedConversation = trimHistory([
+      ...messages,
+      { role: "user", content: message }
+    ]);
+
+    const store = readChunks();
+    let rag = null;
+
+    if (RAG_ENABLED && store.length > 0) {
+      const { context, hasMatch, chunkCount, maxScore } = retrieveForQuery(message);
+      rag = {
+        mode: hasMatch ? "grounded" : "no_match",
+        context: hasMatch ? context : "",
+        chunkCount,
+        maxScore
+      };
+    }
+
+    const completion = await generateChatCompletion({
+      conversation: updatedConversation,
+      rag
+    });
+
+    const assistantText = completion?.choices?.[0]?.message?.content?.trim() || "";
+    const usage = completion?.usage || {};
+    const estimatedCost = estimateRequestCost(usage);
+
+    // Token visibility helps with cost governance in production.
+    console.log("Usage:", {
+      prompt_tokens: usage.prompt_tokens || 0,
+      completion_tokens: usage.completion_tokens || 0,
+      total_tokens: usage.total_tokens || 0,
+      estimated_cost_usd: estimatedCost.totalCost
+    });
+
+    const conversation = [
+      ...updatedConversation,
+      { role: "assistant", content: assistantText }
+    ];
+
+    return res.status(200).json({
+      success: true,
+      reply: assistantText,
+      messages: trimHistory(conversation),
+      rag: rag
+        ? {
+            mode: rag.mode,
+            chunkCount: rag.chunkCount,
+            usedKnowledge: rag.mode === "grounded"
+          }
+        : null,
+      usage: {
+        prompt_tokens: usage.prompt_tokens || 0,
+        completion_tokens: usage.completion_tokens || 0,
+        total_tokens: usage.total_tokens || 0
+      },
+      estimatedCost
+    });
+  } catch (error) {
+    const status = error?.status || error?.response?.status || 500;
+
+    if (status === 401) {
+      return res.status(401).json({
+        success: false,
+        error: "Unauthorized. Check your Azure OpenAI API key."
+      });
+    }
+
+    if (status === 429) {
+      return res.status(429).json({
+        success: false,
+        error: "Rate limit exceeded. Please retry shortly."
+      });
+    }
+
+    if (status >= 500) {
+      return res.status(500).json({
+        success: false,
+        error: "Azure OpenAI service error. Please try again."
+      });
+    }
+
+### knowledge controller
+const path = require("path");
+const { chunkText, extractTextFromPdfBuffer } = require("../services/pdf.ingest.service");
+const { readChunks, writeChunks } = require("../services/knowledge.store");
+
+async function getKnowledgeStatus(req, res) {
+  const chunks = readChunks();
+  const sources = [...new Set(chunks.map((c) => c.sourceFile))];
+  return res.json({
+    success: true,
+    chunkCount: chunks.length,
+    sources
+  });
+}
+
+async function postIngestPdf(req, res) {
+  try {
+    if (!req.file || !req.file.buffer) {
+      return res.status(400).json({
+        success: false,
+        error: "Upload a PDF file using field name 'file'."
+      });
+    }
+
+    const original = req.file.originalname || "upload.pdf";
+    const safeName = path.basename(original).replace(/[^a-zA-Z0-9._-]/g, "_") || "upload.pdf";
+
+    const rawText = await extractTextFromPdfBuffer(req.file.buffer);
+    const newChunks = chunkText(rawText, safeName);
+
+    const existing = readChunks();
+    const others = existing.filter((c) => c.sourceFile !== safeName);
+    const merged = [...others, ...newChunks];
+    writeChunks(merged);
+
+    return res.json({
+      success: true,
+      sourceFile: safeName,
+      newChunks: newChunks.length,
+      totalChunks: merged.length
+    });
+  } catch (error) {
+    console.error("Ingest error:", error);
+    return res.status(500).json({
+      success: false,
+      error: error.message || "Failed to ingest PDF."
+    });
+  }
+}
+
+module.exports = {
+  getKnowledgeStatus,
+  postIngestPdf
+};
+### ask minimal
+{"success":false,"error":"401 Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource."}
+HTTP 401

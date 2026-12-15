@@ -1,0 +1,29 @@
+PROMPT> ### 6021 config
+{"success":false,"message":"appName is required"}
+HTTP 400
+
+### 6021 check
+{"success":false,"message":"appName is required"}
+HTTP 400
+
+### 6021 configs no auth
+{"success":false,"message":"Authorization token required"}
+HTTP 401
+
+### 7001 health
+{"success":true,"data":{"status":"ok"}}
+HTTP 200
+
+### 5007 health
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot GET /api/health</pre>
+</body>
+</html>
+
+HTTP 404

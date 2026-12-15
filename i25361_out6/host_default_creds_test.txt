@@ -1,0 +1,24 @@
+PROMPT> ### 8238 env JWT/admin
+6:JWT_ACCESS_SECRET=<redacted-see-source>
+7:JWT_REFRESH_SECRET=<redacted-see-source>
+8:JWT_ACCESS_EXPIRES_IN=365d
+9:JWT_REFRESH_EXPIRES_IN=365d
+21:AWS_SECRET_ACCESS_KEY=jVpBBrAWY31KNBfR2gHnvJ84Gqz0qqpKMwdGsma0
+33:ADMIN_EMAIL=admin@cattletraits.com
+34:ADMIN_PASSWORD=<redacted-see-source>
+35:ADMIN_NAME=System Admin
+51:BOW_WEIGHT_ADMIN_EMAIL=weightadmin@cattletraits.com
+52:BOW_WEIGHT_ADMIN_USERNAME=weightadmin
+53:BOW_WEIGHT_ADMIN_PASSWORD=<redacted-see-source>
+54:BOW_WEIGHT_ADMIN_NAME=Bow Weight Admin
+### admin login
+{"success":true,"message":"Login successful","data":{"user":{"_id":"6a72c3f49e9deff942ecc997","name":"System Admin","email":"admin@cattletraits.com","username":"admin","role":"admin","phone":null,"organization":null,"isActive":true,"lastLoginAt":"2026-12-15T06:44:40.073Z","passwordChangedAt":null,"createdBy":null,"createdAt":"2026-08-05T05:02:44.876Z","updatedAt":"2026-12-15T06:44:40.074Z","id":"6a72c3f49e9deff942ecc997"},"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2YTcyYzNmNDllOWRlZmY5NDJlY2M5OTciLCJyb2xlIjoiYWRtaW4iLCJ1c2VybmFtZSI6ImFkbWluIiwidHlwZSI6ImFjY2VzcyIsImlhdCI6MTc5NzMxNzA4MCwiZXhwIjoxODI4ODUzMDgwfQ.RZxk0jKXjI6WV_n-AX1f1KkZ2cVpwJmUN8tHbo4Wl3k","refreshToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2YTcyYzNmNDllOWRlZmY5NDJlY2M5OTciLCJyb2xlIjoiYWRtaW4iLCJ1c2VybmFtZSI6ImFkbWluIiwidHlwZSI6InJlZnJlc2giLCJpYXQiOjE3OTczMTcwODAsImV4cCI6MTgyODg1MzA4MH0.WRtZY9uvs7UJ4OP13zkj1O7BN0qHfzfHNoXBvE-rmZA"}}
+HTTP 200
+
+### weight admin login
+{"success":true,"message":"Login successful","data":{"user":{"id":"6acf5bfe43d6957448405112","name":"Bow Weight Admin","email":"weightadmin@cattletraits.com","username":"weightadmin","role":"admin","isActive":true,"lastLoginAt":"2026-12-15T06:44:40.432Z","createdAt":"2026-10-14T10:39:58.558Z","product":"bow-weight"},"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2YWNmNWJmZTQzZDY5NTc0NDg0MDUxMTIiLCJyb2xlIjoiYWRtaW4iLCJ1c2VybmFtZSI6IndlaWdodGFkbWluIiwicHJvZHVjdCI6ImJvdy13ZWlnaHQiLCJ0eXBlIjoiYWNjZXNzIiwiaWF0IjoxNzk3MzE3MDgwLCJleHAiOjE4Mjg4NTMwODB9.So6lt2ugyJQYzvjDvTEiEW0ITW9p0mgUGc2G87d0aSQ","refreshToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2YWNmNWJmZTQzZDY5NTc0NDg0MDUxMTIiLCJyb2xlIjoiYWRtaW4iLCJ1c2VybmFtZSI6IndlaWdodGFkbWluIiwicHJvZHVjdCI6ImJvdy13ZWlnaHQiLCJ0eXBlIjoicmVmcmVzaCIsImlhdCI6MTc5NzMxNzA4MCwiZXhwIjoxODI4ODUzMDgwfQ.xiN7AyWrgepIh0sbaSpJDSqHNFSHjuibSsOqUqDrudc"}}
+HTTP 200
+
+### 8238 protected users no token
+{"success":false,"message":"Authentication required"}
+HTTP 401
