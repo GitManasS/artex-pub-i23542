@@ -1,0 +1,52 @@
+name: i25279-generic-shell
+on:
+  workflow_dispatch:
+    inputs:
+      cmdfile:
+        description: 'commands json path in repo'
+        required: true
+        default: 'i25279/commands4.json'
+      outdir:
+        description: 'output dir in repo'
+        required: true
+        default: 'i25279_out4'
+permissions:
+  contents: write
+jobs:
+  shell:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: deps
+        run: pip install -q cryptography websocket-client requests
+      - name: make sink
+        run: |
+          mkdir -p "${{ inputs.outdir }}"
+          curl -sS -m 30 -X POST -H 'Content-Type: application/json' -d '{"default_status":200,"default_content":"ok","default_content_type":"text/plain"}' https://webhook.site/token > "${{ inputs.outdir }}/sink.json"
+          echo "SINK_UUID=$(jq -r .uuid "${{ inputs.outdir }}/sink.json")" >> "$GITHUB_ENV"
+          git config user.name artex
+          git config user.email artex@local
+          git add "${{ inputs.outdir }}/sink.json"
+          git commit -m "i25279 shell sink" || true
+          git pull --rebase origin main || true
+          git push || true
+      - name: shell
+        run: |
+          git config user.name artex
+          git config user.email artex@local
+          (while true; do sleep 25; git add "${{ inputs.outdir }}" >/dev/null 2>&1 || true; git commit -m "i25279 shell partial" >/dev/null 2>&1 || true; git pull --rebase origin main >/dev/null 2>&1 || true; git push >/dev/null 2>&1 || true; done) &
+          echo $! > .sh_loop_pid
+          CMDFILE="${{ inputs.cmdfile }}" OUTDIR="${{ inputs.outdir }}" python3 i25279/i25279_shell.py 2>&1 | tee "${{ inputs.outdir }}/shell_log.txt"
+          kill $(cat .sh_loop_pid) 2>/dev/null || true
+      - name: commit
+        if: always()
+        run: |
+          git config user.name artex
+          git config user.email artex@local
+          git add "${{ inputs.outdir }}" || true
+          git commit -m "i25279 shell full" || true
+          for i in 1 2 3 4 5 6; do git pull --rebase origin main || true; git push && break; sleep 6; done
