@@ -75,7 +75,7 @@ if OUT['tcp'].get('1444', {}).get('open'):
     OUT['http']['token'] = tok
     jsave(OUT)
     token = None
-    if isinstance(tok, dict) and tok.get('status') == 200:
+    if isinstance(tok, dict) and tok.get('status') in (200, 201):
         try:
             token = json.loads(tok['body']).get('access_token')
         except Exception as e:
@@ -97,6 +97,8 @@ if OUT['tcp'].get('1444', {}).get('open'):
             d['tasks'] = http('GET', f'/api/v2/dags/{dag_id}/tasks', token=token)
             d['dagVersions'] = http('GET', f'/api/v2/dags/{dag_id}/dagVersions', token=token)
             d['source_default'] = http('GET', f'/api/v2/dagSources/{dag_id}', token=token)
+            d['ui_code'] = http('GET', f'/ui/dags/{dag_id}/code', token=token)
+            d['ui_code_api'] = http('GET', f'/ui/dags/{dag_id}/code-api', token=token)
             for v in (1, 2, 3):
                 d[f'source_v{v}'] = http('GET', f'/api/v2/dagSources/{dag_id}?version_number={v}', token=token)
             d['dagRuns'] = http('GET', f'/api/v2/dags/{dag_id}/dagRuns?limit=10&order_by=-start_date', token=token)
