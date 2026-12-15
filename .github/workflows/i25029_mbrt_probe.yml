@@ -1,0 +1,26 @@
+name: i25029-mbrt-probe
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: mbrt source-parity probe
+        run: |
+          mkdir -p i25029_out
+          python3 i25029/i25029_mbrt_probe.py 2>&1 | tee i25029_out/probe_log.txt
+      - name: commit
+        if: always()
+        run: |
+          git config user.name artex
+          git config user.email artex@local
+          git add i25029_out i25029 || true
+          git commit -m "i25029 MBRT source-parity probe" || true
+          for i in 1 2 3 4 5 6; do git pull --rebase origin main || true; git push && break; sleep 6; done
