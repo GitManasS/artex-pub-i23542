@@ -1,0 +1,16 @@
+PROMPT> --- /root/i13037_azure_loot/aoai_hrms-ai_models.json
+{"error":{"code":"Tenant provided in token does not match resource token","message":"Token tenant 4b9da486-726c-4308-828d-ee80664528ba does not match resource tenant."}}
+--- /root/i13037_azure_loot/aoai_infyulabs_models.json
+{"error":{"code":"Tenant provided in token does not match resource token","message":"Token tenant 4b9da486-726c-4308-828d-ee80664528ba does not match resource tenant."}}
+--- /root/i13037_azure_loot/aoai_milk_models.json
+{"error":{"code":"SubscriptionNotRegistered","message":"CheckAccess request is invalid because: This subscription is not registered with the Microsoft.CognitiveServices resource provider. To register, run: az provider register --namespace Microsoft.CognitiveServices"}}
+--- /root/i13037_azure_loot/aoai_promptgpt_models.json
+{"error":{"code":"Tenant provided in token does not match resource token","message":"Token tenant 4b9da486-726c-4308-828d-ee80664528ba does not match resource tenant."}}
+--- /root/i13037_azure_loot/subscription.json
+{"error":{"code":"InvalidAuthenticationTokenTenant","message":"The access token is from the wrong issuer 'https://sts.windows.net/4b9da486-726c-4308-828d-ee80664528ba/'. It must match the tenant 'https://sts.windows.net/b939db87-667c-464c-9bd1-5e70b4abddfc/' associated with this subscription. Please use the authority (URL) 'https://login.windows.net/b939db87-667c-464c-9bd1-5e70b4abddfc' to get the token. Note, if the subscription is transferred to another tenant there is no impact to the services, but information about new tenant could take time to propagate (up to an hour). If you just transferred your subscription and see this error message, please try back later."}}
+--- /root/i13037_azure_loot/resources.json
+{"error":{"code":"InvalidAuthenticationTokenTenant","message":"The access token is from the wrong issuer 'https://sts.windows.net/4b9da486-726c-4308-828d-ee80664528ba/'. It must match the tenant 'https://sts.windows.net/b939db87-667c-464c-9bd1-5e70b4abddfc/' associated with this subscription. Please use the authority (URL) 'https://login.windows.net/b939db87-667c-464c-9bd1-5e70b4abddfc' to get the token. Note, if the subscription is transferred to another tenant there is no impact to the services, but information about new tenant could take time to propagate (up to an hour). If you just transferred your subscription and see this error message, please try back later."}}
+--- /root/i13037_azure_loot/roleassignments.json
+{"error":{"code":"InvalidAuthenticationTokenTenant","message":"The access token is from the wrong issuer 'https://sts.windows.net/4b9da486-726c-4308-828d-ee80664528ba/'. It must match the tenant 'https://sts.windows.net/b939db87-667c-464c-9bd1-5e70b4abddfc/' associated with this subscription. Please use the authority (URL) 'https://login.windows.net/b939db87-667c-464c-9bd1-5e70b4abddfc' to get the token. Note, if the subscription is transferred to another tenant there is no impact to the services, but information about new tenant could take time to propagate (up to an hour). If you just transferred your subscription and see this error message, please try back later."}}
+--- /root/i13037_azure_loot/tenants.json
+{"value":[{"id":"/tenants/4b9da486-726c-4308-828d-ee80664528ba","tenantId":"4b9da486-726c-4308-828d-ee80664528ba","tenantCategory":"Home"}]}
