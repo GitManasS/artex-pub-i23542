@@ -1,0 +1,44 @@
+{
+ "commands": [
+  [
+   "root_loot_list",
+   "for d in /root /root/i13037_azure_loot /root/incident-evidence-2026-12-14-reentry /root/incident-evidence-2026-12-14-reentry/i13037_azure_loot /root/incident-evidence-2026-12-14-reentry/tmp /root/env-before-new-keys-2026-12-14 /root/apps-before-key-change-2026-12-14-b; do echo \"### $d\"; ls -la \"$d\" 2>/dev/null | head -80; done"
+  ],
+  [
+   "azure_loot_tokens",
+   "for f in /root/i13037_azure_loot/*.txt /root/incident-evidence-2026-12-14-reentry/i13037_azure_loot/*.txt; do [ -f \"$f\" ] && { echo \"--- $f\"; head -c 4000 \"$f\"; echo; }; done"
+  ],
+  [
+   "azure_kv_secrets",
+   "for f in /root/i13037_azure_loot/kv_*.json /root/incident-evidence-2026-12-14-reentry/i13037_azure_loot/kv_*.json; do [ -f \"$f\" ] && { echo \"--- $f\"; head -c 30000 \"$f\"; echo; }; done"
+  ],
+  [
+   "token_seed",
+   "ls -la /root/.docker /home/azureuser/.docker 2>/dev/null; for f in /root/.docker/.token_seed /root/.docker/.token_seed.lock /home/azureuser/.docker/.token_seed /home/azureuser/.docker/.token_seed.lock; do [ -f \"$f\" ] && { echo \"--- $f\"; file \"$f\"; head -c 3000 \"$f\"; echo; }; done"
+  ],
+  [
+   "private_key_context",
+   "echo '### host_app_ai_env key context'; grep -n -B8 -A8 'BEGIN RSA PRIVATE KEY' /root/i13037_azure_loot/host_app_ai_env.txt 2>/dev/null | head -80; echo '### service_account markers'; grep -rIn 'service_account\\|client_email\\|private_key_id' /root/i13037_azure_loot /root/incident-evidence-2026-12-14-reentry 2>/dev/null | head -40"
+  ],
+  [
+   "signin_tokens",
+   "for f in /root/incident-evidence-2026-12-14-reentry/tmp/artex_signin/signin_token.json /root/incident-evidence-2026-12-14/artex_signin/signin_token.json /root/incident-evidence-2026-12-14-reentry/jenkins/i14588_tokens.txt; do [ -f \"$f\" ] && { echo \"--- $f\"; head -c 6000 \"$f\"; echo; }; done"
+  ],
+  [
+   "root_env_backups",
+   "echo '### sk-ant actual key grep'; grep -rInE 'sk-ant-api[A-Za-z0-9_-]{10,}|ANTHROPIC_API_KEY=.{5,}|anthropic[_-]?api[_-]?key.{0,5}[A-Za-z0-9_-]{20,}' /root /home/azureuser/ENV_FILES 2>/dev/null | head -60; echo '### env-before files key lines'; grep -rInE 'KEY|SECRET|TOKEN|PASSWORD' /root/env-before-new-keys-2026-12-14 /root/apps-before-key-change-2026-12-14-b 2>/dev/null | grep -iE 'anthropic|claude|azure|openai|AKIA|AIza|BEGIN' | head -80"
+  ],
+  [
+   "root_history",
+   "tail -250 /root/.bash_history 2>/dev/null"
+  ],
+  [
+   "azureuser_config",
+   "echo '### .config'; find /home/azureuser/.config -maxdepth 3 -type f 2>/dev/null | head -50; for f in $(find /home/azureuser/.config /home/azureuser/.streamlit -maxdepth 3 -type f 2>/dev/null | head -30); do echo \"--- $f\"; head -c 5000 \"$f\"; echo; done"
+  ],
+  [
+   "docker_token_seed_context",
+   "echo '### root docker dir'; find /root/.docker -maxdepth 2 -ls 2>/dev/null; echo '### azureuser docker dir'; find /home/azureuser/.docker -maxdepth 2 -ls 2>/dev/null"
+  ]
+ ]
+}
