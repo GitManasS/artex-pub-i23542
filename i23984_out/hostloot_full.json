@@ -1,0 +1,231 @@
+{
+ "intent": "i23984",
+ "phase": "hostloot",
+ "target": "4.240.92.88",
+ "checked_at": "2026-12-15T03:52:01.037608Z",
+ "sink": "80120e92-29ac-45d9-9914-a91567202402",
+ "host_files": {
+  "/hrms/.env.example": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  },
+  "/hrms/config/": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  },
+  "/hrms/docs/": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  },
+  "/hrms/knowledge/": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  },
+  "/hrms/public/": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  },
+  "/hrms/ecosystem.config.js": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  },
+  "/hrms/config/default.json": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  },
+  "/hrms/config/production.json": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  },
+  "/hrms/config/custom-environment-variables.json": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  },
+  "/hrms/config/db.js": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  },
+  "/hrms/config/index.js": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  },
+  "/hrms/config/aws.js": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  },
+  "/hrms/config/ai.js": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  },
+  "/hrms/config/secrets.js": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  },
+  "/host/home/azureuser/hrms-v2/backend/.env.example": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  },
+  "/host/home/azureuser/hrms-v2/backend/ecosystem.config.js": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  },
+  "/host/home/azureuser/hrms-v2/ecosystem.config.js": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  },
+  "/host/home/azureuser/ecosystem.config.js": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  },
+  "/host/home/azureuser/.pm2/dump.pm2": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  },
+  "/host/home/azureuser/hrms-v2/backend/.env": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  },
+  "/host/home/azureuser/hrms-v2/backend/config/": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  },
+  "/host/home/azureuser/hrms-v2/": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  },
+  "/host/home/azureuser/": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  },
+  "/host/tmp/artex-mv3.txt": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "length": 178,
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "err": null
+  }
+ },
+ "nginx_dump": {
+  "root_names": [],
+  "site_names": [],
+  "secret_hits": []
+ },
+ "rename": {
+  "scratch_save": {
+   "status": "HTTP/1.1 200 OK",
+   "body": "{\"name\":\"artex-mv.txt\",\"content\":\"artex-mv-1\\n\",\"filepath\":\"/etc/nginx/conf.d/artex-mv.txt\",\"modified_at\":\"2026-12-15T03:52:16.558557705Z\",\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false}"
+  },
+  "scratch_rename": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "body": "{\"code\":500,\"message\":\"Server Error\"}",
+   "err": null
+  },
+  "scratch_readback": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "body": "{\"code\":500,\"message\":\"Server Error\"}"
+  },
+  "scratch_escape": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "body": "{\"code\":500,\"message\":\"Server Error\"}",
+   "err": null
+  },
+  "escape_read": {
+   "status": "HTTP/1.1 301 Moved Permanently",
+   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+  }
+ },
+ "cleanup": {
+  "/api/configs/conf.d/artex-mv.txt": {
+   "status": "HTTP/1.1 404 Not Found",
+   "body": "{\"message\":\"not found\"}"
+  },
+  "/api/configs/conf.d/artex-mv2.txt": {
+   "status": "HTTP/1.1 404 Not Found",
+   "body": "{\"message\":\"not found\"}"
+  },
+  "/api/configs/conf.d/artex-hrms.env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "body": "{\"message\":\"not found\"}"
+  },
+  "nginx_conf": {
+   "status": "HTTP/1.1 404 Not Found",
+   "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "date": "Tue, 15 Dec 2026 03:52:21 GMT",
+    "content-length": "28",
+    "connection": "close"
+   },
+   "length": 28,
+   "body": "{\"message\":\"file not found\"}"
+  },
+  "reload": {
+   "/api/nginx/reload": "HTTP/1.1 200 OK"
+  }
+ },
+ "errors": [],
+ "login": {
+  "status": "HTTP/1.1 200 OK",
+  "body": "{\"message\":\"ok\",\"code\":200,\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3MzkzMTIxLCJuYmYiOjE3OTczMDY3MjEsImlhdCI6MTc5NzMwNjcyMSwianRpIjoiMSJ9.nnEQGUR9n3zPWmujjYAOK7yPRY8PQlhpmwRk7rD3z0Y\"}"
+ },
+ "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3MzkzMTIxLCJuYmYiOjE3OTczMDY3MjEsImlhdCI6MTc5NzMwNjcyMSwianRpIjoiMSJ9.nnEQGUR9n3zPWmujjYAOK7yPRY8PQlhpmwRk7rD3z0Y",
+ "conf_save": {
+  "status": "HTTP/1.1 404 Not Found",
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "date": "Tue, 15 Dec 2026 03:52:02 GMT",
+   "content-length": "28",
+   "connection": "close"
+  },
+  "length": 28,
+  "body": "{\"message\":\"file not found\"}"
+ },
+ "conf_reload": {
+  "/api/nginx/reload": "HTTP/1.1 200 OK"
+ },
+ "config_dir_links": []
+}
