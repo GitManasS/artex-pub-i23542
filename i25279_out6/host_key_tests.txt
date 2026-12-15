@@ -1,0 +1,44 @@
+PROMPT> ### bearer infyulabsllm
+{"error":{"code":"401","message":"Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource."}}
+HTTP 401
+### regional southindia
+{
+  "data": [
+    {
+      "status": "succeeded",
+      "capabilities": {
+        "fine_tune": false,
+        "inference": true,
+        "completion": false,
+        "chat_completion": false,
+        "embeddings": false,
+        "global_fine_tune": false,
+        "devtier_fine_tune": false
+      },
+      "lifecycle_status": "deprecated",
+      "deprecation": {
+        "inference": 1772582400
+      },
+      "id": "dall-e-3-3.0",
+      "created_at": 1691712000,
+      "object": "model"
+    },
+    {
+      "status": "succeeded",
+      "capabilities": {
+        "fine_tune": false,
+        "inference": true,
+        "completion": false,
+        "chat_completion": false,
+        "embeddings": false,
+        "global_fine_tune": false,
+        "devtier_fine_tune": false
+      },
+      "lifecycle_statcurl: (23) Failure writing output to destination
+### regional centralindia
+{"error":{"code":"401","message":"Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource."}}
+HTTP 401
+### promptgpt local ask routes
+{"status":"ok"}
+{"success":false,"error":"Route not found"}
+HTTP 404

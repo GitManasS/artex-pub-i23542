@@ -1,0 +1,55 @@
+Unhandled server error: UnsupportedMediaTypeError: unsupported content encoding "br"
+    at contentstream (/home/azureuser/promptgpt/promptgpt_backend/node_modules/body-parser/lib/read.js:181:13)
+    at read (/home/azureuser/promptgpt/promptgpt_backend/node_modules/body-parser/lib/read.js:56:14)
+    at jsonParser (/home/azureuser/promptgpt/promptgpt_backend/node_modules/body-parser/lib/types/json.js:138:5)
+    at Layer.handle [as handle_request] (/home/azureuser/promptgpt/promptgpt_backend/node_modules/express/lib/router/layer.js:95:5)
+    at trim_prefix (/home/azureuser/promptgpt/promptgpt_backend/node_modules/express/lib/router/index.js:328:13)
+    at /home/azureuser/promptgpt/promptgpt_backend/node_modules/express/lib/router/index.js:286:9
+    at Function.process_params (/home/azureuser/promptgpt/promptgpt_backend/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/azureuser/promptgpt/promptgpt_backend/node_modules/express/lib/router/index.js:280:10)
+    at cors (/home/azureuser/promptgpt/promptgpt_backend/node_modules/cors/lib/index.js:188:7)
+    at /home/azureuser/promptgpt/promptgpt_backend/node_modules/cors/lib/index.js:224:17 {
+  encoding: 'br',
+  type: 'encoding.unsupported'
+}
+### OUT LOG
+GET /mcp/ 404 0.584 ms - 43
+GET /api/mcp 404 5.642 ms - 43
+GET /sse 404 0.381 ms - 43
+GET /api/employees 404 1.674 ms - 43
+GET /api/employees 404 0.438 ms - 43
+GET /api/employees 404 0.277 ms - 43
+GET /api/employees 404 0.253 ms - 43
+GET /api/employees 404 0.232 ms - 43
+GET /api/employees 404 1.424 ms - 43
+GET /api/employees 404 0.377 ms - 43
+GET /api/employees 404 0.261 ms - 43
+GET /api/employees 404 0.231 ms - 43
+GET /api/employees 404 0.269 ms - 43
+GET /api/employees 404 0.236 ms - 43
+GET /api/employees 404 0.271 ms - 43
+GET /api/employees 404 0.593 ms - 43
+GET /api/employees 404 0.227 ms - 43
+GET /api/employees 404 0.230 ms - 43
+GET /api/employees 404 0.255 ms - 43
+GET / 404 10.496 ms - 43
+GET /favicon.ico 404 0.272 ms - 43
+GET /mcp/ 404 0.186 ms - 43
+GET / 404 0.296 ms - 43
+GET /api/mcp 404 0.631 ms - 43
+GET /mcp 404 0.707 ms - 43
+GET /sse 404 0.185 ms - 43
+GET / 404 0.279 ms - 43
+GET /sitemap.xml 404 0.213 ms - 43
+GET / 404 1.382 ms - 43
+GET /health 200 1.685 ms - 15
+GET /healthz 404 0.181 ms - 43
+GET /status 404 0.291 ms - 43
+GET /api/status 404 0.262 ms - 43
+GET /version 404 0.186 ms - 43
+GET /_ping 404 0.186 ms - 43
+GET /server-status 404 0.235 ms - 43
+GET /info 404 0.302 ms - 43
+GET / 404 0.251 ms - 43
+GET / 404 0.205 ms - 43
+GET /health 200 0.287 ms - 15
