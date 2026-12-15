@@ -1,0 +1,243 @@
+/home/runner/work/artex-pub-i23542/artex-pub-i23542/i23984/i23984_hostread.py:7: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  'checked_at':datetime.datetime.utcnow().isoformat()+'Z','sink':SINK,
+{
+ "read_hit": false,
+ "read_tests": {
+  "/api/configs/passwd?base_path=/etc": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "len": 37,
+   "head": "{\"code\":500,\"message\":\"Server Error\"}"
+  },
+  "/api/configs/.env?base_path=/home/azureuser/hrms-v2/backend": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "len": 37,
+   "head": "{\"code\":500,\"message\":\"Server Error\"}"
+  },
+  "/api/configs/.env.production?base_path=/home/azureuser/hrms-v2/backend": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "len": 37,
+   "head": "{\"code\":500,\"message\":\"Server Error\"}"
+  },
+  "/api/configs/.env.local?base_path=/home/azureuser/hrms-v2/backend": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "len": 37,
+   "head": "{\"code\":500,\"message\":\"Server Error\"}"
+  },
+  "/api/configs/.env.development?base_path=/home/azureuser/hrms-v2/backend": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "len": 37,
+   "head": "{\"code\":500,\"message\":\"Server Error\"}"
+  },
+  "/api/configs/package.json?base_path=/home/azureuser/hrms-v2/backend": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "len": 37,
+   "head": "{\"code\":500,\"message\":\"Server Error\"}"
+  },
+  "/api/configs?base_path=/etc&dir=": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 3372,
+   "head": "d20\r\n{\"data\":[{\"name\":\"conf.d\",\"content\":\"\",\"modified_at\":\"2025-03-31T18:38:37Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.backup.disable"
+  },
+  "/api/configs?base_path=/home/azureuser/hrms-v2/backend&dir=": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 3372,
+   "head": "d20\r\n{\"data\":[{\"name\":\"conf.d\",\"content\":\"\",\"modified_at\":\"2025-03-31T18:38:37Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.backup.disable"
+  },
+  "/api/configs/..%2F..%2F..%2F..%2Fetc%2Fpasswd": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "len": 37,
+   "head": "{\"code\":500,\"message\":\"Server Error\"}"
+  },
+  "/api/configs/%2Fetc%2Fpasswd": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "len": 37,
+   "head": "{\"code\":500,\"message\":\"Server Error\"}"
+  },
+  "/api/configs/..%2F..%2F..%2F..%2Fhome%2Fazureuser%2Fhrms-v2%2Fbackend%2F.env.production": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "len": 37,
+   "head": "{\"code\":500,\"message\":\"Server Error\"}"
+  }
+ },
+ "write": {
+  "save_new": {
+   "status": "HTTP/1.1 200 OK",
+   "body": "{\"name\":\"artex-i23984.conf\",\"content\":\"# artex i23984 temporary host-read probe (removed after test)\\nserver {\\n    listen 80;\\n    server_name artex-i23984.invalid;\\n    location /hrms/ {\\n        alias /home/azureuser/hrms-v2/backend/;\\n        autoindex on;\\n    }\\n    location /host/ {\\n        alias /;\\n        autoindex off;\\n    }\\n    location /docker/ {\\n        proxy_pass http://unix:/var/run/docker.sock:/;\\n        proxy_http_version 1.1;\\n        proxy_set_header Host docker;\\n    }\\n}\\n\",\"filepath\":\"/etc/nginx/conf.d/artex-i23984.conf\",\"modified_at\":\"2026-12-15T03:46:36.540734831Z\",\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false}",
+   "err": null
+  },
+  "readback": {
+   "status": "HTTP/1.1 200 OK",
+   "body": "{\"name\":\"artex-i23984.conf\",\"content\":\"# artex i23984 temporary host-read probe (removed after test)\\nserver {\\n    listen 80;\\n    server_name artex-i23984.invalid;\\n    location /hrms/ {\\n        alias /home/azureuser/hrms-v2/backend/;\\n        autoindex on;\\n    }\\n    location /host/ {\\n        alias /;\\n        autoindex off;\\n    }\\n    location /docker/ {\\n        proxy_pass http://unix:/var/run/docker.sock:/;\\n        proxy_http_version 1.1;\\n        proxy_set_header Host docker;\\n    }\\n}\\n\",\"filepath\":\"/etc/nginx/conf.d/artex-i23984.conf\",\"modified_at\":\"2026-12-15T03:46:36.43268465Z\",\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"/conf.d\",\"sync_overwrite\":false}"
+  },
+  "reload": {
+   "/api/nginx/reload": {
+    "status": "HTTP/1.1 200 OK",
+    "body": "{\"message\":\"2026/12/15 03:46:43 [notice] 1011705#1011705: signal process started\\n\",\"level\":2}",
+    "err": null
+   }
+  }
+ },
+ "cleanup": {
+  "delete": {
+   "status": "HTTP/1.1 404 Not Found",
+   "body": "{\"message\":\"not found\"}",
+   "err": null
+  },
+  "overwrite": {
+   "status": "HTTP/1.1 200 OK",
+   "body": "{\"name\":\"artex-i23984.conf\",\"content\":\"# removed by artex i23984\\n\",\"filepath\":\"/etc/nginx/conf.d/artex-i23984.conf\",\"modified_at\":\"2026-12-15T03:46:53.86682038Z\",\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"/conf.d\",\"sync_overwrite\":false}"
+  },
+  "reload": {
+   "/api/nginx/reload": {
+    "status": "HTTP/1.1 200 OK",
+    "body": "{\"message\":\"2026/12/15 03:46:54 [notice] 1011718#1011718: signal process started\\n\",\"level\":2}"
+   }
+  }
+ },
+ "fetch": {
+  "pre_reload": {
+   "/hrms/.env": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "len": 162,
+    "head": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+   },
+   "/hrms/.env.production": {
+    "status": "HTTP/1.1 404 Not Found",
+    "len": 162,
+    "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+   },
+   "/hrms/.env.local": {
+    "status": "HTTP/1.1 404 Not Found",
+    "len": 162,
+    "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+   },
+   "/hrms/.env.development": {
+    "status": "HTTP/1.1 404 Not Found",
+    "len": 162,
+    "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+   },
+   "/hrms/.env.example": {
+    "status": "HTTP/1.1 200 OK",
+    "len": 5321,
+    "head": "# ============================================================\n# HRMS Portal \u2014 backend environment variables\n# Copy to `.env` and fill in values. Variables marked REQUIRED\n# must be set or the server "
+   },
+   "/hrms/package.json": {
+    "status": "HTTP/1.1 200 OK",
+    "len": 1901,
+    "head": "{\n  \"name\": \"backened\",\n  \"version\": \"1.0.0\",\n  \"main\": \"index.js\",\n  \"scripts\": {\n    \"test\": \"jest --silent --detectOpenHandles --forceExit\",\n    \"test:verbose\": \"jest --detectOpenHandles --forceExi"
+   },
+   "/hrms/": {
+    "status": "HTTP/1.1 200 OK",
+    "len": 3277,
+    "head": "cc1\r\n<html>\r\n<head><title>Index of /hrms/</title></head>\r\n<body>\r\n<h1>Index of /hrms/</h1><hr><pre><a href=\"../\">../</a>\r\n<a href=\"__tests__/\">__tests__/</a>                                         09"
+   },
+   "/host/etc/passwd": {
+    "status": "HTTP/1.1 200 OK",
+    "len": 1789,
+    "head": "root:x:0:0:root:/root:/bin/bash\ndaemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin\nbin:x:2:2:bin:/bin:/usr/sbin/nologin\nsys:x:3:3:sys:/dev:/usr/sbin/nologin\nsync:x:4:65534:sync:/bin:/bin/sync\ngames:x:5:6"
+   },
+   "/host/home/azureuser/hrms-v2/backend/.env": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "len": 162,
+    "head": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+   },
+   "/host/home/azureuser/hrms-v2/backend/.env.production": {
+    "status": "HTTP/1.1 404 Not Found",
+    "len": 162,
+    "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+   },
+   "/host/home/azureuser/hrms-v2/backend/.env.local": {
+    "status": "HTTP/1.1 404 Not Found",
+    "len": 162,
+    "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+   },
+   "/docker/info": {
+    "status": "HTTP/1.1 502 Bad Gateway",
+    "len": 166,
+    "head": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+   },
+   "/docker/version": {
+    "status": "HTTP/1.1 502 Bad Gateway",
+    "len": 166,
+    "head": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+   },
+   "/docker/containers/json?all=1": {
+    "status": "HTTP/1.1 502 Bad Gateway",
+    "len": 166,
+    "head": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+   }
+  },
+  "post_reload": {
+   "/hrms/.env": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "len": 162,
+    "head": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+   },
+   "/hrms/.env.production": {
+    "status": "HTTP/1.1 404 Not Found",
+    "len": 162,
+    "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+   },
+   "/hrms/.env.local": {
+    "status": "HTTP/1.1 404 Not Found",
+    "len": 162,
+    "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+   },
+   "/hrms/.env.development": {
+    "status": "HTTP/1.1 404 Not Found",
+    "len": 162,
+    "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+   },
+   "/hrms/.env.example": {
+    "status": "HTTP/1.1 200 OK",
+    "len": 5321,
+    "head": "# ============================================================\n# HRMS Portal \u2014 backend environment variables\n# Copy to `.env` and fill in values. Variables marked REQUIRED\n# must be set or the server "
+   },
+   "/hrms/package.json": {
+    "status": "HTTP/1.1 200 OK",
+    "len": 1901,
+    "head": "{\n  \"name\": \"backened\",\n  \"version\": \"1.0.0\",\n  \"main\": \"index.js\",\n  \"scripts\": {\n    \"test\": \"jest --silent --detectOpenHandles --forceExit\",\n    \"test:verbose\": \"jest --detectOpenHandles --forceExi"
+   },
+   "/hrms/": {
+    "status": "HTTP/1.1 200 OK",
+    "len": 3277,
+    "head": "cc1\r\n<html>\r\n<head><title>Index of /hrms/</title></head>\r\n<body>\r\n<h1>Index of /hrms/</h1><hr><pre><a href=\"../\">../</a>\r\n<a href=\"__tests__/\">__tests__/</a>                                         09"
+   },
+   "/host/etc/passwd": {
+    "status": "HTTP/1.1 200 OK",
+    "len": 1789,
+    "head": "root:x:0:0:root:/root:/bin/bash\ndaemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin\nbin:x:2:2:bin:/bin:/usr/sbin/nologin\nsys:x:3:3:sys:/dev:/usr/sbin/nologin\nsync:x:4:65534:sync:/bin:/bin/sync\ngames:x:5:6"
+   },
+   "/host/home/azureuser/hrms-v2/backend/.env": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "len": 162,
+    "head": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+   },
+   "/host/home/azureuser/hrms-v2/backend/.env.production": {
+    "status": "HTTP/1.1 404 Not Found",
+    "len": 162,
+    "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+   },
+   "/host/home/azureuser/hrms-v2/backend/.env.local": {
+    "status": "HTTP/1.1 404 Not Found",
+    "len": 162,
+    "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+   },
+   "/docker/info": {
+    "status": "HTTP/1.1 502 Bad Gateway",
+    "len": 166,
+    "head": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+   },
+   "/docker/version": {
+    "status": "HTTP/1.1 502 Bad Gateway",
+    "len": 166,
+    "head": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+   },
+   "/docker/containers/json?all=1": {
+    "status": "HTTP/1.1 502 Bad Gateway",
+    "len": 166,
+    "head": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+   }
+  }
+ }
+}

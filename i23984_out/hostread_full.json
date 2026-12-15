@@ -1,0 +1,505 @@
+{
+ "intent": "i23984",
+ "phase": "hostread",
+ "target": "4.240.92.88",
+ "checked_at": "2026-12-15T03:46:30.464989Z",
+ "sink": "cc3d68de-93da-42fc-a425-1026eb51a18a",
+ "read_tests": {
+  "/api/configs/passwd?base_path=/etc": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 37,
+   "body": "{\"code\":500,\"message\":\"Server Error\"}",
+   "err": null
+  },
+  "/api/configs/.env?base_path=/home/azureuser/hrms-v2/backend": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 37,
+   "body": "{\"code\":500,\"message\":\"Server Error\"}",
+   "err": null
+  },
+  "/api/configs/.env.production?base_path=/home/azureuser/hrms-v2/backend": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 37,
+   "body": "{\"code\":500,\"message\":\"Server Error\"}",
+   "err": null
+  },
+  "/api/configs/.env.local?base_path=/home/azureuser/hrms-v2/backend": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 37,
+   "body": "{\"code\":500,\"message\":\"Server Error\"}",
+   "err": null
+  },
+  "/api/configs/.env.development?base_path=/home/azureuser/hrms-v2/backend": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 37,
+   "body": "{\"code\":500,\"message\":\"Server Error\"}",
+   "err": null
+  },
+  "/api/configs/package.json?base_path=/home/azureuser/hrms-v2/backend": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 37,
+   "body": "{\"code\":500,\"message\":\"Server Error\"}",
+   "err": null
+  },
+  "/api/configs?base_path=/etc&dir=": {
+   "status": "HTTP/1.1 200 OK",
+   "length": 3372,
+   "body": "d20\r\n{\"data\":[{\"name\":\"conf.d\",\"content\":\"\",\"modified_at\":\"2025-03-31T18:38:37Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.backup.disabled\",\"content\":\"\",\"modified_at\":\"2025-08-13T10:51:46.695031086Z\",\"size\":10903,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.backup.sites-available.disabled\",\"content\":\"\",\"modified_at\":\"2025-07-10T01:52:05.694375657Z\",\"size\":13133,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.bak.20261007-101004\",\"content\":\"\",\"modified_at\":\"2026-10-07T10:10:04.902445496Z\",\"size\":12347,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.bak.disabled\",\"content\":\"\",\"modified_at\":\"2025-09-10T11:50:36.437786393Z\",\"size\":10345,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"fastcgi.conf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":1125,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"fastcgi_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":1055,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"koi-utf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":2837,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"koi-win\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":2223,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"mime.types\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":5465,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"modules-available\",\"content\":\"\",\"modified_at\":\"2025-03-31T18:38:37Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"modules-enabled\",\"content\":\"\",\"modified_at\":\"2025-03-31T18:38:37Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"nginx.conf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":1446,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"proxy_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":180,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"scgi_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":636,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"sites-available\",\"content\":\"\",\"modified_at\":\"2026-11-21T06:26:54.357222734Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"sites-enabled\",\"content\":\"\",\"modified_at\":\"2026-09-26T05:39:21.030741634Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"snippets\",\"content\":\"\",\"modified_at\":\"2026-11-21T06:26:54.369682638Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"uwsgi_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":664,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"win-utf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":3071,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false}]}\r\n0\r\n\r\n",
+   "err": null
+  },
+  "/api/configs?base_path=/home/azureuser/hrms-v2/backend&dir=": {
+   "status": "HTTP/1.1 200 OK",
+   "length": 3372,
+   "body": "d20\r\n{\"data\":[{\"name\":\"conf.d\",\"content\":\"\",\"modified_at\":\"2025-03-31T18:38:37Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.backup.disabled\",\"content\":\"\",\"modified_at\":\"2025-08-13T10:51:46.695031086Z\",\"size\":10903,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.backup.sites-available.disabled\",\"content\":\"\",\"modified_at\":\"2025-07-10T01:52:05.694375657Z\",\"size\":13133,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.bak.20261007-101004\",\"content\":\"\",\"modified_at\":\"2026-10-07T10:10:04.902445496Z\",\"size\":12347,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.bak.disabled\",\"content\":\"\",\"modified_at\":\"2025-09-10T11:50:36.437786393Z\",\"size\":10345,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"fastcgi.conf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":1125,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"fastcgi_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":1055,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"koi-utf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":2837,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"koi-win\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":2223,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"mime.types\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":5465,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"modules-available\",\"content\":\"\",\"modified_at\":\"2025-03-31T18:38:37Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"modules-enabled\",\"content\":\"\",\"modified_at\":\"2025-03-31T18:38:37Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"nginx.conf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":1446,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"proxy_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":180,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"scgi_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":636,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"sites-available\",\"content\":\"\",\"modified_at\":\"2026-11-21T06:26:54.357222734Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"sites-enabled\",\"content\":\"\",\"modified_at\":\"2026-09-26T05:39:21.030741634Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"snippets\",\"content\":\"\",\"modified_at\":\"2026-11-21T06:26:54.369682638Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"uwsgi_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":664,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"win-utf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":3071,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false}]}\r\n0\r\n\r\n",
+   "err": null
+  },
+  "/api/configs/..%2F..%2F..%2F..%2Fetc%2Fpasswd": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 37,
+   "body": "{\"code\":500,\"message\":\"Server Error\"}",
+   "err": null
+  },
+  "/api/configs/%2Fetc%2Fpasswd": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 37,
+   "body": "{\"code\":500,\"message\":\"Server Error\"}",
+   "err": null
+  },
+  "/api/configs/..%2F..%2F..%2F..%2Fhome%2Fazureuser%2Fhrms-v2%2Fbackend%2F.env.production": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 37,
+   "body": "{\"code\":500,\"message\":\"Server Error\"}",
+   "err": null
+  }
+ },
+ "write": {
+  "save_new": {
+   "status": "HTTP/1.1 200 OK",
+   "body": "{\"name\":\"artex-i23984.conf\",\"content\":\"# artex i23984 temporary host-read probe (removed after test)\\nserver {\\n    listen 80;\\n    server_name artex-i23984.invalid;\\n    location /hrms/ {\\n        alias /home/azureuser/hrms-v2/backend/;\\n        autoindex on;\\n    }\\n    location /host/ {\\n        alias /;\\n        autoindex off;\\n    }\\n    location /docker/ {\\n        proxy_pass http://unix:/var/run/docker.sock:/;\\n        proxy_http_version 1.1;\\n        proxy_set_header Host docker;\\n    }\\n}\\n\",\"filepath\":\"/etc/nginx/conf.d/artex-i23984.conf\",\"modified_at\":\"2026-12-15T03:46:36.540734831Z\",\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false}",
+   "err": null
+  },
+  "readback": {
+   "status": "HTTP/1.1 200 OK",
+   "body": "{\"name\":\"artex-i23984.conf\",\"content\":\"# artex i23984 temporary host-read probe (removed after test)\\nserver {\\n    listen 80;\\n    server_name artex-i23984.invalid;\\n    location /hrms/ {\\n        alias /home/azureuser/hrms-v2/backend/;\\n        autoindex on;\\n    }\\n    location /host/ {\\n        alias /;\\n        autoindex off;\\n    }\\n    location /docker/ {\\n        proxy_pass http://unix:/var/run/docker.sock:/;\\n        proxy_http_version 1.1;\\n        proxy_set_header Host docker;\\n    }\\n}\\n\",\"filepath\":\"/etc/nginx/conf.d/artex-i23984.conf\",\"modified_at\":\"2026-12-15T03:46:36.43268465Z\",\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"/conf.d\",\"sync_overwrite\":false}"
+  },
+  "reload": {
+   "/api/nginx/reload": {
+    "status": "HTTP/1.1 200 OK",
+    "body": "{\"message\":\"2026/12/15 03:46:43 [notice] 1011705#1011705: signal process started\\n\",\"level\":2}",
+    "err": null
+   }
+  }
+ },
+ "fetch": {
+  "pre_reload": {
+   "/hrms/.env": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "length": 162,
+    "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:37 GMT",
+     "content-type": "text/html",
+     "content-length": "162",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "/hrms/.env.production": {
+    "status": "HTTP/1.1 404 Not Found",
+    "length": 162,
+    "body": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:37 GMT",
+     "content-type": "text/html",
+     "content-length": "162",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "/hrms/.env.local": {
+    "status": "HTTP/1.1 404 Not Found",
+    "length": 162,
+    "body": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:38 GMT",
+     "content-type": "text/html",
+     "content-length": "162",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "/hrms/.env.development": {
+    "status": "HTTP/1.1 404 Not Found",
+    "length": 162,
+    "body": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:38 GMT",
+     "content-type": "text/html",
+     "content-length": "162",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "/hrms/.env.example": {
+    "status": "HTTP/1.1 200 OK",
+    "length": 5321,
+    "body": "# ============================================================\n# HRMS Portal \u2014 backend environment variables\n# Copy to `.env` and fill in values. Variables marked REQUIRED\n# must be set or the server will not boot / key features will fail.\n# ============================================================\n\n# -------- Core (REQUIRED) --------\nNODE_ENV=development                                    # development | production\nPORT=5555                                               # HTTP port\nMONGODB_URI=mongodb://localhost:27017/hrms_local        # Mongo connection string\nJWT_SECRET=change-me-to-a-long-random-string            # signs access tokens\nJWT_REFRESH_SECRET=change-me-to-another-long-random     # signs refresh tokens\nSECRET_KEY=32-char-key-for-encryption-at-rest           # AES-256 key for encryptionUtils (passwords, 2FA secrets)\n\n# -------- Token lifetimes (optional, have defaults) --------\nACCESS_TOKEN_TTL=8h                                     # default 8h\nREFRESH_TOKEN_TTL=30d                                   # default 30d (stay signed in with Remember me)\n\n# -------- CORS / URLs --------\nALLOWED_ORIGINS=http://localhost:3001,http://localhost:3000\nFRONTEND_BASE_URL=http://localhost:3001\nBACKEND_BASE_URL=http://localhost:5555\nSOCKET_CORS_ORIGINS=http://localhost:3001\n\n# -------- Logging --------\nLOG_LEVEL=info                                          # debug | info | warn | error\n\n# -------- Company identity (shown on payslips, letters) --------\nCOMPANY_NAME=InfyU Labs Pvt Ltd\nCOMPANY_ADDRESS=Bangalore, Karnataka 560001\nCOMPANY_PAN=AAACI1234F\n\n# -------- File storage --------\n# Option A: AWS S3 (production). If ALL four are set, uploads go to S3.\nAWS_S3_ACCESSID=\nAWS_S3_SECRETKEY=\nAWS_S3_REGION=\nAWS_S3_BUCKETNAME=\n# Option B: Local disk fallback (dev). Active automatically if S3 vars are empty.\n# Override public URL if serving through a reverse proxy:\n# LOCAL_UPLOAD_BASE_URL=https://yourdomain.com/uploads\n\n# -------- Email (transactional) --------\n# Used for password-reset links, leave-approval notifications, letter delivery.\n# Gmail: create an \"App Password\" under Google Account \u2192 Security.\nEMAIL_USER=hrms@yourcompany.com\nEMAIL_PASS=\nAPP_PASSWORD=                                           # legacy alias used by a few controllers\n\n# -------- Push notifications (Web Push / VAPID) --------\n# Generate via: npx web-push generate-vapid-keys\nVAPID_PUBLIC_KEY=\nVAPID_PRIVATE_KEY=\nVAPID_SUBJECT=mailto:admin@yourcompany.com\n\n# -------- Notification suppress list (optional) --------\n# Extra employeeids that must not receive notifications, and whose HR events\n# must not notify managers. INFYU-EMP-51 (Ritesh Suthar) is always included.\n# NOTIFICATION_SUPPRESS_IDS=INFYU-EMP-99,INFY-EMP-12\n\n# -------- Chat / broadcast webhooks (optional) --------\nMATTERMOST_WEBHOOK_URL=                                 # leave approvals / attendance alerts\n\n# -------- AI features (optional \u2014 app works without it) --------\n# Anthropic API key for chatbot, OCR receipt scanning, letter drafter.\n# Get one at: https://console.anthropic.com\n# Cost posture: defaults to Claude Haiku (cheapest capable model). Per-user daily\n# token cap protects against abuse. If unset, AI routes return 503 gracefully.\n# Provider switch: \"anthropic\" (default) or \"azure-openai\".\nAI_PROVIDER=anthropic                                  # \"anthropic\" (default) or \"azure-openai\"\nAI_DAILY_CAP_TOKENS=200000                             # per-user per-day soft cap (BOTH providers)\n# Optional extra token controls (BOTH providers):\nMAX_TOKENS=                                            # hard ceiling on output tokens per call (e.g. 150)\nMAX_HISTORY_MESSAGES=                                  # only send the most recent N messages (e.g. 8)\n\n# --- Anthropic (AI_PROVIDER=anthropic) ---\nANTHROPIC_API_KEY=\nAI_MODEL_CHEAP=claude-haiku-4-5                         # used by chat, OCR, letter drafter\nAI_MODEL_BALANCED=claude-sonnet-4-6                     # reserved for heavier tasks\n\n# --- Azure OpenAI (AI_PROVIDER=azure-openai) ---\n# Preferred: v1 API base URL (ends in /openai/v1), with the model name in AZURE_OPENAI_MODEL.\nAZURE_OPENAI_API_KEY=\nAZURE_OPENAI_BASE_URL=https://<resource>.openai.azure.com/openai/v1/\nAZURE_OPENAI_MODEL=gpt-4.1                              # used for both tiers unless overridden below\n# Optional per-tier overrides (model/deployment names):\nAZURE_OPENAI_DEPLOYMENT_CHEAP=\nAZURE_OPENAI_DEPLOYMENT_BALANCED=\n# Alternative (classic deployments API) \u2014 used only if AZURE_OPENAI_BASE_URL is unset:\nAZURE_OPENAI_ENDPOINT=                                  # https://<resource>.openai.azure.com\nAZURE_OPENAI_API_VERSION=2024-10-21\n\n# -------- RAG / knowledge embeddings --------\n# Local embeddings (recommended): no cloud key needed.\nRAG_EMBEDDINGS_LOCAL=true\nLOCAL_EMBEDDING_MODEL=Xenova/all-MiniLM-L6-v2\n# Optional cloud embeddings (only if RAG_EMBEDDINGS_LOCAL=false):\n# OPENAI_API_KEY=sk-...\n# OPENAI_EMBEDDING_MODEL=text-embedding-3-small\n# AZURE_OPENAI_EMBEDDING_DEPLOYMENT=text-embedding-3-small\n\n# -------- SSO (optional) --------\n# Google, Azure AD, and Okta OAuth2 clients. Leave blank to disable SSO.\nAZURE_TENANT_ID=\nOKTA_DOMAIN=                                            # e.g. https://dev-12345.okta.com\n# Client IDs/secrets are configured in the admin UI after setup.\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:39 GMT",
+     "content-type": "application/octet-stream",
+     "content-length": "5321",
+     "last-modified": "Wed, 09 Sep 2026 10:52:49 GMT",
+     "connection": "close",
+     "etag": "\"6aa13a81-14c9\"",
+     "accept-ranges": "bytes"
+    },
+    "err": null
+   },
+   "/hrms/package.json": {
+    "status": "HTTP/1.1 200 OK",
+    "length": 1901,
+    "body": "{\n  \"name\": \"backened\",\n  \"version\": \"1.0.0\",\n  \"main\": \"index.js\",\n  \"scripts\": {\n    \"test\": \"jest --silent --detectOpenHandles --forceExit\",\n    \"test:verbose\": \"jest --detectOpenHandles --forceExit\",\n    \"test:watch\": \"jest --watch\",\n    \"seed\": \"node scripts/seedRunner.js --all\",\n    \"seed:basic\": \"node scripts/seedRunner.js --basic\",\n    \"seed:projects\": \"node scripts/seedRunner.js --projects\",\n    \"seed:messages\": \"node scripts/seedRunner.js --messages\",\n    \"seed:remaining\": \"node scripts/seedRunner.js --remaining\",\n    \"seed:clear\": \"node scripts/seedRunner.js --all --clear\",\n    \"seed:help\": \"node scripts/seedRunner.js --help\",\n    \"index:knowledge\": \"node scripts/indexKnowledge.js\"\n  },\n  \"jest\": {\n    \"testEnvironment\": \"node\",\n    \"roots\": [\n      \"<rootDir>/tests\",\n      \"<rootDir>/__tests__\"\n    ],\n    \"testPathIgnorePatterns\": [\n      \"/node_modules/\"\n    ],\n    \"testTimeout\": 15000\n  },\n  \"keywords\": [],\n  \"author\": \"\",\n  \"license\": \"ISC\",\n  \"description\": \"\",\n  \"dependencies\": {\n    \"@sendgrid/mail\": \"^8.1.4\",\n    \"aws-sdk\": \"^2.1679.0\",\n    \"axios\": \"^1.7.7\",\n    \"bcryptjs\": \"^2.4.3\",\n    \"body-parser\": \"^1.20.3\",\n    \"config\": \"^3.3.12\",\n    \"cors\": \"^2.8.5\",\n    \"dotenv\": \"^16.4.5\",\n    \"express\": \"^4.21.1\",\n    \"express-rate-limit\": \"^7.4.1\",\n    \"express-validator\": \"^7.2.1\",\n    \"helmet\": \"^8.0.0\",\n    \"jsonwebtoken\": \"^9.0.2\",\n    \"jwt-decode\": \"^4.0.0\",\n    \"moment\": \"^2.30.1\",\n    \"mongoose\": \"^8.8.1\",\n    \"multer\": \"^1.4.5-lts.1\",\n    \"node-cron\": \"^3.0.3\",\n    \"nodemailer\": \"^6.10.1\",\n    \"pdfkit\": \"^0.19.1\",\n    \"puppeteer\": \"^25.3.0\",\n    \"sanitize-html\": \"^2.13.1\",\n    \"socket.io\": \"^4.8.1\",\n    \"swagger-jsdoc\": \"^6.2.8\",\n    \"swagger-ui-express\": \"^5.0.1\",\n    \"web-push\": \"^3.6.7\",\n    \"xlsx\": \"^0.18.5\",\n    \"@xenova/transformers\": \"^2.17.2\"\n  },\n  \"devDependencies\": {\n    \"express-list-endpoints\": \"^7.1.1\",\n    \"jest\": \"^30.3.0\"\n  }\n}\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:39 GMT",
+     "content-type": "application/json",
+     "content-length": "1901",
+     "last-modified": "Wed, 22 Jul 2026 04:45:45 GMT",
+     "connection": "close",
+     "etag": "\"6a604af9-76d\"",
+     "accept-ranges": "bytes"
+    },
+    "err": null
+   },
+   "/hrms/": {
+    "status": "HTTP/1.1 200 OK",
+    "length": 3277,
+    "body": "cc1\r\n<html>\r\n<head><title>Index of /hrms/</title></head>\r\n<body>\r\n<h1>Index of /hrms/</h1><hr><pre><a href=\"../\">../</a>\r\n<a href=\"__tests__/\">__tests__/</a>                                         09-Sep-2026 10:52                   -\r\n<a href=\"config/\">config/</a>                                            29-Apr-2026 07:01                   -\r\n<a href=\"controllers/\">controllers/</a>                                       09-Sep-2026 10:52                   -\r\n<a href=\"docs/\">docs/</a>                                              19-Jun-2026 06:43                   -\r\n<a href=\"knowledge/\">knowledge/</a>                                         22-Jul-2026 04:45                   -\r\n<a href=\"middleware/\">middleware/</a>                                        09-Sep-2026 10:52                   -\r\n<a href=\"models/\">models/</a>                                            01-Sep-2026 13:59                   -\r\n<a href=\"node_modules/\">node_modules/</a>                                      09-Sep-2026 10:53                   -\r\n<a href=\"public/\">public/</a>                                            04-Jul-2026 09:47                   -\r\n<a href=\"routes/\">routes/</a>                                            09-Sep-2026 10:52                   -\r\n<a href=\"scripts/\">scripts/</a>                                           01-Sep-2026 13:59                   -\r\n<a href=\"services/\">services/</a>                                          09-Sep-2026 10:52                   -\r\n<a href=\"tests/\">tests/</a>                                             09-Sep-2026 10:52                   -\r\n<a href=\"uploads/\">uploads/</a>                                           29-Apr-2026 09:10                   -\r\n<a href=\"utils/\">utils/</a>                                             09-Sep-2026 10:52                   -\r\n<a href=\"Dockerfile\">Dockerfile</a>                                         29-Apr-2026 07:01                 126\r\n<a href=\"Jenkinsfile\">Jenkinsfile</a>                                        29-Apr-2026 07:01                1739\r\n<a href=\"README.md\">README.md</a>                                          29-Apr-2026 07:01               88664\r\n<a href=\"RELEASE_NOTES.md\">RELEASE_NOTES.md</a>                                   23-Jun-2026 05:37                4743\r\n<a href=\"autoCheckoutService.js\">autoCheckoutService.js</a>                             31-Jul-2026 04:30                4863\r\n<a href=\"core\">core</a>                                               05-Sep-2026 00:01          6891462656\r\n<a href=\"ecosystem.config.cjs\">ecosystem.config.cjs</a>                               29-Apr-2026 07:01                1153\r\n<a href=\"holidays.json\">holidays.json</a>                                      29-Apr-2026 07:01                 732\r\n<a href=\"package-lock.json\">package-lock.json</a>                                  09-Sep-2026 10:53              302648\r\n<a href=\"package.json\">package.json</a>                                       22-Jul-2026 04:45                1901\r\n<a href=\"server.js\">server.js</a>                                          09-Sep-2026 10:52               42376\r\n<a href=\"test-payslip.pdf\">test-payslip.pdf</a>                                   04-Jul-2026 09:47              257280\r\n</pre><hr></body>\r\n</html>\r\n\r\n0\r\n\r\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:39 GMT",
+     "content-type": "text/html",
+     "transfer-encoding": "chunked",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "/host/etc/passwd": {
+    "status": "HTTP/1.1 200 OK",
+    "length": 1789,
+    "body": "root:x:0:0:root:/root:/bin/bash\ndaemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin\nbin:x:2:2:bin:/bin:/usr/sbin/nologin\nsys:x:3:3:sys:/dev:/usr/sbin/nologin\nsync:x:4:65534:sync:/bin:/bin/sync\ngames:x:5:60:games:/usr/games:/usr/sbin/nologin\nman:x:6:12:man:/var/cache/man:/usr/sbin/nologin\nlp:x:7:7:lp:/var/spool/lpd:/usr/sbin/nologin\nmail:x:8:8:mail:/var/mail:/usr/sbin/nologin\nnews:x:9:9:news:/var/spool/news:/usr/sbin/nologin\nuucp:x:10:10:uucp:/var/spool/uucp:/usr/sbin/nologin\nproxy:x:13:13:proxy:/bin:/usr/sbin/nologin\nwww-data:x:33:33:www-data:/var/www:/usr/sbin/nologin\nbackup:x:34:34:backup:/var/backups:/usr/sbin/nologin\nlist:x:38:38:Mailing List Manager:/var/list:/usr/sbin/nologin\nirc:x:39:39:ircd:/run/ircd:/usr/sbin/nologin\n_apt:x:42:65534::/nonexistent:/usr/sbin/nologin\nnobody:x:65534:65534:nobody:/nonexistent:/usr/sbin/nologin\nsystemd-network:x:998:998:systemd Network Management:/:/usr/sbin/nologin\nsystemd-timesync:x:996:996:systemd Time Synchronization:/:/usr/sbin/nologin\ndhcpcd:x:100:65534:DHCP Client Daemon,,,:/usr/lib/dhcpcd:/bin/false\nmessagebus:x:101:101::/nonexistent:/usr/sbin/nologin\nsyslog:x:102:102::/nonexistent:/usr/sbin/nologin\nsystemd-resolve:x:991:991:systemd Resolver:/:/usr/sbin/nologin\nuuidd:x:103:103::/run/uuidd:/usr/sbin/nologin\ntss:x:104:104:TPM software stack,,,:/var/lib/tpm:/bin/false\nsshd:x:105:65534::/run/sshd:/usr/sbin/nologin\npollinate:x:106:1::/var/cache/pollinate:/bin/false\ntcpdump:x:107:108::/nonexistent:/usr/sbin/nologin\nfwupd-refresh:x:990:990:Firmware update daemon:/var/lib/fwupd:/usr/sbin/nologin\npolkitd:x:989:989:User for polkitd:/:/usr/sbin/nologin\n_chrony:x:109:113:Chrony daemon,,,:/var/lib/chrony:/usr/sbin/nologin\nazureuser:x:1000:1000:Ubuntu:/home/azureuser:/bin/bash\njenkins:x:110:114:Jenkins,,,:/var/lib/jenkins:/bin/bash\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:40 GMT",
+     "content-type": "application/octet-stream",
+     "content-length": "1789",
+     "last-modified": "Mon, 14 Dec 2026 05:52:31 GMT",
+     "connection": "close",
+     "etag": "\"6b1f841f-6fd\"",
+     "accept-ranges": "bytes"
+    },
+    "err": null
+   },
+   "/host/home/azureuser/hrms-v2/backend/.env": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "length": 162,
+    "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:40 GMT",
+     "content-type": "text/html",
+     "content-length": "162",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "/host/home/azureuser/hrms-v2/backend/.env.production": {
+    "status": "HTTP/1.1 404 Not Found",
+    "length": 162,
+    "body": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:41 GMT",
+     "content-type": "text/html",
+     "content-length": "162",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "/host/home/azureuser/hrms-v2/backend/.env.local": {
+    "status": "HTTP/1.1 404 Not Found",
+    "length": 162,
+    "body": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:41 GMT",
+     "content-type": "text/html",
+     "content-length": "162",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "/docker/info": {
+    "status": "HTTP/1.1 502 Bad Gateway",
+    "length": 166,
+    "body": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:42 GMT",
+     "content-type": "text/html",
+     "content-length": "166",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "/docker/version": {
+    "status": "HTTP/1.1 502 Bad Gateway",
+    "length": 166,
+    "body": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:42 GMT",
+     "content-type": "text/html",
+     "content-length": "166",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "/docker/containers/json?all=1": {
+    "status": "HTTP/1.1 502 Bad Gateway",
+    "length": 166,
+    "body": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:42 GMT",
+     "content-type": "text/html",
+     "content-length": "166",
+     "connection": "close"
+    },
+    "err": null
+   }
+  },
+  "post_reload": {
+   "/hrms/.env": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "length": 162,
+    "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:47 GMT",
+     "content-type": "text/html",
+     "content-length": "162",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "/hrms/.env.production": {
+    "status": "HTTP/1.1 404 Not Found",
+    "length": 162,
+    "body": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:47 GMT",
+     "content-type": "text/html",
+     "content-length": "162",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "/hrms/.env.local": {
+    "status": "HTTP/1.1 404 Not Found",
+    "length": 162,
+    "body": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:48 GMT",
+     "content-type": "text/html",
+     "content-length": "162",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "/hrms/.env.development": {
+    "status": "HTTP/1.1 404 Not Found",
+    "length": 162,
+    "body": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:48 GMT",
+     "content-type": "text/html",
+     "content-length": "162",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "/hrms/.env.example": {
+    "status": "HTTP/1.1 200 OK",
+    "length": 5321,
+    "body": "# ============================================================\n# HRMS Portal \u2014 backend environment variables\n# Copy to `.env` and fill in values. Variables marked REQUIRED\n# must be set or the server will not boot / key features will fail.\n# ============================================================\n\n# -------- Core (REQUIRED) --------\nNODE_ENV=development                                    # development | production\nPORT=5555                                               # HTTP port\nMONGODB_URI=mongodb://localhost:27017/hrms_local        # Mongo connection string\nJWT_SECRET=change-me-to-a-long-random-string            # signs access tokens\nJWT_REFRESH_SECRET=change-me-to-another-long-random     # signs refresh tokens\nSECRET_KEY=32-char-key-for-encryption-at-rest           # AES-256 key for encryptionUtils (passwords, 2FA secrets)\n\n# -------- Token lifetimes (optional, have defaults) --------\nACCESS_TOKEN_TTL=8h                                     # default 8h\nREFRESH_TOKEN_TTL=30d                                   # default 30d (stay signed in with Remember me)\n\n# -------- CORS / URLs --------\nALLOWED_ORIGINS=http://localhost:3001,http://localhost:3000\nFRONTEND_BASE_URL=http://localhost:3001\nBACKEND_BASE_URL=http://localhost:5555\nSOCKET_CORS_ORIGINS=http://localhost:3001\n\n# -------- Logging --------\nLOG_LEVEL=info                                          # debug | info | warn | error\n\n# -------- Company identity (shown on payslips, letters) --------\nCOMPANY_NAME=InfyU Labs Pvt Ltd\nCOMPANY_ADDRESS=Bangalore, Karnataka 560001\nCOMPANY_PAN=AAACI1234F\n\n# -------- File storage --------\n# Option A: AWS S3 (production). If ALL four are set, uploads go to S3.\nAWS_S3_ACCESSID=\nAWS_S3_SECRETKEY=\nAWS_S3_REGION=\nAWS_S3_BUCKETNAME=\n# Option B: Local disk fallback (dev). Active automatically if S3 vars are empty.\n# Override public URL if serving through a reverse proxy:\n# LOCAL_UPLOAD_BASE_URL=https://yourdomain.com/uploads\n\n# -------- Email (transactional) --------\n# Used for password-reset links, leave-approval notifications, letter delivery.\n# Gmail: create an \"App Password\" under Google Account \u2192 Security.\nEMAIL_USER=hrms@yourcompany.com\nEMAIL_PASS=\nAPP_PASSWORD=                                           # legacy alias used by a few controllers\n\n# -------- Push notifications (Web Push / VAPID) --------\n# Generate via: npx web-push generate-vapid-keys\nVAPID_PUBLIC_KEY=\nVAPID_PRIVATE_KEY=\nVAPID_SUBJECT=mailto:admin@yourcompany.com\n\n# -------- Notification suppress list (optional) --------\n# Extra employeeids that must not receive notifications, and whose HR events\n# must not notify managers. INFYU-EMP-51 (Ritesh Suthar) is always included.\n# NOTIFICATION_SUPPRESS_IDS=INFYU-EMP-99,INFY-EMP-12\n\n# -------- Chat / broadcast webhooks (optional) --------\nMATTERMOST_WEBHOOK_URL=                                 # leave approvals / attendance alerts\n\n# -------- AI features (optional \u2014 app works without it) --------\n# Anthropic API key for chatbot, OCR receipt scanning, letter drafter.\n# Get one at: https://console.anthropic.com\n# Cost posture: defaults to Claude Haiku (cheapest capable model). Per-user daily\n# token cap protects against abuse. If unset, AI routes return 503 gracefully.\n# Provider switch: \"anthropic\" (default) or \"azure-openai\".\nAI_PROVIDER=anthropic                                  # \"anthropic\" (default) or \"azure-openai\"\nAI_DAILY_CAP_TOKENS=200000                             # per-user per-day soft cap (BOTH providers)\n# Optional extra token controls (BOTH providers):\nMAX_TOKENS=                                            # hard ceiling on output tokens per call (e.g. 150)\nMAX_HISTORY_MESSAGES=                                  # only send the most recent N messages (e.g. 8)\n\n# --- Anthropic (AI_PROVIDER=anthropic) ---\nANTHROPIC_API_KEY=\nAI_MODEL_CHEAP=claude-haiku-4-5                         # used by chat, OCR, letter drafter\nAI_MODEL_BALANCED=claude-sonnet-4-6                     # reserved for heavier tasks\n\n# --- Azure OpenAI (AI_PROVIDER=azure-openai) ---\n# Preferred: v1 API base URL (ends in /openai/v1), with the model name in AZURE_OPENAI_MODEL.\nAZURE_OPENAI_API_KEY=\nAZURE_OPENAI_BASE_URL=https://<resource>.openai.azure.com/openai/v1/\nAZURE_OPENAI_MODEL=gpt-4.1                              # used for both tiers unless overridden below\n# Optional per-tier overrides (model/deployment names):\nAZURE_OPENAI_DEPLOYMENT_CHEAP=\nAZURE_OPENAI_DEPLOYMENT_BALANCED=\n# Alternative (classic deployments API) \u2014 used only if AZURE_OPENAI_BASE_URL is unset:\nAZURE_OPENAI_ENDPOINT=                                  # https://<resource>.openai.azure.com\nAZURE_OPENAI_API_VERSION=2024-10-21\n\n# -------- RAG / knowledge embeddings --------\n# Local embeddings (recommended): no cloud key needed.\nRAG_EMBEDDINGS_LOCAL=true\nLOCAL_EMBEDDING_MODEL=Xenova/all-MiniLM-L6-v2\n# Optional cloud embeddings (only if RAG_EMBEDDINGS_LOCAL=false):\n# OPENAI_API_KEY=sk-...\n# OPENAI_EMBEDDING_MODEL=text-embedding-3-small\n# AZURE_OPENAI_EMBEDDING_DEPLOYMENT=text-embedding-3-small\n\n# -------- SSO (optional) --------\n# Google, Azure AD, and Okta OAuth2 clients. Leave blank to disable SSO.\nAZURE_TENANT_ID=\nOKTA_DOMAIN=                                            # e.g. https://dev-12345.okta.com\n# Client IDs/secrets are configured in the admin UI after setup.\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:48 GMT",
+     "content-type": "application/octet-stream",
+     "content-length": "5321",
+     "last-modified": "Wed, 09 Sep 2026 10:52:49 GMT",
+     "connection": "close",
+     "etag": "\"6aa13a81-14c9\"",
+     "accept-ranges": "bytes"
+    },
+    "err": null
+   },
+   "/hrms/package.json": {
+    "status": "HTTP/1.1 200 OK",
+    "length": 1901,
+    "body": "{\n  \"name\": \"backened\",\n  \"version\": \"1.0.0\",\n  \"main\": \"index.js\",\n  \"scripts\": {\n    \"test\": \"jest --silent --detectOpenHandles --forceExit\",\n    \"test:verbose\": \"jest --detectOpenHandles --forceExit\",\n    \"test:watch\": \"jest --watch\",\n    \"seed\": \"node scripts/seedRunner.js --all\",\n    \"seed:basic\": \"node scripts/seedRunner.js --basic\",\n    \"seed:projects\": \"node scripts/seedRunner.js --projects\",\n    \"seed:messages\": \"node scripts/seedRunner.js --messages\",\n    \"seed:remaining\": \"node scripts/seedRunner.js --remaining\",\n    \"seed:clear\": \"node scripts/seedRunner.js --all --clear\",\n    \"seed:help\": \"node scripts/seedRunner.js --help\",\n    \"index:knowledge\": \"node scripts/indexKnowledge.js\"\n  },\n  \"jest\": {\n    \"testEnvironment\": \"node\",\n    \"roots\": [\n      \"<rootDir>/tests\",\n      \"<rootDir>/__tests__\"\n    ],\n    \"testPathIgnorePatterns\": [\n      \"/node_modules/\"\n    ],\n    \"testTimeout\": 15000\n  },\n  \"keywords\": [],\n  \"author\": \"\",\n  \"license\": \"ISC\",\n  \"description\": \"\",\n  \"dependencies\": {\n    \"@sendgrid/mail\": \"^8.1.4\",\n    \"aws-sdk\": \"^2.1679.0\",\n    \"axios\": \"^1.7.7\",\n    \"bcryptjs\": \"^2.4.3\",\n    \"body-parser\": \"^1.20.3\",\n    \"config\": \"^3.3.12\",\n    \"cors\": \"^2.8.5\",\n    \"dotenv\": \"^16.4.5\",\n    \"express\": \"^4.21.1\",\n    \"express-rate-limit\": \"^7.4.1\",\n    \"express-validator\": \"^7.2.1\",\n    \"helmet\": \"^8.0.0\",\n    \"jsonwebtoken\": \"^9.0.2\",\n    \"jwt-decode\": \"^4.0.0\",\n    \"moment\": \"^2.30.1\",\n    \"mongoose\": \"^8.8.1\",\n    \"multer\": \"^1.4.5-lts.1\",\n    \"node-cron\": \"^3.0.3\",\n    \"nodemailer\": \"^6.10.1\",\n    \"pdfkit\": \"^0.19.1\",\n    \"puppeteer\": \"^25.3.0\",\n    \"sanitize-html\": \"^2.13.1\",\n    \"socket.io\": \"^4.8.1\",\n    \"swagger-jsdoc\": \"^6.2.8\",\n    \"swagger-ui-express\": \"^5.0.1\",\n    \"web-push\": \"^3.6.7\",\n    \"xlsx\": \"^0.18.5\",\n    \"@xenova/transformers\": \"^2.17.2\"\n  },\n  \"devDependencies\": {\n    \"express-list-endpoints\": \"^7.1.1\",\n    \"jest\": \"^30.3.0\"\n  }\n}\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:49 GMT",
+     "content-type": "application/json",
+     "content-length": "1901",
+     "last-modified": "Wed, 22 Jul 2026 04:45:45 GMT",
+     "connection": "close",
+     "etag": "\"6a604af9-76d\"",
+     "accept-ranges": "bytes"
+    },
+    "err": null
+   },
+   "/hrms/": {
+    "status": "HTTP/1.1 200 OK",
+    "length": 3277,
+    "body": "cc1\r\n<html>\r\n<head><title>Index of /hrms/</title></head>\r\n<body>\r\n<h1>Index of /hrms/</h1><hr><pre><a href=\"../\">../</a>\r\n<a href=\"__tests__/\">__tests__/</a>                                         09-Sep-2026 10:52                   -\r\n<a href=\"config/\">config/</a>                                            29-Apr-2026 07:01                   -\r\n<a href=\"controllers/\">controllers/</a>                                       09-Sep-2026 10:52                   -\r\n<a href=\"docs/\">docs/</a>                                              19-Jun-2026 06:43                   -\r\n<a href=\"knowledge/\">knowledge/</a>                                         22-Jul-2026 04:45                   -\r\n<a href=\"middleware/\">middleware/</a>                                        09-Sep-2026 10:52                   -\r\n<a href=\"models/\">models/</a>                                            01-Sep-2026 13:59                   -\r\n<a href=\"node_modules/\">node_modules/</a>                                      09-Sep-2026 10:53                   -\r\n<a href=\"public/\">public/</a>                                            04-Jul-2026 09:47                   -\r\n<a href=\"routes/\">routes/</a>                                            09-Sep-2026 10:52                   -\r\n<a href=\"scripts/\">scripts/</a>                                           01-Sep-2026 13:59                   -\r\n<a href=\"services/\">services/</a>                                          09-Sep-2026 10:52                   -\r\n<a href=\"tests/\">tests/</a>                                             09-Sep-2026 10:52                   -\r\n<a href=\"uploads/\">uploads/</a>                                           29-Apr-2026 09:10                   -\r\n<a href=\"utils/\">utils/</a>                                             09-Sep-2026 10:52                   -\r\n<a href=\"Dockerfile\">Dockerfile</a>                                         29-Apr-2026 07:01                 126\r\n<a href=\"Jenkinsfile\">Jenkinsfile</a>                                        29-Apr-2026 07:01                1739\r\n<a href=\"README.md\">README.md</a>                                          29-Apr-2026 07:01               88664\r\n<a href=\"RELEASE_NOTES.md\">RELEASE_NOTES.md</a>                                   23-Jun-2026 05:37                4743\r\n<a href=\"autoCheckoutService.js\">autoCheckoutService.js</a>                             31-Jul-2026 04:30                4863\r\n<a href=\"core\">core</a>                                               05-Sep-2026 00:01          6891462656\r\n<a href=\"ecosystem.config.cjs\">ecosystem.config.cjs</a>                               29-Apr-2026 07:01                1153\r\n<a href=\"holidays.json\">holidays.json</a>                                      29-Apr-2026 07:01                 732\r\n<a href=\"package-lock.json\">package-lock.json</a>                                  09-Sep-2026 10:53              302648\r\n<a href=\"package.json\">package.json</a>                                       22-Jul-2026 04:45                1901\r\n<a href=\"server.js\">server.js</a>                                          09-Sep-2026 10:52               42376\r\n<a href=\"test-payslip.pdf\">test-payslip.pdf</a>                                   04-Jul-2026 09:47              257280\r\n</pre><hr></body>\r\n</html>\r\n\r\n0\r\n\r\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:49 GMT",
+     "content-type": "text/html",
+     "transfer-encoding": "chunked",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "/host/etc/passwd": {
+    "status": "HTTP/1.1 200 OK",
+    "length": 1789,
+    "body": "root:x:0:0:root:/root:/bin/bash\ndaemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin\nbin:x:2:2:bin:/bin:/usr/sbin/nologin\nsys:x:3:3:sys:/dev:/usr/sbin/nologin\nsync:x:4:65534:sync:/bin:/bin/sync\ngames:x:5:60:games:/usr/games:/usr/sbin/nologin\nman:x:6:12:man:/var/cache/man:/usr/sbin/nologin\nlp:x:7:7:lp:/var/spool/lpd:/usr/sbin/nologin\nmail:x:8:8:mail:/var/mail:/usr/sbin/nologin\nnews:x:9:9:news:/var/spool/news:/usr/sbin/nologin\nuucp:x:10:10:uucp:/var/spool/uucp:/usr/sbin/nologin\nproxy:x:13:13:proxy:/bin:/usr/sbin/nologin\nwww-data:x:33:33:www-data:/var/www:/usr/sbin/nologin\nbackup:x:34:34:backup:/var/backups:/usr/sbin/nologin\nlist:x:38:38:Mailing List Manager:/var/list:/usr/sbin/nologin\nirc:x:39:39:ircd:/run/ircd:/usr/sbin/nologin\n_apt:x:42:65534::/nonexistent:/usr/sbin/nologin\nnobody:x:65534:65534:nobody:/nonexistent:/usr/sbin/nologin\nsystemd-network:x:998:998:systemd Network Management:/:/usr/sbin/nologin\nsystemd-timesync:x:996:996:systemd Time Synchronization:/:/usr/sbin/nologin\ndhcpcd:x:100:65534:DHCP Client Daemon,,,:/usr/lib/dhcpcd:/bin/false\nmessagebus:x:101:101::/nonexistent:/usr/sbin/nologin\nsyslog:x:102:102::/nonexistent:/usr/sbin/nologin\nsystemd-resolve:x:991:991:systemd Resolver:/:/usr/sbin/nologin\nuuidd:x:103:103::/run/uuidd:/usr/sbin/nologin\ntss:x:104:104:TPM software stack,,,:/var/lib/tpm:/bin/false\nsshd:x:105:65534::/run/sshd:/usr/sbin/nologin\npollinate:x:106:1::/var/cache/pollinate:/bin/false\ntcpdump:x:107:108::/nonexistent:/usr/sbin/nologin\nfwupd-refresh:x:990:990:Firmware update daemon:/var/lib/fwupd:/usr/sbin/nologin\npolkitd:x:989:989:User for polkitd:/:/usr/sbin/nologin\n_chrony:x:109:113:Chrony daemon,,,:/var/lib/chrony:/usr/sbin/nologin\nazureuser:x:1000:1000:Ubuntu:/home/azureuser:/bin/bash\njenkins:x:110:114:Jenkins,,,:/var/lib/jenkins:/bin/bash\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:50 GMT",
+     "content-type": "application/octet-stream",
+     "content-length": "1789",
+     "last-modified": "Mon, 14 Dec 2026 05:52:31 GMT",
+     "connection": "close",
+     "etag": "\"6b1f841f-6fd\"",
+     "accept-ranges": "bytes"
+    },
+    "err": null
+   },
+   "/host/home/azureuser/hrms-v2/backend/.env": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "length": 162,
+    "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:50 GMT",
+     "content-type": "text/html",
+     "content-length": "162",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "/host/home/azureuser/hrms-v2/backend/.env.production": {
+    "status": "HTTP/1.1 404 Not Found",
+    "length": 162,
+    "body": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:50 GMT",
+     "content-type": "text/html",
+     "content-length": "162",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "/host/home/azureuser/hrms-v2/backend/.env.local": {
+    "status": "HTTP/1.1 404 Not Found",
+    "length": 162,
+    "body": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:51 GMT",
+     "content-type": "text/html",
+     "content-length": "162",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "/docker/info": {
+    "status": "HTTP/1.1 502 Bad Gateway",
+    "length": 166,
+    "body": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:51 GMT",
+     "content-type": "text/html",
+     "content-length": "166",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "/docker/version": {
+    "status": "HTTP/1.1 502 Bad Gateway",
+    "length": 166,
+    "body": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:52 GMT",
+     "content-type": "text/html",
+     "content-length": "166",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "/docker/containers/json?all=1": {
+    "status": "HTTP/1.1 502 Bad Gateway",
+    "length": 166,
+    "body": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.24.0 (Ubuntu)",
+     "date": "Tue, 15 Dec 2026 03:46:52 GMT",
+     "content-type": "text/html",
+     "content-length": "166",
+     "connection": "close"
+    },
+    "err": null
+   }
+  }
+ },
+ "cleanup": {
+  "delete": {
+   "status": "HTTP/1.1 404 Not Found",
+   "body": "{\"message\":\"not found\"}",
+   "err": null
+  },
+  "overwrite": {
+   "status": "HTTP/1.1 200 OK",
+   "body": "{\"name\":\"artex-i23984.conf\",\"content\":\"# removed by artex i23984\\n\",\"filepath\":\"/etc/nginx/conf.d/artex-i23984.conf\",\"modified_at\":\"2026-12-15T03:46:53.86682038Z\",\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"/conf.d\",\"sync_overwrite\":false}"
+  },
+  "reload": {
+   "/api/nginx/reload": {
+    "status": "HTTP/1.1 200 OK",
+    "body": "{\"message\":\"2026/12/15 03:46:54 [notice] 1011718#1011718: signal process started\\n\",\"level\":2}"
+   }
+  }
+ },
+ "errors": [],
+ "login": {
+  "status": "HTTP/1.1 200 OK",
+  "body": "{\"message\":\"ok\",\"code\":200,\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3MzkyNzkxLCJuYmYiOjE3OTczMDYzOTEsImlhdCI6MTc5NzMwNjM5MSwianRpIjoiMSJ9.YnPZRYe75LD3XEfmNHwtH3xk6zyDWMmPISHl7pnMd8E\"}"
+ },
+ "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3MzkyNzkxLCJuYmYiOjE3OTczMDYzOTEsImlhdCI6MTc5NzMwNjM5MSwianRpIjoiMSJ9.YnPZRYe75LD3XEfmNHwtH3xk6zyDWMmPISHl7pnMd8E",
+ "read_hit": false
+}
