@@ -1,0 +1,15 @@
+PROMPT> ### dump files
+910 /tmp/mongo_dump.out
+17106046 /tmp/mongo_dump.json
+1651 /tmp/m_dump.js
+1477223 /tmp/redis_queue_dump.json.gz
+3478 /tmp/mongo_dump.py
+1926 /tmp/rdump.py
+16221 /tmp/mongo_summary.json.gz
+6117268 /tmp/mongo_dump.json.gz
+### content grep
+--- /tmp/mongo_dump.json
+Claude
+anthropic
+claude
+--- /tmp/redis_queue_dump.json.gz

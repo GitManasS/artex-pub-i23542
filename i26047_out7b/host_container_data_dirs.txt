@@ -1,0 +1,53 @@
+PROMPT> === 7e1cf4dbbb89 /hrms-backend-container
+=== b0a0c3eaa25a /hrms-backend-staging-container
+=== e40679bfea75 /data-visualiser-backend-container-production
+-- /usr/src/app/uploads
+/usr/src/app/uploads/1734439786300-spectrum_data (16).zip
+/usr/src/app/uploads/1734337403277-spectrum_data (13).zip
+/usr/src/app/uploads/1734509963143-spectrum_data (16).zip
+/usr/src/app/uploads/1734519049373-spectrum_data (16).zip
+/usr/src/app/uploads/1734512444388-spectrum_data (16).zip
+/usr/src/app/uploads/0e51929da4345e7eb90f0c2c8043a554
+/usr/src/app/uploads/1734351477783-spectrum_data (16).zip
+/usr/src/app/uploads/1734337267316-spectrum_data (13).zip
+/usr/src/app/uploads/1734499571168-spectrum_data (16).zip
+/usr/src/app/uploads/1734518744957-spectrum_data (16).zip
+/usr/src/app/uploads/1734509965554-spectrum_data (16).zip
+/usr/src/app/uploads/1734518742943-spectrum_data (16).zip
+/usr/src/app/uploads/1734337309939-spectrum_data (13).zip
+/usr/src/app/uploads/1734509082026-spectrum_data (16).zip
+/usr/src/app/uploads/1734439783092-spectrum_data (16).zip
+=== 0f94ca3e70da /s3-model-push
+=== 4df1526d1bba /data-visualiser-frontend-container-production
+Error response from daemon: Container 4df1526d1bbae72115a726bf804de58bf194a5feb95153271bbe816fd197c983 is restarting, wait until the container is running
+=== 1bdced8b9d21 /kyoth-milk-mock-milk-mock-api-1
+=== ca8b0d0546b0 /data-visualiser-backend-container-staging
+-- /usr/src/app/uploads
+/usr/src/app/uploads/1734439786300-spectrum_data (16).zip
+/usr/src/app/uploads/1734337403277-spectrum_data (13).zip
+/usr/src/app/uploads/1734509963143-spectrum_data (16).zip
+/usr/src/app/uploads/1734519049373-spectrum_data (16).zip
+/usr/src/app/uploads/1734512444388-spectrum_data (16).zip
+/usr/src/app/uploads/0e51929da4345e7eb90f0c2c8043a554
+/usr/src/app/uploads/1734351477783-spectrum_data (16).zip
+/usr/src/app/uploads/1734337267316-spectrum_data (13).zip
+/usr/src/app/uploads/1734499571168-spectrum_data (16).zip
+/usr/src/app/uploads/1734518744957-spectrum_data (16).zip
+/usr/src/app/uploads/1734509965554-spectrum_data (16).zip
+/usr/src/app/uploads/1734518742943-spectrum_data (16).zip
+/usr/src/app/uploads/1734337309939-spectrum_data (13).zip
+/usr/src/app/uploads/1734509082026-spectrum_data (16).zip
+/usr/src/app/uploads/1734439783092-spectrum_data (16).zip
+=== 3e7f1cedf19a /airflow-dags-sleek-airflow-1
+=== 10e75f339329 /hrms-frontend-container
+=== 0386110a7d75 /hrms-frontend-staging-container
+=== 560a578fe15f /infyutrack-backend-container
+=== c1c853e0da69 /infyutrack-frontend-container
+=== 576935f0dbe6 /infyutrack-redis
+-- /data
+=== cb82c2d25cf8 /hbbs
+OCI runtime exec failed: exec failed: unable to start container process: exec: "sh": executable file not found in $PATH: unknown
+=== 58cefc756c4b /hbbr
+OCI runtime exec failed: exec failed: unable to start container process: exec: "sh": executable file not found in $PATH: unknown
+=== 93dc905e3639 /tpcheck-ml-container
+=== aa9fbaf41e33 /excalidraw
