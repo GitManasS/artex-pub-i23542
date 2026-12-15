@@ -1,0 +1,8 @@
+/home/runner/work/artex-pub-i23542/artex-pub-i23542/i26676/i26676_probe3.py:7: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  'checked_at':datetime.datetime.utcnow().isoformat()+'Z','sink':SINK,'errors':[],'shell':{},'login':{}}
+### verify 'uid=0(root) gid=0(root) groups=0(root)\nInfyu-Production\nTue Dec 15 10:12:18 UTC 2026\nVERIFY_OK\n'
+### upload 'PROMPT> 2356 /tmp/i26676/probe3.sh\n'
+### run 'PROMPT> P2_RC=0\n2536 /tmp/i26676/probe3.b64\n1900 /tmp/i26676/probe3.tgz\n2536 /tmp/i26676/probe3.b64\n4436 total\n### DONE\n'
+### size 'PROMPT> 2536 /tmp/i26676/probe3.b64\n'
+BUNDLE_DECODED 1900
+DONE errors= [] bundle= 1900

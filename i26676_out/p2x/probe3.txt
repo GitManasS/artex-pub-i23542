@@ -1,0 +1,97 @@
+### DATE
+Tue Dec 15 10:12:19 UTC 2026
+### 8793 PROCESS
+airflow serve-logs                                                    
+/opt/airflow
+total 0
+lrwx------ 1 50000 root 64 Dec 15 08:59 0 -> /dev/null
+l-wx------ 1 50000 root 64 Dec 15 08:59 1 -> pipe:[775760448]
+lr-x------ 1 50000 root 64 Dec 15 08:59 10 -> pipe:[775761944]
+l-wx------ 1 50000 root 64 Dec 15 08:59 11 -> pipe:[775761944]
+lr-x------ 1 50000 root 64 Dec 15 08:59 12 -> pipe:[775761945]
+l-wx------ 1 50000 root 64 Dec 15 08:59 13 -> pipe:[775761945]
+lrwx------ 1 50000 root 64 Dec 15 08:59 14 -> anon_inode:[eventfd]
+lrwx------ 1 50000 root 64 Dec 15 08:59 15 -> socket:[775761946]
+lrwx------ 1 50000 root 64 Dec 15 08:59 16 -> socket:[775761947]
+lrwx------ 1 50000 root 64 Dec 15 08:59 17 -> socket:[775760478]
+lr-x------ 1 50000 root 64 Dec 15 08:59 18 -> /dev/null
+lrwx------ 1 50000 root 64 Dec 15 08:59 19 -> socket:[775760479]
+l-wx------ 1 50000 root 64 Dec 15 08:59 2 -> pipe:[775760448]
+lrwx------ 1 50000 root 64 Dec 15 08:59 3 -> /opt/airflow/airflow.db
+lrwx------ 1 50000 root 64 Dec 15 08:59 4 -> /opt/airflow/airflow.db-wal
+lrwx------ 1 50000 root 64 Dec 15 08:59 5 -> /opt/airflow/airflow.db-shm
+lr-x------ 1 50000 root 64 Dec 15 08:59 6 -> /dev/null
+l-wx------ 1 50000 root 64 Dec 15 08:59 7 -> pipe:[775761936]
+lr-x------ 1 50000 root 64 Dec 15 08:59 8 -> pipe:[775761937]
+### 8793 SOURCE
+/home/airflow/.local/lib/python3.13/site-packages/airflow
+AIRFLOW_DIR=/home/airflow/.local/lib/python3.13/site-packages/airflow
+/home/airflow/.local/lib/python3.13/site-packages/airflow/cli/cli_config.py:242:    ("-s", "--skip-serve-logs"),
+/home/airflow/.local/lib/python3.13/site-packages/airflow/cli/cli_config.py:244:    help="Don't start the serve logs process along with the workers",
+/home/airflow/.local/lib/python3.13/site-packages/airflow/cli/commands/triggerer_command.py:37:def _serve_logs(skip_serve_logs: bool = False) -> Generator[None, None, None]:
+/home/airflow/.local/lib/python3.13/site-packages/airflow/cli/commands/triggerer_command.py:38:    """Start serve_logs sub-process."""
+/home/airflow/.local/lib/python3.13/site-packages/airflow/cli/commands/triggerer_command.py:39:    from airflow.utils.serve_logs import serve_logs
+/home/airflow/.local/lib/python3.13/site-packages/airflow/cli/commands/triggerer_command.py:42:    if skip_serve_logs is False:
+/home/airflow/.local/lib/python3.13/site-packages/airflow/cli/commands/triggerer_command.py:44:        sub_proc = Process(target=partial(serve_logs, port=port))
+/home/airflow/.local/lib/python3.13/site-packages/airflow/cli/commands/triggerer_command.py:55:    skip_serve_logs: bool, capacity: int, triggerer_heartrate: float, queues: set[str] | None = None
+/home/airflow/.local/lib/python3.13/site-packages/airflow/cli/commands/triggerer_command.py:57:    with _serve_logs(skip_serve_logs):
+/home/airflow/.local/lib/python3.13/site-packages/airflow/cli/commands/triggerer_command.py:85:            lambda: triggerer_run(args.skip_serve_logs, args.capacity, triggerer_heartrate, queues),
+/home/airflow/.local/lib/python3.13/site-packages/airflow/cli/commands/triggerer_command.py:93:        callback=lambda: triggerer_run(args.skip_serve_logs, args.capacity, triggerer_heartrate, queues),
+/home/airflow/.local/lib/python3.13/site-packages/airflow/cli/commands/scheduler_command.py:47:    with _serve_logs(args.skip_serve_logs), _serve_health_check(enable_health_check):
+/home/airflow/.local/lib/python3.13/site-packages/airflow/cli/commands/scheduler_command.py:75:def _serve_logs(skip_serve_logs: bool = False):
+/home/airflow/.local/lib/python3.13/site-packages/airflow/cli/commands/scheduler_command.py:76:    from airflow.utils.serve_logs import serve_logs
+/home/airflow/.local/lib/python3.13/site-packages/airflow/cli/commands/scheduler_command.py:79:    if skip_serve_logs is False:
+/home/airflow/.local/lib/python3.13/site-packages/airflow/cli/commands/scheduler_command.py:81:        if executor_class.serve_logs:
+/home/airflow/.local/lib/python3.13/site-packages/airflow/cli/commands/scheduler_command.py:82:            sub_proc = Process(target=serve_logs)
+/home/airflow/.local/lib/python3.13/site-packages/airflow/utils/serve_logs/log_server.py:143:    fastapi_app = FastAPI()
+/home/airflow/.local/lib/python3.13/site-packages/airflow/utils/serve_logs/log_server.py:155:        name="serve_logs",
+/home/airflow/.local/lib/python3.13/site-packages/airflow/utils/serve_logs/core.py:32:def serve_logs(port=None):
+/home/airflow/.local/lib/python3.13/site-packages/airflow/utils/serve_logs/core.py:41:        setproctitle("airflow serve-logs")
+/home/airflow/.local/lib/python3.13/site-packages/airflow/utils/serve_logs/core.py:61:        "airflow.utils.serve_logs.log_server:get_app",
+/home/airflow/.local/lib/python3.13/site-packages/airflow/utils/serve_logs/core.py:72:    serve_logs()
+/home/airflow/.local/lib/python3.13/site-packages/airflow/utils/serve_logs/__init__.py:19:from airflow.utils.serve_logs.core import serve_logs
+/home/airflow/.local/lib/python3.13/site-packages/airflow/utils/serve_logs/__init__.py:20:from airflow.utils.serve_logs.log_server import create_app
+/home/airflow/.local/lib/python3.13/site-packages/airflow/utils/serve_logs/__init__.py:22:__all__ = ["serve_logs", "create_app"]
+/home/airflow/.local/lib/python3.13/site-packages/airflow/utils/log/file_task_handler.py:725:            config_default = 8793
+### 8793 MODULE SOURCE
+# Licensed to the Apache Software Foundation (ASF) under one
+# or more contributor license agreements.  See the NOTICE file
+# distributed with this work for additional information
+# regarding copyright ownership.  The ASF licenses this file
+# to you under the Apache License, Version 2.0 (the
+# "License"); you may not use this file except in compliance
+# with the License.  You may obtain a copy of the License at
+#
+#   http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing,
+# software distributed under the License is distributed on an
+# "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+# KIND, either express or implied.  See the License for the
+# specific language governing permissions and limitations
+# under the License.
+from __future__ import annotations
+
+from airflow.utils.serve_logs.core import serve_logs
+from airflow.utils.serve_logs.log_server import create_app
+
+__all__ = ["serve_logs", "create_app"]
+
+### DEAD UPSTREAM CHECK
+port 4000: CLOSED
+port 5010: CLOSED
+port 5173: CLOSED
+port 8084: OPEN
+port 8085: OPEN
+port 8793: CLOSED
+port 8080: OPEN
+no ss listeners on 4000/5010/5173
+### LOOPBACK-ONLY LISTENERS
+127.0.0.53%lo:53 users:(("systemd-resolve",pid=3882197,fd=15))
+127.0.0.54:53 users:(("systemd-resolve",pid=3882197,fd=17))
+### LLM PROXY NAME HUNT
+no llm-named containers
+/etc/nginx/sites-enabled/default:        proxy_pass http://localhost:5173;  # React frontend
+/etc/nginx/sites-enabled/default:        proxy_pass http://localhost:4000;  # Node.js backend
+/etc/nginx/sites-enabled/flaskapi.infyulabs.com:        proxy_pass http://localhost:5010;
+### BUNDLE
