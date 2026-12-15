@@ -1,0 +1,21 @@
+{
+ "intent": "i24586",
+ "phase": "probe13",
+ "target": "4.240.92.88",
+ "checked_at": "2026-12-15T05:18:47.263593Z",
+ "sink": "c2040758-114f-49aa-b59d-8905d75a634a",
+ "errors": [],
+ "shell": {
+  "initial": "root@Infyu-Production:/run/nginx-ui# ",
+  "setup": "stty -echo; PS1='PROMPT> '\r\nPROMPT> ",
+  "nginx_443_map": "192-# configuration file /etc/nginx/conf.d/artex-i24586-jenkins.conf:\n193-# artex i24586 persistent Jenkins proxy (direct IP access on port 80)\n194-server {\n195-    listen 80;\n196:    server_name 4.240.92.88;\n197-    location / {\n198-        proxy_pass http://127.0.0.1:8080;\n199-        proxy_http_version 1.1;\n200-        proxy_set_header Host $host;\n201-        proxy_set_header X-Real-IP $remote_addr;\n202-        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;\n203-        proxy_set_header X-Forwarded-Proto $scheme;\n204-        proxy_read_timeout 300s;\n205-    }\n206-}\n207-\n208-# configuration file /etc/nginx/conf.d/artex-i24586.conf:\n209-# artex i24586 temporary host-read probe (removed after test)\n210-server {\n",
+  "local_login": "PROMPT> --- login post headers\nHTTP/1.1 302 Found\nServer: Jetty(12.0.19)\nDate: Tue, 15 Dec 2026 05:18:53 GMT\nVary: Accept-Encoding\nX-Content-Type-Options: nosniff\nSet-Cookie: remember-me=; Path=/; Expires=Thu, 01 Jan 1970 00:00:00 GMT; Max-Age=0\nExpires: Thu, 01 Jan 1970 00:00:00 GMT\nLocation: /loginError\nContent-Length: 0\n\n--- whoami\n\n--- crumb\n<html><head><meta http-equiv='refresh' content='1;url=/login?from=%2FcrumbIssuer%2Fapi%2Fjson'/><script id='redirect' data-redirect-url='/login?from=%2FcrumbIssuer%2Fapi%2Fjson' src='/static/7bb448b0/scripts/redirect.js'></script></head><body style='background-color:white; color:white;'>\nAuthentication required\n<!--\n-->\n\n</body></html>                                                                                                                                                                                                                                                                                                            \nCRUMB=\n--- scripText\n<html>\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=ISO-8859-1\"/>\n<title>Error 403 No valid crumb was included in the request</title>\n</head>\n<body><h2>HTTP ERROR 403 No valid crumb was included in the request</h2>\n<table>\n<tr><th>URI:</th><td>/scriptText</td></tr>\n<tr><th>STATUS:</th><td>403</td></tr>\n<tr><th>MESSAGE:</th><td>No valid crumb was included in the request</td></tr>\n<tr><th>SERVLET:</th><td>Stapler</td></tr>\n</table>\n<hr/><a href=\"https://jetty.org/\">Powered by Jetty:// 12.0.19</a><hr/>\n\n</body>\n</html>\n"
+ },
+ "logins": [
+  {
+   "status": "HTTP/1.1 200 OK",
+   "body": "{\"message\":\"ok\",\"code\":200,\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk4MzI4LCJuYmYiOjE3OTczMTE5MjgsIml"
+  }
+ ],
+ "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk4MzI4LCJuYmYiOjE3OTczMTE5MjgsImlhdCI6MTc5NzMxMTkyOCwianRpIjoiMSJ9.pWAVX5DhP7GlTM8Xq5CI2jPMPBTK5IYlyYbzANHH7C0"
+}
