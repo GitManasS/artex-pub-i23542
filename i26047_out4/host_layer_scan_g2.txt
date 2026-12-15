@@ -1,0 +1,84 @@
+PROMPT> ##### IMAGE dv_frontend_prod ac0b9ce72b5b8fed0a4e57cf8b08f7e9ef27ebf6b01b2391a03b020c03c9909e
+### LAYER blobs/sha256/f06a042ab2cdded37f93960b6115f8f9353d0fdb3648c09731744a180e847cd7
+-- whiteouts:
+-- env/secret-named files:
+etc/ssl/cert.pem
+etc/ssl1.1/cert.pem
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/203675d3ec1c3acfce8c0140e0bee617137c37d76d6eb82108225b5119bbbf00
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/1004bec7893e507dd4dbba4e7e692b20948c37d4cc458029d72b0301a46c5a6a
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/11c20121daf374ca5c505921ab93292da2f5c0c16b8e3c063a84bc5c4fd22ce4
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/4a1e3c93b622265b54cfbcab93f7098c30eb41c755b519356bb35585ba1c5914
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/55539c64d183a2bf0298f117a64a070d186520ae08c1406cbc1b2853b54f71af
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/c782a7979c99b4a44b8a76dac74c656e36ec491be80108e2ab76b2a45bfc5de2
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/808cc8124252d7e3928aaefaf563ca843c976b3013190b4cf6372109e9e474d9
+-- whiteouts:
+-- env/secret-named files:
+usr/src/app/.env
+-- env file contents:
+--- blobs/sha256/808cc8124252d7e3928aaefaf563ca843c976b3013190b4cf6372109e9e474d9 :: usr/src/app/.env
+GENERATE_SOURCEMAP=false
+REACT_APP_BASE_URL=https://data-visualiser.infyulabs.com
+
+-- targeted config content matches:
+### LAYER blobs/sha256/6e1ab670280f92cda38abd1fc20a7c92abf1c3558ae2f967ce47a2c3f20df359
+-- whiteouts:
+usr/src/app/.wh..env
+-- env/secret-named files:
+usr/src/app/.wh..env
+-- env file contents:
+--- blobs/sha256/6e1ab670280f92cda38abd1fc20a7c92abf1c3558ae2f967ce47a2c3f20df359 :: usr/src/app/.wh..env
+
+-- targeted config content matches:
+### LAYER blobs/sha256/e257968bae7934bdfdcf122391bfd45b9170c86223d4a611073bb2db4420b646
+-- whiteouts:
+-- env/secret-named files:
+usr/src/app/.env
+-- env file contents:
+--- blobs/sha256/e257968bae7934bdfdcf122391bfd45b9170c86223d4a611073bb2db4420b646 :: usr/src/app/.env
+GENERATE_SOURCEMAP=false
+REACT_APP_BASE_URL=https://data-visualiser.infyulabs.com
+
+-- targeted config content matches:
+### LAYER blobs/sha256/5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/52edd38cacc9241c1469ec1b7c5701477515bf06e20594a67c5d4be6e5d4a638
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+##### DONE dv_frontend_prod
+##### IMAGE dv_frontend_staging 87eb6f673bbde64c2b88885555deac84a57af19f958ca73373c7f023191bc04c
