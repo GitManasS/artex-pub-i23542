@@ -1,0 +1,515 @@
+/home/runner/work/artex-pub-i23542/artex-pub-i23542/i25029/i25029_mbrt_probe.py:4: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  OUT={'intent':'i25029','phase':'mbrt-production-source-parity','checked_at':datetime.datetime.utcnow().isoformat()+'Z','probes':{},'notes':[]}
+{
+ "intent": "i25029",
+ "phase": "mbrt-production-source-parity",
+ "checked_at": "2026-12-15T05:02:29.456028Z",
+ "probes": {
+  "6005 GET /api/health": {
+   "status": 200,
+   "body_len": 47,
+   "error": null,
+   "headers": {
+    "X-Powered-By": "Express",
+    "Access-Control-Allow-Origin": "*",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "47",
+    "ETag": "W/\"2f-7p7KuqF4VRP4s06XW3shMUj93OI\"",
+    "Date": "Tue, 15 Dec 2026 05:02:53 GMT",
+    "Connection": "close"
+   },
+   "body_head": "{\"status\":\"ok\",\"message\":\"MBRT API is running\"}",
+   "interesting": []
+  },
+  "6005 GET /api/range-config/dark": {
+   "status": 200,
+   "body_len": 109,
+   "error": null,
+   "headers": {
+    "X-Powered-By": "Express",
+    "Access-Control-Allow-Origin": "*",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "109",
+    "ETag": "W/\"6d-h2ir0cJMAoqDeGt8K77fQb5IBAo\"",
+    "Date": "Tue, 15 Dec 2026 05:02:59 GMT",
+    "Connection": "close"
+   },
+   "body_head": "{\"redStart\":100000,\"redEnd\":500000,\"greenStart\":100000,\"greenEnd\":500000,\"blueStart\":100000,\"blueEnd\":500000}",
+   "interesting": []
+  },
+  "6005 GET /api/range-config/bright": {
+   "status": 200,
+   "body_len": 79,
+   "error": null,
+   "headers": {
+    "X-Powered-By": "Express",
+    "Access-Control-Allow-Origin": "*",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "79",
+    "ETag": "W/\"4f-yB+/HO0TBL0OrDd64v1PbLw94cI\"",
+    "Date": "Tue, 15 Dec 2026 05:03:00 GMT",
+    "Connection": "close"
+   },
+   "body_head": "{\"redStart\":1,\"redEnd\":2,\"greenStart\":1,\"greenEnd\":2,\"blueStart\":1,\"blueEnd\":2}",
+   "interesting": []
+  },
+  "6005 GET /api/experiments/machines?limit=2": {
+   "status": 200,
+   "body_len": 101,
+   "error": null,
+   "headers": {
+    "X-Powered-By": "Express",
+    "Access-Control-Allow-Origin": "*",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "101",
+    "ETag": "W/\"65-9PaTHpWv/3Cyy2OhLAebHx2Aw+Y\"",
+    "Date": "Tue, 15 Dec 2026 05:03:00 GMT",
+    "Connection": "close"
+   },
+   "body_head": "{\"data\":[\"MBRT16-0751\",\"MBRT16-0747\"],\"pagination\":{\"total\":427,\"page\":1,\"limit\":2,\"totalPages\":214}}",
+   "interesting": []
+  },
+  "6005 GET /api/experiments?limit=1": {
+   "status": 200,
+   "body_len": 1762,
+   "error": null,
+   "headers": {
+    "X-Powered-By": "Express",
+    "Access-Control-Allow-Origin": "*",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "1762",
+    "ETag": "W/\"6e2-JTt8yBSd3vXW9Y25Zq8YO2OWbQ8\"",
+    "Date": "Tue, 15 Dec 2026 05:03:01 GMT",
+    "Connection": "close"
+   },
+   "body_head": "{\"data\":[{\"_id\":\"6b067273df19b184fc890bea\",\"machineId\":\"MBRT16-0751\",\"experimentId\":\"25_11_26-10_55_30\",\"experimentType\":\"bright\",\"voltage\":\"V:12,I:120,R:1-2,G:1-2,B:1-2\",\"sensors\":[{\"rawValues\":[2,1,2],\"valValues\":[255,255,255]},{\"rawValues\":[2,1,2],\"valValues\":[255,255,255]},{\"rawValues\":[2,1,1],\"valValues\":[255,255,255]},{\"rawValues\":[2,1,1],\"valValues\":[255,255,255]},{\"rawValues\":[2,1,1],\"valValues\":[255,255,255]},{\"rawValues\":[2,1,2],\"valValues\":[255,255,255]},{\"rawValues\":[2,1,2],\"valValues\":[255,255,255]},{\"rawValues\":[1,2,2],\"valValues\":[255,255,255]},{\"rawValues\":[1,1,2],\"valValues\":[255,255,255]},{\"rawValues\":[2,1,2],\"valValues\":[255,255,255]},{\"rawValues\":[2,1,1],\"valValues\":[255,255,255]},{\"rawValues\":[2,2,1],\"valValues\":[255,255,255]},{\"rawValues\":[2,2,1],\"valValues\":[255,255,255]},{\"rawValues\":[2,2,2],\"valValues\":[255,255,255]},{\"rawValues\":[2,1,1],\"valValues\":[255,255,255]},{\"rawValues\":[1,1,2],\"valValues\":[255,255,255]}],\"results\":{\"sensorResults\":[{\"sensorIndex\":1,\"result\":\"pass\"},{\"sensorIndex\":2,\"result\":\"pass\"},{\"sensorIndex\":3,\"result\":\"pass\"},{\"sensorIndex\":4,\"result\":\"pass\"},{\"sensorIndex\":5,\"result\":\"pass\"},{\"sensorIndex\":6,\"result\":\"pass\"},{\"sensorIndex\":7,\"result\":\"pass\"},{\"sensorIndex\":8,\"result\":\"pass\"},{\"sensorIndex\":9,\"result\":\"pass\"},{\"sensorIndex\":10,\"result\":\"pass\"},{\"sensorIndex\":11,\"result\":\"pass\"},{\"sensorIndex\":12,\"result\":\"pass\"},{\"sensorIndex\":13,\"result\":\"pass\"},{\"sensorIndex\":14,\"result\":\"pass\"},{\"sensorIndex\":15,\"result\":\"pass\"},{\"sensorIndex\":16,\"result\":\"pass\"}],\"retryCount\":3,\"overallResult\":\"pass\"},\"timestamp\":\"2026-11-25T05:30:27.653Z\",\"createdAt\":\"2026-11-25T05:30:27.654Z\",\"updatedAt\":\"2026-11-25T05:30:27.654Z\",\"__v\":0}],\"pagination\":{\"total\":6194,\"page\":1,\"limit\":1,\"totalPages\":6194}}",
+   "interesting": []
+  },
+  "6005 GET /api/experiments/by-ids?ids=nonexistent": {
+   "status": 200,
+   "body_len": 2,
+   "error": null,
+   "headers": {
+    "X-Powered-By": "Express",
+    "Access-Control-Allow-Origin": "*",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "2",
+    "ETag": "W/\"2-l9Fw4VUO7kr8CvBlt4zaMCqXZ0w\"",
+    "Date": "Tue, 15 Dec 2026 05:03:01 GMT",
+    "Connection": "close"
+   },
+   "body_head": "[]",
+   "interesting": []
+  },
+  "6005 GET /does-not-exist (404 shape)": {
+   "status": 404,
+   "body_len": 153,
+   "error": null,
+   "headers": {
+    "X-Powered-By": "Express",
+    "Access-Control-Allow-Origin": "*",
+    "Content-Security-Policy": "default-src 'none'",
+    "X-Content-Type-Options": "nosniff",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "153",
+    "Date": "Tue, 15 Dec 2026 05:03:02 GMT",
+    "Connection": "close"
+   },
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /does-not-exist</pre>\n</body>\n</html>\n",
+   "interesting": []
+  },
+  "6005 POST /api/experiments/seed (OPTIONS only, no write)": {
+   "status": 204,
+   "body_len": 0,
+   "error": null,
+   "headers": {
+    "X-Powered-By": "Express",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Methods": "GET,HEAD,PUT,PATCH,POST,DELETE",
+    "Vary": "Access-Control-Request-Headers",
+    "Content-Length": "0",
+    "Date": "Tue, 15 Dec 2026 05:03:02 GMT",
+    "Connection": "close"
+   },
+   "body_head": "",
+   "interesting": []
+  },
+  "6005 GET /.env": {
+   "status": 404,
+   "body_len": 143,
+   "error": null,
+   "headers": {
+    "X-Powered-By": "Express",
+    "Access-Control-Allow-Origin": "*",
+    "Content-Security-Policy": "default-src 'none'",
+    "X-Content-Type-Options": "nosniff",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "143",
+    "Date": "Tue, 15 Dec 2026 05:03:03 GMT",
+    "Connection": "close"
+   },
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /.env</pre>\n</body>\n</html>\n",
+   "interesting": []
+  },
+  "6005 GET /.env.example": {
+   "status": 404,
+   "body_len": 151,
+   "error": null,
+   "headers": {
+    "X-Powered-By": "Express",
+    "Access-Control-Allow-Origin": "*",
+    "Content-Security-Policy": "default-src 'none'",
+    "X-Content-Type-Options": "nosniff",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "151",
+    "Date": "Tue, 15 Dec 2026 05:03:03 GMT",
+    "Connection": "close"
+   },
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /.env.example</pre>\n</body>\n</html>\n",
+   "interesting": []
+  },
+  "6005 GET /server.js": {
+   "status": 404,
+   "body_len": 148,
+   "error": null,
+   "headers": {
+    "X-Powered-By": "Express",
+    "Access-Control-Allow-Origin": "*",
+    "Content-Security-Policy": "default-src 'none'",
+    "X-Content-Type-Options": "nosniff",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "148",
+    "Date": "Tue, 15 Dec 2026 05:03:04 GMT",
+    "Connection": "close"
+   },
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /server.js</pre>\n</body>\n</html>\n",
+   "interesting": []
+  },
+  "6005 GET /package.json": {
+   "status": 404,
+   "body_len": 151,
+   "error": null,
+   "headers": {
+    "X-Powered-By": "Express",
+    "Access-Control-Allow-Origin": "*",
+    "Content-Security-Policy": "default-src 'none'",
+    "X-Content-Type-Options": "nosniff",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "151",
+    "Date": "Tue, 15 Dec 2026 05:03:04 GMT",
+    "Connection": "close"
+   },
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /package.json</pre>\n</body>\n</html>\n",
+   "interesting": []
+  },
+  "6005 GET /routes/experiments.js": {
+   "status": 404,
+   "body_len": 160,
+   "error": null,
+   "headers": {
+    "X-Powered-By": "Express",
+    "Access-Control-Allow-Origin": "*",
+    "Content-Security-Policy": "default-src 'none'",
+    "X-Content-Type-Options": "nosniff",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "160",
+    "Date": "Tue, 15 Dec 2026 05:03:05 GMT",
+    "Connection": "close"
+   },
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /routes/experiments.js</pre>\n</body>\n</html>\n",
+   "interesting": []
+  },
+  "6005 GET /config/db.js": {
+   "status": 404,
+   "body_len": 151,
+   "error": null,
+   "headers": {
+    "X-Powered-By": "Express",
+    "Access-Control-Allow-Origin": "*",
+    "Content-Security-Policy": "default-src 'none'",
+    "X-Content-Type-Options": "nosniff",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "151",
+    "Date": "Tue, 15 Dec 2026 05:03:05 GMT",
+    "Connection": "close"
+   },
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /config/db.js</pre>\n</body>\n</html>\n",
+   "interesting": []
+  },
+  "6005 GET /uploads/": {
+   "status": 404,
+   "body_len": 147,
+   "error": null,
+   "headers": {
+    "X-Powered-By": "Express",
+    "Access-Control-Allow-Origin": "*",
+    "Content-Security-Policy": "default-src 'none'",
+    "X-Content-Type-Options": "nosniff",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "147",
+    "Date": "Tue, 15 Dec 2026 05:03:06 GMT",
+    "Connection": "close"
+   },
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /uploads/</pre>\n</body>\n</html>\n",
+   "interesting": [
+    "uploads/"
+   ]
+  },
+  "6005 GET /static/": {
+   "status": 404,
+   "body_len": 146,
+   "error": null,
+   "headers": {
+    "X-Powered-By": "Express",
+    "Access-Control-Allow-Origin": "*",
+    "Content-Security-Policy": "default-src 'none'",
+    "X-Content-Type-Options": "nosniff",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "146",
+    "Date": "Tue, 15 Dec 2026 05:03:06 GMT",
+    "Connection": "close"
+   },
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /static/</pre>\n</body>\n</html>\n",
+   "interesting": []
+  },
+  "6005 GET /api/experiments/seed": {
+   "status": 404,
+   "body_len": 34,
+   "error": null,
+   "headers": {
+    "X-Powered-By": "Express",
+    "Access-Control-Allow-Origin": "*",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "34",
+    "ETag": "W/\"22-zkBcCnjY2LsB3XkO4URF5bMrXfQ\"",
+    "Date": "Tue, 15 Dec 2026 05:03:07 GMT",
+    "Connection": "close"
+   },
+   "body_head": "{\"message\":\"Experiment not found\"}",
+   "interesting": []
+  },
+  "443 GET /api/health": {
+   "status": 200,
+   "body_len": 47,
+   "error": null,
+   "headers": {
+    "Server": "nginx/1.24.0 (Ubuntu)",
+    "Date": "Tue, 15 Dec 2026 05:03:08 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "47",
+    "Connection": "close",
+    "X-Powered-By": "Express",
+    "Access-Control-Allow-Origin": "*",
+    "ETag": "W/\"2f-7p7KuqF4VRP4s06XW3shMUj93OI\""
+   },
+   "body_head": "{\"status\":\"ok\",\"message\":\"MBRT API is running\"}",
+   "interesting": []
+  },
+  "443 GET /api/range-config/dark": {
+   "status": 200,
+   "body_len": 109,
+   "error": null,
+   "headers": {
+    "Server": "nginx/1.24.0 (Ubuntu)",
+    "Date": "Tue, 15 Dec 2026 05:03:08 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "109",
+    "Connection": "close",
+    "X-Powered-By": "Express",
+    "Access-Control-Allow-Origin": "*",
+    "ETag": "W/\"6d-h2ir0cJMAoqDeGt8K77fQb5IBAo\""
+   },
+   "body_head": "{\"redStart\":100000,\"redEnd\":500000,\"greenStart\":100000,\"greenEnd\":500000,\"blueStart\":100000,\"blueEnd\":500000}",
+   "interesting": []
+  },
+  "443 GET /api/experiments/machines?limit=2": {
+   "status": 200,
+   "body_len": 101,
+   "error": null,
+   "headers": {
+    "Server": "nginx/1.24.0 (Ubuntu)",
+    "Date": "Tue, 15 Dec 2026 05:03:09 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "101",
+    "Connection": "close",
+    "X-Powered-By": "Express",
+    "Access-Control-Allow-Origin": "*",
+    "ETag": "W/\"65-9PaTHpWv/3Cyy2OhLAebHx2Aw+Y\""
+   },
+   "body_head": "{\"data\":[\"MBRT16-0751\",\"MBRT16-0747\"],\"pagination\":{\"total\":427,\"page\":1,\"limit\":2,\"totalPages\":214}}",
+   "interesting": []
+  },
+  "443 GET /.env": {
+   "status": 200,
+   "body_len": 667,
+   "error": null,
+   "headers": {
+    "Server": "nginx/1.24.0 (Ubuntu)",
+    "Date": "Tue, 15 Dec 2026 05:03:10 GMT",
+    "Content-Type": "text/html",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Methods": "GET"
+   },
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>MBRT WebApp</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap\" rel=\"stylesheet\" />\n    <script type=\"module\" crossorigin src=\"/assets/index-B9oJ_Xq3.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-Cw8aWCZk.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n",
+   "interesting": []
+  },
+  "443 GET /.env.example": {
+   "status": 200,
+   "body_len": 667,
+   "error": null,
+   "headers": {
+    "Server": "nginx/1.24.0 (Ubuntu)",
+    "Date": "Tue, 15 Dec 2026 05:03:10 GMT",
+    "Content-Type": "text/html",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Methods": "GET"
+   },
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>MBRT WebApp</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap\" rel=\"stylesheet\" />\n    <script type=\"module\" crossorigin src=\"/assets/index-B9oJ_Xq3.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-Cw8aWCZk.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n",
+   "interesting": []
+  },
+  "443 GET /server.js": {
+   "status": 200,
+   "body_len": 667,
+   "error": null,
+   "headers": {
+    "Server": "nginx/1.24.0 (Ubuntu)",
+    "Date": "Tue, 15 Dec 2026 05:03:11 GMT",
+    "Content-Type": "text/html",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Methods": "GET"
+   },
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>MBRT WebApp</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap\" rel=\"stylesheet\" />\n    <script type=\"module\" crossorigin src=\"/assets/index-B9oJ_Xq3.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-Cw8aWCZk.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n",
+   "interesting": []
+  },
+  "443 GET /package.json": {
+   "status": 200,
+   "body_len": 667,
+   "error": null,
+   "headers": {
+    "Server": "nginx/1.24.0 (Ubuntu)",
+    "Date": "Tue, 15 Dec 2026 05:03:12 GMT",
+    "Content-Type": "text/html",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Methods": "GET"
+   },
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>MBRT WebApp</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap\" rel=\"stylesheet\" />\n    <script type=\"module\" crossorigin src=\"/assets/index-B9oJ_Xq3.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-Cw8aWCZk.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n",
+   "interesting": []
+  },
+  "443 GET /vite.config.js": {
+   "status": 200,
+   "body_len": 667,
+   "error": null,
+   "headers": {
+    "Server": "nginx/1.24.0 (Ubuntu)",
+    "Date": "Tue, 15 Dec 2026 05:03:13 GMT",
+    "Content-Type": "text/html",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Methods": "GET"
+   },
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>MBRT WebApp</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap\" rel=\"stylesheet\" />\n    <script type=\"module\" crossorigin src=\"/assets/index-B9oJ_Xq3.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-Cw8aWCZk.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n",
+   "interesting": []
+  },
+  "443 GET /.git/config": {
+   "status": 200,
+   "body_len": 667,
+   "error": null,
+   "headers": {
+    "Server": "nginx/1.24.0 (Ubuntu)",
+    "Date": "Tue, 15 Dec 2026 05:03:13 GMT",
+    "Content-Type": "text/html",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Methods": "GET"
+   },
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>MBRT WebApp</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap\" rel=\"stylesheet\" />\n    <script type=\"module\" crossorigin src=\"/assets/index-B9oJ_Xq3.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-Cw8aWCZk.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n",
+   "interesting": []
+  },
+  "443 GET /api/experiments/seed": {
+   "status": 404,
+   "body_len": 34,
+   "error": null,
+   "headers": {
+    "Server": "nginx/1.24.0 (Ubuntu)",
+    "Date": "Tue, 15 Dec 2026 05:03:14 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "34",
+    "Connection": "close",
+    "X-Powered-By": "Express",
+    "Access-Control-Allow-Origin": "*",
+    "ETag": "W/\"22-zkBcCnjY2LsB3XkO4URF5bMrXfQ\""
+   },
+   "body_head": "{\"message\":\"Experiment not found\"}",
+   "interesting": []
+  },
+  "443 GET /%2e%2e/.env": {
+   "status": 400,
+   "body_len": 166,
+   "error": null,
+   "headers": {
+    "Server": "nginx/1.24.0 (Ubuntu)",
+    "Date": "Tue, 15 Dec 2026 05:03:15 GMT",
+    "Content-Type": "text/html",
+    "Content-Length": "166",
+    "Connection": "close"
+   },
+   "body_head": "<html>\r\n<head><title>400 Bad Request</title></head>\r\n<body>\r\n<center><h1>400 Bad Request</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "interesting": []
+  },
+  "443 GET /api/..%2f..%2f..%2f..%2fetc%2fpasswd": {
+   "status": 400,
+   "body_len": 166,
+   "error": null,
+   "headers": {
+    "Server": "nginx/1.24.0 (Ubuntu)",
+    "Date": "Tue, 15 Dec 2026 05:03:15 GMT",
+    "Content-Type": "text/html",
+    "Content-Length": "166",
+    "Connection": "close"
+   },
+   "body_head": "<html>\r\n<head><title>400 Bad Request</title></head>\r\n<body>\r\n<center><h1>400 Bad Request</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "interesting": []
+  },
+  "443 GET /..%2f..%2f..%2fetc%2fpasswd": {
+   "status": 400,
+   "body_len": 166,
+   "error": null,
+   "headers": {
+    "Server": "nginx/1.24.0 (Ubuntu)",
+    "Date": "Tue, 15 Dec 2026 05:03:16 GMT",
+    "Content-Type": "text/html",
+    "Content-Length": "166",
+    "Connection": "close"
+   },
+   "body_head": "<html>\r\n<head><title>400 Bad Request</title></head>\r\n<body>\r\n<center><h1>400 Bad Request</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "interesting": []
+  },
+  "443 GET /static/js/main.js": {
+   "status": 200,
+   "body_len": 667,
+   "error": null,
+   "headers": {
+    "Server": "nginx/1.24.0 (Ubuntu)",
+    "Date": "Tue, 15 Dec 2026 05:03:17 GMT",
+    "Content-Type": "text/html",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Methods": "GET"
+   },
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>MBRT WebApp</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap\" rel=\"stylesheet\" />\n    <script type=\"module\" crossorigin src=\"/assets/index-B9oJ_Xq3.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-Cw8aWCZk.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n",
+   "interesting": []
+  }
+ },
+ "notes": []
+}
