@@ -1,0 +1,20 @@
+PROMPT> ### kyoth config.json
+{
+  "selected_species": "Cow",
+  "targets": {
+    "Cow": {
+      "fat": 3.9,
+      "snf": 8.8,
+      "protein": 2.93
+    },
+    "Buffalo": {
+      "fat": 5.9,
+      "snf": 9.8,
+      "protein": 3.17
+    }
+  },
+  "deviation": 0.1,
+  "revision": 33
+}
+### whiteboard volume files
+### redis dump strings hardgate

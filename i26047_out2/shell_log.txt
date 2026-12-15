@@ -1,2 +1,21 @@
 /home/runner/work/artex-pub-i23542/artex-pub-i23542/i26047/i26047_shell.py:6: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   OUT={'intent':'i26047','phase':'generic_shell','checked_at':datetime.datetime.utcnow().isoformat()+'Z','errors':[],'shell':{},'summary':{}}
+{
+ "summary": {
+  "cmd_count": 11,
+  "labels": [
+   "layer_scan_g1",
+   "layer_scan_g2",
+   "layer_scan_g3",
+   "layer_scan_g4",
+   "layer_scan_g5",
+   "layer_scan_g6",
+   "layer_scan_g7",
+   "layer_scan_g8",
+   "layer_scan_g9",
+   "volume_content",
+   "mongo_backup_zips"
+  ]
+ },
+ "errors": []
+}
