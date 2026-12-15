@@ -1,0 +1,12 @@
+{
+ "commands": [
+  [
+   "promptgpt_git2",
+   "cd /home/azureuser/promptgpt/promptgpt_backend && echo '### remotes'; git -c safe.directory='*' remote -v 2>&1; echo '### log'; git -c safe.directory='*' log --all --oneline 2>&1 | head -20; echo '### env history'; git -c safe.directory='*' log --all -p -- .env .env.example 2>/dev/null | head -300"
+  ],
+  [
+   "all_repo_env_history",
+   "for d in $(find /home/azureuser -maxdepth 4 -name .git -type d 2>/dev/null | head -40); do repo=$(dirname \"$d\"); echo \"### $repo\"; git -c safe.directory='*' -C \"$repo\" log --all -p -- '.env' '.env.*' '*.env' 2>/dev/null | grep -iE 'azure|openai|anthropic|claude|api_key' | head -8; done | head -300"
+  ]
+ ]
+}
