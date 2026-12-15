@@ -1,0 +1,30 @@
+/home/runner/work/artex-pub-i23542/artex-pub-i23542/i23542/i23542_pub_probe.py:3: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  OUT={"vantage":"github-actions-ubuntu-latest","intent":"i23542","phase":"A-readonly","checked_at":datetime.datetime.utcnow().isoformat()+"Z","tcp":{},"redis":{},"sink":SINK}
+{
+ "checked_at": "2026-12-15T01:47:31.349704Z",
+ "vantage": "github-actions-ubuntu-latest",
+ "sink": "f93bbcb8-374b-409f-9b82-94ed08d6c116",
+ "tcp": {
+  "6379": {
+   "open": false,
+   "err": "TimeoutError('timed out')",
+   "elapsed": 10.081
+  },
+  "443": {
+   "open": true,
+   "rtt": 0.206
+  },
+  "8080": {
+   "open": false,
+   "err": "TimeoutError('timed out')",
+   "elapsed": 10.01
+  },
+  "22": {
+   "open": false,
+   "err": "TimeoutError('timed out')",
+   "elapsed": 10.01
+  }
+ },
+ "redis_summary": {},
+ "redis_info_selected": []
+}

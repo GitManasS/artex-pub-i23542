@@ -1,0 +1,28 @@
+{
+ "checked_at": "2026-12-15T01:47:31.349704Z",
+ "vantage": "github-actions-ubuntu-latest",
+ "sink": "f93bbcb8-374b-409f-9b82-94ed08d6c116",
+ "tcp": {
+  "6379": {
+   "open": false,
+   "err": "TimeoutError('timed out')",
+   "elapsed": 10.081
+  },
+  "443": {
+   "open": true,
+   "rtt": 0.206
+  },
+  "8080": {
+   "open": false,
+   "err": "TimeoutError('timed out')",
+   "elapsed": 10.01
+  },
+  "22": {
+   "open": false,
+   "err": "TimeoutError('timed out')",
+   "elapsed": 10.01
+  }
+ },
+ "redis_summary": {},
+ "redis_info_selected": []
+}
