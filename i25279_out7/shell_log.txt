@@ -1,2 +1,17 @@
 /home/runner/work/artex-pub-i23542/artex-pub-i23542/i25279/i25279_shell.py:6: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   OUT={'intent':'i25279','phase':'generic_shell','checked_at':datetime.datetime.utcnow().isoformat()+'Z','errors':[],'shell':{},'summary':{}}
+Traceback (most recent call last):
+  File "/home/runner/work/artex-pub-i23542/artex-pub-i23542/i25279/i25279_shell.py", line 95, in <module>
+    res=shell_session(cmds)
+        ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/artex-pub-i23542/artex-pub-i23542/i25279/i25279_shell.py", line 74, in shell_session
+    ws.send(json.dumps({'Type':1,'Data':wrapped}))
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/websocket/_core.py", line 338, in send
+    return self.send_frame(frame)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/websocket/_core.py", line 378, in send_frame
+    bytes_sent = self._send(data)
+                 ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/websocket/_core.py", line 636, in _send
+    raise WebSocketConnectionClosedException("socket is already closed.")
+websocket._exceptions.WebSocketConnectionClosedException: socket is already closed.
