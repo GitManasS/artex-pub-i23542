@@ -1,0 +1,80 @@
+/home/runner/work/artex-pub-i23542/artex-pub-i23542/i24586/i24586_probe7.py:7: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  'checked_at':datetime.datetime.utcnow().isoformat()+'Z','sink':SINK,'errors':[]}
+{
+ "log_tests": {
+  "log_path_access": {
+   "status": "HTTP/1.1 200 OK",
+   "length": 131072,
+   "head": "35.188.69.123 - - [15/Dec/2026:00:00:40 +0000] \"GET / HTTP/1.1\" 301 178 \"-\" \"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; KeenableBot/1.0; +https://keenable.ai/bot)\"\n4.240.92.88 - - [15/Dec/2026:00:00:40 +0000] \"GET /api/average-testo-calc/replica-tri-spectrum-data-by-role?page=1&l",
+   "error": null,
+   "raw_head": null
+  },
+  "log_path_env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 0,
+   "head": "",
+   "error": {
+    "message": "the log path is not under the paths in settings.NginxSettings.LogDirWhiteList"
+   },
+   "raw_head": null
+  },
+  "path_env": {
+   "status": "HTTP/1.1 200 OK",
+   "length": 131072,
+   "head": "35.188.69.123 - - [15/Dec/2026:00:00:40 +0000] \"GET / HTTP/1.1\" 301 178 \"-\" \"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; KeenableBot/1.0; +https://keenable.ai/bot)\"\n4.240.92.88 - - [15/Dec/2026:00:00:40 +0000] \"GET /api/average-testo-calc/replica-tri-spectrum-data-by-role?page=1&l",
+   "error": null,
+   "raw_head": null
+  },
+  "type_access": {
+   "status": "HTTP/1.1 200 OK",
+   "length": 131072,
+   "head": "35.188.69.123 - - [15/Dec/2026:00:00:40 +0000] \"GET / HTTP/1.1\" 301 178 \"-\" \"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; KeenableBot/1.0; +https://keenable.ai/bot)\"\n4.240.92.88 - - [15/Dec/2026:00:00:40 +0000] \"GET /api/average-testo-calc/replica-tri-spectrum-data-by-role?page=1&l",
+   "error": null,
+   "raw_head": null
+  }
+ },
+ "settings_before": {
+  "terminal": {
+   "start_cmd": "login"
+  },
+  "nginx": {
+   "access_log_path": "/var/log/nginx/access.log",
+   "error_log_path": "/var/log/nginx/error.log",
+   "log_dir_white_list": null,
+   "config_dir": "/etc/nginx",
+   "config_path": "",
+   "pid_path": "/run/nginx.pid",
+   "test_config_cmd": "",
+   "reload_cmd": "nginx -s reload",
+   "restart_cmd": "start-stop-daemon --stop --quiet --oknodo --retry=TERM/30/KILL/5 --pidfile /run/nginx.pid && nginx",
+   "stub_status_port": 51820,
+   "container_name": ""
+  },
+  "app": {
+   "page_size": 10,
+   "jwt_secret": "a3ad7b33-1ffb-4ccf-a2fc-f6cd55f10129"
+  }
+ },
+ "settings_save": {
+  "status": "HTTP/1.1 200 OK",
+  "body": "{\"app\":{\"page_size\":10,\"jwt_secret\":\"a3ad7b33-1ffb-4ccf-a2fc-f6cd55f10129\"},\"auth\":{\"ip_white_list\":null,\"ban_threshold_minutes\":10,\"max_attempts\":10},\"casdoor\":{\"endpoint\":\"\",\"external_url\":\"\",\"client_id\":\"\",\"client_secret\":\"\",\"certificate_path\":\"\",\"organization\":\"\",\"application\":\"\",\"redirect_uri\":\"\"},\"cert\":{\"email\":\"deependra@infyulabs.com\",\"ca_dir\":\"\",\"renewal_interval\":7,\"recursive_nameservers\":[],\"http_challenge_port\":\"9180\"},\"database\":{\"name\":\"database\"},\"http\":{\"github_proxy\":\"\",\"insecu"
+ },
+ "settings_after": {
+  "terminal": {
+   "start_cmd": "login"
+  },
+  "stub_status_port": 51821
+ },
+ "settings_restored": {
+  "terminal": {
+   "start_cmd": "login"
+  },
+  "stub_status_port": 51820
+ },
+ "backup": {
+  "status": "HTTP/1.1 200 OK",
+  "length": 41191,
+  "security": "Vix+HUfKRQhnM8PifQxKoEMs4g97d+KU7e+nZILAr54=:QR7NvRf9O/gKskD89WyvgA==",
+  "content_type": "application/zip"
+ }
+}
