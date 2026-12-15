@@ -1,0 +1,16 @@
+{
+ "intent": "i25499",
+ "phase": "generic_shell",
+ "checked_at": "2026-12-15T07:12:21.532190Z",
+ "errors": [],
+ "shell": {
+  "initial": "root@Infyu-Production:/run/nginx-ui# ",
+  "setup": "stty -echo; PS1='PROMPT> '\r\nPROMPT> ",
+  "results": {
+   "prior_sa_scan": "### i12862_sa_scan.txt\n=== private_key_id/service_account content files ===\n\n### sa scan script\n#!/bin/bash\n{\necho \"=== private_key_id/service_account content files ===\"\ntimeout 240 grep -rIl --exclude-dir={proc,sys,var/lib/docker,node_modules,venv,.venv,site-packages,dist-info,.git,logs,cache} \"private_key_id\\|service_account\" /var /usr/local /srv /opt /root /home /etc 2>/dev/null | head -100\necho \"=== gcloud/SA/vertex file names ===\"\ntimeout 120 find / -xdev \\( -name \"credentials.db\" -o -iname \"*service*account*\" -o -iname \"*gcp*\" -o -iname \"*gcloud*\" -o -iname \"*vertex*\" \\) -not -path \"/proc/*\" -not -path \"/var/lib/docker/*\" -not -path \"*/node_modules/*\" -not -path \"*/.venv/*\" -not -path \"*/venv/*\" -not -path \"*/site-packages/*\" -not -path \"*/webapp_scc/*\" 2>/dev/null | head -100\necho \"SCAN_DONE\"\n} > /root/i12862_sa_scan.txt 2>&1\necho done > /root/i12862_sa_scan.done\n### etc azure\n### waagent\ntotal 148\ndrwx------ 13 root root 4096 Dec 14 05:52 .\ndrwxr-xr-x 52 root root 4096 Dec  7 10:43 ..\n-r--------  1 root root 1282 Jun 24  2025 45DA6559240F06F5116B63B826FD3D49FE756BBC.crt\n-r--------  1 root root 1860 Jun 24  2025 45DA6559240F06F5116B63B826FD3D49FE756BBC.prv\n-r--------  1 root root 1067 Dec 12 02:19 8D7DC7A13363BA83768E043A4C6B956395535B69.crt\n-r--------  1 root root 1282 Dec 12 02:19 A79FF9BB0DC1CFE532F671577C67909F0C37C8E7.crt\n-r--------  1 root root 1860 Dec 12 02:19 A79FF9BB0DC1CFE532F671577C67909F0C37C8E7.prv\n-r--------  1 root root 5086 Dec 12 02:19 Certificates.p7m\n-r--------  1 root root 4209 Dec 12 02:19 Certificates.pem\n-r--------  1 root root 5259 Dec 12 02:19 Certificates.xml\n-rw-r--r--  1 root root   33 Dec 12 02:19 GoalState.1.xml\ndrwxr-xr-x  4 root root 4096 Apr 28  2025 Microsoft.Azure.ActiveDirectory.AADSSHLoginForLinux-1.0.3019.1\ndrwxr-xr-x  5 root root 4096 Dec 11 11:26 Microsoft.CPlat.Core.RunCommandHandlerLinux-1.3.28\ndrwxr-xr-x  5 root root 4096 Dec 15 05:05 Microsoft.CPlat.Core.RunCommandLinux-1.0.12\ndrwxr-xr-x  6 root root 4096 Dec 14 05:52 Microsoft.OSTCExtensions.VMAccessForLinux-1.5.25\n-rw-r--r--  1 root root   12 Dec 11 11:19 Protocol\n-rw-r--r--  1 root root  921 Dec 12 02:19 SharedConfig.xml\n-r--------  1 root root 1127 Dec 12 02:19 TransportCert.pem\n-r--------  1 root root 1704 Dec 12 02:19 TransportPrivate.pem\ndrwxr-xr-x  3 root root 4096 Dec 12 02:19 WALinuxAgent-2.16.0.2\n-rw-r--r--  1 root root   13 Dec 11 11:19 WireServerEndpoint\ndrwx------  2 root root 4096 Dec 15 07:10 events\n-rw-r--r--  1 root root   44 Dec 15 05:05 fast_track.json\ndrwxr-xr-x  3 root root 4096 Dec 15 05:05 history\n-rw-r--r--  1 root root   66 Apr 28  2025 initial_goal_state\ndrwxr-xr-x  3 root root 4096 Apr 28  2025 logcollector\n-rw-------  1 root root 2113 Dec 12 02:19 microsoft_root_certificate.pem\n-r--------  1 root root 1438 May 23  2025 ovf-env.xml\n-rw-r--r--  1 root root    2 Apr 28  2025 partition\n"
+  }
+ },
+ "summary": {
+  "cmd_count": 5
+ }
+}
