@@ -1,0 +1,124 @@
+PROMPT>     642 root     /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+    735 root     /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+   1945 root     sh -c python download_models.py && python app.py
+   2153 root     /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 3007 -container-ip 172.18.0.2 -container-port 80 -use-listen-fd
+   2161 root     /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 3007 -container-ip 172.18.0.2 -container-port 80 -use-listen-fd
+   2471 root     /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 21117 -container-ip 172.20.0.3 -container-port 21117 -use-listen-fd
+   2478 root     /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 21117 -container-ip 172.20.0.3 -container-port 21117 -use-listen-fd
+   2487 root     /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 21119 -container-ip 172.20.0.3 -container-port 21119 -use-listen-fd
+   2495 root     /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 21119 -container-ip 172.20.0.3 -container-port 21119 -use-listen-fd
+   2639 root     python app.py
+  99510 root     /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 1444 -container-ip 172.19.0.2 -container-port 8080 -use-listen-fd
+  99517 root     /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 1444 -container-ip 172.19.0.2 -container-port 8080 -use-listen-fd
+  99529 50000    /usr/python/bin/python3.13 /home/airflow/.local/bin/airflow standalone
+  99704 50000    /usr/python/bin/python3.13 /home/airflow/.local/bin/airflow scheduler
+ 163683 root     /usr/bin/python3 -u /usr/sbin/waagent -daemon
+ 299931 root     /usr/bin/python3 -u bin/WALinuxAgent-2.16.0.2-py3.12.egg -run-exthandlers
+ 553498 root     /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 6379 -container-ip 172.17.0.6 -container-port 6379 -use-listen-fd
+ 553505 root     /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 6379 -container-ip 172.17.0.6 -container-port 6379 -use-listen-fd
+ 554343 azureus+ python3 /home/azureuser/Alcohol-Test-UV-Version2/webapp/venv/bin/gunicorn app:app -b 0.0.0.0:5111
+ 554344 azureus+ /home/azureuser/FourIR-zero_crossing/venv/bin/python -m streamlit run /home/azureuser/FourIR-zero_crossing/real_time_zero_crossing.py --server.port 8502 --server.address 0.0.0.0
+ 554345 azureus+ /home/azureuser/FTIR-Magnitude/venv/bin/python -m streamlit run /home/azureuser/FTIR-Magnitude/ftir_app.py --server.port 8501 --server.address 0.0.0.0
+ 554346 azureus+ python app.py
+ 554349 azureus+ /home/azureuser/Alcohol-Test/venv/bin/python /home/azureuser/Alcohol-Test/venv/bin/gunicorn app:app --bind 0.0.0.0:5001 --workers 2
+ 554352 azureus+ node /usr/lib/node_modules/pm2/lib/API/Serve.js
+ 554367 azureus+ ./venv/bin/python /home/azureuser/webapp_scc/webapp_scc/app.py
+ 554374 azureus+ ./venv/bin/python /home/azureuser/webapp_onnx/webapp_onnx/app.py
+ 554381 azureus+ node /usr/bin/serve -s build -l 3000
+ 554388 azureus+ node /usr/lib/node_modules/pm2/lib/API/Serve.js
+ 554390 azureus+ node /home/azureuser/MBRT_WEBAPP/MBRT_WEBAPP_BACKEND/serve
+ 554391 azureus+ node /usr/lib/node_modules/pm2/lib/API/Serve.js
+ 554420 azureus+ node /home/azureuser/promptgpt/promptgpt_backend/server.js
+ 554446 azureus+ node /usr/bin/serve -s dist -l 6022
+ 554477 azureus+ node /usr/lib/node_modules/pm2/lib/API/Serve.js
+ 554496 azureus+ node /usr/lib/node_modules/pm2/lib/API/Serve.js
+ 554512 azureus+ node /usr/bin/serve -s build -l 6010
+ 554525 azureus+ node /usr/lib/node_modules/pm2/lib/API/Serve.js
+ 554530 azureus+ /home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/.venv/bin/python3.11 /home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/.venv/bin/uvicorn api.app_v2:app --host 0.0.0.0 --port 8237
+ 554551 azureus+ /home/azureuser/grainspectra_jowar_model/grainspectra_deploy/.venv/bin/python3 /home/azureuser/grainspectra_jowar_model/grainspectra_deploy/.venv/bin/uvicorn api.app_v2:app --host 0.0.0.0 --port 8241
+ 554560 azureus+ /home/azureuser/Mustard Oil Model/grainspectra_mustard_deploy/grainspectra_mustard_deploy/.venv/bin/python3 /home/azureuser/Mustard Oil Model/grainspectra_mustard_deploy/grainspectra_mustard_deploy/.venv/bin/uvicorn api.app_v2:app --host 0.0.0.0 --port 8240
+ 554574 azureus+ node /usr/lib/node_modules/pm2/lib/API/Serve.js
+ 554596 azureus+ node /usr/lib/node_modules/pm2/lib/API/Serve.js
+ 554613 azureus+ /home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/bin/python /home/azureuser/Infyzer_ML/demo-server/demo/app.py
+ 554631 azureus+ node /usr/lib/node_modules/pm2/lib/API/Serve.js
+ 554634 azureus+ /home/azureuser/client-side-grain-wheat_rice_latest/client_site_api-56a1ee02/client_site_api/.venv/bin/python -m uvicorn client_api:app --host 0.0.0.0 --port 7078
+ 554661 azureus+ python3 -m uvicorn api.app:app --host 0.0.0.0 --port 8242 --workers 1
+ 554672 azureus+ .venv/bin/python -m uvicorn api.app_v2:app --host 0.0.0.0 --port 7080
+ 554677 azureus+ .venv/bin/python -m uvicorn api.app_v2:app --host 0.0.0.0 --port 7099
+ 554678 azureus+ .venv/bin/python scripts/run_server.py --env-file .env --host 0.0.0.0 --port 4066
+ 554771 azureus+ sh -c node server.js
+ 554772 azureus+ node server.js
+ 555034 azureus+ python3 /home/azureuser/Alcohol-Test-UV-Version2/webapp/venv/bin/gunicorn app:app -b 0.0.0.0:5111
+ 555035 azureus+ python3 /home/azureuser/Alcohol-Test-UV-Version2/webapp/venv/bin/gunicorn app:app -b 0.0.0.0:5111
+ 555045 azureus+ python3 /home/azureuser/Alcohol-Test-UV-Version2/webapp/venv/bin/gunicorn app:app -b 0.0.0.0:5111
+ 555049 azureus+ python3 /home/azureuser/Alcohol-Test-UV-Version2/webapp/venv/bin/gunicorn app:app -b 0.0.0.0:5111
+ 555175 azureus+ /home/azureuser/webapp_scc/webapp_scc/venv/bin/python /home/azureuser/webapp_scc/webapp_scc/app.py
+ 700628 azureus+ node /usr/lib/node_modules/pm2/lib/API/Serve.js
+ 840805 azureus+ /home/azureuser/Alcohol-Test-UV-New/venv/bin/python /home/azureuser/Alcohol-Test-UV-New/venv/bin/gunicorn api:app --bind 0.0.0.0:7000 --workers 2
+ 847029 azureus+ node /home/azureuser/MongoBackup/InfyU_DB_Backup/server.js
+ 847862 azureus+ node /home/azureuser/s3-upload-portal/server.js
+ 849036 azureus+ node /home/azureuser/CattleTraitBackendApp/CattleTraitBack
+ 850260 root     node server.js
+ 850302 root     /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 5004 -container-ip 172.21.0.2 -container-port 5004 -use-listen-fd
+ 850309 root     /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 5004 -container-ip 172.21.0.2 -container-port 5004 -use-listen-fd
+ 896346 azureus+ sh -c node server.js
+ 896347 azureus+ node server.js
+ 899566 azureus+ node /home/azureuser/Alcohol-Client-WebApp/Alcohol_Client_
+ 899670 azureus+ sh -c node src/index.js
+ 899671 azureus+ node src/index.js
+ 899762 azureus+ node /home/azureuser/Drive-smart_folder_sync/Drive-smart_f
+ 899852 azureus+ node /home/azureuser/cattle-trait-client/Cow-traits-client-backend/server.js
+ 899955 azureus+ sh -c node dist/index.js
+ 899956 azureus+ node dist/index.js
+ 900061 azureus+ sh -c node server.js
+ 900062 azureus+ node server.js
+ 900335 azureus+ sh -c node src/server.js
+ 900336 azureus+ node src/server.js
+ 913601 root     npm exec nodemon --legacy-watch server.js
+ 913628 root     /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 8085 -container-ip 172.17.0.4 -container-port 8085 -use-listen-fd
+ 913634 root     /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 8085 -container-ip 172.17.0.4 -container-port 8085 -use-listen-fd
+ 913661 root     sh -c nodemon --legacy-watch server.js
+ 913662 root     node /usr/local/bin/nodemon --legacy-watch server.js
+ 913675 root     /usr/local/bin/node server.js
+ 913988 root     sh -c nodemon server.js
+ 913989 root     node /test/app/node_modules/.bin/nodemon server.js
+ 914001 root     /usr/local/bin/node server.js
+ 914300 root     /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 5011 -container-ip 172.17.0.8 -container-port 5011 -use-listen-fd
+ 914306 root     /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 5011 -container-ip 172.17.0.8 -container-port 5011 -use-listen-fd
+ 914334 root     node server.js
+ 914561 root     node server.js
+ 915705 root     npm exec nodemon --legacy-watch server.js
+ 915732 root     /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 8084 -container-ip 172.17.0.3 -container-port 8084 -use-listen-fd
+ 915737 root     /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 8084 -container-ip 172.17.0.3 -container-port 8084 -use-listen-fd
+ 915850 root     sh -c nodemon --legacy-watch server.js
+ 915851 root     node /usr/local/bin/nodemon --legacy-watch server.js
+ 915864 root     /usr/local/bin/node server.js
+ 934089 azureus+ /home/azureuser/Alcohol-Test-UV-New/venv/bin/python /home/azureuser/Alcohol-Test-UV-New/venv/bin/gunicorn api:app --bind 0.0.0.0:7000 --workers 2
+ 936961 azureus+ /home/azureuser/Alcohol-Test/venv/bin/python /home/azureuser/Alcohol-Test/venv/bin/gunicorn app:app --bind 0.0.0.0:5001 --workers 2
+ 936972 azureus+ /home/azureuser/Alcohol-Test/venv/bin/python /home/azureuser/Alcohol-Test/venv/bin/gunicorn app:app --bind 0.0.0.0:5001 --workers 2
+1013370 azureus+ node /home/azureuser/hrms-v2/backend/server.js
+1030209 jenkins  /usr/bin/java -Djava.awt.headless=true -jar /usr/share/java/jenkins.war --webroot=/var/cache/jenkins/war --httpPort=8080
+1032409 azureus+ /home/azureuser/Alcohol-Test-UV-New/venv/bin/python /home/azureuser/Alcohol-Test-UV-New/venv/bin/gunicorn api:app --bind 0.0.0.0:7000 --workers 2
+1295793 root     /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 4067 -container-ip 172.22.0.2 -container-port 8000 -use-listen-fd
+1295800 root     /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 4067 -container-ip 172.22.0.2 -container-port 8000 -use-listen-fd
+1295814 10001    /usr/local/bin/python3.12 /usr/local/bin/uvicorn app.main:app --host 0.0.0.0 --port 8000 --workers 1 --proxy-headers
+1345711 root     chmod 644 /home/azureuser/hrms-v2/backend/node_modules/mongodb/src/operations/set_profiling_level.ts
+1365822 root     /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 3010 -container-ip 172.17.0.7 -container-port 3000 -use-listen-fd
+1365829 root     /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 3010 -container-ip 172.17.0.7 -container-port 3000 -use-listen-fd
+1365918 root     node /app/node_modules/.bin/react-scripts start --host 0.0.0.0
+1365925 root     /usr/local/bin/node /app/node_modules/react-scripts/scripts/start.js --host 0.0.0.0
+1374171 root     /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 3002 -container-ip 172.17.0.5 -container-port 3000 -use-listen-fd
+1374183 root     /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 3002 -container-ip 172.17.0.5 -container-port 3000 -use-listen-fd
+1374250 root     node /app/node_modules/.bin/react-scripts start --host 0.0.0.0
+1374261 root     /usr/local/bin/node /app/node_modules/react-scripts/scripts/start.js --host 0.0.0.0
+3358506 root     /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 21115 -container-ip 172.20.0.2 -container-port 21115 -use-listen-fd
+3358513 root     /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 21115 -container-ip 172.20.0.2 -container-port 21115 -use-listen-fd
+3358521 root     /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 21116 -container-ip 172.20.0.2 -container-port 21116 -use-listen-fd
+3358527 root     /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 21116 -container-ip 172.20.0.2 -container-port 21116 -use-listen-fd
+3358534 root     /usr/bin/docker-proxy -proto udp -host-ip 0.0.0.0 -host-port 21116 -container-ip 172.20.0.2 -container-port 21116 -use-listen-fd
+3358542 root     /usr/bin/docker-proxy -proto udp -host-ip :: -host-port 21116 -container-ip 172.20.0.2 -container-port 21116 -use-listen-fd
+3358548 root     /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 21118 -container-ip 172.20.0.2 -container-port 21118 -use-listen-fd
+3358557 root     /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 21118 -container-ip 172.20.0.2 -container-port 21118 -use-listen-fd
+3883821 root     /usr/bin/python3 /usr/bin/fail2ban-server -xf start
+4112888 root     /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 3003 -container-ip 172.17.0.2 -container-port 80 -use-listen-fd
+4112901 root     /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 3003 -container-ip 172.17.0.2 -container-port 80 -use-listen-fd
