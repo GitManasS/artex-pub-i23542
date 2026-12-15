@@ -1,0 +1,62 @@
+##### IMAGE dv_backend_prod 09ade395714c62ae3f4cc57e9840beb2794701a1f3889cec2540b47bec076e04
+/dev/root       123G   85G   39G  69% /
+-- manifest:
+[{"Config":"blobs/sha256/09ade395714c62ae3f4cc57e9840beb2794701a1f3889cec2540b47bec076e04","RepoTags":null,"Layers":["blobs/sha256/1777ac7d307bcbda4fe79323a921eda8d39d97513677ecda31b82244e7876520","blobs/sha256/29e49b59edda8f520e3289a0df2f1aedc8c6774212c2b430359c9603310a3838","blobs/sha256/266def75d28e675320db1c5d2870ff3ed8f2e7a78537a35fe495fbff6baa9dc7","blobs/sha256/12b956927ba2b8fd3b59cd4db0f17068758e60eeb710ed307a0b006ddbf290b5","blobs/sha256/ccd778ffcca1419f19cc2840134ac4de4afc587f0d9c0816345b48366537dfcd","blobs/sha256/e883e38445479689295bcc3c815162597e28dbabc06ba2e16b4887c0235d188c","blobs/sha256/847b327f578143c488014579cb7058af5a977b02b58e1ddcfad98add5be3456a","blobs/sha256/b4812178789ba030c889729f64fae139734d3fcc2e4089ba3889e5c18d0e0ead","blobs/sha256/987d54225bf9a1d6c704dc1c576f8c0a736543f4e87d6e38587c018b98690f88","blobs/sha256/9f9b50d40e002717101f4022ec987d78bf0c5b743ebea927f5f515a98e6f193b","blobs/sha256/6683fc437df5786b829d456efbc1a7be1ca3f22373726c61b69e1af5044e6cb2","blobs/sha256/3058b1fa60eea70a42056bfde23e725c9b42505be37fb15769eb43a3e053b7be","blobs/sha256/134d814d79849713ba9cd6e3b26aebf5d8b4b3cf86b680f777e71ff7e011c75b","blobs/sha256/d1bd666428da01d0ad68a6803177ac16d5b65d996b9cfddd8da794e506f541e2"],"LayerSources":{"sha256:12b956927ba2b8fd3b59cd4db0f17068758e60eeb710ed307a0b006ddbf290b5":{"mediaType":"application/vnd.oci.image.layer.v1.tar","size":596930048,"digest":"sha256:12b956927ba2b8fd3b59cd4db0f17068758e60eeb710ed307a0b006ddbf290b5"},"sha256:134d814d7
+### LAYER blobs/sha256/1777ac7d307bcbda4fe79323a921eda8d39d97513677ecda31b82244e7876520
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/29e49b59edda8f520e3289a0df2f1aedc8c6774212c2b430359c9603310a3838
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/266def75d28e675320db1c5d2870ff3ed8f2e7a78537a35fe495fbff6baa9dc7
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/12b956927ba2b8fd3b59cd4db0f17068758e60eeb710ed307a0b006ddbf290b5
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/ccd778ffcca1419f19cc2840134ac4de4afc587f0d9c0816345b48366537dfcd
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/e883e38445479689295bcc3c815162597e28dbabc06ba2e16b4887c0235d188c
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/847b327f578143c488014579cb7058af5a977b02b58e1ddcfad98add5be3456a
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/b4812178789ba030c889729f64fae139734d3fcc2e4089ba3889e5c18d0e0ead
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/987d54225bf9a1d6c704dc1c576f8c0a736543f4e87d6e38587c018b98690f88
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/9f9b50d40e002717101f4022ec987d78bf0c5b743ebea927f5f515a98e6f193b
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/6683fc437df5786b829d456efbc1a7be1ca3f22373726c61b69e1af5044e6cb2
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/3058b1fa60eea70a42056bfde23e725c9b42505be37fb15769eb43a3e053b7be
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/134d814d79849713ba9cd6e3b26aebf5d8b4b3cf86b680f777e71ff7e011c75b
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/d1bd666428da01d0ad68a6803177ac16d5b65d996b9cfddd8da794e506f541e2
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+##### IMAGE dv_backend_staging c4f3a1dea6ce07c440b0239b0271d9ad5ae5ad5824bfe9465752c2329f6e82e9
+/dev/root       123G   85G   39G  69% /
