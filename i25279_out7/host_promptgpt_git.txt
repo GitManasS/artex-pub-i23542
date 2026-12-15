@@ -1,0 +1,39 @@
+PROMPT> ### log
+### env example
+PORT=4000
+AZURE_OPENAI_API_KEY=your_api_key_here
+AZURE_OPENAI_BASE_URL=https://infyulabsllm.openai.azure.com/openai/v1/
+AZURE_OPENAI_MODEL=gpt-4.1
+MAX_TOKENS=100
+MAX_HISTORY_MESSAGES=8
+
+# RAG: load PDFs into backend/data/knowledge_chunks.json (see scripts/ingest-pdf.js)
+RAG_ENABLED=true
+RAG_TOP_K=4
+RAG_MAX_CONTEXT_CHARS=6000
+RAG_CHUNK_SIZE=900
+RAG_CHUNK_OVERLAP=120
+
+# MongoDB RAG (/api/ask) — local Compass: mongodb://127.0.0.1:27017
+MONGODB_URI=mongodb://127.0.0.1:27017
+MONGODB_DB_NAME=promptgpt
+MONGODB_KNOWLEDGE_COLLECTION=knowledge_chunks
+
+# Azure embeddings: MUST equal the *Deployment name* in Azure Portal (Model deployments),
+# not necessarily "text-embedding-3-small". If ingest fails with unavailable_model, your
+# resource likely has no deployment with that name—use the exact name shown in Portal
+# (e.g. text-embedding-ada-002 or a custom name like company-embed-v1).
+AZURE_EMBEDDING_DEPLOYMENT=your_embedding_deployment_name_here
+
+# RAG /ask tuning
+RAG_MONGO_TOP_K=5
+RAG_MONGO_MIN_SIMILARITY=0.22
+RAG_MONGO_MAX_DOCS_SCAN=20000
+RAG_MONGO_CURSOR_BATCH=500
+RAG_ASK_MAX_TOKENS=512
+RAG_INGEST_EMBED_BATCH=16
+
+# Example pricing controls (USD per 1K tokens). Update to your actual pricing.
+PROMPT_COST_PER_1K=0.01
+COMPLETION_COST_PER_1K=0.03
+### env history
