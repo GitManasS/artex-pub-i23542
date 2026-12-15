@@ -1,0 +1,4 @@
+PROMPT> ### /root
+### /home/ayush
+### /home/azureuser
+### find azure caches
