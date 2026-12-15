@@ -1,0 +1,409 @@
+{
+ "intent": "i23800",
+ "phase": "C-connection-test-ssrf",
+ "checked_at": "2026-12-15T02:28:46.495706Z",
+ "sink": "ffcaa369-a528-43d4-9839-cb033196f7c8",
+ "probes": [
+  {
+   "request": {
+    "conn_type": "http",
+    "host": "http://4.240.92.88:8080",
+    "login": null,
+    "port": null,
+    "extra": {
+     "timeout": 4
+    }
+   },
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.45,
+   "error": null
+  },
+  {
+   "request": {
+    "conn_type": "http",
+    "host": "http://172.17.0.1:8080",
+    "login": null,
+    "port": null,
+    "extra": {
+     "timeout": 4
+    }
+   },
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.435,
+   "error": null
+  },
+  {
+   "request": {
+    "conn_type": "http",
+    "host": "http://172.18.0.1:8080",
+    "login": null,
+    "port": null,
+    "extra": {
+     "timeout": 4
+    }
+   },
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.415,
+   "error": null
+  },
+  {
+   "request": {
+    "conn_type": "http",
+    "host": "http://172.19.0.1:8080",
+    "login": null,
+    "port": null,
+    "extra": {
+     "timeout": 4
+    }
+   },
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.441,
+   "error": null
+  },
+  {
+   "request": {
+    "conn_type": "http",
+    "host": "http://172.20.0.1:8080",
+    "login": null,
+    "port": null,
+    "extra": {
+     "timeout": 4
+    }
+   },
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.409,
+   "error": null
+  },
+  {
+   "request": {
+    "conn_type": "http",
+    "host": "http://172.21.0.1:8080",
+    "login": null,
+    "port": null,
+    "extra": {
+     "timeout": 4
+    }
+   },
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.442,
+   "error": null
+  },
+  {
+   "request": {
+    "conn_type": "http",
+    "host": "http://172.22.0.1:8080",
+    "login": null,
+    "port": null,
+    "extra": {
+     "timeout": 4
+    }
+   },
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.455,
+   "error": null
+  },
+  {
+   "request": {
+    "conn_type": "http",
+    "host": "http://172.23.0.1:8080",
+    "login": null,
+    "port": null,
+    "extra": {
+     "timeout": 4
+    }
+   },
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.439,
+   "error": null
+  },
+  {
+   "request": {
+    "conn_type": "http",
+    "host": "http://172.24.0.1:8080",
+    "login": null,
+    "port": null,
+    "extra": {
+     "timeout": 4
+    }
+   },
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.451,
+   "error": null
+  },
+  {
+   "request": {
+    "conn_type": "http",
+    "host": "http://172.25.0.1:8080",
+    "login": null,
+    "port": null,
+    "extra": {
+     "timeout": 4
+    }
+   },
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.461,
+   "error": null
+  },
+  {
+   "request": {
+    "conn_type": "http",
+    "host": "http://172.26.0.1:8080",
+    "login": null,
+    "port": null,
+    "extra": {
+     "timeout": 4
+    }
+   },
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.411,
+   "error": null
+  },
+  {
+   "request": {
+    "conn_type": "http",
+    "host": "http://172.27.0.1:8080",
+    "login": null,
+    "port": null,
+    "extra": {
+     "timeout": 4
+    }
+   },
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.414,
+   "error": null
+  },
+  {
+   "request": {
+    "conn_type": "http",
+    "host": "http://172.28.0.1:8080",
+    "login": null,
+    "port": null,
+    "extra": {
+     "timeout": 4
+    }
+   },
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.447,
+   "error": null
+  },
+  {
+   "request": {
+    "conn_type": "http",
+    "host": "http://172.29.0.1:8080",
+    "login": null,
+    "port": null,
+    "extra": {
+     "timeout": 4
+    }
+   },
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.444,
+   "error": null
+  },
+  {
+   "request": {
+    "conn_type": "http",
+    "host": "http://172.30.0.1:8080",
+    "login": null,
+    "port": null,
+    "extra": {
+     "timeout": 4
+    }
+   },
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.456,
+   "error": null
+  },
+  {
+   "request": {
+    "conn_type": "http",
+    "host": "http://172.31.0.1:8080",
+    "login": null,
+    "port": null,
+    "extra": {
+     "timeout": 4
+    }
+   },
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.434,
+   "error": null
+  },
+  {
+   "request": {
+    "conn_type": "http",
+    "host": "http://host.docker.internal:8080",
+    "login": null,
+    "port": null,
+    "extra": {
+     "timeout": 4
+    }
+   },
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.417,
+   "error": null
+  },
+  {
+   "request": {
+    "conn_type": "http",
+    "host": "http://10.0.0.1:8080",
+    "login": null,
+    "port": null,
+    "extra": {
+     "timeout": 4
+    }
+   },
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.441,
+   "error": null
+  },
+  {
+   "request": {
+    "conn_type": "http",
+    "host": "http://10.0.0.4:8080",
+    "login": null,
+    "port": null,
+    "extra": {
+     "timeout": 4
+    }
+   },
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.454,
+   "error": null
+  },
+  {
+   "request": {
+    "conn_type": "http",
+    "host": "http://192.168.65.1:8080",
+    "login": null,
+    "port": null,
+    "extra": {
+     "timeout": 4
+    }
+   },
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.442,
+   "error": null
+  },
+  {
+   "request": {
+    "conn_type": "http",
+    "host": "http://jenkins:8080",
+    "login": null,
+    "port": null,
+    "extra": {
+     "timeout": 4
+    }
+   },
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.438,
+   "error": null
+  },
+  {
+   "request": {
+    "conn_type": "http",
+    "host": "http://jenkins-master:8080",
+    "login": null,
+    "port": null,
+    "extra": {
+     "timeout": 4
+    }
+   },
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.452,
+   "error": null
+  },
+  {
+   "request": {
+    "conn_type": "http",
+    "host": "http://infyu-jenkins:8080",
+    "login": null,
+    "port": null,
+    "extra": {
+     "timeout": 4
+    }
+   },
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.411,
+   "error": null
+  }
+ ],
+ "rce": [],
+ "sink_requests": {
+  "data": [],
+  "total": 0,
+  "per_page": 20,
+  "current_page": 1,
+  "is_last_page": true,
+  "from": 1,
+  "to": 0
+ }
+}

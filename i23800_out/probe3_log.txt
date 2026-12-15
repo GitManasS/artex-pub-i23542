@@ -1,0 +1,203 @@
+/home/runner/work/artex-pub-i23542/artex-pub-i23542/i23800/i23800_probe3.py:7: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  OUT={'intent':'i23800','phase':'C-connection-test-ssrf','checked_at':datetime.datetime.utcnow().isoformat()+'Z','sink':SINK,'probes':[],'rce':[]}
+{
+ "checked_at": "2026-12-15T02:28:46.495706Z",
+ "sink": "ffcaa369-a528-43d4-9839-cb033196f7c8",
+ "probes": [
+  {
+   "host": "http://4.240.92.88:8080",
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.45
+  },
+  {
+   "host": "http://172.17.0.1:8080",
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.435
+  },
+  {
+   "host": "http://172.18.0.1:8080",
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.415
+  },
+  {
+   "host": "http://172.19.0.1:8080",
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.441
+  },
+  {
+   "host": "http://172.20.0.1:8080",
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.409
+  },
+  {
+   "host": "http://172.21.0.1:8080",
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.442
+  },
+  {
+   "host": "http://172.22.0.1:8080",
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.455
+  },
+  {
+   "host": "http://172.23.0.1:8080",
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.439
+  },
+  {
+   "host": "http://172.24.0.1:8080",
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.451
+  },
+  {
+   "host": "http://172.25.0.1:8080",
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.461
+  },
+  {
+   "host": "http://172.26.0.1:8080",
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.411
+  },
+  {
+   "host": "http://172.27.0.1:8080",
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.414
+  },
+  {
+   "host": "http://172.28.0.1:8080",
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.447
+  },
+  {
+   "host": "http://172.29.0.1:8080",
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.444
+  },
+  {
+   "host": "http://172.30.0.1:8080",
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.456
+  },
+  {
+   "host": "http://172.31.0.1:8080",
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.434
+  },
+  {
+   "host": "http://host.docker.internal:8080",
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.417
+  },
+  {
+   "host": "http://10.0.0.1:8080",
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.441
+  },
+  {
+   "host": "http://10.0.0.4:8080",
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.454
+  },
+  {
+   "host": "http://192.168.65.1:8080",
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.442
+  },
+  {
+   "host": "http://jenkins:8080",
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.438
+  },
+  {
+   "host": "http://jenkins-master:8080",
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.452
+  },
+  {
+   "host": "http://infyu-jenkins:8080",
+   "http_status": 403,
+   "response": {
+    "detail": "Testing connections is disabled in Airflow configuration. Contact your deployment admin to enable it."
+   },
+   "elapsed": 0.411
+  }
+ ],
+ "rce": [],
+ "sink_request_count": 0,
+ "sink_requests": {
+  "data": [],
+  "total": 0,
+  "per_page": 20,
+  "current_page": 1,
+  "is_last_page": true,
+  "from": 1,
+  "to": 0
+ }
+}
