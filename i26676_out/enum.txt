@@ -1,0 +1,2839 @@
+### DATE
+Tue Dec 15 09:57:01 UTC 2026
+### ID
+uid=0(root) gid=0(root) groups=0(root)
+Infyu-Production
+Linux Infyu-Production 6.14.0-1017-azure #17~24.04.1-Ubuntu SMP Mon Dec  1 20:10:50 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux
+### IP ADDR
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+1: lo    inet6 ::1/128 scope host noprefixroute \       valid_lft forever preferred_lft forever
+2: eth0    inet 10.6.0.4/24 metric 100 brd 10.6.0.255 scope global eth0\       valid_lft forever preferred_lft forever
+2: eth0    inet6 fe80::7eed:8dff:fe26:d019/64 scope link \       valid_lft forever preferred_lft forever
+4: docker0    inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0\       valid_lft forever preferred_lft forever
+4: docker0    inet6 fe80::805b:83ff:fe40:43ab/64 scope link \       valid_lft forever preferred_lft forever
+5: br-f3ceb02da322    inet 172.20.0.1/16 brd 172.20.255.255 scope global br-f3ceb02da322\       valid_lft forever preferred_lft forever
+5: br-f3ceb02da322    inet6 fe80::f0b0:8fff:feba:6b59/64 scope link \       valid_lft forever preferred_lft forever
+6: br-155a0083c34b    inet 172.21.0.1/16 brd 172.21.255.255 scope global br-155a0083c34b\       valid_lft forever preferred_lft forever
+6: br-155a0083c34b    inet6 fe80::6028:46ff:fe02:a844/64 scope link \       valid_lft forever preferred_lft forever
+7: br-25f7bb30330f    inet 172.18.0.1/16 brd 172.18.255.255 scope global br-25f7bb30330f\       valid_lft forever preferred_lft forever
+7: br-25f7bb30330f    inet6 fe80::a44c:baff:fe95:fdca/64 scope link \       valid_lft forever preferred_lft forever
+8: veth17442b6    inet6 fe80::5439:95ff:fe74:dfce/64 scope link \       valid_lft forever preferred_lft forever
+14: veth3528fdc    inet6 fe80::78bb:8aff:fe63:ea0/64 scope link \       valid_lft forever preferred_lft forever
+156: veth298c864    inet6 fe80::7c23:6fff:fe77:2a82/64 scope link \       valid_lft forever preferred_lft forever
+2902: vethe945fd6    inet6 fe80::1417:bff:fea2:d334/64 scope link \       valid_lft forever preferred_lft forever
+137216: veth525fcf9    inet6 fe80::469:2dff:fee4:c4ae/64 scope link \       valid_lft forever preferred_lft forever
+137224: veth156666d    inet6 fe80::1c61:2ff:fe4d:eec2/64 scope link \       valid_lft forever preferred_lft forever
+203952: br-44df2e2d7cd4    inet 172.19.0.1/16 brd 172.19.255.255 scope global br-44df2e2d7cd4\       valid_lft forever preferred_lft forever
+203952: br-44df2e2d7cd4    inet6 fe80::70e3:26ff:fe3c:b67c/64 scope link \       valid_lft forever preferred_lft forever
+203953: veth1ac4a92    inet6 fe80::740a:e8ff:fe63:5c72/64 scope link \       valid_lft forever preferred_lft forever
+605095: veth674e38e    inet6 fe80::58e1:31ff:fe17:280c/64 scope link \       valid_lft forever preferred_lft forever
+632483: br-49f08513e7e8    inet 172.22.0.1/16 brd 172.22.255.255 scope global br-49f08513e7e8\       valid_lft forever preferred_lft forever
+632483: br-49f08513e7e8    inet6 fe80::605e:abff:fe79:e0e4/64 scope link \       valid_lft forever preferred_lft forever
+632484: veth15653e5    inet6 fe80::cb:b6ff:fe6a:3c5e/64 scope link \       valid_lft forever preferred_lft forever
+680737: veth4af60dd    inet6 fe80::6c29:98ff:fe74:7159/64 scope link \       valid_lft forever preferred_lft forever
+681371: veth0adb608    inet6 fe80::2405:dfff:fe15:7975/64 scope link \       valid_lft forever preferred_lft forever
+681373: veth91928f9    inet6 fe80::e466:38ff:fe08:4fb/64 scope link \       valid_lft forever preferred_lft forever
+681381: veth3cac354    inet6 fe80::e011:35ff:fe35:1d91/64 scope link \       valid_lft forever preferred_lft forever
+default via 10.6.0.1 dev eth0 proto dhcp src 10.6.0.4 metric 100 
+10.6.0.0/24 dev eth0 proto kernel scope link src 10.6.0.4 metric 100 
+10.6.0.1 dev eth0 proto dhcp scope link src 10.6.0.4 metric 100 
+168.63.129.16 via 10.6.0.1 dev eth0 proto dhcp src 10.6.0.4 metric 100 
+169.254.169.254 via 10.6.0.1 dev eth0 proto dhcp src 10.6.0.4 metric 100 
+172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 
+172.18.0.0/16 dev br-25f7bb30330f proto kernel scope link src 172.18.0.1 
+172.19.0.0/16 dev br-44df2e2d7cd4 proto kernel scope link src 172.19.0.1 
+172.20.0.0/16 dev br-f3ceb02da322 proto kernel scope link src 172.20.0.1 
+172.21.0.0/16 dev br-155a0083c34b proto kernel scope link src 172.21.0.1 
+172.22.0.0/16 dev br-49f08513e7e8 proto kernel scope link src 172.22.0.1 
+### HOSTS
+127.0.0.1 localhost
+
+# The following lines are desirable for IPv6 capable hosts
+::1 ip6-localhost ip6-loopback
+fe00::0 ip6-localnet
+ff00::0 ip6-mcastprefix
+ff02::1 ip6-allnodes
+ff02::2 ip6-allrouters
+ff02::3 ip6-allhosts
+### SS HOST
+LISTEN 0      511          0.0.0.0:443   0.0.0.0:* users:(("nginx",pid=3882532,fd=5),("nginx",pid=1079926,fd=5),("nginx",pid=1079925,fd=5),("nginx",pid=1079924,fd=5),("nginx",pid=1079923,fd=5))     
+LISTEN 0      128          0.0.0.0:8502  0.0.0.0:* users:(("python",pid=554344,fd=7))                                                                                                                 
+LISTEN 0      128          0.0.0.0:8501  0.0.0.0:* users:(("python",pid=554345,fd=7))                                                                                                                 
+LISTEN 0      511          0.0.0.0:80    0.0.0.0:* users:(("nginx",pid=3882532,fd=6),("nginx",pid=1079926,fd=6),("nginx",pid=1079925,fd=6),("nginx",pid=1079924,fd=6),("nginx",pid=1079923,fd=6))     
+LISTEN 0      2048         0.0.0.0:8242  0.0.0.0:* users:(("python3",pid=554661,fd=7))                                                                                                                
+LISTEN 0      2048         0.0.0.0:8241  0.0.0.0:* users:(("uvicorn",pid=554551,fd=7))                                                                                                                
+LISTEN 0      2048         0.0.0.0:8240  0.0.0.0:* users:(("python3",pid=554560,fd=7))                                                                                                                
+LISTEN 0      511          0.0.0.0:8239  0.0.0.0:* users:(("node /usr/lib/n",pid=554525,fd=20))                                                                                                       
+LISTEN 0      2048         0.0.0.0:8237  0.0.0.0:* users:(("uvicorn",pid=554530,fd=7))                                                                                                                
+LISTEN 0      4096         0.0.0.0:22    0.0.0.0:* users:(("sshd",pid=783885,fd=3),("systemd",pid=1,fd=233))                                                                                          
+LISTEN 0      4096         0.0.0.0:1444  0.0.0.0:* users:(("docker-proxy",pid=99510,fd=7))                                                                                                            
+LISTEN 0      511          0.0.0.0:1415  0.0.0.0:* users:(("node /usr/lib/n",pid=554496,fd=20))                                                                                                       
+LISTEN 0      511          0.0.0.0:1414  0.0.0.0:* users:(("node",pid=896347,fd=19))                                                                                                                  
+LISTEN 0      511          0.0.0.0:1405  0.0.0.0:* users:(("node /usr/lib/n",pid=700628,fd=20))                                                                                                       
+LISTEN 0      4096      127.0.0.54:53    0.0.0.0:* users:(("systemd-resolve",pid=3882197,fd=17))                                                                                                      
+LISTEN 0      4096         0.0.0.0:3010  0.0.0.0:* users:(("docker-proxy",pid=1365822,fd=7))                                                                                                          
+LISTEN 0      4096         0.0.0.0:3003  0.0.0.0:* users:(("docker-proxy",pid=4112888,fd=7))                                                                                                          
+LISTEN 0      4096         0.0.0.0:3002  0.0.0.0:* users:(("docker-proxy",pid=1374171,fd=7))                                                                                                          
+LISTEN 0      4096         0.0.0.0:3007  0.0.0.0:* users:(("docker-proxy",pid=2153,fd=7))                                                                                                             
+LISTEN 0      4096         0.0.0.0:4067  0.0.0.0:* users:(("docker-proxy",pid=1295793,fd=7))                                                                                                          
+LISTEN 0      64           0.0.0.0:4066  0.0.0.0:* users:(("python",pid=554678,fd=7))                                                                                                                 
+LISTEN 0      4096   127.0.0.53%lo:53    0.0.0.0:* users:(("systemd-resolve",pid=3882197,fd=15))                                                                                                      
+LISTEN 0      128          0.0.0.0:3122  0.0.0.0:* users:(("python",pid=554613,fd=4))                                                                                                                 
+LISTEN 0      2048         0.0.0.0:5111  0.0.0.0:* users:(("python3",pid=555049,fd=8),("python3",pid=555045,fd=8),("python3",pid=555035,fd=8),("python3",pid=555034,fd=8),("python3",pid=554343,fd=8))
+LISTEN 0      4096         0.0.0.0:5011  0.0.0.0:* users:(("docker-proxy",pid=914300,fd=7))                                                                                                           
+LISTEN 0      511          0.0.0.0:5009  0.0.0.0:* users:(("node /usr/lib/n",pid=554388,fd=19))                                                                                                       
+LISTEN 0      128          0.0.0.0:5002  0.0.0.0:* users:(("python",pid=2639,fd=3))                                                                                                                   
+LISTEN 0      2048         0.0.0.0:5001  0.0.0.0:* users:(("python",pid=936972,fd=6),("python",pid=936961,fd=6),("python",pid=554349,fd=6))                                                           
+LISTEN 0      511          0.0.0.0:5000  0.0.0.0:* users:(("node",pid=914561,fd=19))                                                                                                                  
+LISTEN 0      128          0.0.0.0:5006  0.0.0.0:* users:(("python",pid=554374,fd=4))                                                                                                                 
+LISTEN 0      128          0.0.0.0:5005  0.0.0.0:* users:(("python",pid=555175,fd=7),("python",pid=555175,fd=6),("python",pid=554367,fd=6))                                                           
+LISTEN 0      4096         0.0.0.0:5004  0.0.0.0:* users:(("docker-proxy",pid=850302,fd=7))                                                                                                           
+LISTEN 0      4096         0.0.0.0:21115 0.0.0.0:* users:(("docker-proxy",pid=3358506,fd=7))                                                                                                          
+LISTEN 0      4096         0.0.0.0:21119 0.0.0.0:* users:(("docker-proxy",pid=2487,fd=7))                                                                                                             
+LISTEN 0      4096         0.0.0.0:21118 0.0.0.0:* users:(("docker-proxy",pid=3358548,fd=7))                                                                                                          
+LISTEN 0      4096         0.0.0.0:21117 0.0.0.0:* users:(("docker-proxy",pid=2471,fd=7))                                                                                                             
+LISTEN 0      4096         0.0.0.0:21116 0.0.0.0:* users:(("docker-proxy",pid=3358521,fd=7))                                                                                                          
+LISTEN 0      511          0.0.0.0:6019  0.0.0.0:* users:(("http-server",pid=555007,fd=18))                                                                                                           
+LISTEN 0      511          0.0.0.0:6024  0.0.0.0:* users:(("node /usr/lib/n",pid=554477,fd=20))                                                                                                       
+LISTEN 0      511          0.0.0.0:6006  0.0.0.0:* users:(("node /usr/lib/n",pid=554391,fd=20))                                                                                                       
+LISTEN 0      511          0.0.0.0:6011  0.0.0.0:* users:(("node /home/azur",pid=1013370,fd=21))                                                                                                      
+LISTEN 0      128          0.0.0.0:5333  0.0.0.0:* users:(("python",pid=554346,fd=4))                                                                                                                 
+LISTEN 0      2048         0.0.0.0:7099  0.0.0.0:* users:(("python",pid=554677,fd=7))                                                                                                                 
+LISTEN 0      2048         0.0.0.0:7078  0.0.0.0:* users:(("python",pid=554634,fd=7))                                                                                                                 
+LISTEN 0      2048         0.0.0.0:7080  0.0.0.0:* users:(("python",pid=554672,fd=7))                                                                                                                 
+LISTEN 0      511          0.0.0.0:7053  0.0.0.0:* users:(("node /usr/lib/n",pid=554596,fd=20))                                                                                                       
+LISTEN 0      511          0.0.0.0:7011  0.0.0.0:* users:(("node /usr/lib/n",pid=554631,fd=20))                                                                                                       
+LISTEN 0      511          0.0.0.0:7008  0.0.0.0:* users:(("node /usr/lib/n",pid=554352,fd=20))                                                                                                       
+LISTEN 0      511          0.0.0.0:7002  0.0.0.0:* users:(("node /usr/lib/n",pid=554574,fd=20))                                                                                                       
+LISTEN 0      2048         0.0.0.0:7000  0.0.0.0:* users:(("python",pid=1032409,fd=6),("python",pid=934089,fd=6),("python",pid=840805,fd=6))                                                          
+LISTEN 0      511          0.0.0.0:7007  0.0.0.0:* users:(("node /home/azur",pid=849036,fd=23))                                                                                                       
+LISTEN 0      4096         0.0.0.0:6379  0.0.0.0:* users:(("docker-proxy",pid=553498,fd=7))                                                                                                           
+LISTEN 0      4096         0.0.0.0:8085  0.0.0.0:* users:(("docker-proxy",pid=913628,fd=7))                                                                                                           
+LISTEN 0      4096         0.0.0.0:8084  0.0.0.0:* users:(("docker-proxy",pid=915732,fd=7))                                                                                                           
+LISTEN 0      4096               *:9000        *:* users:(("nginx-ui",pid=726,fd=6))                                                                                                                  
+LISTEN 0      511             [::]:443      [::]:* users:(("nginx",pid=3882532,fd=7),("nginx",pid=1079926,fd=7),("nginx",pid=1079925,fd=7),("nginx",pid=1079924,fd=7),("nginx",pid=1079923,fd=7))     
+LISTEN 0      511             [::]:80       [::]:* users:(("nginx",pid=3882532,fd=8),("nginx",pid=1079926,fd=8),("nginx",pid=1079925,fd=8),("nginx",pid=1079924,fd=8),("nginx",pid=1079923,fd=8))     
+LISTEN 0      511                *:8238        *:* users:(("node /home/azur",pid=899852,fd=30))                                                                                                       
+LISTEN 0      4096            [::]:22       [::]:* users:(("sshd",pid=783885,fd=4),("systemd",pid=1,fd=234))                                                                                          
+LISTEN 0      4096            [::]:1444     [::]:* users:(("docker-proxy",pid=99517,fd=7))                                                                                                            
+LISTEN 0      4096            [::]:3010     [::]:* users:(("docker-proxy",pid=1365829,fd=7))                                                                                                          
+LISTEN 0      4096            [::]:3003     [::]:* users:(("docker-proxy",pid=4112901,fd=7))                                                                                                          
+LISTEN 0      4096            [::]:3002     [::]:* users:(("docker-proxy",pid=1374183,fd=7))                                                                                                          
+LISTEN 0      511                *:3000        *:* users:(("node",pid=554381,fd=19))                                                                                                                  
+LISTEN 0      4096            [::]:3007     [::]:* users:(("docker-proxy",pid=2161,fd=7))                                                                                                             
+LISTEN 0      4096            [::]:4067     [::]:* users:(("docker-proxy",pid=1295800,fd=7))                                                                                                          
+LISTEN 0      511                *:3460        *:* users:(("node /home/azur",pid=847862,fd=20))                                                                                                       
+LISTEN 0      4096            [::]:5011     [::]:* users:(("docker-proxy",pid=914306,fd=7))                                                                                                           
+LISTEN 0      511                *:5007        *:* users:(("node /home/azur",pid=899566,fd=20))                                                                                                       
+LISTEN 0      4096            [::]:5004     [::]:* users:(("docker-proxy",pid=850309,fd=7))                                                                                                           
+LISTEN 0      4096            [::]:21115    [::]:* users:(("docker-proxy",pid=3358513,fd=7))                                                                                                          
+LISTEN 0      4096            [::]:21119    [::]:* users:(("docker-proxy",pid=2495,fd=7))                                                                                                             
+LISTEN 0      4096            [::]:21118    [::]:* users:(("docker-proxy",pid=3358557,fd=7))                                                                                                          
+LISTEN 0      4096            [::]:21117    [::]:* users:(("docker-proxy",pid=2478,fd=7))                                                                                                             
+LISTEN 0      4096            [::]:21116    [::]:* users:(("docker-proxy",pid=3358527,fd=7))                                                                                                          
+LISTEN 0      511                *:6018        *:* users:(("node /home/azur",pid=554420,fd=20))                                                                                                       
+LISTEN 0      511                *:6023        *:* users:(("node /home/azur",pid=899762,fd=23))                                                                                                       
+LISTEN 0      511                *:6022        *:* users:(("node",pid=554446,fd=19))                                                                                                                  
+LISTEN 0      511                *:6021        *:* users:(("node",pid=899671,fd=22))                                                                                                                  
+LISTEN 0      511                *:6005        *:* users:(("node /home/azur",pid=554390,fd=20))                                                                                                       
+LISTEN 0      511                *:6010        *:* users:(("node",pid=554512,fd=19))                                                                                                                  
+LISTEN 0      511                *:6012        *:* users:(("node",pid=554772,fd=18))                                                                                                                  
+LISTEN 0      511                *:5555        *:* users:(("node",pid=914001,fd=36))                                                                                                                  
+LISTEN 0      511                *:7052        *:* users:(("node",pid=900062,fd=22))                                                                                                                  
+LISTEN 0      511                *:7010        *:* users:(("node",pid=900336,fd=18))                                                                                                                  
+LISTEN 0      511                *:7001        *:* users:(("node",pid=899956,fd=20))                                                                                                                  
+LISTEN 0      4096            [::]:6379     [::]:* users:(("docker-proxy",pid=553505,fd=7))                                                                                                           
+LISTEN 0      50                 *:8080        *:* users:(("java",pid=1079956,fd=9))                                                                                                                  
+LISTEN 0      4096            [::]:8085     [::]:* users:(("docker-proxy",pid=913634,fd=7))                                                                                                           
+LISTEN 0      4096            [::]:8084     [::]:* users:(("docker-proxy",pid=915737,fd=7))                                                                                                           
+### DOCKER PS
+NAMES                                           IMAGE                                       STATUS                        PORTS
+hrms-backend-container                          hrms-backend                                Up 17 hours                   
+hrms-backend-staging-container                  hrms-backend-staging                        Up 17 hours                   5000/tcp, 0.0.0.0:5011->5011/tcp, [::]:5011->5011/tcp
+data-visualiser-backend-container-production    data-visualiser-backend-image-production    Up 17 hours                   0.0.0.0:8085->8085/tcp, [::]:8085->8085/tcp
+s3-model-push                                   infyus3modelpush-uploader                   Up 23 hours                   0.0.0.0:5004->5004/tcp, [::]:5004->5004/tcp
+data-visualiser-frontend-container-production   data-visualiser-frontend-image-production   Restarting (0) 1 second ago   
+kyoth-milk-mock-milk-mock-api-1                 kyoth-milk-mock-milk-mock-api               Up 2 weeks                    0.0.0.0:4067->8000/tcp, [::]:4067->8000/tcp
+data-visualiser-backend-container-staging       data-visualiser-backend-image-staging       Up 17 hours                   0.0.0.0:8084->8084/tcp, [::]:8084->8084/tcp, 8085/tcp
+airflow-dags-sleek-airflow-1                    sleek-airflow:latest                        Up 5 months                   0.0.0.0:1444->8080/tcp, [::]:1444->8080/tcp
+hrms-backend-container-old-key                  hrms-backend                                Exited (1) 17 hours ago       
+hrms-backend-staging-container-old-key          hrms-backend-staging                        Exited (1) 17 hours ago       
+hrms-frontend-container                         hrms-frontend                               Up 6 months                   0.0.0.0:3002->3000/tcp, [::]:3002->3000/tcp
+hrms-frontend-staging-container                 hrms-frontend-staging                       Up 6 months                   0.0.0.0:3010->3000/tcp, [::]:3010->3000/tcp
+infyutrack-backend-container                    infyutrack-backend-image                    Up 17 hours                   
+infyutrack-frontend-container                   infyutrack-frontend-image                   Up 8 months                   0.0.0.0:3003->80/tcp, [::]:3003->80/tcp
+infyutrack-redis                                redis:alpine                                Up 11 months                  0.0.0.0:6379->6379/tcp, [::]:6379->6379/tcp
+hbbs                                            rustdesk/rustdesk-server:latest             Up 3 weeks                    0.0.0.0:21115-21116->21115-21116/tcp, [::]:21115-21116->21115-21116/tcp, 0.0.0.0:21118->21118/tcp, [::]:21118->21118/tcp, 0.0.0.0:21116->21116/udp, [::]:21116->21116/udp
+hbbr                                            rustdesk/rustdesk-server:latest             Up 11 months                  0.0.0.0:21117->21117/tcp, [::]:21117->21117/tcp, 0.0.0.0:21119->21119/tcp, [::]:21119->21119/tcp
+tpcheck-ml-container                            tpcheck-ml-image                            Up 11 months                  
+excalidraw                                      infyu_whiteboard_excalidraw                 Up 11 months                  0.0.0.0:3007->80/tcp, [::]:3007->80/tcp
+### DOCKER NETWORKS
+NETWORK ID     NAME                           DRIVER    SCOPE
+44df2e2d7cd4   airflow-dags_default           bridge    local
+f72d541d1aec   bridge                         bridge    local
+163dd151bdd6   host                           host      local
+25f7bb30330f   infyu_whiteboard_default       bridge    local
+155a0083c34b   infyus3modelpush_default       bridge    local
+49f08513e7e8   kyoth-milk-mock_default        bridge    local
+6711665aad85   none                           null      local
+f3ceb02da322   rustdesk-server_rustdesk-net   bridge    local
+[
+    {
+        "Name": "airflow-dags_default",
+        "Id": "44df2e2d7cd49b0ee4cda961b69a3cc86c74684405c95383b89f7ec5c6ecce27",
+        "Created": "2026-07-02T10:01:04.321185959Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "172.19.0.0/16",
+                    "Gateway": "172.19.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Containers": {
+            "3e7f1cedf19ab30be2ffbc17bf9b1af3e478d0f420a6263c7f9ee3feffe73718": {
+                "Name": "airflow-dags-sleek-airflow-1",
+                "EndpointID": "e591fc4581a9b0295236a9d08fb9f52e5dc85b00f435b274b4946a62afbeb3d5",
+                "MacAddress": "9e:8e:fb:ae:9d:d5",
+                "IPv4Address": "172.19.0.2/16",
+                "IPv6Address": ""
+            }
+        },
+        "Options": {},
+        "Labels": {
+            "com.docker.compose.config-hash": "4e0c7e2c75af412439f77958bab3f8aa4e46c32e578ada9ce3d23b6b239136d5",
+            "com.docker.compose.network": "default",
+            "com.docker.compose.project": "airflow-dags",
+            "com.docker.compose.version": "2.38.2"
+        }
+    }
+]
+[
+    {
+        "Name": "bridge",
+        "Id": "f72d541d1aeccf439ca56ca11504af5fd92b8d48140df0c7c0d7793a57b8bca6",
+        "Created": "2025-12-23T07:36:24.823825237Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "172.17.0.0/16",
+                    "Gateway": "172.17.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Containers": {
+            "0386110a7d758970ff530e5c0c2eee35e280e522b07a892f487878328eb06b12": {
+                "Name": "hrms-frontend-staging-container",
+                "EndpointID": "5711d61c72cf8845c893e4891cce33cc6e147b775fbf94cfea1ab52fa2ac4114",
+                "MacAddress": "0e:82:e8:27:50:29",
+                "IPv4Address": "172.17.0.7/16",
+                "IPv6Address": ""
+            },
+            "10e75f3393295ac54f75a3f24c7246521ae75f5959db26ab4098da2e6e04326c": {
+                "Name": "hrms-frontend-container",
+                "EndpointID": "a334ca9e35012cd5422f9dc0723293b9f88c4db1f07e5be49af3fd07805b0e1b",
+                "MacAddress": "de:67:2c:c7:66:6d",
+                "IPv4Address": "172.17.0.5/16",
+                "IPv6Address": ""
+            },
+            "576935f0dbe6bb695347784149318b364ee30f49528b0c24102cd532f076f58c": {
+                "Name": "infyutrack-redis",
+                "EndpointID": "65b2326b03615238c11f9333d63646293a450c06c265cfcc1e7398e9dcb1e2be",
+                "MacAddress": "ba:f5:4e:2e:07:60",
+                "IPv4Address": "172.17.0.6/16",
+                "IPv6Address": ""
+            },
+            "b0a0c3eaa25af04499c6c7c98f889ed95fabb173acaf397fbf0ab40bd40fc9e6": {
+                "Name": "hrms-backend-staging-container",
+                "EndpointID": "2d84fbcec0d645f8a10897db930b7d1c0badff9160acaf1e2dbe218c40f4f1f6",
+                "MacAddress": "c6:8a:81:1c:ce:aa",
+                "IPv4Address": "172.17.0.8/16",
+                "IPv6Address": ""
+            },
+            "c1c853e0da6949c2ba5d5791ba142bed4a091fb5b3b73647f39f16967204b3ec": {
+                "Name": "infyutrack-frontend-container",
+                "EndpointID": "e7c6a80a5c269052c8f97d001ceed1d03a957a092c26b585df32f72eeeb9730c",
+                "MacAddress": "aa:ac:23:4d:74:dc",
+                "IPv4Address": "172.17.0.2/16",
+                "IPv6Address": ""
+            },
+            "ca8b0d0546b0c7b2c00a4fb362b4289a33b6e8df26aeef707580daf4a8d0e52e": {
+                "Name": "data-visualiser-backend-container-staging",
+                "EndpointID": "73288d538d95ec143a488c2096a9f26ae4a669f09b6964d34c766a5a18cf1160",
+                "MacAddress": "e6:57:5f:ed:5d:38",
+                "IPv4Address": "172.17.0.3/16",
+                "IPv6Address": ""
+            },
+            "e40679bfea75ee2496114987c1699a66bfd9f98e08d48ea05e966a45a25f8201": {
+                "Name": "data-visualiser-backend-container-production",
+                "EndpointID": "7ebb312f88ee12542ff9cb0dc908b48c7dd0ebd2ca38f14bccad9132b9298ef3",
+                "MacAddress": "02:46:8d:0d:6e:77",
+                "IPv4Address": "172.17.0.4/16",
+                "IPv6Address": ""
+            }
+        },
+        "Options": {
+            "com.docker.network.bridge.default_bridge": "true",
+            "com.docker.network.bridge.enable_icc": "true",
+            "com.docker.network.bridge.enable_ip_masquerade": "true",
+            "com.docker.network.bridge.host_binding_ipv4": "0.0.0.0",
+            "com.docker.network.bridge.name": "docker0",
+            "com.docker.network.driver.mtu": "1500"
+        },
+        "Labels": {}
+    }
+]
+[
+    {
+        "Name": "host",
+        "Id": "163dd151bdd6cd73e6b00e6da4f4b55ed8b75c14ea52dcf2896f0a773e181b77",
+        "Created": "2025-04-28T09:28:52.482693507Z",
+        "Scope": "local",
+        "Driver": "host",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": null
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Containers": {
+            "560a578fe15f2db2c5b6aeb49798f23a92576e43c8cfb5a98b45e3782eb41f71": {
+                "Name": "infyutrack-backend-container",
+                "EndpointID": "4c4f17b2e47a709305cda21c053023233bf8b581be371c9ea6b6e1a94da580de",
+                "MacAddress": "",
+                "IPv4Address": "",
+                "IPv6Address": ""
+            },
+            "7e1cf4dbbb89923b920162c2c52f540b45f3e15c8dd71154405dabbde6c47f41": {
+                "Name": "hrms-backend-container",
+                "EndpointID": "e1e26b1dc07bf2c993a45026f4ed46bd82c93e1b616ef1926a95c08a755fb3fe",
+                "MacAddress": "",
+                "IPv4Address": "",
+                "IPv6Address": ""
+            },
+            "93dc905e36394163c8e46854e109a80e6397610fd259baf4b0b50a027a8c1576": {
+                "Name": "tpcheck-ml-container",
+                "EndpointID": "a00e8a62ab7ab4b077fe1616f1db4532eb47e45a0234cc00c7a8b6469ee20e69",
+                "MacAddress": "",
+                "IPv4Address": "",
+                "IPv6Address": ""
+            }
+        },
+        "Options": {},
+        "Labels": {}
+    }
+]
+[
+    {
+        "Name": "infyu_whiteboard_default",
+        "Id": "25f7bb30330f221aac9eecb290c75a8535ea265efc60713a3e6f4a2cfccaf5ba",
+        "Created": "2025-05-27T02:23:43.247792074Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "172.18.0.0/16",
+                    "Gateway": "172.18.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": true,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Containers": {
+            "aa9fbaf41e3318f5fa0ab70d80fb28b3647361161837ea73bda8a3320ef789db": {
+                "Name": "excalidraw",
+                "EndpointID": "52b37ec50e4e2301bfb413be77648f99476a4689845628796da4e29ef0964fe4",
+                "MacAddress": "1a:70:ac:f6:d1:3b",
+                "IPv4Address": "172.18.0.2/16",
+                "IPv6Address": ""
+            }
+        },
+        "Options": {},
+        "Labels": {
+            "com.docker.compose.network": "default",
+            "com.docker.compose.project": "infyu_whiteboard",
+            "com.docker.compose.version": "1.29.2"
+        }
+    }
+]
+[
+    {
+        "Name": "infyus3modelpush_default",
+        "Id": "155a0083c34ba65da1b9895b461b75b2795a887a6cfb62fcdc426d3aee0f4a3d",
+        "Created": "2025-09-15T12:03:52.455205187Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "172.21.0.0/16",
+                    "Gateway": "172.21.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": true,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Containers": {
+            "0f94ca3e70da0931b0b32aad529240662874358241e309388b4b00ddf5c22128": {
+                "Name": "s3-model-push",
+                "EndpointID": "ef3d47929e7e395796cde7d1c7eb4ef28a88e482fe1ef7449c6629c8564f6a66",
+                "MacAddress": "ce:d0:e9:b8:32:7e",
+                "IPv4Address": "172.21.0.2/16",
+                "IPv6Address": ""
+            }
+        },
+        "Options": {},
+        "Labels": {
+            "com.docker.compose.network": "default",
+            "com.docker.compose.project": "infyus3modelpush",
+            "com.docker.compose.version": "1.29.2"
+        }
+    }
+]
+[
+    {
+        "Name": "kyoth-milk-mock_default",
+        "Id": "49f08513e7e8aed9793567490bdc5b0a568b180b6d3a5625c066fdafbe361b5a",
+        "Created": "2026-11-27T19:13:56.577241047Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "172.22.0.0/16",
+                    "Gateway": "172.22.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Containers": {
+            "1bdced8b9d21b94f0edec11b4fba9497beda8b20383e91043667d229de1e6b7b": {
+                "Name": "kyoth-milk-mock-milk-mock-api-1",
+                "EndpointID": "d20353ff6698ccade2303e89e04bcf669f757896151eeffc6f8e5eb27317d312",
+                "MacAddress": "d2:97:18:58:8c:1b",
+                "IPv4Address": "172.22.0.2/16",
+                "IPv6Address": ""
+            }
+        },
+        "Options": {},
+        "Labels": {
+            "com.docker.compose.config-hash": "ec36be6f18bafe6048f29dff852f04c123256721123a562c84d5297425828047",
+            "com.docker.compose.network": "default",
+            "com.docker.compose.project": "kyoth-milk-mock",
+            "com.docker.compose.version": "2.38.2"
+        }
+    }
+]
+[
+    {
+        "Name": "none",
+        "Id": "6711665aad85ce0b1dee7fc9d93cfaec769866440e09e3e35733160769e53344",
+        "Created": "2025-04-28T09:28:52.473405775Z",
+        "Scope": "local",
+        "Driver": "null",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": null
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Containers": {},
+        "Options": {},
+        "Labels": {}
+    }
+]
+[
+    {
+        "Name": "rustdesk-server_rustdesk-net",
+        "Id": "f3ceb02da322b4c145290adeaa81e7b5e945e8b5f8d3fee5454e7a583249b8ea",
+        "Created": "2025-10-27T09:10:18.665241157Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "172.20.0.0/16",
+                    "Gateway": "172.20.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": true,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Containers": {
+            "58cefc756c4b13392c6f5a906476258d552ecc6ec3a8c5660965a7e8894cbca9": {
+                "Name": "hbbr",
+                "EndpointID": "6ba5be3d88425cb03cb353eee58cfee2a168ced2701be8529849cea4f43b6d0a",
+                "MacAddress": "5a:3a:1d:33:da:03",
+                "IPv4Address": "172.20.0.3/16",
+                "IPv6Address": ""
+            },
+            "cb82c2d25cf837d3da0f742e93085ea11baaa740c4fcd94dfb434df689cbe5b2": {
+                "Name": "hbbs",
+                "EndpointID": "bbe627eb9ecda9dd8d5d1d87553ad72fd12ebc01183f81a772afdca50ffdc757",
+                "MacAddress": "8a:88:94:9b:61:b7",
+                "IPv4Address": "172.20.0.2/16",
+                "IPv6Address": ""
+            }
+        },
+        "Options": {},
+        "Labels": {
+            "com.docker.compose.network": "rustdesk-net",
+            "com.docker.compose.project": "rustdesk-server",
+            "com.docker.compose.version": "1.29.2"
+        }
+    }
+]
+### CONTAINER NETNS
+=== CONTAINER hrms-backend-container pid=914538
+[hrms-backend-container] LISTEN 0      511          0.0.0.0:443   0.0.0.0:* users:(("nginx",pid=3882532,fd=5),("nginx",pid=1079926,fd=5),("nginx",pid=1079925,fd=5),("nginx",pid=1079924,fd=5),("nginx",pid=1079923,fd=5))     
+[hrms-backend-container] LISTEN 0      128          0.0.0.0:8502  0.0.0.0:* users:(("python",pid=554344,fd=7))                                                                                                                 
+[hrms-backend-container] LISTEN 0      128          0.0.0.0:8501  0.0.0.0:* users:(("python",pid=554345,fd=7))                                                                                                                 
+[hrms-backend-container] LISTEN 0      511          0.0.0.0:80    0.0.0.0:* users:(("nginx",pid=3882532,fd=6),("nginx",pid=1079926,fd=6),("nginx",pid=1079925,fd=6),("nginx",pid=1079924,fd=6),("nginx",pid=1079923,fd=6))     
+[hrms-backend-container] LISTEN 0      2048         0.0.0.0:8242  0.0.0.0:* users:(("python3",pid=554661,fd=7))                                                                                                                
+[hrms-backend-container] LISTEN 0      2048         0.0.0.0:8241  0.0.0.0:* users:(("uvicorn",pid=554551,fd=7))                                                                                                                
+[hrms-backend-container] LISTEN 0      2048         0.0.0.0:8240  0.0.0.0:* users:(("python3",pid=554560,fd=7))                                                                                                                
+[hrms-backend-container] LISTEN 0      511          0.0.0.0:8239  0.0.0.0:* users:(("node /usr/lib/n",pid=554525,fd=20))                                                                                                       
+[hrms-backend-container] LISTEN 0      2048         0.0.0.0:8237  0.0.0.0:* users:(("uvicorn",pid=554530,fd=7))                                                                                                                
+[hrms-backend-container] LISTEN 0      4096         0.0.0.0:22    0.0.0.0:* users:(("sshd",pid=783885,fd=3),("systemd",pid=1,fd=233))                                                                                          
+[hrms-backend-container] LISTEN 0      4096         0.0.0.0:1444  0.0.0.0:* users:(("docker-proxy",pid=99510,fd=7))                                                                                                            
+[hrms-backend-container] LISTEN 0      511          0.0.0.0:1415  0.0.0.0:* users:(("node /usr/lib/n",pid=554496,fd=20))                                                                                                       
+[hrms-backend-container] LISTEN 0      511          0.0.0.0:1414  0.0.0.0:* users:(("node",pid=896347,fd=19))                                                                                                                  
+[hrms-backend-container] LISTEN 0      511          0.0.0.0:1405  0.0.0.0:* users:(("node /usr/lib/n",pid=700628,fd=20))                                                                                                       
+[hrms-backend-container] LISTEN 0      4096      127.0.0.54:53    0.0.0.0:* users:(("systemd-resolve",pid=3882197,fd=17))                                                                                                      
+[hrms-backend-container] LISTEN 0      4096         0.0.0.0:3010  0.0.0.0:* users:(("docker-proxy",pid=1365822,fd=7))                                                                                                          
+[hrms-backend-container] LISTEN 0      4096         0.0.0.0:3003  0.0.0.0:* users:(("docker-proxy",pid=4112888,fd=7))                                                                                                          
+[hrms-backend-container] LISTEN 0      4096         0.0.0.0:3002  0.0.0.0:* users:(("docker-proxy",pid=1374171,fd=7))                                                                                                          
+[hrms-backend-container] LISTEN 0      4096         0.0.0.0:3007  0.0.0.0:* users:(("docker-proxy",pid=2153,fd=7))                                                                                                             
+[hrms-backend-container] LISTEN 0      4096         0.0.0.0:4067  0.0.0.0:* users:(("docker-proxy",pid=1295793,fd=7))                                                                                                          
+[hrms-backend-container] LISTEN 0      64           0.0.0.0:4066  0.0.0.0:* users:(("python",pid=554678,fd=7))                                                                                                                 
+[hrms-backend-container] LISTEN 0      4096   127.0.0.53%lo:53    0.0.0.0:* users:(("systemd-resolve",pid=3882197,fd=15))                                                                                                      
+[hrms-backend-container] LISTEN 0      128          0.0.0.0:3122  0.0.0.0:* users:(("python",pid=554613,fd=4))                                                                                                                 
+[hrms-backend-container] LISTEN 0      2048         0.0.0.0:5111  0.0.0.0:* users:(("python3",pid=555049,fd=8),("python3",pid=555045,fd=8),("python3",pid=555035,fd=8),("python3",pid=555034,fd=8),("python3",pid=554343,fd=8))
+[hrms-backend-container] LISTEN 0      4096         0.0.0.0:5011  0.0.0.0:* users:(("docker-proxy",pid=914300,fd=7))                                                                                                           
+[hrms-backend-container] LISTEN 0      511          0.0.0.0:5009  0.0.0.0:* users:(("node /usr/lib/n",pid=554388,fd=19))                                                                                                       
+[hrms-backend-container] LISTEN 0      128          0.0.0.0:5002  0.0.0.0:* users:(("python",pid=2639,fd=3))                                                                                                                   
+[hrms-backend-container] LISTEN 0      2048         0.0.0.0:5001  0.0.0.0:* users:(("python",pid=936972,fd=6),("python",pid=936961,fd=6),("python",pid=554349,fd=6))                                                           
+[hrms-backend-container] LISTEN 0      511          0.0.0.0:5000  0.0.0.0:* users:(("node",pid=914561,fd=19))                                                                                                                  
+[hrms-backend-container] LISTEN 0      128          0.0.0.0:5006  0.0.0.0:* users:(("python",pid=554374,fd=4))                                                                                                                 
+[hrms-backend-container] LISTEN 0      128          0.0.0.0:5005  0.0.0.0:* users:(("python",pid=555175,fd=7),("python",pid=555175,fd=6),("python",pid=554367,fd=6))                                                           
+[hrms-backend-container] LISTEN 0      4096         0.0.0.0:5004  0.0.0.0:* users:(("docker-proxy",pid=850302,fd=7))                                                                                                           
+[hrms-backend-container] LISTEN 0      4096         0.0.0.0:21115 0.0.0.0:* users:(("docker-proxy",pid=3358506,fd=7))                                                                                                          
+[hrms-backend-container] LISTEN 0      4096         0.0.0.0:21119 0.0.0.0:* users:(("docker-proxy",pid=2487,fd=7))                                                                                                             
+[hrms-backend-container] LISTEN 0      4096         0.0.0.0:21118 0.0.0.0:* users:(("docker-proxy",pid=3358548,fd=7))                                                                                                          
+[hrms-backend-container] LISTEN 0      4096         0.0.0.0:21117 0.0.0.0:* users:(("docker-proxy",pid=2471,fd=7))                                                                                                             
+[hrms-backend-container] LISTEN 0      4096         0.0.0.0:21116 0.0.0.0:* users:(("docker-proxy",pid=3358521,fd=7))                                                                                                          
+[hrms-backend-container] LISTEN 0      511          0.0.0.0:6019  0.0.0.0:* users:(("http-server",pid=555007,fd=18))                                                                                                           
+[hrms-backend-container] LISTEN 0      511          0.0.0.0:6024  0.0.0.0:* users:(("node /usr/lib/n",pid=554477,fd=20))                                                                                                       
+[hrms-backend-container] LISTEN 0      511          0.0.0.0:6006  0.0.0.0:* users:(("node /usr/lib/n",pid=554391,fd=20))                                                                                                       
+[hrms-backend-container] LISTEN 0      511          0.0.0.0:6011  0.0.0.0:* users:(("node /home/azur",pid=1013370,fd=21))                                                                                                      
+[hrms-backend-container] LISTEN 0      128          0.0.0.0:5333  0.0.0.0:* users:(("python",pid=554346,fd=4))                                                                                                                 
+[hrms-backend-container] LISTEN 0      2048         0.0.0.0:7099  0.0.0.0:* users:(("python",pid=554677,fd=7))                                                                                                                 
+[hrms-backend-container] LISTEN 0      2048         0.0.0.0:7078  0.0.0.0:* users:(("python",pid=554634,fd=7))                                                                                                                 
+[hrms-backend-container] LISTEN 0      2048         0.0.0.0:7080  0.0.0.0:* users:(("python",pid=554672,fd=7))                                                                                                                 
+[hrms-backend-container] LISTEN 0      511          0.0.0.0:7053  0.0.0.0:* users:(("node /usr/lib/n",pid=554596,fd=20))                                                                                                       
+[hrms-backend-container] LISTEN 0      511          0.0.0.0:7011  0.0.0.0:* users:(("node /usr/lib/n",pid=554631,fd=20))                                                                                                       
+[hrms-backend-container] LISTEN 0      511          0.0.0.0:7008  0.0.0.0:* users:(("node /usr/lib/n",pid=554352,fd=20))                                                                                                       
+[hrms-backend-container] LISTEN 0      511          0.0.0.0:7002  0.0.0.0:* users:(("node /usr/lib/n",pid=554574,fd=20))                                                                                                       
+[hrms-backend-container] LISTEN 0      2048         0.0.0.0:7000  0.0.0.0:* users:(("python",pid=1032409,fd=6),("python",pid=934089,fd=6),("python",pid=840805,fd=6))                                                          
+[hrms-backend-container] LISTEN 0      511          0.0.0.0:7007  0.0.0.0:* users:(("node /home/azur",pid=849036,fd=23))                                                                                                       
+[hrms-backend-container] LISTEN 0      4096         0.0.0.0:6379  0.0.0.0:* users:(("docker-proxy",pid=553498,fd=7))                                                                                                           
+[hrms-backend-container] LISTEN 0      4096         0.0.0.0:8085  0.0.0.0:* users:(("docker-proxy",pid=913628,fd=7))                                                                                                           
+[hrms-backend-container] LISTEN 0      4096         0.0.0.0:8084  0.0.0.0:* users:(("docker-proxy",pid=915732,fd=7))                                                                                                           
+[hrms-backend-container] LISTEN 0      4096               *:9000        *:* users:(("nginx-ui",pid=726,fd=6))                                                                                                                  
+[hrms-backend-container] LISTEN 0      511             [::]:443      [::]:* users:(("nginx",pid=3882532,fd=7),("nginx",pid=1079926,fd=7),("nginx",pid=1079925,fd=7),("nginx",pid=1079924,fd=7),("nginx",pid=1079923,fd=7))     
+[hrms-backend-container] LISTEN 0      511             [::]:80       [::]:* users:(("nginx",pid=3882532,fd=8),("nginx",pid=1079926,fd=8),("nginx",pid=1079925,fd=8),("nginx",pid=1079924,fd=8),("nginx",pid=1079923,fd=8))     
+[hrms-backend-container] LISTEN 0      511                *:8238        *:* users:(("node /home/azur",pid=899852,fd=30))                                                                                                       
+[hrms-backend-container] LISTEN 0      4096            [::]:22       [::]:* users:(("sshd",pid=783885,fd=4),("systemd",pid=1,fd=234))                                                                                          
+[hrms-backend-container] LISTEN 0      4096            [::]:1444     [::]:* users:(("docker-proxy",pid=99517,fd=7))                                                                                                            
+[hrms-backend-container] LISTEN 0      4096            [::]:3010     [::]:* users:(("docker-proxy",pid=1365829,fd=7))                                                                                                          
+[hrms-backend-container] LISTEN 0      4096            [::]:3003     [::]:* users:(("docker-proxy",pid=4112901,fd=7))                                                                                                          
+[hrms-backend-container] LISTEN 0      4096            [::]:3002     [::]:* users:(("docker-proxy",pid=1374183,fd=7))                                                                                                          
+[hrms-backend-container] LISTEN 0      511                *:3000        *:* users:(("node",pid=554381,fd=19))                                                                                                                  
+[hrms-backend-container] LISTEN 0      4096            [::]:3007     [::]:* users:(("docker-proxy",pid=2161,fd=7))                                                                                                             
+[hrms-backend-container] LISTEN 0      4096            [::]:4067     [::]:* users:(("docker-proxy",pid=1295800,fd=7))                                                                                                          
+[hrms-backend-container] LISTEN 0      511                *:3460        *:* users:(("node /home/azur",pid=847862,fd=20))                                                                                                       
+[hrms-backend-container] LISTEN 0      4096            [::]:5011     [::]:* users:(("docker-proxy",pid=914306,fd=7))                                                                                                           
+[hrms-backend-container] LISTEN 0      511                *:5007        *:* users:(("node /home/azur",pid=899566,fd=20))                                                                                                       
+[hrms-backend-container] LISTEN 0      4096            [::]:5004     [::]:* users:(("docker-proxy",pid=850309,fd=7))                                                                                                           
+[hrms-backend-container] LISTEN 0      4096            [::]:21115    [::]:* users:(("docker-proxy",pid=3358513,fd=7))                                                                                                          
+[hrms-backend-container] LISTEN 0      4096            [::]:21119    [::]:* users:(("docker-proxy",pid=2495,fd=7))                                                                                                             
+[hrms-backend-container] LISTEN 0      4096            [::]:21118    [::]:* users:(("docker-proxy",pid=3358557,fd=7))                                                                                                          
+[hrms-backend-container] LISTEN 0      4096            [::]:21117    [::]:* users:(("docker-proxy",pid=2478,fd=7))                                                                                                             
+[hrms-backend-container] LISTEN 0      4096            [::]:21116    [::]:* users:(("docker-proxy",pid=3358527,fd=7))                                                                                                          
+[hrms-backend-container] LISTEN 0      511                *:6018        *:* users:(("node /home/azur",pid=554420,fd=20))                                                                                                       
+[hrms-backend-container] LISTEN 0      511                *:6023        *:* users:(("node /home/azur",pid=899762,fd=23))                                                                                                       
+[hrms-backend-container] LISTEN 0      511                *:6022        *:* users:(("node",pid=554446,fd=19))                                                                                                                  
+[hrms-backend-container] LISTEN 0      511                *:6021        *:* users:(("node",pid=899671,fd=22))                                                                                                                  
+[hrms-backend-container] LISTEN 0      511                *:6005        *:* users:(("node /home/azur",pid=554390,fd=20))                                                                                                       
+[hrms-backend-container] LISTEN 0      511                *:6010        *:* users:(("node",pid=554512,fd=19))                                                                                                                  
+[hrms-backend-container] LISTEN 0      511                *:6012        *:* users:(("node",pid=554772,fd=18))                                                                                                                  
+[hrms-backend-container] LISTEN 0      511                *:5555        *:* users:(("node",pid=914001,fd=36))                                                                                                                  
+[hrms-backend-container] LISTEN 0      511                *:7052        *:* users:(("node",pid=900062,fd=22))                                                                                                                  
+[hrms-backend-container] LISTEN 0      511                *:7010        *:* users:(("node",pid=900336,fd=18))                                                                                                                  
+[hrms-backend-container] LISTEN 0      511                *:7001        *:* users:(("node",pid=899956,fd=20))                                                                                                                  
+[hrms-backend-container] LISTEN 0      4096            [::]:6379     [::]:* users:(("docker-proxy",pid=553505,fd=7))                                                                                                           
+[hrms-backend-container] LISTEN 0      50                 *:8080        *:* users:(("java",pid=1079956,fd=9))                                                                                                                  
+[hrms-backend-container] LISTEN 0      4096            [::]:8085     [::]:* users:(("docker-proxy",pid=913634,fd=7))                                                                                                           
+[hrms-backend-container] LISTEN 0      4096            [::]:8084     [::]:* users:(("docker-proxy",pid=915737,fd=7))                                                                                                           
+--- hrms-backend-container addrs
+[hrms-backend-container] 1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+[hrms-backend-container] 2: eth0    inet 10.6.0.4/24 metric 100 brd 10.6.0.255 scope global eth0\       valid_lft forever preferred_lft forever
+[hrms-backend-container] 4: docker0    inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0\       valid_lft forever preferred_lft forever
+[hrms-backend-container] 5: br-f3ceb02da322    inet 172.20.0.1/16 brd 172.20.255.255 scope global br-f3ceb02da322\       valid_lft forever preferred_lft forever
+[hrms-backend-container] 6: br-155a0083c34b    inet 172.21.0.1/16 brd 172.21.255.255 scope global br-155a0083c34b\       valid_lft forever preferred_lft forever
+[hrms-backend-container] 7: br-25f7bb30330f    inet 172.18.0.1/16 brd 172.18.255.255 scope global br-25f7bb30330f\       valid_lft forever preferred_lft forever
+[hrms-backend-container] 203952: br-44df2e2d7cd4    inet 172.19.0.1/16 brd 172.19.255.255 scope global br-44df2e2d7cd4\       valid_lft forever preferred_lft forever
+[hrms-backend-container] 632483: br-49f08513e7e8    inet 172.22.0.1/16 brd 172.22.255.255 scope global br-49f08513e7e8\       valid_lft forever preferred_lft forever
+--- hrms-backend-container routes
+[hrms-backend-container] default via 10.6.0.1 dev eth0 proto dhcp src 10.6.0.4 metric 100 
+[hrms-backend-container] 10.6.0.0/24 dev eth0 proto kernel scope link src 10.6.0.4 metric 100 
+[hrms-backend-container] 10.6.0.1 dev eth0 proto dhcp scope link src 10.6.0.4 metric 100 
+[hrms-backend-container] 168.63.129.16 via 10.6.0.1 dev eth0 proto dhcp src 10.6.0.4 metric 100 
+[hrms-backend-container] 169.254.169.254 via 10.6.0.1 dev eth0 proto dhcp src 10.6.0.4 metric 100 
+[hrms-backend-container] 172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 
+[hrms-backend-container] 172.18.0.0/16 dev br-25f7bb30330f proto kernel scope link src 172.18.0.1 
+[hrms-backend-container] 172.19.0.0/16 dev br-44df2e2d7cd4 proto kernel scope link src 172.19.0.1 
+[hrms-backend-container] 172.20.0.0/16 dev br-f3ceb02da322 proto kernel scope link src 172.20.0.1 
+[hrms-backend-container] 172.21.0.0/16 dev br-155a0083c34b proto kernel scope link src 172.21.0.1 
+[hrms-backend-container] 172.22.0.0/16 dev br-49f08513e7e8 proto kernel scope link src 172.22.0.1 
+=== CONTAINER hrms-backend-staging-container pid=914273
+[hrms-backend-staging-container] LISTEN 0      511    0.0.0.0:5011 0.0.0.0:* users:(("node",pid=914334,fd=19))
+--- hrms-backend-staging-container addrs
+[hrms-backend-staging-container] 1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+[hrms-backend-staging-container] 2: eth0    inet 172.17.0.8/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+--- hrms-backend-staging-container routes
+[hrms-backend-staging-container] default via 172.17.0.1 dev eth0 
+[hrms-backend-staging-container] 172.17.0.0/16 dev eth0 proto kernel scope link src 172.17.0.8 
+=== CONTAINER data-visualiser-backend-container-production pid=913601
+[data-visualiser-backend-container-production] LISTEN 0      511    *:8085 *:* users:(("node",pid=913675,fd=30))
+--- data-visualiser-backend-container-production addrs
+[data-visualiser-backend-container-production] 1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+[data-visualiser-backend-container-production] 2: eth0    inet 172.17.0.4/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+--- data-visualiser-backend-container-production routes
+[data-visualiser-backend-container-production] default via 172.17.0.1 dev eth0 
+[data-visualiser-backend-container-production] 172.17.0.0/16 dev eth0 proto kernel scope link src 172.17.0.4 
+=== CONTAINER s3-model-push pid=850260
+[s3-model-push] LISTEN 0      4096   127.0.0.11:46071 0.0.0.0:* users:(("dockerd",pid=1024,fd=116))
+[s3-model-push] LISTEN 0      511             *:5004        *:* users:(("node",pid=850260,fd=18))  
+--- s3-model-push addrs
+[s3-model-push] 1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+[s3-model-push] 2: eth0    inet 172.21.0.2/16 brd 172.21.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+--- s3-model-push routes
+[s3-model-push] default via 172.21.0.1 dev eth0 
+[s3-model-push] 172.21.0.0/16 dev eth0 proto kernel scope link src 172.21.0.2 
+=== CONTAINER data-visualiser-frontend-container-production pid=0
+[data-visualiser-frontend-container-production] nsenter: neither filename nor target pid supplied for ns/net
+--- data-visualiser-frontend-container-production addrs
+[data-visualiser-frontend-container-production] nsenter: neither filename nor target pid supplied for ns/net
+--- data-visualiser-frontend-container-production routes
+[data-visualiser-frontend-container-production] nsenter: neither filename nor target pid supplied for ns/net
+=== CONTAINER kyoth-milk-mock-milk-mock-api-1 pid=1295751
+[kyoth-milk-mock-milk-mock-api-1] LISTEN 0      2048      0.0.0.0:8000  0.0.0.0:* users:(("uvicorn",pid=1295814,fd=6))
+[kyoth-milk-mock-milk-mock-api-1] LISTEN 0      4096   127.0.0.11:40379 0.0.0.0:* users:(("dockerd",pid=1024,fd=130)) 
+--- kyoth-milk-mock-milk-mock-api-1 addrs
+[kyoth-milk-mock-milk-mock-api-1] 1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+[kyoth-milk-mock-milk-mock-api-1] 2: eth0    inet 172.22.0.2/16 brd 172.22.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+--- kyoth-milk-mock-milk-mock-api-1 routes
+[kyoth-milk-mock-milk-mock-api-1] default via 172.22.0.1 dev eth0 
+[kyoth-milk-mock-milk-mock-api-1] 172.22.0.0/16 dev eth0 proto kernel scope link src 172.22.0.2 
+=== CONTAINER data-visualiser-backend-container-staging pid=915705
+--- data-visualiser-backend-container-staging addrs
+[data-visualiser-backend-container-staging] 1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+[data-visualiser-backend-container-staging] 2: eth0    inet 172.17.0.3/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+--- data-visualiser-backend-container-staging routes
+[data-visualiser-backend-container-staging] default via 172.17.0.1 dev eth0 
+[data-visualiser-backend-container-staging] 172.17.0.0/16 dev eth0 proto kernel scope link src 172.17.0.3 
+=== CONTAINER airflow-dags-sleek-airflow-1 pid=99469
+[airflow-dags-sleek-airflow-1] LISTEN 0      4096   127.0.0.11:44303 0.0.0.0:* users:(("dockerd",pid=1024,fd=145))        
+[airflow-dags-sleek-airflow-1] LISTEN 0      2048      0.0.0.0:8080  0.0.0.0:* users:(("airflow api_ser",pid=99708,fd=14))
+[airflow-dags-sleek-airflow-1] LISTEN 0      2048      0.0.0.0:8793  0.0.0.0:* users:(("airflow serve-l",pid=99716,fd=17))
+[airflow-dags-sleek-airflow-1] LISTEN 0      2048         [::]:8793     [::]:* users:(("airflow serve-l",pid=99716,fd=19))
+--- airflow-dags-sleek-airflow-1 addrs
+[airflow-dags-sleek-airflow-1] 1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+[airflow-dags-sleek-airflow-1] 2: eth0    inet 172.19.0.2/16 brd 172.19.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+--- airflow-dags-sleek-airflow-1 routes
+[airflow-dags-sleek-airflow-1] default via 172.19.0.1 dev eth0 
+[airflow-dags-sleek-airflow-1] 172.19.0.0/16 dev eth0 proto kernel scope link src 172.19.0.2 
+=== CONTAINER hrms-frontend-container pid=1374141
+[hrms-frontend-container] LISTEN 0      511    0.0.0.0:3000 0.0.0.0:* users:(("node",pid=1374261,fd=18))
+--- hrms-frontend-container addrs
+[hrms-frontend-container] 1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+[hrms-frontend-container] 2: eth0    inet 172.17.0.5/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+--- hrms-frontend-container routes
+[hrms-frontend-container] default via 172.17.0.1 dev eth0 
+[hrms-frontend-container] 172.17.0.0/16 dev eth0 proto kernel scope link src 172.17.0.5 
+=== CONTAINER hrms-frontend-staging-container pid=1365800
+[hrms-frontend-staging-container] LISTEN 0      511    0.0.0.0:3000 0.0.0.0:* users:(("node",pid=1365925,fd=18))
+--- hrms-frontend-staging-container addrs
+[hrms-frontend-staging-container] 1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+[hrms-frontend-staging-container] 2: eth0    inet 172.17.0.7/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+--- hrms-frontend-staging-container routes
+[hrms-frontend-staging-container] default via 172.17.0.1 dev eth0 
+[hrms-frontend-staging-container] 172.17.0.0/16 dev eth0 proto kernel scope link src 172.17.0.7 
+=== CONTAINER infyutrack-backend-container pid=913965
+[infyutrack-backend-container] LISTEN 0      511          0.0.0.0:443   0.0.0.0:* users:(("nginx",pid=3882532,fd=5),("nginx",pid=1079926,fd=5),("nginx",pid=1079925,fd=5),("nginx",pid=1079924,fd=5),("nginx",pid=1079923,fd=5))     
+[infyutrack-backend-container] LISTEN 0      128          0.0.0.0:8502  0.0.0.0:* users:(("python",pid=554344,fd=7))                                                                                                                 
+[infyutrack-backend-container] LISTEN 0      128          0.0.0.0:8501  0.0.0.0:* users:(("python",pid=554345,fd=7))                                                                                                                 
+[infyutrack-backend-container] LISTEN 0      511          0.0.0.0:80    0.0.0.0:* users:(("nginx",pid=3882532,fd=6),("nginx",pid=1079926,fd=6),("nginx",pid=1079925,fd=6),("nginx",pid=1079924,fd=6),("nginx",pid=1079923,fd=6))     
+[infyutrack-backend-container] LISTEN 0      2048         0.0.0.0:8242  0.0.0.0:* users:(("python3",pid=554661,fd=7))                                                                                                                
+[infyutrack-backend-container] LISTEN 0      2048         0.0.0.0:8241  0.0.0.0:* users:(("uvicorn",pid=554551,fd=7))                                                                                                                
+[infyutrack-backend-container] LISTEN 0      2048         0.0.0.0:8240  0.0.0.0:* users:(("python3",pid=554560,fd=7))                                                                                                                
+[infyutrack-backend-container] LISTEN 0      511          0.0.0.0:8239  0.0.0.0:* users:(("node /usr/lib/n",pid=554525,fd=20))                                                                                                       
+[infyutrack-backend-container] LISTEN 0      2048         0.0.0.0:8237  0.0.0.0:* users:(("uvicorn",pid=554530,fd=7))                                                                                                                
+[infyutrack-backend-container] LISTEN 0      4096         0.0.0.0:22    0.0.0.0:* users:(("sshd",pid=783885,fd=3),("systemd",pid=1,fd=233))                                                                                          
+[infyutrack-backend-container] LISTEN 0      4096         0.0.0.0:1444  0.0.0.0:* users:(("docker-proxy",pid=99510,fd=7))                                                                                                            
+[infyutrack-backend-container] LISTEN 0      511          0.0.0.0:1415  0.0.0.0:* users:(("node /usr/lib/n",pid=554496,fd=20))                                                                                                       
+[infyutrack-backend-container] LISTEN 0      511          0.0.0.0:1414  0.0.0.0:* users:(("node",pid=896347,fd=19))                                                                                                                  
+[infyutrack-backend-container] LISTEN 0      511          0.0.0.0:1405  0.0.0.0:* users:(("node /usr/lib/n",pid=700628,fd=20))                                                                                                       
+[infyutrack-backend-container] LISTEN 0      4096      127.0.0.54:53    0.0.0.0:* users:(("systemd-resolve",pid=3882197,fd=17))                                                                                                      
+[infyutrack-backend-container] LISTEN 0      4096         0.0.0.0:3010  0.0.0.0:* users:(("docker-proxy",pid=1365822,fd=7))                                                                                                          
+[infyutrack-backend-container] LISTEN 0      4096         0.0.0.0:3003  0.0.0.0:* users:(("docker-proxy",pid=4112888,fd=7))                                                                                                          
+[infyutrack-backend-container] LISTEN 0      4096         0.0.0.0:3002  0.0.0.0:* users:(("docker-proxy",pid=1374171,fd=7))                                                                                                          
+[infyutrack-backend-container] LISTEN 0      4096         0.0.0.0:3007  0.0.0.0:* users:(("docker-proxy",pid=2153,fd=7))                                                                                                             
+[infyutrack-backend-container] LISTEN 0      4096         0.0.0.0:4067  0.0.0.0:* users:(("docker-proxy",pid=1295793,fd=7))                                                                                                          
+[infyutrack-backend-container] LISTEN 0      64           0.0.0.0:4066  0.0.0.0:* users:(("python",pid=554678,fd=7))                                                                                                                 
+[infyutrack-backend-container] LISTEN 0      4096   127.0.0.53%lo:53    0.0.0.0:* users:(("systemd-resolve",pid=3882197,fd=15))                                                                                                      
+[infyutrack-backend-container] LISTEN 0      128          0.0.0.0:3122  0.0.0.0:* users:(("python",pid=554613,fd=4))                                                                                                                 
+[infyutrack-backend-container] LISTEN 0      2048         0.0.0.0:5111  0.0.0.0:* users:(("python3",pid=555049,fd=8),("python3",pid=555045,fd=8),("python3",pid=555035,fd=8),("python3",pid=555034,fd=8),("python3",pid=554343,fd=8))
+[infyutrack-backend-container] LISTEN 0      4096         0.0.0.0:5011  0.0.0.0:* users:(("docker-proxy",pid=914300,fd=7))                                                                                                           
+[infyutrack-backend-container] LISTEN 0      511          0.0.0.0:5009  0.0.0.0:* users:(("node /usr/lib/n",pid=554388,fd=19))                                                                                                       
+[infyutrack-backend-container] LISTEN 0      128          0.0.0.0:5002  0.0.0.0:* users:(("python",pid=2639,fd=3))                                                                                                                   
+[infyutrack-backend-container] LISTEN 0      2048         0.0.0.0:5001  0.0.0.0:* users:(("python",pid=936972,fd=6),("python",pid=936961,fd=6),("python",pid=554349,fd=6))                                                           
+[infyutrack-backend-container] LISTEN 0      511          0.0.0.0:5000  0.0.0.0:* users:(("node",pid=914561,fd=19))                                                                                                                  
+[infyutrack-backend-container] LISTEN 0      128          0.0.0.0:5006  0.0.0.0:* users:(("python",pid=554374,fd=4))                                                                                                                 
+[infyutrack-backend-container] LISTEN 0      128          0.0.0.0:5005  0.0.0.0:* users:(("python",pid=555175,fd=7),("python",pid=555175,fd=6),("python",pid=554367,fd=6))                                                           
+[infyutrack-backend-container] LISTEN 0      4096         0.0.0.0:5004  0.0.0.0:* users:(("docker-proxy",pid=850302,fd=7))                                                                                                           
+[infyutrack-backend-container] LISTEN 0      4096         0.0.0.0:21115 0.0.0.0:* users:(("docker-proxy",pid=3358506,fd=7))                                                                                                          
+[infyutrack-backend-container] LISTEN 0      4096         0.0.0.0:21119 0.0.0.0:* users:(("docker-proxy",pid=2487,fd=7))                                                                                                             
+[infyutrack-backend-container] LISTEN 0      4096         0.0.0.0:21118 0.0.0.0:* users:(("docker-proxy",pid=3358548,fd=7))                                                                                                          
+[infyutrack-backend-container] LISTEN 0      4096         0.0.0.0:21117 0.0.0.0:* users:(("docker-proxy",pid=2471,fd=7))                                                                                                             
+[infyutrack-backend-container] LISTEN 0      4096         0.0.0.0:21116 0.0.0.0:* users:(("docker-proxy",pid=3358521,fd=7))                                                                                                          
+[infyutrack-backend-container] LISTEN 0      511          0.0.0.0:6019  0.0.0.0:* users:(("http-server",pid=555007,fd=18))                                                                                                           
+[infyutrack-backend-container] LISTEN 0      511          0.0.0.0:6024  0.0.0.0:* users:(("node /usr/lib/n",pid=554477,fd=20))                                                                                                       
+[infyutrack-backend-container] LISTEN 0      511          0.0.0.0:6006  0.0.0.0:* users:(("node /usr/lib/n",pid=554391,fd=20))                                                                                                       
+[infyutrack-backend-container] LISTEN 0      511          0.0.0.0:6011  0.0.0.0:* users:(("node /home/azur",pid=1013370,fd=21))                                                                                                      
+[infyutrack-backend-container] LISTEN 0      128          0.0.0.0:5333  0.0.0.0:* users:(("python",pid=554346,fd=4))                                                                                                                 
+[infyutrack-backend-container] LISTEN 0      2048         0.0.0.0:7099  0.0.0.0:* users:(("python",pid=554677,fd=7))                                                                                                                 
+[infyutrack-backend-container] LISTEN 0      2048         0.0.0.0:7078  0.0.0.0:* users:(("python",pid=554634,fd=7))                                                                                                                 
+[infyutrack-backend-container] LISTEN 0      2048         0.0.0.0:7080  0.0.0.0:* users:(("python",pid=554672,fd=7))                                                                                                                 
+[infyutrack-backend-container] LISTEN 0      511          0.0.0.0:7053  0.0.0.0:* users:(("node /usr/lib/n",pid=554596,fd=20))                                                                                                       
+[infyutrack-backend-container] LISTEN 0      511          0.0.0.0:7011  0.0.0.0:* users:(("node /usr/lib/n",pid=554631,fd=20))                                                                                                       
+[infyutrack-backend-container] LISTEN 0      511          0.0.0.0:7008  0.0.0.0:* users:(("node /usr/lib/n",pid=554352,fd=20))                                                                                                       
+[infyutrack-backend-container] LISTEN 0      511          0.0.0.0:7002  0.0.0.0:* users:(("node /usr/lib/n",pid=554574,fd=20))                                                                                                       
+[infyutrack-backend-container] LISTEN 0      2048         0.0.0.0:7000  0.0.0.0:* users:(("python",pid=1032409,fd=6),("python",pid=934089,fd=6),("python",pid=840805,fd=6))                                                          
+[infyutrack-backend-container] LISTEN 0      511          0.0.0.0:7007  0.0.0.0:* users:(("node /home/azur",pid=849036,fd=23))                                                                                                       
+[infyutrack-backend-container] LISTEN 0      4096         0.0.0.0:6379  0.0.0.0:* users:(("docker-proxy",pid=553498,fd=7))                                                                                                           
+[infyutrack-backend-container] LISTEN 0      4096         0.0.0.0:8085  0.0.0.0:* users:(("docker-proxy",pid=913628,fd=7))                                                                                                           
+[infyutrack-backend-container] LISTEN 0      4096         0.0.0.0:8084  0.0.0.0:* users:(("docker-proxy",pid=915732,fd=7))                                                                                                           
+[infyutrack-backend-container] LISTEN 0      4096               *:9000        *:* users:(("nginx-ui",pid=726,fd=6))                                                                                                                  
+[infyutrack-backend-container] LISTEN 0      511             [::]:443      [::]:* users:(("nginx",pid=3882532,fd=7),("nginx",pid=1079926,fd=7),("nginx",pid=1079925,fd=7),("nginx",pid=1079924,fd=7),("nginx",pid=1079923,fd=7))     
+[infyutrack-backend-container] LISTEN 0      511             [::]:80       [::]:* users:(("nginx",pid=3882532,fd=8),("nginx",pid=1079926,fd=8),("nginx",pid=1079925,fd=8),("nginx",pid=1079924,fd=8),("nginx",pid=1079923,fd=8))     
+[infyutrack-backend-container] LISTEN 0      511                *:8238        *:* users:(("node /home/azur",pid=899852,fd=30))                                                                                                       
+[infyutrack-backend-container] LISTEN 0      4096            [::]:22       [::]:* users:(("sshd",pid=783885,fd=4),("systemd",pid=1,fd=234))                                                                                          
+[infyutrack-backend-container] LISTEN 0      4096            [::]:1444     [::]:* users:(("docker-proxy",pid=99517,fd=7))                                                                                                            
+[infyutrack-backend-container] LISTEN 0      4096            [::]:3010     [::]:* users:(("docker-proxy",pid=1365829,fd=7))                                                                                                          
+[infyutrack-backend-container] LISTEN 0      4096            [::]:3003     [::]:* users:(("docker-proxy",pid=4112901,fd=7))                                                                                                          
+[infyutrack-backend-container] LISTEN 0      4096            [::]:3002     [::]:* users:(("docker-proxy",pid=1374183,fd=7))                                                                                                          
+[infyutrack-backend-container] LISTEN 0      511                *:3000        *:* users:(("node",pid=554381,fd=19))                                                                                                                  
+[infyutrack-backend-container] LISTEN 0      4096            [::]:3007     [::]:* users:(("docker-proxy",pid=2161,fd=7))                                                                                                             
+[infyutrack-backend-container] LISTEN 0      4096            [::]:4067     [::]:* users:(("docker-proxy",pid=1295800,fd=7))                                                                                                          
+[infyutrack-backend-container] LISTEN 0      511                *:3460        *:* users:(("node /home/azur",pid=847862,fd=20))                                                                                                       
+[infyutrack-backend-container] LISTEN 0      4096            [::]:5011     [::]:* users:(("docker-proxy",pid=914306,fd=7))                                                                                                           
+[infyutrack-backend-container] LISTEN 0      511                *:5007        *:* users:(("node /home/azur",pid=899566,fd=20))                                                                                                       
+[infyutrack-backend-container] LISTEN 0      4096            [::]:5004     [::]:* users:(("docker-proxy",pid=850309,fd=7))                                                                                                           
+[infyutrack-backend-container] LISTEN 0      4096            [::]:21115    [::]:* users:(("docker-proxy",pid=3358513,fd=7))                                                                                                          
+[infyutrack-backend-container] LISTEN 0      4096            [::]:21119    [::]:* users:(("docker-proxy",pid=2495,fd=7))                                                                                                             
+[infyutrack-backend-container] LISTEN 0      4096            [::]:21118    [::]:* users:(("docker-proxy",pid=3358557,fd=7))                                                                                                          
+[infyutrack-backend-container] LISTEN 0      4096            [::]:21117    [::]:* users:(("docker-proxy",pid=2478,fd=7))                                                                                                             
+[infyutrack-backend-container] LISTEN 0      4096            [::]:21116    [::]:* users:(("docker-proxy",pid=3358527,fd=7))                                                                                                          
+[infyutrack-backend-container] LISTEN 0      511                *:6018        *:* users:(("node /home/azur",pid=554420,fd=20))                                                                                                       
+[infyutrack-backend-container] LISTEN 0      511                *:6023        *:* users:(("node /home/azur",pid=899762,fd=23))                                                                                                       
+[infyutrack-backend-container] LISTEN 0      511                *:6022        *:* users:(("node",pid=554446,fd=19))                                                                                                                  
+[infyutrack-backend-container] LISTEN 0      511                *:6021        *:* users:(("node",pid=899671,fd=22))                                                                                                                  
+[infyutrack-backend-container] LISTEN 0      511                *:6005        *:* users:(("node /home/azur",pid=554390,fd=20))                                                                                                       
+[infyutrack-backend-container] LISTEN 0      511                *:6010        *:* users:(("node",pid=554512,fd=19))                                                                                                                  
+[infyutrack-backend-container] LISTEN 0      511                *:6012        *:* users:(("node",pid=554772,fd=18))                                                                                                                  
+[infyutrack-backend-container] LISTEN 0      511                *:5555        *:* users:(("node",pid=914001,fd=36))                                                                                                                  
+[infyutrack-backend-container] LISTEN 0      511                *:7052        *:* users:(("node",pid=900062,fd=22))                                                                                                                  
+[infyutrack-backend-container] LISTEN 0      511                *:7010        *:* users:(("node",pid=900336,fd=18))                                                                                                                  
+[infyutrack-backend-container] LISTEN 0      511                *:7001        *:* users:(("node",pid=899956,fd=20))                                                                                                                  
+[infyutrack-backend-container] LISTEN 0      4096            [::]:6379     [::]:* users:(("docker-proxy",pid=553505,fd=7))                                                                                                           
+[infyutrack-backend-container] LISTEN 0      50                 *:8080        *:* users:(("java",pid=1079956,fd=9))                                                                                                                  
+[infyutrack-backend-container] LISTEN 0      4096            [::]:8085     [::]:* users:(("docker-proxy",pid=913634,fd=7))                                                                                                           
+[infyutrack-backend-container] LISTEN 0      4096            [::]:8084     [::]:* users:(("docker-proxy",pid=915737,fd=7))                                                                                                           
+--- infyutrack-backend-container addrs
+[infyutrack-backend-container] 1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+[infyutrack-backend-container] 2: eth0    inet 10.6.0.4/24 metric 100 brd 10.6.0.255 scope global eth0\       valid_lft forever preferred_lft forever
+[infyutrack-backend-container] 4: docker0    inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0\       valid_lft forever preferred_lft forever
+[infyutrack-backend-container] 5: br-f3ceb02da322    inet 172.20.0.1/16 brd 172.20.255.255 scope global br-f3ceb02da322\       valid_lft forever preferred_lft forever
+[infyutrack-backend-container] 6: br-155a0083c34b    inet 172.21.0.1/16 brd 172.21.255.255 scope global br-155a0083c34b\       valid_lft forever preferred_lft forever
+[infyutrack-backend-container] 7: br-25f7bb30330f    inet 172.18.0.1/16 brd 172.18.255.255 scope global br-25f7bb30330f\       valid_lft forever preferred_lft forever
+[infyutrack-backend-container] 203952: br-44df2e2d7cd4    inet 172.19.0.1/16 brd 172.19.255.255 scope global br-44df2e2d7cd4\       valid_lft forever preferred_lft forever
+[infyutrack-backend-container] 632483: br-49f08513e7e8    inet 172.22.0.1/16 brd 172.22.255.255 scope global br-49f08513e7e8\       valid_lft forever preferred_lft forever
+--- infyutrack-backend-container routes
+[infyutrack-backend-container] default via 10.6.0.1 dev eth0 proto dhcp src 10.6.0.4 metric 100 
+[infyutrack-backend-container] 10.6.0.0/24 dev eth0 proto kernel scope link src 10.6.0.4 metric 100 
+[infyutrack-backend-container] 10.6.0.1 dev eth0 proto dhcp scope link src 10.6.0.4 metric 100 
+[infyutrack-backend-container] 168.63.129.16 via 10.6.0.1 dev eth0 proto dhcp src 10.6.0.4 metric 100 
+[infyutrack-backend-container] 169.254.169.254 via 10.6.0.1 dev eth0 proto dhcp src 10.6.0.4 metric 100 
+[infyutrack-backend-container] 172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 
+[infyutrack-backend-container] 172.18.0.0/16 dev br-25f7bb30330f proto kernel scope link src 172.18.0.1 
+[infyutrack-backend-container] 172.19.0.0/16 dev br-44df2e2d7cd4 proto kernel scope link src 172.19.0.1 
+[infyutrack-backend-container] 172.20.0.0/16 dev br-f3ceb02da322 proto kernel scope link src 172.20.0.1 
+[infyutrack-backend-container] 172.21.0.0/16 dev br-155a0083c34b proto kernel scope link src 172.21.0.1 
+[infyutrack-backend-container] 172.22.0.0/16 dev br-49f08513e7e8 proto kernel scope link src 172.22.0.1 
+=== CONTAINER infyutrack-frontend-container pid=4112864
+[infyutrack-frontend-container] LISTEN 0      511    0.0.0.0:80 0.0.0.0:* users:(("nginx",pid=4112943,fd=6),("nginx",pid=4112942,fd=6),("nginx",pid=4112941,fd=6),("nginx",pid=4112940,fd=6),("nginx",pid=4112864,fd=6))
+--- infyutrack-frontend-container addrs
+[infyutrack-frontend-container] 1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+[infyutrack-frontend-container] 2: eth0    inet 172.17.0.2/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+--- infyutrack-frontend-container routes
+[infyutrack-frontend-container] default via 172.17.0.1 dev eth0 
+[infyutrack-frontend-container] 172.17.0.0/16 dev eth0 proto kernel scope link src 172.17.0.2 
+=== CONTAINER infyutrack-redis pid=553467
+[infyutrack-redis] LISTEN 0      511    0.0.0.0:6379 0.0.0.0:* users:(("redis-server",pid=553467,fd=16))
+[infyutrack-redis] LISTEN 0      511       [::]:6379    [::]:* users:(("redis-server",pid=553467,fd=17))
+--- infyutrack-redis addrs
+[infyutrack-redis] 1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+[infyutrack-redis] 2: eth0    inet 172.17.0.6/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+--- infyutrack-redis routes
+[infyutrack-redis] default via 172.17.0.1 dev eth0 
+[infyutrack-redis] 172.17.0.0/16 dev eth0 proto kernel scope link src 172.17.0.6 
+=== CONTAINER hbbs pid=3358402
+[hbbs] LISTEN 0      4096   127.0.0.11:38807 0.0.0.0:* users:(("dockerd",pid=1024,fd=17))
+[hbbs] LISTEN 0      128             *:21115       *:* users:(("hbbs",pid=3358402,fd=19))
+[hbbs] LISTEN 0      128             *:21118       *:* users:(("hbbs",pid=3358402,fd=20))
+[hbbs] LISTEN 0      128             *:21116       *:* users:(("hbbs",pid=3358402,fd=18))
+--- hbbs addrs
+[hbbs] 1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+[hbbs] 2: eth0    inet 172.20.0.2/16 brd 172.20.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+--- hbbs routes
+[hbbs] default via 172.20.0.1 dev eth0 
+[hbbs] 172.20.0.0/16 dev eth0 proto kernel scope link src 172.20.0.2 
+=== CONTAINER hbbr pid=1927
+[hbbr] LISTEN 0      4096   127.0.0.11:38893 0.0.0.0:* users:(("dockerd",pid=1024,fd=103))
+[hbbr] LISTEN 0      128             *:21117       *:* users:(("hbbr",pid=1927,fd=9))     
+[hbbr] LISTEN 0      128             *:21119       *:* users:(("hbbr",pid=1927,fd=10))    
+--- hbbr addrs
+[hbbr] 1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+[hbbr] 2: eth0    inet 172.20.0.3/16 brd 172.20.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+--- hbbr routes
+[hbbr] default via 172.20.0.1 dev eth0 
+[hbbr] 172.20.0.0/16 dev eth0 proto kernel scope link src 172.20.0.3 
+=== CONTAINER tpcheck-ml-container pid=1945
+[tpcheck-ml-container] LISTEN 0      511          0.0.0.0:443   0.0.0.0:* users:(("nginx",pid=3882532,fd=5),("nginx",pid=1079926,fd=5),("nginx",pid=1079925,fd=5),("nginx",pid=1079924,fd=5),("nginx",pid=1079923,fd=5))     
+[tpcheck-ml-container] LISTEN 0      128          0.0.0.0:8502  0.0.0.0:* users:(("python",pid=554344,fd=7))                                                                                                                 
+[tpcheck-ml-container] LISTEN 0      128          0.0.0.0:8501  0.0.0.0:* users:(("python",pid=554345,fd=7))                                                                                                                 
+[tpcheck-ml-container] LISTEN 0      511          0.0.0.0:80    0.0.0.0:* users:(("nginx",pid=3882532,fd=6),("nginx",pid=1079926,fd=6),("nginx",pid=1079925,fd=6),("nginx",pid=1079924,fd=6),("nginx",pid=1079923,fd=6))     
+[tpcheck-ml-container] LISTEN 0      2048         0.0.0.0:8242  0.0.0.0:* users:(("python3",pid=554661,fd=7))                                                                                                                
+[tpcheck-ml-container] LISTEN 0      2048         0.0.0.0:8241  0.0.0.0:* users:(("uvicorn",pid=554551,fd=7))                                                                                                                
+[tpcheck-ml-container] LISTEN 0      2048         0.0.0.0:8240  0.0.0.0:* users:(("python3",pid=554560,fd=7))                                                                                                                
+[tpcheck-ml-container] LISTEN 0      511          0.0.0.0:8239  0.0.0.0:* users:(("node /usr/lib/n",pid=554525,fd=20))                                                                                                       
+[tpcheck-ml-container] LISTEN 0      2048         0.0.0.0:8237  0.0.0.0:* users:(("uvicorn",pid=554530,fd=7))                                                                                                                
+[tpcheck-ml-container] LISTEN 0      4096         0.0.0.0:22    0.0.0.0:* users:(("sshd",pid=783885,fd=3),("systemd",pid=1,fd=233))                                                                                          
+[tpcheck-ml-container] LISTEN 0      4096         0.0.0.0:1444  0.0.0.0:* users:(("docker-proxy",pid=99510,fd=7))                                                                                                            
+[tpcheck-ml-container] LISTEN 0      511          0.0.0.0:1415  0.0.0.0:* users:(("node /usr/lib/n",pid=554496,fd=20))                                                                                                       
+[tpcheck-ml-container] LISTEN 0      511          0.0.0.0:1414  0.0.0.0:* users:(("node",pid=896347,fd=19))                                                                                                                  
+[tpcheck-ml-container] LISTEN 0      511          0.0.0.0:1405  0.0.0.0:* users:(("node /usr/lib/n",pid=700628,fd=20))                                                                                                       
+[tpcheck-ml-container] LISTEN 0      4096      127.0.0.54:53    0.0.0.0:* users:(("systemd-resolve",pid=3882197,fd=17))                                                                                                      
+[tpcheck-ml-container] LISTEN 0      4096         0.0.0.0:3010  0.0.0.0:* users:(("docker-proxy",pid=1365822,fd=7))                                                                                                          
+[tpcheck-ml-container] LISTEN 0      4096         0.0.0.0:3003  0.0.0.0:* users:(("docker-proxy",pid=4112888,fd=7))                                                                                                          
+[tpcheck-ml-container] LISTEN 0      4096         0.0.0.0:3002  0.0.0.0:* users:(("docker-proxy",pid=1374171,fd=7))                                                                                                          
+[tpcheck-ml-container] LISTEN 0      4096         0.0.0.0:3007  0.0.0.0:* users:(("docker-proxy",pid=2153,fd=7))                                                                                                             
+[tpcheck-ml-container] LISTEN 0      4096         0.0.0.0:4067  0.0.0.0:* users:(("docker-proxy",pid=1295793,fd=7))                                                                                                          
+[tpcheck-ml-container] LISTEN 0      64           0.0.0.0:4066  0.0.0.0:* users:(("python",pid=554678,fd=7))                                                                                                                 
+[tpcheck-ml-container] LISTEN 0      4096   127.0.0.53%lo:53    0.0.0.0:* users:(("systemd-resolve",pid=3882197,fd=15))                                                                                                      
+[tpcheck-ml-container] LISTEN 0      128          0.0.0.0:3122  0.0.0.0:* users:(("python",pid=554613,fd=4))                                                                                                                 
+[tpcheck-ml-container] LISTEN 0      2048         0.0.0.0:5111  0.0.0.0:* users:(("python3",pid=555049,fd=8),("python3",pid=555045,fd=8),("python3",pid=555035,fd=8),("python3",pid=555034,fd=8),("python3",pid=554343,fd=8))
+[tpcheck-ml-container] LISTEN 0      4096         0.0.0.0:5011  0.0.0.0:* users:(("docker-proxy",pid=914300,fd=7))                                                                                                           
+[tpcheck-ml-container] LISTEN 0      511          0.0.0.0:5009  0.0.0.0:* users:(("node /usr/lib/n",pid=554388,fd=19))                                                                                                       
+[tpcheck-ml-container] LISTEN 0      128          0.0.0.0:5002  0.0.0.0:* users:(("python",pid=2639,fd=3))                                                                                                                   
+[tpcheck-ml-container] LISTEN 0      2048         0.0.0.0:5001  0.0.0.0:* users:(("python",pid=936972,fd=6),("python",pid=936961,fd=6),("python",pid=554349,fd=6))                                                           
+[tpcheck-ml-container] LISTEN 0      511          0.0.0.0:5000  0.0.0.0:* users:(("node",pid=914561,fd=19))                                                                                                                  
+[tpcheck-ml-container] LISTEN 0      128          0.0.0.0:5006  0.0.0.0:* users:(("python",pid=554374,fd=4))                                                                                                                 
+[tpcheck-ml-container] LISTEN 0      128          0.0.0.0:5005  0.0.0.0:* users:(("python",pid=555175,fd=7),("python",pid=555175,fd=6),("python",pid=554367,fd=6))                                                           
+[tpcheck-ml-container] LISTEN 0      4096         0.0.0.0:5004  0.0.0.0:* users:(("docker-proxy",pid=850302,fd=7))                                                                                                           
+[tpcheck-ml-container] LISTEN 0      4096         0.0.0.0:21115 0.0.0.0:* users:(("docker-proxy",pid=3358506,fd=7))                                                                                                          
+[tpcheck-ml-container] LISTEN 0      4096         0.0.0.0:21119 0.0.0.0:* users:(("docker-proxy",pid=2487,fd=7))                                                                                                             
+[tpcheck-ml-container] LISTEN 0      4096         0.0.0.0:21118 0.0.0.0:* users:(("docker-proxy",pid=3358548,fd=7))                                                                                                          
+[tpcheck-ml-container] LISTEN 0      4096         0.0.0.0:21117 0.0.0.0:* users:(("docker-proxy",pid=2471,fd=7))                                                                                                             
+[tpcheck-ml-container] LISTEN 0      4096         0.0.0.0:21116 0.0.0.0:* users:(("docker-proxy",pid=3358521,fd=7))                                                                                                          
+[tpcheck-ml-container] LISTEN 0      511          0.0.0.0:6019  0.0.0.0:* users:(("http-server",pid=555007,fd=18))                                                                                                           
+[tpcheck-ml-container] LISTEN 0      511          0.0.0.0:6024  0.0.0.0:* users:(("node /usr/lib/n",pid=554477,fd=20))                                                                                                       
+[tpcheck-ml-container] LISTEN 0      511          0.0.0.0:6006  0.0.0.0:* users:(("node /usr/lib/n",pid=554391,fd=20))                                                                                                       
+[tpcheck-ml-container] LISTEN 0      511          0.0.0.0:6011  0.0.0.0:* users:(("node /home/azur",pid=1013370,fd=21))                                                                                                      
+[tpcheck-ml-container] LISTEN 0      128          0.0.0.0:5333  0.0.0.0:* users:(("python",pid=554346,fd=4))                                                                                                                 
+[tpcheck-ml-container] LISTEN 0      2048         0.0.0.0:7099  0.0.0.0:* users:(("python",pid=554677,fd=7))                                                                                                                 
+[tpcheck-ml-container] LISTEN 0      2048         0.0.0.0:7078  0.0.0.0:* users:(("python",pid=554634,fd=7))                                                                                                                 
+[tpcheck-ml-container] LISTEN 0      2048         0.0.0.0:7080  0.0.0.0:* users:(("python",pid=554672,fd=7))                                                                                                                 
+[tpcheck-ml-container] LISTEN 0      511          0.0.0.0:7053  0.0.0.0:* users:(("node /usr/lib/n",pid=554596,fd=20))                                                                                                       
+[tpcheck-ml-container] LISTEN 0      511          0.0.0.0:7011  0.0.0.0:* users:(("node /usr/lib/n",pid=554631,fd=20))                                                                                                       
+[tpcheck-ml-container] LISTEN 0      511          0.0.0.0:7008  0.0.0.0:* users:(("node /usr/lib/n",pid=554352,fd=20))                                                                                                       
+[tpcheck-ml-container] LISTEN 0      511          0.0.0.0:7002  0.0.0.0:* users:(("node /usr/lib/n",pid=554574,fd=20))                                                                                                       
+[tpcheck-ml-container] LISTEN 0      2048         0.0.0.0:7000  0.0.0.0:* users:(("python",pid=1032409,fd=6),("python",pid=934089,fd=6),("python",pid=840805,fd=6))                                                          
+[tpcheck-ml-container] LISTEN 0      511          0.0.0.0:7007  0.0.0.0:* users:(("node /home/azur",pid=849036,fd=23))                                                                                                       
+[tpcheck-ml-container] LISTEN 0      4096         0.0.0.0:6379  0.0.0.0:* users:(("docker-proxy",pid=553498,fd=7))                                                                                                           
+[tpcheck-ml-container] LISTEN 0      4096         0.0.0.0:8085  0.0.0.0:* users:(("docker-proxy",pid=913628,fd=7))                                                                                                           
+[tpcheck-ml-container] LISTEN 0      4096         0.0.0.0:8084  0.0.0.0:* users:(("docker-proxy",pid=915732,fd=7))                                                                                                           
+[tpcheck-ml-container] LISTEN 0      4096               *:9000        *:* users:(("nginx-ui",pid=726,fd=6))                                                                                                                  
+[tpcheck-ml-container] LISTEN 0      511             [::]:443      [::]:* users:(("nginx",pid=3882532,fd=7),("nginx",pid=1079926,fd=7),("nginx",pid=1079925,fd=7),("nginx",pid=1079924,fd=7),("nginx",pid=1079923,fd=7))     
+[tpcheck-ml-container] LISTEN 0      511             [::]:80       [::]:* users:(("nginx",pid=3882532,fd=8),("nginx",pid=1079926,fd=8),("nginx",pid=1079925,fd=8),("nginx",pid=1079924,fd=8),("nginx",pid=1079923,fd=8))     
+[tpcheck-ml-container] LISTEN 0      511                *:8238        *:* users:(("node /home/azur",pid=899852,fd=30))                                                                                                       
+[tpcheck-ml-container] LISTEN 0      4096            [::]:22       [::]:* users:(("sshd",pid=783885,fd=4),("systemd",pid=1,fd=234))                                                                                          
+[tpcheck-ml-container] LISTEN 0      4096            [::]:1444     [::]:* users:(("docker-proxy",pid=99517,fd=7))                                                                                                            
+[tpcheck-ml-container] LISTEN 0      4096            [::]:3010     [::]:* users:(("docker-proxy",pid=1365829,fd=7))                                                                                                          
+[tpcheck-ml-container] LISTEN 0      4096            [::]:3003     [::]:* users:(("docker-proxy",pid=4112901,fd=7))                                                                                                          
+[tpcheck-ml-container] LISTEN 0      4096            [::]:3002     [::]:* users:(("docker-proxy",pid=1374183,fd=7))                                                                                                          
+[tpcheck-ml-container] LISTEN 0      511                *:3000        *:* users:(("node",pid=554381,fd=19))                                                                                                                  
+[tpcheck-ml-container] LISTEN 0      4096            [::]:3007     [::]:* users:(("docker-proxy",pid=2161,fd=7))                                                                                                             
+[tpcheck-ml-container] LISTEN 0      4096            [::]:4067     [::]:* users:(("docker-proxy",pid=1295800,fd=7))                                                                                                          
+[tpcheck-ml-container] LISTEN 0      511                *:3460        *:* users:(("node /home/azur",pid=847862,fd=20))                                                                                                       
+[tpcheck-ml-container] LISTEN 0      4096            [::]:5011     [::]:* users:(("docker-proxy",pid=914306,fd=7))                                                                                                           
+[tpcheck-ml-container] LISTEN 0      511                *:5007        *:* users:(("node /home/azur",pid=899566,fd=20))                                                                                                       
+[tpcheck-ml-container] LISTEN 0      4096            [::]:5004     [::]:* users:(("docker-proxy",pid=850309,fd=7))                                                                                                           
+[tpcheck-ml-container] LISTEN 0      4096            [::]:21115    [::]:* users:(("docker-proxy",pid=3358513,fd=7))                                                                                                          
+[tpcheck-ml-container] LISTEN 0      4096            [::]:21119    [::]:* users:(("docker-proxy",pid=2495,fd=7))                                                                                                             
+[tpcheck-ml-container] LISTEN 0      4096            [::]:21118    [::]:* users:(("docker-proxy",pid=3358557,fd=7))                                                                                                          
+[tpcheck-ml-container] LISTEN 0      4096            [::]:21117    [::]:* users:(("docker-proxy",pid=2478,fd=7))                                                                                                             
+[tpcheck-ml-container] LISTEN 0      4096            [::]:21116    [::]:* users:(("docker-proxy",pid=3358527,fd=7))                                                                                                          
+[tpcheck-ml-container] LISTEN 0      511                *:6018        *:* users:(("node /home/azur",pid=554420,fd=20))                                                                                                       
+[tpcheck-ml-container] LISTEN 0      511                *:6023        *:* users:(("node /home/azur",pid=899762,fd=23))                                                                                                       
+[tpcheck-ml-container] LISTEN 0      511                *:6022        *:* users:(("node",pid=554446,fd=19))                                                                                                                  
+[tpcheck-ml-container] LISTEN 0      511                *:6021        *:* users:(("node",pid=899671,fd=22))                                                                                                                  
+[tpcheck-ml-container] LISTEN 0      511                *:6005        *:* users:(("node /home/azur",pid=554390,fd=20))                                                                                                       
+[tpcheck-ml-container] LISTEN 0      511                *:6010        *:* users:(("node",pid=554512,fd=19))                                                                                                                  
+[tpcheck-ml-container] LISTEN 0      511                *:6012        *:* users:(("node",pid=554772,fd=18))                                                                                                                  
+[tpcheck-ml-container] LISTEN 0      511                *:5555        *:* users:(("node",pid=914001,fd=36))                                                                                                                  
+[tpcheck-ml-container] LISTEN 0      511                *:7052        *:* users:(("node",pid=900062,fd=22))                                                                                                                  
+[tpcheck-ml-container] LISTEN 0      511                *:7010        *:* users:(("node",pid=900336,fd=18))                                                                                                                  
+[tpcheck-ml-container] LISTEN 0      511                *:7001        *:* users:(("node",pid=899956,fd=20))                                                                                                                  
+[tpcheck-ml-container] LISTEN 0      4096            [::]:6379     [::]:* users:(("docker-proxy",pid=553505,fd=7))                                                                                                           
+[tpcheck-ml-container] LISTEN 0      50                 *:8080        *:* users:(("java",pid=1079956,fd=9))                                                                                                                  
+[tpcheck-ml-container] LISTEN 0      4096            [::]:8085     [::]:* users:(("docker-proxy",pid=913634,fd=7))                                                                                                           
+[tpcheck-ml-container] LISTEN 0      4096            [::]:8084     [::]:* users:(("docker-proxy",pid=915737,fd=7))                                                                                                           
+--- tpcheck-ml-container addrs
+[tpcheck-ml-container] 1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+[tpcheck-ml-container] 2: eth0    inet 10.6.0.4/24 metric 100 brd 10.6.0.255 scope global eth0\       valid_lft forever preferred_lft forever
+[tpcheck-ml-container] 4: docker0    inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0\       valid_lft forever preferred_lft forever
+[tpcheck-ml-container] 5: br-f3ceb02da322    inet 172.20.0.1/16 brd 172.20.255.255 scope global br-f3ceb02da322\       valid_lft forever preferred_lft forever
+[tpcheck-ml-container] 6: br-155a0083c34b    inet 172.21.0.1/16 brd 172.21.255.255 scope global br-155a0083c34b\       valid_lft forever preferred_lft forever
+[tpcheck-ml-container] 7: br-25f7bb30330f    inet 172.18.0.1/16 brd 172.18.255.255 scope global br-25f7bb30330f\       valid_lft forever preferred_lft forever
+[tpcheck-ml-container] 203952: br-44df2e2d7cd4    inet 172.19.0.1/16 brd 172.19.255.255 scope global br-44df2e2d7cd4\       valid_lft forever preferred_lft forever
+[tpcheck-ml-container] 632483: br-49f08513e7e8    inet 172.22.0.1/16 brd 172.22.255.255 scope global br-49f08513e7e8\       valid_lft forever preferred_lft forever
+--- tpcheck-ml-container routes
+[tpcheck-ml-container] default via 10.6.0.1 dev eth0 proto dhcp src 10.6.0.4 metric 100 
+[tpcheck-ml-container] 10.6.0.0/24 dev eth0 proto kernel scope link src 10.6.0.4 metric 100 
+[tpcheck-ml-container] 10.6.0.1 dev eth0 proto dhcp scope link src 10.6.0.4 metric 100 
+[tpcheck-ml-container] 168.63.129.16 via 10.6.0.1 dev eth0 proto dhcp src 10.6.0.4 metric 100 
+[tpcheck-ml-container] 169.254.169.254 via 10.6.0.1 dev eth0 proto dhcp src 10.6.0.4 metric 100 
+[tpcheck-ml-container] 172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 
+[tpcheck-ml-container] 172.18.0.0/16 dev br-25f7bb30330f proto kernel scope link src 172.18.0.1 
+[tpcheck-ml-container] 172.19.0.0/16 dev br-44df2e2d7cd4 proto kernel scope link src 172.19.0.1 
+[tpcheck-ml-container] 172.20.0.0/16 dev br-f3ceb02da322 proto kernel scope link src 172.20.0.1 
+[tpcheck-ml-container] 172.21.0.0/16 dev br-155a0083c34b proto kernel scope link src 172.21.0.1 
+[tpcheck-ml-container] 172.22.0.0/16 dev br-49f08513e7e8 proto kernel scope link src 172.22.0.1 
+=== CONTAINER excalidraw pid=1967
+[excalidraw] LISTEN 0      4096   127.0.0.11:41991 0.0.0.0:* users:(("dockerd",pid=1024,fd=89))                                                                                             
+[excalidraw] LISTEN 0      511       0.0.0.0:80    0.0.0.0:* users:(("nginx",pid=2570,fd=6),("nginx",pid=2569,fd=6),("nginx",pid=2568,fd=6),("nginx",pid=2567,fd=6),("nginx",pid=1967,fd=6))
+[excalidraw] LISTEN 0      511          [::]:80       [::]:* users:(("nginx",pid=2570,fd=7),("nginx",pid=2569,fd=7),("nginx",pid=2568,fd=7),("nginx",pid=2567,fd=7),("nginx",pid=1967,fd=7))
+--- excalidraw addrs
+[excalidraw] 1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+[excalidraw] 2: eth0    inet 172.18.0.2/16 brd 172.18.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+--- excalidraw routes
+[excalidraw] default via 172.18.0.1 dev eth0 
+[excalidraw] 172.18.0.0/16 dev eth0 proto kernel scope link src 172.18.0.2 
+### NGINX T
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+# configuration file /etc/nginx/nginx.conf:
+user www-data;
+worker_processes auto;
+pid /run/nginx.pid;
+error_log /var/log/nginx/error.log;
+include /etc/nginx/modules-enabled/*.conf;
+
+events {
+	worker_connections 768;
+	# multi_accept on;
+}
+
+http {
+
+	##
+	# Basic Settings
+	##
+
+	sendfile on;
+	tcp_nopush on;
+	types_hash_max_size 2048;
+	# server_tokens off;
+
+	# server_names_hash_bucket_size 64;
+	# server_name_in_redirect off;
+
+	include /etc/nginx/mime.types;
+	default_type application/octet-stream;
+
+	##
+	# SSL Settings
+	##
+
+	ssl_protocols TLSv1 TLSv1.1 TLSv1.2 TLSv1.3; # Dropping SSLv3, ref: POODLE
+	ssl_prefer_server_ciphers on;
+
+	##
+	# Logging Settings
+	##
+
+	access_log /var/log/nginx/access.log;
+
+	##
+	# Gzip Settings
+	##
+
+	gzip on;
+
+	# gzip_vary on;
+	# gzip_proxied any;
+	# gzip_comp_level 6;
+	# gzip_buffers 16 8k;
+	# gzip_http_version 1.1;
+	# gzip_types text/plain text/css application/json application/javascript text/xml application/xml application/xml+rss text/javascript;
+
+	##
+	# Virtual Host Configs
+	##
+
+	include /etc/nginx/conf.d/*.conf;
+	include /etc/nginx/sites-enabled/*;
+}
+
+
+#mail {
+#	# See sample authentication script at:
+#	# http://wiki.nginx.org/ImapAuthenticateWithApachePhpScript
+#
+#	# auth_http localhost/auth.php;
+#	# pop3_capabilities "TOP" "USER";
+#	# imap_capabilities "IMAP4rev1" "UIDPLUS";
+#
+#	server {
+#		listen     localhost:110;
+#		protocol   pop3;
+#		proxy      on;
+#	}
+#
+#	server {
+#		listen     localhost:143;
+#		protocol   imap;
+#		proxy      on;
+#	}
+#}
+
+# configuration file /etc/nginx/mime.types:
+
+types {
+    text/html                                        html htm shtml;
+    text/css                                         css;
+    text/xml                                         xml;
+    image/gif                                        gif;
+    image/jpeg                                       jpeg jpg;
+    application/javascript                           js;
+    application/atom+xml                             atom;
+    application/rss+xml                              rss;
+
+    text/mathml                                      mml;
+    text/plain                                       txt;
+    text/vnd.sun.j2me.app-descriptor                 jad;
+    text/vnd.wap.wml                                 wml;
+    text/x-component                                 htc;
+
+    image/avif                                       avif;
+    image/png                                        png;
+    image/svg+xml                                    svg svgz;
+    image/tiff                                       tif tiff;
+    image/vnd.wap.wbmp                               wbmp;
+    image/webp                                       webp;
+    image/x-icon                                     ico;
+    image/x-jng                                      jng;
+    image/x-ms-bmp                                   bmp;
+
+    font/woff                                        woff;
+    font/woff2                                       woff2;
+
+    application/java-archive                         jar war ear;
+    application/json                                 json;
+    application/mac-binhex40                         hqx;
+    application/msword                               doc;
+    application/pdf                                  pdf;
+    application/postscript                           ps eps ai;
+    application/rtf                                  rtf;
+    application/vnd.apple.mpegurl                    m3u8;
+    application/vnd.google-earth.kml+xml             kml;
+    application/vnd.google-earth.kmz                 kmz;
+    application/vnd.ms-excel                         xls;
+    application/vnd.ms-fontobject                    eot;
+    application/vnd.ms-powerpoint                    ppt;
+    application/vnd.oasis.opendocument.graphics      odg;
+    application/vnd.oasis.opendocument.presentation  odp;
+    application/vnd.oasis.opendocument.spreadsheet   ods;
+    application/vnd.oasis.opendocument.text          odt;
+    application/vnd.openxmlformats-officedocument.presentationml.presentation
+                                                     pptx;
+    application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+                                                     xlsx;
+    application/vnd.openxmlformats-officedocument.wordprocessingml.document
+                                                     docx;
+    application/vnd.wap.wmlc                         wmlc;
+    application/wasm                                 wasm;
+    application/x-7z-compressed                      7z;
+    application/x-cocoa                              cco;
+    application/x-java-archive-diff                  jardiff;
+    application/x-java-jnlp-file                     jnlp;
+    application/x-makeself                           run;
+    application/x-perl                               pl pm;
+    application/x-pilot                              prc pdb;
+    application/x-rar-compressed                     rar;
+    application/x-redhat-package-manager             rpm;
+    application/x-sea                                sea;
+    application/x-shockwave-flash                    swf;
+    application/x-stuffit                            sit;
+    application/x-tcl                                tcl tk;
+    application/x-x509-ca-cert                       der pem crt;
+    application/x-xpinstall                          xpi;
+    application/xhtml+xml                            xhtml;
+    application/xspf+xml                             xspf;
+    application/zip                                  zip;
+
+    application/octet-stream                         bin exe dll;
+    application/octet-stream                         deb;
+    application/octet-stream                         dmg;
+    application/octet-stream                         iso img;
+    application/octet-stream                         msi msp msm;
+
+    audio/midi                                       mid midi kar;
+    audio/mpeg                                       mp3;
+    audio/ogg                                        ogg;
+    audio/x-m4a                                      m4a;
+    audio/x-realaudio                                ra;
+
+    video/3gpp                                       3gpp 3gp;
+    video/mp2t                                       ts;
+    video/mp4                                        mp4;
+    video/mpeg                                       mpeg mpg;
+    video/ogg                                        ogv;
+    video/quicktime                                  mov;
+    video/webm                                       webm;
+    video/x-flv                                      flv;
+    video/x-m4v                                      m4v;
+    video/x-matroska                                 mkv;
+    video/x-mng                                      mng;
+    video/x-ms-asf                                   asx asf;
+    video/x-ms-wmv                                   wmv;
+    video/x-msvideo                                  avi;
+}
+
+# configuration file /etc/nginx/sites-enabled/Alcohol_Client_APP_Backend:
+server {
+    server_name client-alcohol.infyulabs.com;
+
+    # FRONTEND (PM2 -> serve -> 3000)
+    location / {
+        proxy_pass http://localhost:3000;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    # BACKEND API (PM2 -> Node -> 5007)
+    location /api {
+        proxy_pass http://localhost:5007;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/client-alcohol.infyulabs.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/client-alcohol.infyulabs.com/privkey.pem;
+    include /etc/letsencrypt/options-ssl-nginx.conf;
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem;
+}
+
+server {
+    listen 80;
+    server_name client-alcohol.infyulabs.com;
+    return 301 https://$host$request_uri;
+}
+
+
+# configuration file /etc/letsencrypt/options-ssl-nginx.conf:
+# This file contains important security parameters. If you modify this file
+# manually, Certbot will be unable to automatically provide future security
+# updates. Instead, Certbot will print and log an error message with a path to
+# the up-to-date file that you will need to refer to when manually updating
+# this file. Contents are based on https://configurator.tlsref.org
+
+ssl_session_cache shared:le_nginx_SSL:10m;
+ssl_session_timeout 1440m;
+ssl_session_tickets off;
+
+ssl_protocols TLSv1.2 TLSv1.3;
+ssl_prefer_server_ciphers off;
+
+ssl_ciphers "ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305:DHE-RSA-AES128-GCM-SHA256:DHE-RSA-AES256-GCM-SHA384";
+
+# configuration file /etc/nginx/sites-enabled/alco-scan:
+server {
+    server_name alco-scan.infyulabs.com;
+
+    location / {
+        proxy_pass http://127.0.0.1:5005;
+        proxy_http_version 1.1;
+
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/alco-scan.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/alco-scan.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+server {
+    if ($host = alco-scan.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name alco-scan.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}
+# configuration file /etc/nginx/sites-enabled/alcohol-test:
+server {
+    server_name alcohol-test.infyulabs.com;
+
+    location / {
+        proxy_pass http://127.0.0.1:5111;
+        proxy_http_version 1.1;
+
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/alcohol-test.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/alcohol-test.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+server {
+    if ($host = alcohol-test.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name alcohol-test.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}
+# configuration file /etc/nginx/sites-enabled/alcohol-test-uv-new:
+server {
+    server_name alcohol-test-uv-new.infyulabs.com;
+
+    location / {
+        proxy_pass http://127.0.0.1:7000;
+        proxy_http_version 1.1;
+
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/alcohol-test-uv-new.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/alcohol-test-uv-new.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+server {
+    if ($host = alcohol-test-uv-new.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name alcohol-test-uv-new.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}
+
+# configuration file /etc/nginx/sites-enabled/autoupdate-backend:
+server {
+    server_name api-autoupdate.infyulabs.com;
+
+    client_max_body_size 260M;
+
+
+    location / {
+        proxy_pass http://127.0.0.1:6021;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+
+        proxy_request_buffering off;
+        proxy_read_timeout 300s;
+        proxy_send_timeout 300s;
+        proxy_connect_timeout 60s;
+
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/autoupdate.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/autoupdate.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+server {
+    if ($host = api-autoupdate.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name api-autoupdate.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}
+
+# configuration file /etc/nginx/sites-enabled/autoupdate-frontend:
+server {
+    server_name autoupdate.infyulabs.com;
+
+    location / {
+        proxy_pass http://127.0.0.1:6022;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/autoupdate.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/autoupdate.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+server {
+    if ($host = autoupdate.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name autoupdate.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}
+# configuration file /etc/nginx/sites-enabled/cattle-trait.infyulabs.com:
+server {
+    server_name cattle-trait.infyulabs.com;
+
+    location / {
+        proxy_pass http://127.0.0.1:7007;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/cattle-trait.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/cattle-trait.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+server {
+    if ($host = cattle-trait.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name cattle-trait.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}
+# configuration file /etc/nginx/sites-enabled/cattle-traitanalyzer-backend:
+server {
+    server_name cattle-traitanalyzer.infyulabs.com;
+    client_max_body_size 500M;
+    location / {
+        proxy_pass http://127.0.0.1:8238;
+
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+
+        proxy_read_timeout 300;
+        proxy_connect_timeout 300;
+        proxy_send_timeout 300;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/cattle-traitanalyzer.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/cattle-traitanalyzer.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+server {
+    if ($host = cattle-traitanalyzer.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name cattle-traitanalyzer.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}
+
+# configuration file /etc/nginx/sites-enabled/default:
+server {
+    server_name hrms-v2.infyulabs.com;
+
+    client_max_body_size 5G;
+
+    #  Extend timeouts for long uploads
+    proxy_read_timeout 600s;
+    proxy_connect_timeout 600s;
+    proxy_send_timeout 600s;
+
+    location / {
+        proxy_pass http://localhost:6010; 
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+
+
+        proxy_cache_bypass $http_upgrade;
+    }
+
+    location /api/ {
+        proxy_pass http://localhost:6011; 
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+
+        proxy_cache_bypass $http_upgrade;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/hrms-v2.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/hrms-v2.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+
+server {
+    server_name community.infyulabs.com;
+
+    location / {
+        proxy_pass http://localhost:5173;  # React frontend
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+
+    }
+
+    location /api/ {
+        proxy_pass http://localhost:4000;  # Node.js backend
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/community.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/community.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+
+server {
+    server_name data-visualiser.infyulabs.com;
+    client_max_body_size 20M;
+
+    root /home/azureuser/Data-Visualiser/infyu-data-visualiser-frontend-production;
+    index index.html;
+
+    location / {
+        try_files $uri $uri/ /index.html;
+
+    }
+
+    location /api/ {
+        proxy_pass http://localhost:8085;  # Node.js backend
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/data-visualiser.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/data-visualiser.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+
+server {
+    server_name staging-data-visualiser.infyulabs.com;
+
+    location / {
+        root /home/azureuser/Data-Visualiser/infyu-data-visualiser-frontend-staging/build;
+        try_files $uri /index.html;
+
+    }
+
+    location /api/ {
+        proxy_pass http://localhost:8084;  # Node.js backend
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/staging-data-visualiser.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/staging-data-visualiser.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+
+server {
+    server_name tpcheck.infyulabs.com;
+
+    location / {
+        proxy_pass http://localhost:5002; 
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/tpcheck.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/tpcheck.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+
+
+}
+
+server {
+    server_name alcohol.infyulabs.com;
+
+    location / {
+        if ($request_method = OPTIONS ) {
+        add_header 'Access-Control-Allow-Origin' 'https://data-visualiser.infyulabs.com' always;
+        add_header 'Access-Control-Allow-Methods' 'GET, POST, OPTIONS, PUT, DELETE' always;
+        add_header 'Access-Control-Allow-Headers' 'Content-Type, Authorization' always;
+        add_header 'Access-Control-Max-Age' 86400 always;
+        add_header 'Access-Control-Allow-Credentials' 'true' always;
+        return 204;
+        }
+
+        add_header 'Access-Control-Allow-Origin' 'https://data-visualiser.infyulabs.com' always;
+        add_header 'Access-Control-Allow-Credentials' 'true' always;
+
+        proxy_pass http://localhost:5001;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/alcohol.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/alcohol.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+
+server {
+    server_name whiteboard.infyulabs.com;
+
+    location / {
+        proxy_pass http://localhost:3007;  
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/whiteboard.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/whiteboard.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+
+server {
+      server_name track.infyulabs.com;
+    client_max_body_size 10M;
+
+    # Frontend (Docker on port 3003)
+    location / {
+        proxy_pass http://localhost:3003;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    }
+
+    # Backend API (Docker on port 5555)
+    location /api/ {
+        proxy_pass http://localhost:5555;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    }
+
+
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/track.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/track.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+
+server {
+    server_name ml.infyulabs.com;
+
+    location / {
+        proxy_pass http://localhost:3122;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/ml.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/ml.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+
+server {
+    listen 80;
+    server_name staging.infyulabs.com;
+
+    location / {
+        proxy_pass http://localhost:3122;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_cache_bypass $http_upgrade;
+    }
+}
+
+
+server {
+    server_name staging-ml.infyulabs.com;
+
+    location / {
+        proxy_pass http://localhost:3122;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/staging-ml.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/staging-ml.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+
+
+
+
+server {
+    if ($host = community.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name community.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}
+
+
+server {
+    if ($host = data-visualiser.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    server_name data-visualiser.infyulabs.com;
+    listen 80;
+    return 404; # managed by Certbot
+
+
+}
+
+
+server {
+    if ($host = tpcheck.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    server_name tpcheck.infyulabs.com;
+    listen 80;
+    return 404; # managed by Certbot
+
+
+}
+
+
+server {
+    if ($host = alcohol.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    server_name alcohol.infyulabs.com;
+    listen 80;
+    return 404; # managed by Certbot
+
+
+}server {
+    if ($host = hrms-v2.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name hrms-v2.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}
+
+
+server {
+    if ($host = whiteboard.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    server_name whiteboard.infyulabs.com;
+    listen 80;
+    return 404; # managed by Certbot
+
+
+}
+
+
+server {
+    if ($host = track.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    server_name track.infyulabs.com;
+    listen 80;
+    return 404; # managed by Certbot
+
+
+}
+
+
+server {
+    if ($host = ml.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    server_name ml.infyulabs.com;
+    listen 80;
+    return 404; # managed by Certbot
+
+
+}
+
+
+server {
+    if ($host = staging-data-visualiser.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    server_name staging-data-visualiser.infyulabs.com;
+    listen 80;
+    return 404; # managed by Certbot
+
+
+}
+
+
+
+
+server {
+    if ($host = staging-ml.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name staging-ml.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}
+
+# configuration file /etc/nginx/sites-enabled/flaskapi.infyulabs.com:
+server {
+    server_name flaskapi.infyulabs.com;
+
+    location / {
+        proxy_pass http://localhost:5010;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+}
+
+# configuration file /etc/nginx/sites-enabled/hrms-v2:
+server {
+    server_name hrms.infyulabs.com;
+    client_max_body_size 50M;
+
+    root /home/azureuser/hrms-v2/frontend/build;
+    index index.html;
+
+    # React frontend routing
+    # index.html must always revalidate (it had no Cache-Control, so browsers
+    # heuristically cached it and users kept stale builds after deploys).
+    location = /index.html {
+        add_header Cache-Control "no-cache";
+    }
+
+    # The service worker kill-switch must never be cached so every client
+    # picks it up promptly and self-heals from the old cache-first worker.
+    location = /push-worker.js {
+        add_header Cache-Control "no-store";
+    }
+
+    location = /service-worker.js {
+        add_header Cache-Control "no-cache, no-store, must-revalidate";
+    }
+
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+
+    # Backend API (HTTP → proxied internally)
+    location /api/ {
+        proxy_pass http://localhost:6011;
+        proxy_http_version 1.1;
+
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    # WebSocket (Socket.IO)
+    location /socket.io/ {
+        proxy_pass http://localhost:6011;
+        proxy_http_version 1.1;
+
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+    # SSL (HTTPS)
+    listen 443 ssl;
+    ssl_certificate /etc/letsencrypt/live/hrms.infyulabs.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/hrms.infyulabs.com/privkey.pem;
+    include /etc/letsencrypt/options-ssl-nginx.conf;
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem;
+}
+
+# Redirect HTTP → HTTPS
+server {
+    listen 80;
+    server_name hrms.infyulabs.com;
+
+    return 301 https://$host$request_uri;
+}
+
+# configuration file /etc/nginx/sites-enabled/hrms-v2-staging:
+server {
+    server_name hrms-v2-staging.infyulabs.com;
+
+    client_max_body_size 50M;
+
+    root /home/azureuser/hrms-v2-staging/frontend/build;
+    index index.html;
+
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+
+    location /api/ {
+        proxy_pass http://localhost:1414;
+        proxy_http_version 1.1;
+
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    location /socket.io/ {
+        proxy_pass http://localhost:1414;
+        proxy_http_version 1.1;
+
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/hrms-v2-staging.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/hrms-v2-staging.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+server {
+    if ($host = hrms-v2-staging.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name hrms-v2-staging.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}
+# configuration file /etc/nginx/sites-enabled/infyulabs.com:
+server {
+    server_name infyulabs.com www.infyulabs.com;
+
+    location / {
+        proxy_pass http://127.0.0.1:1405;
+
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+
+}
+server {
+    if ($host = www.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    if ($host = infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name infyulabs.com www.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+
+
+}
+# configuration file /etc/nginx/sites-enabled/mbrt-app:
+server {
+    server_name production-mbrt.infyulabs.com 4.240.92.88;
+
+    # Frontend - proxy to PM2 on port 6006
+    location / {
+        proxy_pass http://localhost:6006;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+    # Backend API - proxy to PM2 on port 6005
+    location /api {
+        proxy_pass http://localhost:6005;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/production-mbrt.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/production-mbrt.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+server {
+    if ($host = production-mbrt.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name production-mbrt.infyulabs.com 4.240.92.88;
+    return 404; # managed by Certbot
+
+
+}
+# configuration file /etc/nginx/sites-enabled/milkatm.infyulabs.com:
+server {
+
+    server_name milkatm.infyulabs.com;
+
+    location / {
+        proxy_pass http://127.0.0.1:7001;
+
+        proxy_http_version 1.1;
+
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+    }
+
+    listen 443 ssl; # managed by Certbot
+    listen [::]:443 ssl ipv6only=on; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/milkatm.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/milkatm.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+
+}
+server {
+    if ($host = milkatm.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    listen [::]:80;
+
+    server_name milkatm.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}
+# configuration file /etc/nginx/sites-enabled/resazurin:
+server {
+    server_name resazurin.infyulabs.com;
+
+    location / {
+        proxy_pass http://127.0.0.1:5006;
+        proxy_http_version 1.1;
+
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/resazurin.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/resazurin.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+server {
+    if ($host = resazurin.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name resazurin.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}
+# configuration file /etc/nginx/sites-enabled/staging-hrms:
+server {
+    server_name staging-hrms.infyulabs.com;
+
+    client_max_body_size 5G;
+
+    proxy_read_timeout 600s;
+    proxy_connect_timeout 600s;
+    proxy_send_timeout 600s;
+
+    location / {
+        proxy_pass http://localhost:3010;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header Host $host;
+
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+
+        proxy_cache_bypass $http_upgrade;
+    }
+
+    location /api/ {
+        proxy_pass http://localhost:5011;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header Host $host;
+
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+
+        proxy_cache_bypass $http_upgrade;
+    }
+
+    listen 443 ssl;
+    ssl_certificate /etc/letsencrypt/live/staging-hrms.infyulabs.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/staging-hrms.infyulabs.com/privkey.pem;
+    include /etc/letsencrypt/options-ssl-nginx.conf;
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem;
+}
+
+server {
+    if ($host = staging-hrms.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    }
+
+    listen 80;
+    server_name staging-hrms.infyulabs.com;
+    return 404;
+}
+
+### COMPOSE FILES
+/home/azureuser/RustDesk/rustdesk-server/docker-compose.yml
+/home/azureuser/Airflow-Dags/docker-compose.yml
+/home/azureuser/milkscreen_production_api_v2.9.0-rc1/docker-compose.yml
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/compose.yaml
+/home/azureuser/Kyoth_Milk_API_Mock_Updated_29Oct2026/compose.yaml
+/home/azureuser/MongoBackup/InfyU_DB_Backup/docker-compose.yml
+/home/azureuser/Kyoth_Milk_API_Mock_backup_before_CaptureQC_20261029T102702Z/compose.yaml
+/home/azureuser/InfyUS3ModelPush/docker-compose.yml
+/home/azureuser/WhiteBoard/InfyU_Whiteboard/docker-compose.yml
+--- FILE /home/azureuser/RustDesk/rustdesk-server/docker-compose.yml
+version: '3'
+networks:
+  rustdesk-net:
+    external: false
+services:
+  hbbs:
+    container_name: hbbs
+    ports:
+      - 21115:21115
+      - 21116:21116
+      - 21116:21116/udp
+      - 21118:21118 # Optional, for web clients
+    image: rustdesk/rustdesk-server:latest
+    command: hbbs -r 4.240.92.88:21117 -k _
+    volumes:
+      - ./hbbs:/root
+    networks:
+      - rustdesk-net
+    depends_on:
+      - hbbr
+    restart: unless-stopped
+  hbbr:
+    container_name: hbbr
+    ports:
+      - 21117:21117
+      - 21119:21119 # Optional, for web clients
+    image: rustdesk/rustdesk-server:latest
+    command: hbbr
+    volumes:
+      - ./hbbr:/root
+    networks:
+      - rustdesk-net
+    restart: unless-stopped
+--- FILE /home/azureuser/Airflow-Dags/docker-compose.yml
+version: '3'
+
+services:
+  sleek-airflow:
+    image: sleek-airflow:latest
+    
+    volumes:
+      - ./airflow:/opt/airflow
+
+    ports:
+      - "1444:8080"
+    command: airflow standalone
+--- FILE /home/azureuser/milkscreen_production_api_v2.9.0-rc1/docker-compose.yml
+services:
+  milkscreen:
+    build: .
+    ports: ["8000:8000"]
+    restart: unless-stopped
+    environment:
+      MILKSCREEN_POLICY: "binary"            # binary | bounded_miss | fail_safe | balanced
+      MILKSCREEN_BINARY_PCT: "86.4"          # 80 / 85 / 86.4 / 90 / 92.5 / 95 / 97 / 98 / 99
+      MILKSCREEN_DILUTION_CHECK: "on"        # off disables the added-water pre-check
+      MILKSCREEN_NEUTRALISER_CHECK: "on"     # off ignores unit.measured_acidity
+      MILKSCREEN_SESSION_ANCHOR: "off"       # off enforces unanchored-only operation (site decision 2026-10-01)
+    volumes:
+      - milkscreen-model:/srv/milkscreen/model   # persists device_registry.json across upgrades
+volumes:
+  milkscreen-model:
+--- FILE /home/azureuser/Milk_API_Updated_29Oct2026/milk_api/compose.yaml
+services:
+  api:
+    build: .
+    image: kyoth-milk-api:2026-10-29
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      MILK_API_KEY: ${MILK_API_KEY:?Run python scripts/create_env.py first}
+      MILK_ALLOW_INSECURE_DEV: "false"
+      MILK_DOCS_ENABLED: ${MILK_DOCS_ENABLED:-true}
+      MILK_MIN_USABLE_BURSTS: ${MILK_MIN_USABLE_BURSTS:-3}
+      MILK_MAX_REQUEST_BYTES: ${MILK_MAX_REQUEST_BYTES:-67108864}
+      MILK_MAX_RUNS: ${MILK_MAX_RUNS:-64}
+      MILK_MAX_SAMPLES: ${MILK_MAX_SAMPLES:-32}
+      MILK_MAX_CAPTURES_PER_RUN: ${MILK_MAX_CAPTURES_PER_RUN:-16}
+      MILK_MAX_CAPTURE_SAMPLES: ${MILK_MAX_CAPTURE_SAMPLES:-100000}
+      MILK_MAX_TOTAL_CAPTURE_SAMPLES: ${MILK_MAX_TOTAL_CAPTURE_SAMPLES:-4000000}
+      MILK_MAX_SPECTRUM_POINTS: ${MILK_MAX_SPECTRUM_POINTS:-8193}
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,noexec,nosuid
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 128
+    init: true
+--- FILE /home/azureuser/Kyoth_Milk_API_Mock_Updated_29Oct2026/compose.yaml
+services:
+  milk-mock-api:
+    build: .
+    ports:
+      - "4067:8000"
+    env_file:
+      - .env
+    volumes:
+      - mock_settings:/service/data
+    restart: unless-stopped
+    logging:
+      driver: journald
+      options:
+        tag: kyoth-milk-4067
+    init: true
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 128
+    read_only: true
+    tmpfs:
+      - /tmp:size=32m,noexec,nosuid
+volumes:
+  mock_settings:
+--- FILE /home/azureuser/MongoBackup/InfyU_DB_Backup/docker-compose.yml
+version: '3.8'
+services:
+  backup:
+    build: .
+    env_file:
+      - .env
+    restart: always
+    volumes:
+      - ./backups:/usr/src/app/backups
+    container_name: mongodb-backup
+--- FILE /home/azureuser/Kyoth_Milk_API_Mock_backup_before_CaptureQC_20261029T102702Z/compose.yaml
+services:
+  milk-mock-api:
+    build: .
+    ports:
+      - "4067:8000"
+    env_file:
+      - .env
+    volumes:
+      - mock_settings:/service/data
+    restart: unless-stopped
+    init: true
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 128
+    read_only: true
+    tmpfs:
+      - /tmp:size=32m,noexec,nosuid
+volumes:
+  mock_settings:
+--- FILE /home/azureuser/InfyUS3ModelPush/docker-compose.yml
+services:
+  uploader:
+    build: .   
+    container_name: s3-model-push
+    ports:
+      - "5004:5004"
+    env_file:
+      - /home/azureuser/ENV_FILES/S3ModelUpload/.env
+    restart: always
+--- FILE /home/azureuser/WhiteBoard/InfyU_Whiteboard/docker-compose.yml
+version: "3.8"
+
+services:
+  excalidraw:
+    build:
+      context: .
+      args:
+        - NODE_ENV=development
+    container_name: excalidraw
+    ports:
+      - "3007:80"
+    restart: always
+    stdin_open: true
+    healthcheck:
+      disable: true
+    environment:
+      - NODE_ENV=development
+    volumes:
+      - ./:/opt/node_app/app:delegated
+      - ./package.json:/opt/node_app/package.json
+      - ./yarn.lock:/opt/node_app/yarn.lock
+      - notused:/opt/node_app/app/node_modules
+
+volumes:
+  notused:
+### BUILD TARGETS
+SKIP published 127.0.0.1:3000
+SKIP published 127.0.0.1:3460
+SKIP published 127.0.0.1:5007
+SKIP published 127.0.0.1:5555
+SKIP published 127.0.0.1:6005
+SKIP published 127.0.0.1:6010
+SKIP published 127.0.0.1:6012
+SKIP published 127.0.0.1:6018
+SKIP published 127.0.0.1:6021
+SKIP published 127.0.0.1:6022
+SKIP published 127.0.0.1:6023
+SKIP published 127.0.0.1:7001
+SKIP published 127.0.0.1:7010
+SKIP published 127.0.0.1:7052
+SKIP published 127.0.0.1:8080
+SKIP published 127.0.0.1:8238
+SKIP published 127.0.0.1:9000
+SKIP published 127.0.0.1:1405
+SKIP published 127.0.0.1:1414
+SKIP published 127.0.0.1:1415
+SKIP published 127.0.0.1:1444
+SKIP published 127.0.0.1:21115
+SKIP published 127.0.0.1:21116
+SKIP published 127.0.0.1:21117
+SKIP published 127.0.0.1:21118
+SKIP published 127.0.0.1:21119
+SKIP published 127.0.0.1:22
+SKIP published 127.0.0.1:3002
+SKIP published 127.0.0.1:3003
+SKIP published 127.0.0.1:3007
+SKIP published 127.0.0.1:3010
+SKIP published 127.0.0.1:3122
+SKIP published 127.0.0.1:4066
+SKIP published 127.0.0.1:4067
+SKIP published 127.0.0.1:443
+SKIP published 127.0.0.1:5000
+SKIP published 127.0.0.1:5001
+SKIP published 127.0.0.1:5002
+SKIP published 127.0.0.1:5004
+SKIP published 127.0.0.1:5005
+SKIP published 127.0.0.1:5006
+SKIP published 127.0.0.1:5009
+SKIP published 127.0.0.1:5011
+SKIP published 127.0.0.1:5111
+SKIP published 127.0.0.1:5333
+SKIP published 127.0.0.1:6006
+SKIP published 127.0.0.1:6011
+SKIP published 127.0.0.1:6019
+SKIP published 127.0.0.1:6024
+SKIP published 127.0.0.1:6379
+SKIP published 127.0.0.1:7000
+SKIP published 127.0.0.1:7002
+SKIP published 127.0.0.1:7007
+SKIP published 127.0.0.1:7008
+SKIP published 127.0.0.1:7011
+SKIP published 127.0.0.1:7053
+SKIP published 127.0.0.1:7078
+SKIP published 127.0.0.1:7080
+SKIP published 127.0.0.1:7099
+SKIP published 127.0.0.1:80
+SKIP published 127.0.0.1:8085
+SKIP published 127.0.0.1:8237
+SKIP published 127.0.0.1:8239
+SKIP published 127.0.0.1:8240
+SKIP published 127.0.0.1:8241
+SKIP published 127.0.0.1:8242
+SKIP published 127.0.0.1:8501
+SKIP published 127.0.0.1:8502
+SKIP published 127.0.0.53%lo:53
+SKIP published 127.0.0.54:53
+SKIP published 127.0.0.1:1444
+SKIP published 127.0.0.1:21115
+SKIP published 127.0.0.1:21116
+SKIP published 127.0.0.1:21117
+SKIP published 127.0.0.1:21118
+SKIP published 127.0.0.1:21119
+SKIP published 127.0.0.1:22
+SKIP published 127.0.0.1:3002
+SKIP published 127.0.0.1:3003
+SKIP published 127.0.0.1:3007
+SKIP published 127.0.0.1:3010
+SKIP published 127.0.0.1:4067
+SKIP published 127.0.0.1:443
+SKIP published 127.0.0.1:5004
+SKIP published 127.0.0.1:5011
+SKIP published 127.0.0.1:6379
+SKIP published 127.0.0.1:80
+SKIP published 127.0.0.1:8085
+NOIP data-visualiser-frontend-container-production
+### TARGET LIST
+c_airflow-dags-sleek-airflow-1 172.19.0.2 44303
+c_airflow-dags-sleek-airflow-1 172.19.0.2 8080
+c_airflow-dags-sleek-airflow-1 172.19.0.2 8793
+c_data-visualiser-backend-container-production 172.17.0.4 8085
+c_excalidraw 172.18.0.2 41991
+c_excalidraw 172.18.0.2 80
+c_hbbr 172.20.0.3 21117
+c_hbbr 172.20.0.3 21119
+c_hbbr 172.20.0.3 38893
+c_hbbs 172.20.0.2 21115
+c_hbbs 172.20.0.2 21116
+c_hbbs 172.20.0.2 21118
+c_hbbs 172.20.0.2 38807
+c_hrms-backend-container 10.6.0.4 1405
+c_hrms-backend-container 10.6.0.4 1414
+c_hrms-backend-container 10.6.0.4 1415
+c_hrms-backend-container 10.6.0.4 1444
+c_hrms-backend-container 10.6.0.4 21115
+c_hrms-backend-container 10.6.0.4 21116
+c_hrms-backend-container 10.6.0.4 21117
+c_hrms-backend-container 10.6.0.4 21118
+c_hrms-backend-container 10.6.0.4 21119
+c_hrms-backend-container 10.6.0.4 22
+c_hrms-backend-container 10.6.0.4 3000
+c_hrms-backend-container 10.6.0.4 3002
+c_hrms-backend-container 10.6.0.4 3003
+c_hrms-backend-container 10.6.0.4 3007
+c_hrms-backend-container 10.6.0.4 3010
+c_hrms-backend-container 10.6.0.4 3122
+c_hrms-backend-container 10.6.0.4 3460
+c_hrms-backend-container 10.6.0.4 4066
+c_hrms-backend-container 10.6.0.4 4067
+c_hrms-backend-container 10.6.0.4 443
+c_hrms-backend-container 10.6.0.4 5000
+c_hrms-backend-container 10.6.0.4 5001
+c_hrms-backend-container 10.6.0.4 5002
+c_hrms-backend-container 10.6.0.4 5004
+c_hrms-backend-container 10.6.0.4 5005
+c_hrms-backend-container 10.6.0.4 5006
+c_hrms-backend-container 10.6.0.4 5007
+c_hrms-backend-container 10.6.0.4 5009
+c_hrms-backend-container 10.6.0.4 5011
+c_hrms-backend-container 10.6.0.4 5111
+c_hrms-backend-container 10.6.0.4 53
+c_hrms-backend-container 10.6.0.4 5333
+c_hrms-backend-container 10.6.0.4 5555
+c_hrms-backend-container 10.6.0.4 6005
+c_hrms-backend-container 10.6.0.4 6006
+c_hrms-backend-container 10.6.0.4 6010
+c_hrms-backend-container 10.6.0.4 6011
+c_hrms-backend-container 10.6.0.4 6012
+c_hrms-backend-container 10.6.0.4 6018
+c_hrms-backend-container 10.6.0.4 6019
+c_hrms-backend-container 10.6.0.4 6021
+c_hrms-backend-container 10.6.0.4 6022
+c_hrms-backend-container 10.6.0.4 6023
+c_hrms-backend-container 10.6.0.4 6024
+c_hrms-backend-container 10.6.0.4 6379
+c_hrms-backend-container 10.6.0.4 7000
+c_hrms-backend-container 10.6.0.4 7001
+c_hrms-backend-container 10.6.0.4 7002
+c_hrms-backend-container 10.6.0.4 7007
+c_hrms-backend-container 10.6.0.4 7008
+c_hrms-backend-container 10.6.0.4 7010
+c_hrms-backend-container 10.6.0.4 7011
+c_hrms-backend-container 10.6.0.4 7052
+c_hrms-backend-container 10.6.0.4 7053
+c_hrms-backend-container 10.6.0.4 7078
+c_hrms-backend-container 10.6.0.4 7080
+c_hrms-backend-container 10.6.0.4 7099
+c_hrms-backend-container 10.6.0.4 80
+c_hrms-backend-container 10.6.0.4 8080
+c_hrms-backend-container 10.6.0.4 8084
+c_hrms-backend-container 10.6.0.4 8085
+c_hrms-backend-container 10.6.0.4 8237
+c_hrms-backend-container 10.6.0.4 8238
+c_hrms-backend-container 10.6.0.4 8239
+c_hrms-backend-container 10.6.0.4 8240
+c_hrms-backend-container 10.6.0.4 8241
+c_hrms-backend-container 10.6.0.4 8242
+c_hrms-backend-container 10.6.0.4 8501
+c_hrms-backend-container 10.6.0.4 8502
+c_hrms-backend-container 10.6.0.4 9000
+c_hrms-backend-staging-container 172.17.0.8 5011
+c_hrms-frontend-container 172.17.0.5 3000
+c_hrms-frontend-staging-container 172.17.0.7 3000
+c_infyutrack-backend-container 10.6.0.4 1405
+c_infyutrack-backend-container 10.6.0.4 1414
+c_infyutrack-backend-container 10.6.0.4 1415
+c_infyutrack-backend-container 10.6.0.4 1444
+c_infyutrack-backend-container 10.6.0.4 21115
+c_infyutrack-backend-container 10.6.0.4 21116
+c_infyutrack-backend-container 10.6.0.4 21117
+c_infyutrack-backend-container 10.6.0.4 21118
+c_infyutrack-backend-container 10.6.0.4 21119
+c_infyutrack-backend-container 10.6.0.4 22
+c_infyutrack-backend-container 10.6.0.4 3000
+c_infyutrack-backend-container 10.6.0.4 3002
+c_infyutrack-backend-container 10.6.0.4 3003
+c_infyutrack-backend-container 10.6.0.4 3007
+c_infyutrack-backend-container 10.6.0.4 3010
+c_infyutrack-backend-container 10.6.0.4 3122
+c_infyutrack-backend-container 10.6.0.4 3460
+c_infyutrack-backend-container 10.6.0.4 4066
+c_infyutrack-backend-container 10.6.0.4 4067
+c_infyutrack-backend-container 10.6.0.4 443
+c_infyutrack-backend-container 10.6.0.4 5000
+c_infyutrack-backend-container 10.6.0.4 5001
+c_infyutrack-backend-container 10.6.0.4 5002
+c_infyutrack-backend-container 10.6.0.4 5004
+c_infyutrack-backend-container 10.6.0.4 5005
+c_infyutrack-backend-container 10.6.0.4 5006
+c_infyutrack-backend-container 10.6.0.4 5007
+c_infyutrack-backend-container 10.6.0.4 5009
+c_infyutrack-backend-container 10.6.0.4 5011
+c_infyutrack-backend-container 10.6.0.4 5111
+c_infyutrack-backend-container 10.6.0.4 53
+c_infyutrack-backend-container 10.6.0.4 5333
+c_infyutrack-backend-container 10.6.0.4 5555
+c_infyutrack-backend-container 10.6.0.4 6005
+c_infyutrack-backend-container 10.6.0.4 6006
+c_infyutrack-backend-container 10.6.0.4 6010
+c_infyutrack-backend-container 10.6.0.4 6011
+c_infyutrack-backend-container 10.6.0.4 6012
+c_infyutrack-backend-container 10.6.0.4 6018
+c_infyutrack-backend-container 10.6.0.4 6019
+c_infyutrack-backend-container 10.6.0.4 6021
+c_infyutrack-backend-container 10.6.0.4 6022
+c_infyutrack-backend-container 10.6.0.4 6023
+c_infyutrack-backend-container 10.6.0.4 6024
+c_infyutrack-backend-container 10.6.0.4 6379
+c_infyutrack-backend-container 10.6.0.4 7000
+c_infyutrack-backend-container 10.6.0.4 7001
+c_infyutrack-backend-container 10.6.0.4 7002
+c_infyutrack-backend-container 10.6.0.4 7007
+c_infyutrack-backend-container 10.6.0.4 7008
+c_infyutrack-backend-container 10.6.0.4 7010
+c_infyutrack-backend-container 10.6.0.4 7011
+c_infyutrack-backend-container 10.6.0.4 7052
+c_infyutrack-backend-container 10.6.0.4 7053
+c_infyutrack-backend-container 10.6.0.4 7078
+c_infyutrack-backend-container 10.6.0.4 7080
+c_infyutrack-backend-container 10.6.0.4 7099
+c_infyutrack-backend-container 10.6.0.4 80
+c_infyutrack-backend-container 10.6.0.4 8080
+c_infyutrack-backend-container 10.6.0.4 8084
+c_infyutrack-backend-container 10.6.0.4 8085
+c_infyutrack-backend-container 10.6.0.4 8237
+c_infyutrack-backend-container 10.6.0.4 8238
+c_infyutrack-backend-container 10.6.0.4 8239
+c_infyutrack-backend-container 10.6.0.4 8240
+c_infyutrack-backend-container 10.6.0.4 8241
+c_infyutrack-backend-container 10.6.0.4 8242
+c_infyutrack-backend-container 10.6.0.4 8501
+c_infyutrack-backend-container 10.6.0.4 8502
+c_infyutrack-backend-container 10.6.0.4 9000
+c_infyutrack-frontend-container 172.17.0.2 80
+c_infyutrack-redis 172.17.0.6 6379
+c_kyoth-milk-mock-milk-mock-api-1 172.22.0.2 40379
+c_kyoth-milk-mock-milk-mock-api-1 172.22.0.2 8000
+c_s3-model-push 172.21.0.2 46071
+c_s3-model-push 172.21.0.2 5004
+c_tpcheck-ml-container 10.6.0.4 1405
+c_tpcheck-ml-container 10.6.0.4 1414
+c_tpcheck-ml-container 10.6.0.4 1415
+c_tpcheck-ml-container 10.6.0.4 1444
+c_tpcheck-ml-container 10.6.0.4 21115
+c_tpcheck-ml-container 10.6.0.4 21116
+c_tpcheck-ml-container 10.6.0.4 21117
+c_tpcheck-ml-container 10.6.0.4 21118
+c_tpcheck-ml-container 10.6.0.4 21119
+c_tpcheck-ml-container 10.6.0.4 22
+c_tpcheck-ml-container 10.6.0.4 3000
+c_tpcheck-ml-container 10.6.0.4 3002
+c_tpcheck-ml-container 10.6.0.4 3003
+c_tpcheck-ml-container 10.6.0.4 3007
+c_tpcheck-ml-container 10.6.0.4 3010
+c_tpcheck-ml-container 10.6.0.4 3122
+c_tpcheck-ml-container 10.6.0.4 3460
+c_tpcheck-ml-container 10.6.0.4 4066
+c_tpcheck-ml-container 10.6.0.4 4067
+c_tpcheck-ml-container 10.6.0.4 443
+c_tpcheck-ml-container 10.6.0.4 5000
+c_tpcheck-ml-container 10.6.0.4 5001
+c_tpcheck-ml-container 10.6.0.4 5002
+c_tpcheck-ml-container 10.6.0.4 5004
+c_tpcheck-ml-container 10.6.0.4 5005
+c_tpcheck-ml-container 10.6.0.4 5006
+c_tpcheck-ml-container 10.6.0.4 5007
+c_tpcheck-ml-container 10.6.0.4 5009
+c_tpcheck-ml-container 10.6.0.4 5011
+c_tpcheck-ml-container 10.6.0.4 5111
+c_tpcheck-ml-container 10.6.0.4 53
+c_tpcheck-ml-container 10.6.0.4 5333
+c_tpcheck-ml-container 10.6.0.4 5555
+c_tpcheck-ml-container 10.6.0.4 6005
+c_tpcheck-ml-container 10.6.0.4 6006
+c_tpcheck-ml-container 10.6.0.4 6010
+c_tpcheck-ml-container 10.6.0.4 6011
+c_tpcheck-ml-container 10.6.0.4 6012
+c_tpcheck-ml-container 10.6.0.4 6018
+c_tpcheck-ml-container 10.6.0.4 6019
+c_tpcheck-ml-container 10.6.0.4 6021
+c_tpcheck-ml-container 10.6.0.4 6022
+c_tpcheck-ml-container 10.6.0.4 6023
+c_tpcheck-ml-container 10.6.0.4 6024
+c_tpcheck-ml-container 10.6.0.4 6379
+c_tpcheck-ml-container 10.6.0.4 7000
+c_tpcheck-ml-container 10.6.0.4 7001
+c_tpcheck-ml-container 10.6.0.4 7002
+c_tpcheck-ml-container 10.6.0.4 7007
+c_tpcheck-ml-container 10.6.0.4 7008
+c_tpcheck-ml-container 10.6.0.4 7010
+c_tpcheck-ml-container 10.6.0.4 7011
+c_tpcheck-ml-container 10.6.0.4 7052
+c_tpcheck-ml-container 10.6.0.4 7053
+c_tpcheck-ml-container 10.6.0.4 7078
+c_tpcheck-ml-container 10.6.0.4 7080
+c_tpcheck-ml-container 10.6.0.4 7099
+c_tpcheck-ml-container 10.6.0.4 80
+c_tpcheck-ml-container 10.6.0.4 8080
+c_tpcheck-ml-container 10.6.0.4 8084
+c_tpcheck-ml-container 10.6.0.4 8085
+c_tpcheck-ml-container 10.6.0.4 8237
+c_tpcheck-ml-container 10.6.0.4 8238
+c_tpcheck-ml-container 10.6.0.4 8239
+c_tpcheck-ml-container 10.6.0.4 8240
+c_tpcheck-ml-container 10.6.0.4 8241
+c_tpcheck-ml-container 10.6.0.4 8242
+c_tpcheck-ml-container 10.6.0.4 8501
+c_tpcheck-ml-container 10.6.0.4 8502
+c_tpcheck-ml-container 10.6.0.4 9000
+host 127.0.0.1 8084
+### PROBE START Tue Dec 15 09:57:10 UTC 2026
+### PROBE DONE Tue Dec 15 09:57:53 UTC 2026
+### BUNDLE

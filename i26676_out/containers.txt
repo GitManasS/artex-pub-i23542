@@ -1,0 +1,17 @@
+hrms-backend-container|914538
+hrms-backend-staging-container|914273
+data-visualiser-backend-container-production|913601
+s3-model-push|850260
+data-visualiser-frontend-container-production|0
+kyoth-milk-mock-milk-mock-api-1|1295751
+data-visualiser-backend-container-staging|915705
+airflow-dags-sleek-airflow-1|99469
+hrms-frontend-container|1374141
+hrms-frontend-staging-container|1365800
+infyutrack-backend-container|913965
+infyutrack-frontend-container|4112864
+infyutrack-redis|553467
+hbbs|3358402
+hbbr|1927
+tpcheck-ml-container|1945
+excalidraw|1967

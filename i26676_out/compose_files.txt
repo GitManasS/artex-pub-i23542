@@ -1,0 +1,9 @@
+/home/azureuser/RustDesk/rustdesk-server/docker-compose.yml
+/home/azureuser/Airflow-Dags/docker-compose.yml
+/home/azureuser/milkscreen_production_api_v2.9.0-rc1/docker-compose.yml
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/compose.yaml
+/home/azureuser/Kyoth_Milk_API_Mock_Updated_29Oct2026/compose.yaml
+/home/azureuser/MongoBackup/InfyU_DB_Backup/docker-compose.yml
+/home/azureuser/Kyoth_Milk_API_Mock_backup_before_CaptureQC_20261029T102702Z/compose.yaml
+/home/azureuser/InfyUS3ModelPush/docker-compose.yml
+/home/azureuser/WhiteBoard/InfyU_Whiteboard/docker-compose.yml
