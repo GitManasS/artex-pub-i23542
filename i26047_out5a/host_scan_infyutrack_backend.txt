@@ -1,0 +1,130 @@
+PROMPT> ##### IMAGE infyutrack_backend d03645a31d2c6d09143f1906fe0cc27c888bbe2954007c77a9fcee7a1e83070f
+### LAYER blobs/sha256/335fc45cf5e8eaa6d5b19a54b16db34311ce0d7a068eb2a9222eab4ddd3c216d
+-- whiteouts:
+### LAYER blobs/sha256/0b8812d8735eeb8574cf0f291b36c4a14fb243c0b8c2a4f1f08c0c46b46f1568
+-- whiteouts:
+### LAYER blobs/sha256/0d22638102bf41d4a199684616801fc65e2f3ac25c540fb2f82e4e0a6aadece2
+-- whiteouts:
+### LAYER blobs/sha256/1c8d8bbd5d9e9dd99b3e6be24cbd517e1e3fcf290b5109ee420b1f52d5f5a45d
+-- whiteouts:
+-- app content matches:
+--- opt/yarn-v1.22.22/lib/cli.js
+AWS_SECRET_ACCESS_KEY
+Claude
+vertex
+### LAYER blobs/sha256/06be6425f5312e699c9f9219fa6f914470db115e1ec184790d7a19850e461236
+-- whiteouts:
+### LAYER blobs/sha256/3455dfa10ed381d76a68522cf5bc60ac3c1d87a318e92de243c3d61103bc0ef4
+-- whiteouts:
+### LAYER blobs/sha256/9387fb94184807bf62c1cb79806ace694004596ff6183bc1483b1798a0f082d4
+-- whiteouts:
+### LAYER blobs/sha256/436fc234a782bb8e8d770bc10fe16dd51d31e174684b352428935af2b1f7c7a3
+-- whiteouts:
+### LAYER blobs/sha256/76300b77c029b1c8c618d3720f072aeeb638b15c23aaa4ed806cde48a8aadf14
+-- whiteouts:
+### LAYER blobs/sha256/4189662ca878c21bd5f37db738c09e9c0e74dc6b3afa5214be0aa4d26a8ef0c6
+-- whiteouts:
+-- env files:
+test/app/.env
+test/app/.env.example
+--- blobs/sha256/4189662ca878c21bd5f37db738c09e9c0e74dc6b3afa5214be0aa4d26a8ef0c6 :: test/app/.env
+#MONGODB_URI=mongodb://localhost:27017/InfyuTrack
+#ONGODB_URI=mongodb://host.docker.internal:27017/Infyu_Track
+MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/InfyuTrack?authSource=admin
+
+PORT=5555
+JWT_SECRET=ebbg322463gh@^&^&#*dnbkfb
+ALLOWED_URL=http://localhost:3000,http://localhost:3001,http://localhost:3002,https://sklink-api.skidos.com
+
+AWS_S3_ACCESSID=AKIAVWV2FK4ZOGNTUMPA
+AWS_S3_SECRETKEY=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
+AWS_S3_REGION=ap-south-1
+AWS_S3_BUCKETNAME=infyulabs-ayush
+AWS_SES_USERNAME=AKIAVWV2FK4ZLZ74W7Q5
+AWS_SES_PASSWORD=esmzrmAsFvRQ3n50hoZqHmH4rDtklQDGDVARm7oj
+
+
+--- blobs/sha256/4189662ca878c21bd5f37db738c09e9c0e74dc6b3afa5214be0aa4d26a8ef0c6 :: test/app/.env.example
+# Server Configuration
+PORT=5000
+NODE_ENV=development
+
+# Database Configuration
+MONGODB_URI=mongodb://localhost:27017/webengage
+
+# Security
+JWT_SECRET=your_super_secret_jwt_key_change_this_in_production
+
+# CORS Configuration
+ALLOWED_URL=http://localhost:3000
+
+# API URL (used for email unsubscribe/tracking links)
+API_URL=https://sklink-api.skidos.com
+
+# AWS S3 Configuration (Optional - for file uploads)
+AWS_ACCESS_KEY_ID=your_aws_access_key_id
+AWS_SECRET_ACCESS_KEY=your_aws_secret_access_key
+AWS_REGION=us-east-1
+S3_BUCKET_NAME=your-s3-bucket-name
+
+# Email Provider Configuration (SparkPost)
+SPARKPOST_API_KEY=your_sparkpost_api_key
+
+# Alternative Email Provider Configuration (SMTP)
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=your_email@gmail.com
+SMTP_PASS=your_email_password
+SMTP_FROM=noreply@yourdomain.com
+
+# Push Notification Configuration (APNS - iOS)
+APNS_KEY_ID=your_apns_key_id
+APNS_TEAM_ID=your_apple_team_id
+APNS_P8_FILE_PATH=/path/to/AuthKey_XXXXXXXXXX.p8
+APNS_BUNDLE_ID=com.yourcompany.app
+
+# Push Notification Configuration (FCM - Android)
+FCM_SERVER_KEY=your_fcm_server_key
+FCM_SENDER_ID=your_fcm_sender_id
+
+# Redis Configuration (for Bull Queue)
+REDIS_HOST=localhost
+REDIS_PORT=6379
+REDIS_PASSWORD=
+
+# SMS Provider Configuration (Optional)
+SMS_PROVIDER=twilio
+TWILIO_ACCOUNT_SID=your_twilio_account_sid
+TWILIO_AUTH_TOKEN=your_twilio_auth_token
+TWILIO_PHONE_NUMBER=+1234567890
+
+# WhatsApp Configuration (Optional)
+WHATSAPP_API_KEY=your_whatsapp_api_key
+WHATSAPP_PHONE_NUMBER_ID=your_phone_number_id
+
+# Logging
+LOG_LEVEL=info
+ENABLE_S3_LOGS=false
+
+# Rate Limiting
+RATE_LIMIT_WINDOW_MS=900000
+RATE_LIMIT_MAX_REQUESTS=100
+
+# Session Configuration
+SESSION_SECRET=your_session_secret
+SESSION_TIMEOUT=3600000
+
+# Feature Flags
+ENABLE_EMAIL_CAMPAIGNS=true
+ENABLE_PUSH_CAMPAIGNS=true
+ENABLE_IN_APP_CAMPAIGNS=true
+ENABLE_SMS_CAMPAIGNS=false
+ENABLE_WHATSAPP_CAMPAIGNS=false
+ENABLE_JOURNEY_AUTOMATION=true
+ENABLE_UNINSTALL_TRACKING=true
+
+# Development
+DEBUG_MODE=false
+VERBOSE_LOGGING=false
+##### DONE infyutrack_backend
+ALL_DONE
