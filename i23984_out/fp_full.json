@@ -3054,6 +3054,1306 @@
      "content-length": "207"
     }
    }
+  },
+  "5002": {
+   "generic /health": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "Werkzeug/3.1.3 Python/3.10.18",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"active_models\":9,\"api_stats\":{\"errors_total\":132021,\"predictions_total\":48709,\"requests_total\":54203,\"uptime\":\"356 days, 19:28:38\"},\"endpoint_stats\":{\"alcoholmilk\":{\"avg_processing_time\":4.5007860457816715,\"errors\":40,\"last_request\":\"Mon, 14 Dec 2026 16:23:23 GMT\",\"predictions\":44563,\"requests\":44603,\"total_processing_time\":200748.55999999988},\"cottonoil\":{\"avg_processing_time\":53.888545454545486,\"errors\":40,\"last_request\":\"Mon, 14 Dec 2026 16:23:16 GMT\",\"predictions\":59,\"requests\":99,\"total_processing_time\":5334.966000000003},\"grain\":{\"avg_processing_time\":0.8338333333333333,\"errors\":6,\"last_request\":\"Mon, 14 Dec 2026 16:23:02 GMT\",\"predictions\":0,\"requests\":6,\"total_processing_time\":5.003},\"mbrt\":{\"avg_processing_time\":215.90847619047625,\"errors\":31,\"last_request\":\"Mon, 14 Dec 2026 16:22:15 GMT\",\"predictions\":53,\"requests\":84,\"total_processing_time\":18136.312000000005},\"palmoil\":{\"avg_processing_time\":3.9789800000000017,\"errors\":50,\"last_request\":\"Mon, 14 Dec 2026 16:23:10 GMT\",\"predictions\":0,\"requests\":50,\"total_processing_time\":198.9490000000001},\"predict\":{\"avg_processing_time\":6.832681818181819,\"errors\":86,\"last_request\":\"Mon, 14 Dec 2026 16:23:30 GMT\",\"predictions\":2,\"req",
+    "headers": {
+     "server": "Werkzeug/3.1.3 Python/3.10.18",
+     "date": "Tue, 15 Dec 2026 03:05:40 GMT",
+     "content-type": "application/json",
+     "content-length": "3087",
+     "connection": "close"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/3.1.3 Python/3.10.18",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"error\":\"Endpoint not found\"}\n",
+    "headers": {
+     "server": "Werkzeug/3.1.3 Python/3.10.18",
+     "date": "Tue, 15 Dec 2026 03:05:40 GMT",
+     "content-type": "application/json",
+     "content-length": "31",
+     "connection": "close"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/3.1.3 Python/3.10.18",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"error\":\"Endpoint not found\"}\n",
+    "headers": {
+     "server": "Werkzeug/3.1.3 Python/3.10.18",
+     "date": "Tue, 15 Dec 2026 03:05:41 GMT",
+     "content-type": "application/json",
+     "content-length": "31",
+     "connection": "close"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/3.1.3 Python/3.10.18",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"error\":\"Endpoint not found\"}\n",
+    "headers": {
+     "server": "Werkzeug/3.1.3 Python/3.10.18",
+     "date": "Tue, 15 Dec 2026 03:05:41 GMT",
+     "content-type": "application/json",
+     "content-length": "31",
+     "connection": "close"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/3.1.3 Python/3.10.18",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"error\":\"Endpoint not found\"}\n",
+    "headers": {
+     "server": "Werkzeug/3.1.3 Python/3.10.18",
+     "date": "Tue, 15 Dec 2026 03:05:42 GMT",
+     "content-type": "application/json",
+     "content-length": "31",
+     "connection": "close"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/3.1.3 Python/3.10.18",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"error\":\"Endpoint not found\"}\n",
+    "headers": {
+     "server": "Werkzeug/3.1.3 Python/3.10.18",
+     "date": "Tue, 15 Dec 2026 03:05:42 GMT",
+     "content-type": "application/json",
+     "content-length": "31",
+     "connection": "close"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/3.1.3 Python/3.10.18",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"error\":\"Endpoint not found\"}\n",
+    "headers": {
+     "server": "Werkzeug/3.1.3 Python/3.10.18",
+     "date": "Tue, 15 Dec 2026 03:05:43 GMT",
+     "content-type": "application/json",
+     "content-length": "31",
+     "connection": "close"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/3.1.3 Python/3.10.18",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"error\":\"Endpoint not found\"}\n",
+    "headers": {
+     "server": "Werkzeug/3.1.3 Python/3.10.18",
+     "date": "Tue, 15 Dec 2026 03:05:43 GMT",
+     "content-type": "application/json",
+     "content-length": "31",
+     "connection": "close"
+    }
+   }
+  },
+  "5004": {
+   "generic /health": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /health</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "145",
+     "date": "Tue, 15 Dec 2026 03:05:44 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /healthz</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "146",
+     "date": "Tue, 15 Dec 2026 03:05:44 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /status</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "145",
+     "date": "Tue, 15 Dec 2026 03:05:45 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/status</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "149",
+     "date": "Tue, 15 Dec 2026 03:05:45 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /version</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "146",
+     "date": "Tue, 15 Dec 2026 03:05:46 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /_ping</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "144",
+     "date": "Tue, 15 Dec 2026 03:05:46 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /server-status</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "152",
+     "date": "Tue, 15 Dec 2026 03:05:47 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /info</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "143",
+     "date": "Tue, 15 Dec 2026 03:05:47 GMT",
+     "connection": "close"
+    }
+   }
+  },
+  "5005": {
+   "generic /health": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "Werkzeug/3.1.5 Python/3.12.3",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\n  \"fat_loaded\": true,\n  \"fat_model_path\": \"models/f_model.joblib\",\n  \"ok\": true,\n  \"scc_loaded\": true,\n  \"scc_model_path\": \"models/scc_model.joblib\"\n}\n",
+    "headers": {
+     "server": "Werkzeug/3.1.5 Python/3.12.3",
+     "date": "Tue, 15 Dec 2026 03:05:48 GMT",
+     "content-type": "application/json",
+     "content-length": "153",
+     "connection": "close"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/3.1.5 Python/3.12.3",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "Werkzeug/3.1.5 Python/3.12.3",
+     "date": "Tue, 15 Dec 2026 03:05:49 GMT",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207",
+     "connection": "close"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/3.1.5 Python/3.12.3",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "Werkzeug/3.1.5 Python/3.12.3",
+     "date": "Tue, 15 Dec 2026 03:05:49 GMT",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207",
+     "connection": "close"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/3.1.5 Python/3.12.3",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "Werkzeug/3.1.5 Python/3.12.3",
+     "date": "Tue, 15 Dec 2026 03:05:49 GMT",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207",
+     "connection": "close"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/3.1.5 Python/3.12.3",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "Werkzeug/3.1.5 Python/3.12.3",
+     "date": "Tue, 15 Dec 2026 03:05:50 GMT",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207",
+     "connection": "close"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/3.1.5 Python/3.12.3",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "Werkzeug/3.1.5 Python/3.12.3",
+     "date": "Tue, 15 Dec 2026 03:05:50 GMT",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207",
+     "connection": "close"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/3.1.5 Python/3.12.3",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "Werkzeug/3.1.5 Python/3.12.3",
+     "date": "Tue, 15 Dec 2026 03:05:51 GMT",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207",
+     "connection": "close"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/3.1.5 Python/3.12.3",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "Werkzeug/3.1.5 Python/3.12.3",
+     "date": "Tue, 15 Dec 2026 03:05:51 GMT",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207",
+     "connection": "close"
+    }
+   }
+  },
+  "5006": {
+   "generic /health": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "Werkzeug/2.3.7 Python/3.12.3",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"model_loaded\":true,\"onnx_path\":\"/home/azureuser/webapp_onnx/webapp_onnx/models/android_best_204_ExtraTrees_20260130_124427_plainprob.onnx\",\"predictions_made\":0,\"status\":\"healthy\",\"timestamp\":\"2026-12-15T03:05:52.633006\"}\n",
+    "headers": {
+     "server": "Werkzeug/2.3.7 Python/3.12.3",
+     "date": "Tue, 15 Dec 2026 03:05:52 GMT",
+     "content-type": "application/json",
+     "content-length": "223",
+     "connection": "close"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/2.3.7 Python/3.12.3",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "Werkzeug/2.3.7 Python/3.12.3",
+     "date": "Tue, 15 Dec 2026 03:05:53 GMT",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207",
+     "connection": "close"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/2.3.7 Python/3.12.3",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "Werkzeug/2.3.7 Python/3.12.3",
+     "date": "Tue, 15 Dec 2026 03:05:53 GMT",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207",
+     "connection": "close"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/2.3.7 Python/3.12.3",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "Werkzeug/2.3.7 Python/3.12.3",
+     "date": "Tue, 15 Dec 2026 03:05:53 GMT",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207",
+     "connection": "close"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/2.3.7 Python/3.12.3",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "Werkzeug/2.3.7 Python/3.12.3",
+     "date": "Tue, 15 Dec 2026 03:05:54 GMT",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207",
+     "connection": "close"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/2.3.7 Python/3.12.3",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "Werkzeug/2.3.7 Python/3.12.3",
+     "date": "Tue, 15 Dec 2026 03:05:54 GMT",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207",
+     "connection": "close"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/2.3.7 Python/3.12.3",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "Werkzeug/2.3.7 Python/3.12.3",
+     "date": "Tue, 15 Dec 2026 03:05:55 GMT",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207",
+     "connection": "close"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/2.3.7 Python/3.12.3",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "Werkzeug/2.3.7 Python/3.12.3",
+     "date": "Tue, 15 Dec 2026 03:05:55 GMT",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207",
+     "connection": "close"
+    }
+   }
+  },
+  "5007": {
+   "generic /health": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /health</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "145",
+     "date": "Tue, 15 Dec 2026 03:05:56 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /healthz</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "146",
+     "date": "Tue, 15 Dec 2026 03:05:57 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /status</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "145",
+     "date": "Tue, 15 Dec 2026 03:05:57 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/status</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "149",
+     "date": "Tue, 15 Dec 2026 03:05:58 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /version</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "146",
+     "date": "Tue, 15 Dec 2026 03:05:58 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /_ping</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "144",
+     "date": "Tue, 15 Dec 2026 03:05:58 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /server-status</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "152",
+     "date": "Tue, 15 Dec 2026 03:05:59 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /info</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "143",
+     "date": "Tue, 15 Dec 2026 03:05:59 GMT",
+     "connection": "close"
+    }
+   }
+  },
+  "5011": {
+   "generic /health": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /health</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "145",
+     "date": "Tue, 15 Dec 2026 03:06:00 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /healthz</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "146",
+     "date": "Tue, 15 Dec 2026 03:06:01 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /status</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "145",
+     "date": "Tue, 15 Dec 2026 03:06:01 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/status</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "149",
+     "date": "Tue, 15 Dec 2026 03:06:02 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /version</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "146",
+     "date": "Tue, 15 Dec 2026 03:06:02 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /_ping</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "144",
+     "date": "Tue, 15 Dec 2026 03:06:02 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /server-status</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "152",
+     "date": "Tue, 15 Dec 2026 03:06:03 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /info</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "143",
+     "date": "Tue, 15 Dec 2026 03:06:03 GMT",
+     "connection": "close"
+    }
+   }
+  },
+  "5111": {
+   "generic /health": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:06:04 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:06:05 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:06:05 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:06:05 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:06:06 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:06:06 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:06:07 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:06:07 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   }
+  },
+  "5333": {
+   "k8s /api": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/2.3.7 Python/3.12.3",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "Werkzeug/2.3.7 Python/3.12.3",
+     "date": "Tue, 15 Dec 2026 03:06:08 GMT",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207",
+     "connection": "close"
+    }
+   },
+   "k8s /apis": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/2.3.7 Python/3.12.3",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "Werkzeug/2.3.7 Python/3.12.3",
+     "date": "Tue, 15 Dec 2026 03:06:09 GMT",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207",
+     "connection": "close"
+    }
+   },
+   "k8s /api/v1/namespaces": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/2.3.7 Python/3.12.3",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "Werkzeug/2.3.7 Python/3.12.3",
+     "date": "Tue, 15 Dec 2026 03:06:09 GMT",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207",
+     "connection": "close"
+    }
+   },
+   "k8s /healthz": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/2.3.7 Python/3.12.3",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "Werkzeug/2.3.7 Python/3.12.3",
+     "date": "Tue, 15 Dec 2026 03:06:09 GMT",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207",
+     "connection": "close"
+    }
+   }
+  },
+  "5555": {
+   "k8s /api": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api</pre>\n</body>\n</html>\n",
+    "headers": {
+     "content-security-policy": "default-src 'none'",
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "same-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "same-origin",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "vary": "Origin, Accept-Encoding",
+     "access-control-allow-credentials": "true",
+     "access-control-expose-headers": "set-cookie",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "142",
+     "date": "Tue, 15 Dec 2026 03:06:10 GMT",
+     "connection": "close"
+    }
+   },
+   "k8s /apis": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /apis</pre>\n</body>\n</html>\n",
+    "headers": {
+     "content-security-policy": "default-src 'none'",
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "same-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "same-origin",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "vary": "Origin, Accept-Encoding",
+     "access-control-allow-credentials": "true",
+     "access-control-expose-headers": "set-cookie",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "143",
+     "date": "Tue, 15 Dec 2026 03:06:11 GMT",
+     "connection": "close"
+    }
+   },
+   "k8s /api/v1/namespaces": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/v1/namespaces</pre>\n</body>\n</html>\n",
+    "headers": {
+     "content-security-policy": "default-src 'none'",
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "same-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "same-origin",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "vary": "Origin, Accept-Encoding",
+     "access-control-allow-credentials": "true",
+     "access-control-expose-headers": "set-cookie",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "156",
+     "date": "Tue, 15 Dec 2026 03:06:11 GMT",
+     "connection": "close"
+    }
+   },
+   "k8s /healthz": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /healthz</pre>\n</body>\n</html>\n",
+    "headers": {
+     "content-security-policy": "default-src 'none'",
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "same-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "same-origin",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "vary": "Origin, Accept-Encoding",
+     "access-control-allow-credentials": "true",
+     "access-control-expose-headers": "set-cookie",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "146",
+     "date": "Tue, 15 Dec 2026 03:06:12 GMT",
+     "connection": "close"
+    }
+   }
+  },
+  "6006": {
+   "generic /health": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "MBRT WebApp",
+    "body_head": "29b\r\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>MBRT WebApp</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap\" rel=\"stylesheet\" />\n    <script type=\"module\" crossorigin src=\"/assets/index-B9oJ_Xq3.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-Cw8aWCZk.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:06:13 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "MBRT WebApp",
+    "body_head": "29b\r\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>MBRT WebApp</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap\" rel=\"stylesheet\" />\n    <script type=\"module\" crossorigin src=\"/assets/index-B9oJ_Xq3.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-Cw8aWCZk.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:06:13 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "MBRT WebApp",
+    "body_head": "29b\r\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>MBRT WebApp</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap\" rel=\"stylesheet\" />\n    <script type=\"module\" crossorigin src=\"/assets/index-B9oJ_Xq3.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-Cw8aWCZk.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:06:14 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "MBRT WebApp",
+    "body_head": "29b\r\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>MBRT WebApp</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap\" rel=\"stylesheet\" />\n    <script type=\"module\" crossorigin src=\"/assets/index-B9oJ_Xq3.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-Cw8aWCZk.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:06:14 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "MBRT WebApp",
+    "body_head": "29b\r\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>MBRT WebApp</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap\" rel=\"stylesheet\" />\n    <script type=\"module\" crossorigin src=\"/assets/index-B9oJ_Xq3.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-Cw8aWCZk.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:06:14 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "MBRT WebApp",
+    "body_head": "29b\r\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>MBRT WebApp</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap\" rel=\"stylesheet\" />\n    <script type=\"module\" crossorigin src=\"/assets/index-B9oJ_Xq3.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-Cw8aWCZk.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:06:15 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "MBRT WebApp",
+    "body_head": "29b\r\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>MBRT WebApp</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap\" rel=\"stylesheet\" />\n    <script type=\"module\" crossorigin src=\"/assets/index-B9oJ_Xq3.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-Cw8aWCZk.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:06:15 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "MBRT WebApp",
+    "body_head": "29b\r\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>MBRT WebApp</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap\" rel=\"stylesheet\" />\n    <script type=\"module\" crossorigin src=\"/assets/index-B9oJ_Xq3.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-Cw8aWCZk.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:06:16 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   }
   }
  },
  "checkhost": {
@@ -3261,6 +4561,16 @@
   "sink:d3122:<HTTPError 429: 'Too many requests'>",
   "sink:d3460:<HTTPError 429: 'Too many requests'>",
   "sink:d4066:<HTTPError 429: 'Too many requests'>",
-  "sink:d4067:<HTTPError 429: 'Too many requests'>"
+  "sink:d4067:<HTTPError 429: 'Too many requests'>",
+  "sink:d5001:<HTTPError 429: 'Too many requests'>",
+  "sink:d5002:<HTTPError 429: 'Too many requests'>",
+  "sink:d5004:<HTTPError 429: 'Too many requests'>",
+  "sink:d5005:<HTTPError 429: 'Too many requests'>",
+  "sink:d5006:<HTTPError 429: 'Too many requests'>",
+  "sink:d5007:<HTTPError 429: 'Too many requests'>",
+  "sink:d5011:<HTTPError 429: 'Too many requests'>",
+  "sink:d5111:<HTTPError 429: 'Too many requests'>",
+  "sink:d5333:<HTTPError 429: 'Too many requests'>",
+  "sink:d5555:<HTTPError 429: 'Too many requests'>"
  ]
 }
