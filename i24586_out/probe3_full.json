@@ -30,6 +30,27 @@
     "MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/?authSource=admin",
     "MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/promptgpt?authSource=admin"
    ]
+  },
+  "/home/azureuser/promptgpt/promptgpt_frontend/.env": {
+   "status": "HTTP/1.1 200 OK",
+   "length": 53,
+   "err": null,
+   "body": "PORT=6019\nREACT_APP_BASE_URL=http://4.240.92.88:6018\n"
+  },
+  "/home/azureuser/auto-update-app/frontend/.env": {
+   "status": "HTTP/1.1 200 OK",
+   "length": 131,
+   "err": null,
+   "body": "#VITE_API_URL=http://4.240.92.88:6021\n\n#VITE_API_BASE=http://4.240.92.88:6021\n\n\nVITE_API_BASE=https://api-autoupdate.infyulabs.com\n"
+  },
+  "/home/azureuser/hrms-v2/frontend/.env": {
+   "status": "HTTP/1.1 200 OK",
+   "length": 145,
+   "err": null,
+   "body": "PORT=6010\n\n#REACT_APP_BASE_URL=/api\n#REACT_APP_BASE_URL=https://hrms-v2.infyulabs.com\n\nREACT_APP_MAPS_CO_API_KEY=69eb4eed138cf453098986elo60550e\n",
+   "secret_hits": [
+    "API_KEY=69eb4eed138cf453098986elo60550e"
+   ]
   }
  },
  "app_env_reads": {
@@ -552,6 +573,298 @@
   "/home/azureuser/promptgpt/promptgpt_backend/.env.development": {
    "app": "promptgpt-backend",
    "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/promptgpt/promptgpt_frontend/.env": {
+   "app": "promptgpt-frontend",
+   "status": "HTTP/1.1 200 OK"
+  },
+  "/home/azureuser/promptgpt/promptgpt_frontend/.env.production": {
+   "app": "promptgpt-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/promptgpt/promptgpt_frontend/.env.staging": {
+   "app": "promptgpt-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/promptgpt/promptgpt_frontend/.env.local": {
+   "app": "promptgpt-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/promptgpt/promptgpt_frontend/.env.development": {
+   "app": "promptgpt-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/auto-update-app/backend/.env": {
+   "app": "auto-update-backend",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/auto-update-app/backend/.env.production": {
+   "app": "auto-update-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/auto-update-app/backend/.env.staging": {
+   "app": "auto-update-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/auto-update-app/backend/.env.local": {
+   "app": "auto-update-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/auto-update-app/backend/.env.development": {
+   "app": "auto-update-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/auto-update-app/frontend/.env": {
+   "app": "auto-update-frontend",
+   "status": "HTTP/1.1 200 OK"
+  },
+  "/home/azureuser/auto-update-app/frontend/.env.production": {
+   "app": "auto-update-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/auto-update-app/frontend/.env.staging": {
+   "app": "auto-update-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/auto-update-app/frontend/.env.local": {
+   "app": "auto-update-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/auto-update-app/frontend/.env.development": {
+   "app": "auto-update-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Infyulabs-Website-New/Infyulabs-Website-New/infyu-labs-revamp/.env": {
+   "app": "new-infyulab-website",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Infyulabs-Website-New/Infyulabs-Website-New/infyu-labs-revamp/.env.production": {
+   "app": "new-infyulab-website",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Infyulabs-Website-New/Infyulabs-Website-New/infyu-labs-revamp/.env.staging": {
+   "app": "new-infyulab-website",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Infyulabs-Website-New/Infyulabs-Website-New/infyu-labs-revamp/.env.local": {
+   "app": "new-infyulab-website",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Infyulabs-Website-New/Infyulabs-Website-New/infyu-labs-revamp/.env.development": {
+   "app": "new-infyulab-website",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/.env": {
+   "app": "smart-sync-backend",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/.env.production": {
+   "app": "smart-sync-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/.env.staging": {
+   "app": "smart-sync-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/.env.local": {
+   "app": "smart-sync-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/.env.development": {
+   "app": "smart-sync-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Frontend/dist/.env": {
+   "app": "smart-sync-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Frontend/dist/.env.production": {
+   "app": "smart-sync-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Frontend/dist/.env.staging": {
+   "app": "smart-sync-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Frontend/dist/.env.local": {
+   "app": "smart-sync-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Frontend/dist/.env.development": {
+   "app": "smart-sync-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/hrms-v2-staging/backend/.env": {
+   "app": "hrms-v2-backend-staging",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/hrms-v2-staging/backend/.env.production": {
+   "app": "hrms-v2-backend-staging",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/hrms-v2-staging/backend/.env.staging": {
+   "app": "hrms-v2-backend-staging",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/hrms-v2-staging/backend/.env.local": {
+   "app": "hrms-v2-backend-staging",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/hrms-v2-staging/backend/.env.development": {
+   "app": "hrms-v2-backend-staging",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/hrms-v2-staging/frontend/build/.env": {
+   "app": "hrms-v2-frontend-staging",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/hrms-v2-staging/frontend/build/.env.production": {
+   "app": "hrms-v2-frontend-staging",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/hrms-v2-staging/frontend/build/.env.staging": {
+   "app": "hrms-v2-frontend-staging",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/hrms-v2-staging/frontend/build/.env.local": {
+   "app": "hrms-v2-frontend-staging",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/hrms-v2-staging/frontend/build/.env.development": {
+   "app": "hrms-v2-frontend-staging",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/hrms-v2/frontend/.env": {
+   "app": "hrms-v2-frontend",
+   "status": "HTTP/1.1 200 OK"
+  },
+  "/home/azureuser/hrms-v2/frontend/.env.production": {
+   "app": "hrms-v2-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/hrms-v2/frontend/.env.staging": {
+   "app": "hrms-v2-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/hrms-v2/frontend/.env.local": {
+   "app": "hrms-v2-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/hrms-v2/frontend/.env.development": {
+   "app": "hrms-v2-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/cattle-trait-client/Cow-traits-client-backend/.env": {
+   "app": "cattle-trait-client-backend",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/cattle-trait-client/Cow-traits-client-backend/.env.production": {
+   "app": "cattle-trait-client-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/cattle-trait-client/Cow-traits-client-backend/.env.staging": {
+   "app": "cattle-trait-client-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/cattle-trait-client/Cow-traits-client-backend/.env.local": {
+   "app": "cattle-trait-client-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/cattle-trait-client/Cow-traits-client-backend/.env.development": {
+   "app": "cattle-trait-client-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/cattle-trait-client/Cow-traits-client-frontend/dist/.env": {
+   "app": "cattle-trait-client-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/cattle-trait-client/Cow-traits-client-frontend/dist/.env.production": {
+   "app": "cattle-trait-client-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/cattle-trait-client/Cow-traits-client-frontend/dist/.env.staging": {
+   "app": "cattle-trait-client-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/cattle-trait-client/Cow-traits-client-frontend/dist/.env.local": {
+   "app": "cattle-trait-client-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/cattle-trait-client/Cow-traits-client-frontend/dist/.env.development": {
+   "app": "cattle-trait-client-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/.env": {
+   "app": "grainspectra-mlapi-21-08",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/.env.production": {
+   "app": "grainspectra-mlapi-21-08",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/.env.staging": {
+   "app": "grainspectra-mlapi-21-08",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/.env.local": {
+   "app": "grainspectra-mlapi-21-08",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/.env.development": {
+   "app": "grainspectra-mlapi-21-08",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/Mustard Oil Model/mustard_highgain_bundle-62db5f0c/mustard_highgain_bundle/.env": {
+   "app": "Mustard High Gain",
+   "status": "HTTP/1.1 400 Bad Request"
+  },
+  "/home/azureuser/Mustard Oil Model/mustard_highgain_bundle-62db5f0c/mustard_highgain_bundle/.env.production": {
+   "app": "Mustard High Gain",
+   "status": "HTTP/1.1 400 Bad Request"
+  },
+  "/home/azureuser/Mustard Oil Model/mustard_highgain_bundle-62db5f0c/mustard_highgain_bundle/.env.staging": {
+   "app": "Mustard High Gain",
+   "status": "HTTP/1.1 400 Bad Request"
+  },
+  "/home/azureuser/Mustard Oil Model/mustard_highgain_bundle-62db5f0c/mustard_highgain_bundle/.env.local": {
+   "app": "Mustard High Gain",
+   "status": "HTTP/1.1 400 Bad Request"
+  },
+  "/home/azureuser/Mustard Oil Model/mustard_highgain_bundle-62db5f0c/mustard_highgain_bundle/.env.development": {
+   "app": "Mustard High Gain",
+   "status": "HTTP/1.1 400 Bad Request"
+  },
+  "/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/.env": {
+   "app": "grains-jowarmodel-24-09-2026",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/.env.production": {
+   "app": "grains-jowarmodel-24-09-2026",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/.env.staging": {
+   "app": "grains-jowarmodel-24-09-2026",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/.env.local": {
+   "app": "grains-jowarmodel-24-09-2026",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/.env.development": {
+   "app": "grains-jowarmodel-24-09-2026",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Mustard Oil Model/grainspectra_mustard_deploy/grainspectra_mustard_deploy/.env": {
+   "app": "Mustard Oil Model",
+   "status": "HTTP/1.1 400 Bad Request"
+  },
+  "/home/azureuser/Mustard Oil Model/grainspectra_mustard_deploy/grainspectra_mustard_deploy/.env.production": {
+   "app": "Mustard Oil Model",
+   "status": "HTTP/1.1 400 Bad Request"
+  },
+  "/home/azureuser/Mustard Oil Model/grainspectra_mustard_deploy/grainspectra_mustard_deploy/.env.staging": {
+   "app": "Mustard Oil Model",
+   "status": "HTTP/1.1 400 Bad Request"
   }
  },
  "errors": [],
