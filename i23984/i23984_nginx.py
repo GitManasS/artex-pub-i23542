@@ -56,7 +56,25 @@ def http(method,path,body=None,headers=None,timeout=15,maxread=400000):
         return {'err':repr(e)}
 
 def login():
-    r=http('POST','/api/login',json.dumps({'name':'infyu','password':'Infyu@123'}))
+    # fetch RSA public key and encrypt credentials (nginx-ui crypto middleware)
+    pk=http('GET','/api/crypto/public_key')
+    OUT['public_key_resp']={'status':pk.get('status'),'body':(pk.get('body') or '')[:2000]}
+    pub=None
+    try:
+        pub=json.loads(pk.get('body') or '{}').get('public_key')
+    except Exception: pass
+    if not pub:
+        OUT['login']={'err':'no public key'}; return None
+    try:
+        from cryptography.hazmat.primitives import serialization
+        from cryptography.hazmat.primitives.asymmetric import padding as asym_padding
+        key=serialization.load_pem_public_key(pub.encode())
+        payload=json.dumps({'name':'infyu','password':'Infyu@123'}).encode()
+        enc=key.encrypt(payload,asym_padding.PKCS1v15())
+        body=json.dumps({'encrypted_params':base64.b64encode(enc).decode()})
+    except Exception as e:
+        OUT['login']={'crypto_err':repr(e)}; return None
+    r=http('POST','/api/login',body)
     OUT['login']={'status':r.get('status'),'body':(r.get('body') or '')[:1000]}
     try:
         return json.loads(r.get('body') or '{}').get('token')
