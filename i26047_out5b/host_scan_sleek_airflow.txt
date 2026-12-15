@@ -1,0 +1,50 @@
+PROMPT> ##### IMAGE sleek_airflow a530dbc136dfd6a4e2164d3e323e6616439e79b9ac791d33f09be7319b6c841a
+### LAYER blobs/sha256/b2008ac19409fa6fee4b52596271400498aebd0be04dffac5351bd1dcf230f2a
+-- whiteouts:
+### LAYER blobs/sha256/75f5db768cd432ba200f9ba56f3254807cd28a6593349d874da4db8a84576070
+-- whiteouts:
+### LAYER blobs/sha256/ffef5b2d15432de53808df53ecbadbe992aea40d4ff185fd9e74a2118a233de7
+-- whiteouts:
+### LAYER blobs/sha256/d5b64ca9da78d3287f0c89f06bfec853fd8f90ae1cf58a6e8b3b3b57971bd55c
+-- whiteouts:
+var/log/.wh.apt
+var/log/.wh.btmp
+var/log/.wh.faillog
+var/log/.wh.lastlog
+var/log/.wh.wtmp
+### LAYER blobs/sha256/02c7c6d264fd54c458a4c2b00adee2fa2f19de2a71829aab43c2e72952bac6a3
+-- whiteouts:
+### LAYER blobs/sha256/f26fe514192996ec474ecd13560c3b89b3196000bf3c64cc0d4d8fe492b24df9
+-- whiteouts:
+### LAYER blobs/sha256/dd3d7abc77f5a47beced860f6e9b89bdfcb8c3eba025ce7f3c64a12df275b59c
+-- whiteouts:
+### LAYER blobs/sha256/bea82b73a65172bd2fbda45a8ed0e17bb588b6278ecfebb820b37f2d2254ba09
+-- whiteouts:
+### LAYER blobs/sha256/64fc01c12a0945d20f8beee498c81d2309772c66bc7ec86e3c9ca23da0fb0486
+-- whiteouts:
+### LAYER blobs/sha256/d104f8c96c36618ffee86525ccef348ff082f2500072d599680cb4b474a15ae5
+-- whiteouts:
+### LAYER blobs/sha256/63b80e007e71d7bf5cbc82104fa2dd74378dcbf12711dc5412765c81209db5b5
+-- whiteouts:
+### LAYER blobs/sha256/ca013e8e40452df9b006f5b3933bd0340d3cf2cec16e3ff81fab63d5196919b1
+-- whiteouts:
+### LAYER blobs/sha256/18139ab007d9de56cc3e7ca2810b25c2f66f40cb4056369bdcaf1fd0fa6e12b5
+-- whiteouts:
+### LAYER blobs/sha256/446d7e36e1b620ebdb26a78aef27a28bdb08c86ab83f95d5e991c01ec4b923fe
+-- whiteouts:
+### LAYER blobs/sha256/62fc9b16422111d8a3ed26847f69c8f19b5581eafe4cfc76e3351b429cf96155
+-- whiteouts:
+### LAYER blobs/sha256/268dddd96848a6b49dca70fa0081d5727566219681eac54ff9b757daa4ab4d35
+-- whiteouts:
+### LAYER blobs/sha256/32fad7d8b10fef524d8e796a0196bc4b421288ebf0f47ee09cad38e24d7c26d0
+-- whiteouts:
+### LAYER blobs/sha256/9fe18dc87351c2f20753f96e7997e9fc7cb0f054d63049c5ab75a3e2f82d1cb6
+-- whiteouts:
+### LAYER blobs/sha256/18ed904dcb348b0973208aed4efc6140722dac78c14a1d8f08a77a59ed46a56f
+-- whiteouts:
+### LAYER blobs/sha256/5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef
+-- whiteouts:
+### LAYER blobs/sha256/d1725a8fd4e5c5576ab05075713e7ff7aafcfe8522341ef1a9dceb114338d0fc
+-- whiteouts:
+##### DONE sleek_airflow
+ALL_DONE
