@@ -1,22 +1,22 @@
 /home/runner/work/artex-pub-i23542/artex-pub-i23542/i23800/i23800_probe.py:8: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   'checked_at': datetime.datetime.utcnow().isoformat() + 'Z', 'tcp': {}, 'http': {}, 'sink': SINK}
 {
- "checked_at": "2026-12-15T02:12:13.805625Z",
+ "checked_at": "2026-12-15T02:13:23.315848Z",
  "vantage": "github-actions-ubuntu-latest",
- "sink": "575bad89-212d-46d0-9d51-89e43d7aef4a",
+ "sink": "3a395d43-a758-4e6d-8941-534b5a8812db",
  "tcp": {
   "1444": {
    "open": true,
-   "rtt": 0.212
+   "rtt": 0.21
   },
   "443": {
    "open": true,
-   "rtt": 0.204
+   "rtt": 0.212
   },
   "8080": {
    "open": false,
    "err": "TimeoutError('timed out')",
-   "elapsed": 10.003
+   "elapsed": 10.01
   },
   "22": {
    "open": false,
@@ -27,9 +27,23 @@
  "http_status": {
   "root": 200,
   "version": 200,
-  "token": 201
+  "token": 201,
+  "dags": 200,
+  "dagSources_index": 404,
+  "per_dag": null,
+  "/api/v2/connections": 200,
+  "/api/v2/variables": 200,
+  "/api/v2/pools": 200,
+  "/api/v2/importErrors": 200,
+  "/api/v2/dagWarnings": 200,
+  "/api/v2/plugins": 200,
+  "/api/v2/config": 403,
+  "/api/v2/providers": 200,
+  "/api/v2/dags/~/~/dagRuns": 404
  },
  "airflow_version": "{\"version\":\"3.2.2\",\"git_version\":\".dev0+cde4885818be51a6cdcfdf9275e100bf070025de.dirty\"}",
  "token_status": 201,
- "token_body_len": 374
+ "token_body_len": 374,
+ "dags_status": 200,
+ "dags_body": "{\"dags\":[{\"dag_id\":\"extract_api_data_to_local\",\"dag_display_name\":\"extract_api_data_to_local\",\"is_paused\":false,\"is_stale\":false,\"last_parsed_time\":\"2026-10-04T07:32:18.723751Z\",\"last_parse_duration\":0.5601951740682125,\"last_expired\":null,\"bundle_name\":\"dags-folder\",\"bundle_version\":null,\"relative_fileloc\":\"fetchdata.py\",\"fileloc\":\"/opt/airflow/dags/fetchdata.py\",\"description\":\"A DAG to extract data from an API and save it locally\",\"timetable_summary\":\"30 20 * * *\",\"timetable_description\":\"At 20:30\",\"timetable_partitioned\":false,\"tags\":[{\"name\":\"data_extraction\",\"dag_id\":\"extract_api_data_to_local\",\"dag_display_name\":\"extract_api_data_to_local\"}],\"max_active_tasks\":16,\"max_active_runs\":16,\"max_consecutive_failed_dag_runs\":0,\"has_task_concurrency_limits\":false,\"has_import_errors\":false,\"next_dagrun_logical_date\":\"2026-12-15T20:30:00Z\",\"next_dagrun_data_interval_start\":\"2026-12-15T20:30:00Z\",\"next_dagrun_data_interval_end\":\"2026-12-15T20:30:00Z\",\"next_dagrun_run_after\":\"2026-12-15T20:30:00Z\",\"allowed_run_types\":null,\"owners\":[\"airflow\"],\"file_token\":\"eyJidW5kbGVfbmFtZSI6ImRhZ3MtZm9sZGVyIiwicmVsYXRpdmVfZmlsZWxvYyI6ImZldGNoZGF0YS5weSJ9.mAbxwqP1i91onIMkaea_nzE3xlc\"},{\"dag_id\":\"welcome_dag\",\"dag_display_name\":\"welcome_dag\",\"is_paused\":false,\"is_stale\":false,\"last_parsed_time\":\"2026-10-04T07:32:18.395019Z\",\"last_parse_duration\":0.2123183272778988,\"last_expired\":null,\"bundle_name\":\"dags-folder\",\"bundle_version\":null,\"relative_fileloc\":\"welcome_dag.py\",\"fileloc\":\"/opt/airflow/dags/welcome_dag.py\",\"description\":\"A simple welcome DAG\",\"timetable_summary\":\"0 23 * * *\",\"timetable_description\":\"At 23:00\",\"timetable_partitioned\":false,\"tags\":[{\"name\":\"example\",\"dag_id\":\"welcome_dag\",\"dag_display_name\":\"welcome_dag\"}],\"max_active_tasks\":16,\"max_active_runs\":16,\"max_consecutive_failed_dag_runs\":0,\"has_task_concurrency_limits\":false,\"has_import_errors\":false,\"next_dagrun_logical_date\":\"2026-12-15T23:00:00Z\",\"next_dagrun_data_interval_start\":\"2026-12-15T23:00:00Z\",\"next_dagrun_data_interval_end\":\"2026-12-15T23:00:00Z\",\"next_dagrun_run_after\":\"2026-12-15T23:00:00Z\",\"allowed_run_types\":null,\"owners\":[\"airflow\"],\"file_token\":\"eyJidW5kbGVfbmFtZSI6ImRhZ3MtZm9sZGVyIiwicmVsYXRpdmVfZmlsZWxvYyI6IndlbGNvbWVfZGFnLnB5In0.5El2D4KAehm9ZM9E-MajFfJTMoM\"}],\"total_entries\":2}"
 }
