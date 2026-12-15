@@ -1,0 +1,23 @@
+PROMPT> ##### IMAGE infyutrack_frontend 730b6b798ff1acab0676229dfe5d82ffa871daa7c66f24ce20049cd3de794c56
+### LAYER blobs/sha256/29df493baa13de438d6d2ece3a8333032e0b7b9b9d8cce4ee82194da255f61e1
+-- whiteouts:
+### LAYER blobs/sha256/e6082cdc2516c48531390c6f369268148ed5189748b4cdbcb30d8de04d4ef146
+-- whiteouts:
+### LAYER blobs/sha256/f4eddaa4c30384a3db34177c1132ca20f44c1216fe41ba7f607dcee58b908104
+-- whiteouts:
+### LAYER blobs/sha256/00a43f6306382cee5fdb8e738ce0b5c7022448687d5edea1912e169c6ee03ebb
+-- whiteouts:
+### LAYER blobs/sha256/f7b74afe8798753eb53d962f1676c409e590b5865b456c309c2e364cfe98f55e
+-- whiteouts:
+### LAYER blobs/sha256/646d544dc619be2ab0e784ee691dc06e7a1d5ca76176b6e7fb1c8933b58350ff
+-- whiteouts:
+### LAYER blobs/sha256/2b12ccfb247ac0c9ec2d186864ef4f2a893499e24935b14941e74aec27e62143
+-- whiteouts:
+### LAYER blobs/sha256/36c003a300d15169fe53876c4c807b1668568414660e5249ba6d168badab54fa
+-- whiteouts:
+### LAYER blobs/sha256/596475cc285ce1c7ca1345bd12778eecdcfc7e607aec209f516cc449aeab8e8e
+-- whiteouts:
+### LAYER blobs/sha256/fb137dd49f42b1512e423c353c7377558d4824a07a890742f3cbfb1b7140df7d
+-- whiteouts:
+##### DONE infyutrack_frontend
+ALL_DONE
