@@ -1,0 +1,3 @@
+PROMPT> ##### IMAGE hrms_frontend 48573ba48f602d2dc4d4c4b864982fcff8edd6fd9ecbf8c647fde3833af1e6ea
+SAVE_FAIL 48573ba48f602d2dc4d4c4b864982fcff8edd6fd9ecbf8c647fde3833af1e6ea
+ALL_DONE
