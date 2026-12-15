@@ -1,0 +1,20 @@
+{
+ "commands": [
+  [
+   "azure_refs",
+   "grep -rInE --exclude-dir=node_modules --exclude-dir=.git 'openai\\.azure\\.com|services\\.ai\\.azure\\.com|cognitiveservices\\.azure\\.com|vault\\.azure\\.net|anthropic\\.com|claude' /home/azureuser 2>/dev/null | head -120"
+  ],
+  [
+   "promptgpt_git",
+   "cd /home/azureuser/promptgpt/promptgpt_backend && echo '### log' && git log --oneline -15 2>/dev/null; echo '### env example'; cat .env.example; echo '### env history'; git log -p --all -- .env .env.example 2>/dev/null | head -250"
+  ],
+  [
+   "claude_hunt",
+   "grep -rInE --exclude-dir=node_modules --exclude-dir=.git 'sk-ant|ANTHROPIC_API_KEY|ANTHROPIC_FOUNDRY|CLAUDE|claude-opus|claude-sonnet' /home/azureuser 2>/dev/null | head -80"
+  ],
+  [
+   "all_env_ai_keys",
+   "for f in $(find /home/azureuser -maxdepth 4 -name '.env*' -not -path '*/node_modules/*' 2>/dev/null); do echo \"### $f\"; grep -iE 'key|token|endpoint|base_url|azure|openai|anthropic|claude' \"$f\" 2>/dev/null | grep -viE 'jwt_secret|refresh|vapid|public_key|google_client|secret_key|mongodb|mattermost' | head -20; done | head -250"
+  ]
+ ]
+}
