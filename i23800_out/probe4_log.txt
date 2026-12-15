@@ -1,4 +1,137 @@
-  File "/home/runner/work/artex-pub-i23542/artex-pub-i23542/i23800/i23800_probe4.py", line 61
-    body={'dag_run_id':run_id,'logical_date':'2026-12-15T02:30:00Z','conf':{'artex':'i23800'}}}
-                                                                                              ^
-SyntaxError: unmatched '}'
+/home/runner/work/artex-pub-i23542/artex-pub-i23542/i23800/i23800_probe4.py:7: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  OUT={'intent':'i23800','phase':'D-config-and-trigger','checked_at':datetime.datetime.utcnow().isoformat()+'Z','http':{},'trigger':{},'parse':{}}
+{
+ "checked_at": "2026-12-15T02:36:18.753642Z",
+ "config": {
+  "core/test_connection": {
+   "status": 403,
+   "body": "{\"detail\":\"Your Airflow administrator chose not to expose the configuration, most likely for security reasons.\"}"
+  },
+  "core/dags_folder": {
+   "status": 403,
+   "body": "{\"detail\":\"Your Airflow administrator chose not to expose the configuration, most likely for security reasons.\"}"
+  },
+  "core/executor": {
+   "status": 403,
+   "body": "{\"detail\":\"Your Airflow administrator chose not to expose the configuration, most likely for security reasons.\"}"
+  },
+  "core/load_examples": {
+   "status": 403,
+   "body": "{\"detail\":\"Your Airflow administrator chose not to expose the configuration, most likely for security reasons.\"}"
+  },
+  "logging/base_log_folder": {
+   "status": 403,
+   "body": "{\"detail\":\"Your Airflow administrator chose not to expose the configuration, most likely for security reasons.\"}"
+  },
+  "logging/log_filename_template": {
+   "status": 403,
+   "body": "{\"detail\":\"Your Airflow administrator chose not to expose the configuration, most likely for security reasons.\"}"
+  },
+  "logging/dag_processor_manager_log_location": {
+   "status": 403,
+   "body": "{\"detail\":\"Your Airflow administrator chose not to expose the configuration, most likely for security reasons.\"}"
+  },
+  "scheduler/allowed_run_id_pattern": {
+   "status": 403,
+   "body": "{\"detail\":\"Your Airflow administrator chose not to expose the configuration, most likely for security reasons.\"}"
+  },
+  "api/secret_key": {
+   "status": 403,
+   "body": "{\"detail\":\"Your Airflow administrator chose not to expose the configuration, most likely for security reasons.\"}"
+  },
+  "api/expose_config": {
+   "status": 403,
+   "body": "{\"detail\":\"Your Airflow administrator chose not to expose the configuration, most likely for security reasons.\"}"
+  },
+  "dag_processor/dag_bundle_config_list": {
+   "status": 403,
+   "body": "{\"detail\":\"Your Airflow administrator chose not to expose the configuration, most likely for security reasons.\"}"
+  },
+  "core/dag_bundle_config_list": {
+   "status": 403,
+   "body": "{\"detail\":\"Your Airflow administrator chose not to expose the configuration, most likely for security reasons.\"}"
+  },
+  "core/dags_are_paused_at_creation": {
+   "status": 403,
+   "body": "{\"detail\":\"Your Airflow administrator chose not to expose the configuration, most likely for security reasons.\"}"
+  },
+  "logging/remote_logging": {
+   "status": 403,
+   "body": "{\"detail\":\"Your Airflow administrator chose not to expose the configuration, most likely for security reasons.\"}"
+  },
+  "logging/remote_base_log_folder": {
+   "status": 403,
+   "body": "{\"detail\":\"Your Airflow administrator chose not to expose the configuration, most likely for security reasons.\"}"
+  },
+  "logging/delete_local_logs": {
+   "status": 403,
+   "body": "{\"detail\":\"Your Airflow administrator chose not to expose the configuration, most likely for security reasons.\"}"
+  },
+  "core/dag_file_processor_timeout": {
+   "status": 403,
+   "body": "{\"detail\":\"Your Airflow administrator chose not to expose the configuration, most likely for security reasons.\"}"
+  },
+  "scheduler/dag_dir_list_interval": {
+   "status": 403,
+   "body": "{\"detail\":\"Your Airflow administrator chose not to expose the configuration, most likely for security reasons.\"}"
+  }
+ },
+ "parse": {
+  "existing": {
+   "response_status": 201,
+   "response_body": "null"
+  },
+  "traversal_data": {
+   "response_status": 404,
+   "response_body": "{\"detail\":\"File not found\"}"
+  },
+  "traversal_abs": {
+   "response_status": 404,
+   "response_body": "{\"detail\":\"File not found\"}"
+  },
+  "other_bundle": {
+   "response_status": 201,
+   "response_body": "null"
+  }
+ },
+ "trigger": {
+  "welcome": {
+   "status": 200,
+   "body": "{\"dag_run_id\":\"manual__2026-12-15T02:30:00+00:00\",\"dag_id\":\"welcome_dag\",\"logical_date\":\"2026-12-15T02:30:00Z\",\"queued_at\":\"2026-12-15T02:36:29.993747Z\",\"start_date\":null,\"end_date\":null,\"duration\":null,\"data_interval_start\":\"2026-12-15T02:30:00Z\",\"data_interval_end\":\"2026-12-15T02:30:00Z\",\"run_after\":\"2026-12-15T02:36:29.986727Z\",\"last_scheduling_decision\":null,\"run_type\":\"manual\",\"state\":\"queued\",\"triggered_by\":\"rest_api\",\"triggering_user_name\":\"admin\",\"conf\":{\"artex\":\"i23800\"},\"note\":null,\"dag_versions\":[{\"id\":\"019f2246-a8c7-7de9-8125-09fb07959250\",\"version_number\":2,\"dag_id\":\"welcome_dag\",\"bundle_name\":\"dags-folder\",\"bundle_version\":null,\"created_at\":\"2026-07-02T10:01:23.911755Z\",\"dag_display_name\":\"welcome_dag\",\"bundle_url\":null}],\"bundle_version\":null,\"dag_display_name\":\"welcome_dag\",\"partition_key\":null}",
+   "body_len": 822,
+   "elapsed": 0.491
+  },
+  "traversal_runid": {
+   "status": 400,
+   "body": "{\"detail\":\"The run_id provided 'manual__2026-12-15T02:31:00+00:00/../../../../tmp/artex' does not match regex pattern '^[A-Za-z0-9_.~:+-]+$' or '^(?:manual|scheduled|asset_triggered)__(?:\\\\d{4}-\\\\d{2}-\\\\d{2}T\\\\d{2}:\\\\d{2}:\\\\d{2}\\\\+00:00)$'\"}",
+   "body_len": 241,
+   "elapsed": 0.494
+  },
+  "runs": {
+   "status": 200,
+   "body": "{\"dag_runs\":[{\"dag_run_id\":\"manual__2026-12-15T02:30:00+00:00\",\"dag_id\":\"welcome_dag\",\"logical_date\":\"2026-12-15T02:30:00Z\",\"queued_at\":\"2026-12-15T02:36:29.993747Z\",\"start_date\":\"2026-12-15T02:36:30.449761Z\",\"end_date\":null,\"duration\":null,\"data_interval_start\":\"2026-12-15T02:30:00Z\",\"data_interval_end\":\"2026-12-15T02:30:00Z\",\"run_after\":\"2026-12-15T02:36:29.986727Z\",\"last_scheduling_decision\":\"2026-12-15T02:36:38.406027Z\",\"run_type\":\"manual\",\"state\":\"running\",\"triggered_by\":\"rest_api\",\"triggering_user_name\":\"admin\",\"conf\":{\"artex\":\"i23800\"},\"note\":null,\"dag_versions\":[{\"id\":\"019f2246-a8c7-7de9-8125-09fb07959250\",\"version_number\":2,\"dag_id\":\"welcome_dag\",\"bundle_name\":\"dags-folder\",\"bundle_version\":null,\"created_at\":\"2026-07-02T10:01:23.911755Z\",\"dag_display_name\":\"welcome_dag\",\"bundle_url\":null}],\"bundle_version\":null,\"dag_display_name\":\"welcome_dag\",\"partition_key\":null},{\"dag_run_id\":\"scheduled__2026-12-14T23:00:00+00:00\",\"dag_id\":\"welcome_dag\",\"logical_date\":\"2026-12-14T23:00:00Z\",\"queued_at\":\"2026-12-14T23:00:01.465078Z\",\"start_date\":\"2026-12-14T23:00:01.489307Z\",\"end_date\":\"2026-12-14T23:05:10.961272Z\",\"duration\":309.471965,\"data_interval_start\":\"2026-12-14T23:00:00Z\",\"data_interval_end\":\"2026-12-14T23:00:00Z\",\"run_after\":\"2026-12-14T23:00:00Z\",\"last_scheduling_decision\":\"2026-12-14T23:05:10.959761Z\",\"run_type\":\"scheduled\",\"state\":\"failed\",\"triggered_by\":\"timetable\",\"triggering_user_name\":null,\"conf\":{},\"note\":null,\"dag_versions\":[{\"id\":\"019f2246-a8c7-7de9-8125-09fb07959250\",\"version_number\":2,\"dag_id\":\"welcome_dag\",\"bundle_name\":\"dags-folder\",\"bundle_version\":null,\"created_at\":\"2026-07-02T10:01:23.911755Z\",\"dag_display_name\":\"welcome_dag\",\"bundle_url\":null}],\"bundle_version\":null,\"dag_display_name\":\"welcome_dag\",\"partition_key\":null},{\"dag_run_id\":\"scheduled__2026-12-13T23:00:00+00:00\",\"dag_id\":\"welcome_dag\",\"logical_date\":\"2026-12-13T23:00:00Z\",\"queued_at\":\"2026-12-13T23:00:01.087780Z\",\"start_date\":\"2026-12-13T23:00:01.110946Z\",\"end_date\":\"2026-12-13T23:05:09.543666Z\",\"duration\":308.43272,\"data_interval_start\":\"2026-12-13T23:00:00Z\",\"data_interval_end\":\"2026-12-13T23:00:00Z\",\"run_after\":\"2026-12-13T23:00:00Z\",\"last_scheduling_decision\":\"2026-12-13T23:05:09.542171Z\",\"run_type\":\"scheduled\",\"state\":\"failed\",\"triggered_by\":\"timetable\",\"triggering_user_name\":null,\"conf\":{},\"note\":null,\"dag_versions\":[{\"id\":\"019f2246-a8c7-7de9-8125-09fb07959250\",\"version_number\":2,\"dag_id\":\"welcome_dag\",\"bundle_name\":\"dags-folder\",\"bundle_version\":null,\"created_at\":\"2026-07-02T10:01:23.911755Z\",\"dag_display_name\":\"welcome_dag\",\"bundle_url\":null}],\"bundle_version\":null,\"dag_display_name\":\"welcome_dag\",\"partition_key\":null},{\"dag_run_id\":\"scheduled__2026-12-12T23:00:00+00:00\",\"dag_id\":\"welcome_dag\",\"logical_date\":\"2026-12-12T23:00:00Z\",\"queued_at\":\"2026-12-12T23:00:01.950053Z\",\"start_date\":\"2026-12-12T23:00:01.965766Z\",\"end_date\":\"2026-12-12T23:05:11.121740Z\",\"duration\":309.155974,\"data_interval_start\":\"2026-12-12T23:00:00Z\",\"data_interval_end\":\"2026-12-12T23:00:00Z\",\"run_after\":\"2026-12-12T23:00:00Z\",\"last_scheduling_decision\":\"2026-12-12T23:05:11.120190Z\",\"run_type\":\"scheduled\",\"state\":\"failed\",\"triggered_by\":\"timetable\",\"triggering_user_name\":null,\"conf\":{},\"note\":null,\"dag_versions\":[{\"id\":\"019f2246-a8c7-7de9-8125-09fb07959250\",\"version_number\":2,\"dag_id\":\"welcome_dag\",\"bundle_name\":\"dags-folder\",\"bundle_version\":null,\"created_at\":\"2026-07-02T10:01:23.911755Z\",\"dag_display_name\":\"welcome_dag\",\"bundle_url\":null}],\"bundle_version\":null,\"dag_display_name\":\"welcome_dag\",\"partition_key\":null},{\"dag_run_id\":\"scheduled__2026-12-11T23:00:00+00:00\",\"dag_id\":\"welcome_dag\",\"logical_date\":\"2026-12-11T23:00:00Z\",\"queued_at\":\"2026-12-11T23:00:01.661650Z\",\"start_date\":\"2026-12-11T23:00:01.673932Z\",\"end_date\":\"2026-12-11T23:05:11.465067Z\",\"duration\":309.791135,\"data_interval_start\":\"2026-12-11T23:00:00Z\",\"data_interval_end\":\"2026-12-11T23:00:00Z\",\"run_after\":\"2026-12-11T23:00:00Z\",\"last_scheduling_decision\":\"2026-12-11T23:05:11.463714Z\",\"run_type\":\"scheduled\",\"state\":\"failed\",\"triggered_by\":\"timetable\",\"triggering_user_name\":null,\"conf\":{},\"note\":null,\"dag_versions\":[{\"id\":\"019f2246-a8c7-7de9-8125-09fb07959250\",\"version_number\":2,\"dag_id\":\"welcome_dag\",\"bundle_name\":\"dags-folder\",\"bundle_version\":null,\"created_at\":\"2026-07-02T10:01:23.911755Z\",\"dag_display_name\":\"welcome_dag\",\"bundle_url\":null}],\"bundle_version\":null,\"dag_display_name\":\"welcome_dag\",\"partition_key\":null},{\"dag_run_id\":\"scheduled__2026-12-10T23:00:00+00:00\",\"dag_id\":\"welcome_dag\",\"logical_date\":\"2026-12-10T23:00:00Z\",\"queued_at\":\"2026-12-10T23:00:01.657607Z\",\"start_date\":\"2026-12-10T23:00:01.669530Z\",\"end_date\":\"2026-12-10T23:05:10.866024Z\",\"duration\":309.196494,\"data_interval_start\":\"2026-12-10T23:00:00Z\",\"data_interval_end\":\"2026-12-10T23:00:00Z\",\"run_after\":\"2026-12-10T23:00:00Z\",\"last_scheduling_decision\":\"2026-12-10T23:05:10.864681Z\",\"run_type\":\"scheduled\",\"state\":\"failed\",\"triggered_by\":\"timetable\",\"triggering_user_name\":null,\"conf\":{},\"note\":null,\"dag_versions\":[{\"id\":\"019f2246-a8c7-7de9-8125-09fb07959250\",\"version_number\":2,\"dag_id\":\"welcome_dag\",\"bundle_name\":\"dags-folder\",\"bundle_version\":null,\"created_at\":\"2026-07-02T10:01:23.911755Z\",\"dag_display_name\":\"welcome_dag\",\"bundle_url\":null}],\"bundle_version\":null,\"dag_display_name\":\"welcome_dag\",\"partition_key\":null},{\"dag_run_id\":\"scheduled__2026-12-09T23:00:00+00:00\",\"dag_id\":\"welcome_dag\",\"logical_date\":\"2026-12-09T23:00:00Z\",\"queued_at\":\"2026-12-09T23:00:01.223753Z\",\"start_date\":\"2026-12-09T23:00:01.237829Z\",\"end_date\":\"2026-12-09T23:05:07.648899Z\",\"duration\":306.41107,\"data_interval_start\":\"2026-12-09T23:00:00Z\",\"data_interval_end\":\"2026-12-09T23:00:00Z\",\"run_after\":\"2026-12-09T23:00:00Z\",\"last_scheduling_decision\":\"2026-12-09T23:05:07.647564Z\",\"run_type\":\"scheduled\",\"state\":\"failed\",\"triggered_by\":\"timetable\",\"triggering_user_name\":null,\"conf\":{},\"note\":null,\"dag_versions\":[{\"id\":\"019f2246-a8c7-7de9-8125-09fb07959250\",\"version_number\":2,\"dag_id\":\"welcome_dag\",\"bundle_name\":\"dags-folder\",\"bundle_version\":null,\"created_at\":\"2026-07-02T10:01:23.911755Z\",\"dag_display_name\":\"welcome_dag\",\"bundle_url\":null}],\"bundle_version\":null,\"dag_display_name\":\"welcome_dag\",\"partition_key\":null},{\"dag_run_id\":\"scheduled__2026-12-08T23:00:00+00:00\",\"dag_id\":\"welcome_dag\",\"logical_date\":\"2026-12-08T23:00:00Z\",\"queued_at\":\"2026-12-08T23:00:01.242574Z\",\"start_date\":\"2026-12-08T23:00:01.257657Z\",\"end_date\":\"2026-12-08T23:05:08.307891Z\",\"duration\":307.050234,\"data_interval_start\":\"2026-12-08T23:00:00Z\",\"data_interval_end\":\"2026-12-08T23:00:00Z\",\"run_after\":\"2026-12-08T23:00:00Z\",\"last_scheduling_decision\":\"2026-12-08T23:05:08.306539Z\",\"run_type\":\"scheduled\",\"state\":\"failed\",\"triggered_by\":\"timetable\",\"triggering_user_name\":null,\"conf\":{},\"note\":null,\"dag_versions\":[{\"id\":\"019f2246-a8c7-7de9-8125-09fb07959250\",\"version_number\":2,\"dag_id\":\"welcome_dag\",\"bundle_name\":\"dags-folder\",\"bundle_version\":null,\"created_at\":\"2026-07-02T10:01:23.911755Z\",\"dag_display_name\":\"welcome_dag\",\"bundle_url\":null}],\"bundle_version\":null,\"dag_display_name\":\"welcome_dag\",\"partition_key\":null},{\"dag_run_id\":\"scheduled__2026-12-07T23:00:00+00:00\",\"dag_id\":\"welcome_dag\",\"logical_date\":\"2026-12-07T23:00:00Z\",\"queued_at\":\"2026-12-07T23:00:01.065996Z\",\"start_date\":\"2026-12-07T23:00:01.077162Z\",\"end_date\":\"2026-12-07T23:05:07.619887Z\",\"duration\":306.542725,\"data_interval_start\":\"2026-12-07T23:00:00Z\",\"data_interval_end\":\"2026-12-07T23:00:00Z\",\"run_after\":\"2026-12-07T23:00:00Z\",\"last_scheduling_decision\":\"2026-12-07T23:05:07.618525Z\",\"run_type\":\"scheduled\",\"state\":\"failed\",\"triggered_by\":\"timetable\",\"triggering_user_name\":null,\"conf\":{},\"note\":null,\"dag_versions\":[{\"id\":\"019f2246-a8c7-7de9-8125-09fb07959250\",\"version_number\":2,\"dag_id\":\"welcome_dag\",\"bundle_name\":\"dags-folder\",\"bundle_version\":null,\"created_at\":\"2026-07-02T10:01:23.911755Z\",\"dag_display_name\":\"welcome_dag\",\"bundle_url\":null}],\"bundle_version\":null,\"dag_display_name\":\"welcome_dag\",\"partition_key\":null},{\"dag_run_id\":\"scheduled__2026-12-06T23:00:00+00:00\",\"dag_id\":\"welcome_dag\",\"logical_date\":\"2026-12-06T23:00:00Z\",\"queued_at\":\"2026-12-06T23:00:01.327200Z\",\"start_date\":\"2026-12-06T23:00:01.338065Z\",\"end_date\":\"2026-12-06T23:05:08.032701Z\",\"duration\":306.694636,\"data_interval_start\":\"2026-12-06T23:00:00Z\",\"data_interval_end\":\"2026-12-06T23:00:00Z\",\"run_after\":\"2026-12-06T23:00:00Z\",\"last_scheduling_decision\":\"2026-12-06T23:05:08.031322Z\",\"run_type\":\"scheduled\",\"state\":\"failed\",\"triggered_by\":\"timetable\",\"triggering_user_name\":null,\"conf\":{},\"note\":null,\"dag_versions\":[{\"id\":\"019f2246-a8c7-7de9-8125-09fb07959250\",\"version_number\":2,\"dag_id\":\"welcome_dag\",\"bundle_name\":\"dags-folder\",\"bundle_version\":null,\"created_at\":\"2026-07-02T10:01:23.911755Z\",\"dag_display_name\":\"welcome_dag\",\"bundle_url\":null}],\"bundle_version\":null,\"dag_display_name\":\"welcome_dag\",\"partition_key\":null}],\"total_entries\":205,\"next_cursor\":null,\"previous_cursor\":null}",
+   "body_len": 8913,
+   "elapsed": 0.482
+  },
+  "tis": {
+   "manual__2026-12-15T02:30:00+00:00": {
+    "status": 200,
+    "body": "{\"task_instances\":[{\"id\":\"01a2778e-ffb2-7a54-89ae-bfadb39c4037\",\"task_id\":\"print_welcome\",\"dag_id\":\"welcome_dag\",\"dag_run_id\":\"manual__2026-12-15T02:30:00+00:00\",\"map_index\":-1,\"logical_date\":\"2026-12-15T02:30:00Z\",\"run_after\":\"2026-12-15T02:36:29.986727Z\",\"start_date\":\"2026-12-15T02:36:30.635328Z\",\"end_date\":\"2026-12-15T02:36:31.022026Z\",\"duration\":1.387,\"state\":\"success\",\"try_number\":1,\"max_tries\":1,\"task_display_name\":\"print_welcome\",\"dag_display_name\":\"welcome_dag\",\"hostname\":\"3e7f1cedf19a\",\"unixname\":\"airflow\",\"pool\":\"default_pool\",\"pool_slots\":1,\"queue\":\"default\",\"priority_weight\":3,\"operator\":\"PythonOperator\",\"operator_name\":\"PythonOperator\",\"queued_when\":\"2026-12-15T02:36:30.470803Z\",\"scheduled_when\":\"2026-12-15T02:36:30.458947Z\",\"pid\":1575379,\"executor\":null,\"executor_config\":\"{}\",\"note\":null,\"rendered_map_index\":null,\"rendered_fields\":{},\"trigger\":null,\"triggerer_job\":null,\"dag_version\":{\"id\":\"019f2246-a8c7-7de9-8125-09fb07959250\",\"version_number\":2,\"dag_id\":\"welcome_dag\",\"bundle_name\":\"dags-folder\",\"bundle_version\":null,\"created_at\":\"2026-07-02T10:01:23.911755Z\",\"dag_display_name\":\"welcome_dag\",\"bundle_url\":null}},{\"id\":\"01a2778e-ffb3-7ce0-9b6e-ed2a1063c1da\",\"task_id\":\"print_date\",\"dag_id\":\"welcome_dag\",\"dag_run_id\":\"manual__2026-12-15T02:30:00+00:00\",\"map_index\":-1,\"logical_date\":\"2026-12-15T02:30:00Z\",\"run_after\":\"2026-12-15T02:36:29.986727Z\",\"start_date\":\"2026-12-15T02:36:31.660671Z\",\"end_date\":\"2026-12-15T02:36:31.980927Z\",\"duration\":0.32,\"state\":\"success\",\"try_number\":1,\"max_tries\":1,\"task_display_name\":\"print_date\",\"dag_display_name\":\"welcome_dag\",\"hostname\":\"3e7f1cedf19a\",\"unixname\":\"airflow\",\"pool\":\"default_pool\",\"pool_slots\":1,\"queue\":\"default\",\"priority_weight\":2,\"operator\":\"PythonOperator\",\"operator_name\":\"PythonOperator\",\"queued_when\":\"2026-12-15T02:36:31.540428Z\",\"scheduled_when\":\"2026-12-15T02:36:31.528262Z\",\"pid\":1575380,\"executor\":null,\"executor_config\":\"{}\",\"note\":null,\"rendered_map_index\":null,\"rendered_fields\":{},\"trigger\":null,\"triggerer_job\":null,\"dag_version\":{\"id\":\"019f2246-a8c7-7de9-8125-09fb07959250\",\"version_number\":2,\"dag_id\":\"welcome_dag\",\"bundle_name\":\"dags-folder\",\"bundle_version\":null,\"created_at\":\"2026-07-02T10:01:23.911755Z\",\"dag_display_name\":\"welcome_dag\",\"bundle_url\":null}},{\"id\":\"01a2778f-0ed8-72c8-a184-ae122401956c\",\"task_id\":\"print_random_quote\",\"dag_id\":\"welcome_dag\",\"dag_run_id\":\"manual__2026-12-15T02:30:00+00:00\",\"map_index\":-1,\"logical_date\":\"2026-12-15T02:30:00Z\",\"run_after\":\"2026-12-15T02:36:29.986727Z\",\"start_date\":\"2026-12-15T02:36:32.778690Z\",\"end_date\":\"2026-12-15T02:36:33.878197Z\",\"duration\":1.099507,\"state\":\"up_for_retry\",\"try_number\":1,\"max_tries\":1,\"task_display_name\":\"print_random_quote\",\"dag_display_name\":\"welcome_dag\",\"hostname\":\"3e7f1cedf19a\",\"unixname\":\"airflow\",\"pool\":\"default_pool\",\"pool_slots\":1,\"queue\":\"default\",\"priority_weight\":1,\"operator\":\"PythonOperator\",\"operator_name\":\"PythonOperator\",\"queued_when\":\"2026-12-15T02:36:32.603261Z\",\"scheduled_when\":\"2026-12-15T02:36:32.592215Z\",\"pid\":1575381,\"executor\":null,\"executor_config\":\"{}\",\"note\":null,\"rendered_map_index\":null,\"rendered_fields\":{},\"trigger\":null,\"triggerer_job\":null,\"dag_version\":{\"id\":\"019f2246-a8c7-7de9-8125-09fb07959250\",\"version_number\":2,\"dag_id\":\"welcome_dag\",\"bundle_name\":\"dags-folder\",\"bundle_version\":null,\"created_at\":\"2026-07-02T10:01:23.911755Z\",\"dag_display_name\":\"welcome_dag\",\"bundle_url\":null}}],\"total_entries\":3,\"next_cursor\":null,\"previous_cursor\":null}",
+    "body_len": 3463,
+    "elapsed": 0.501
+   },
+   "scheduled__2026-12-14T23:00:00+00:00": {
+    "status": 200,
+    "body": "{\"task_instances\":[{\"id\":\"01a276c8-cf42-731a-9276-b6f9b5407ddf\",\"task_id\":\"print_welcome\",\"dag_id\":\"welcome_dag\",\"dag_run_id\":\"scheduled__2026-12-14T23:00:00+00:00\",\"map_index\":-1,\"logical_date\":\"2026-12-14T23:00:00Z\",\"run_after\":\"2026-12-14T23:00:00Z\",\"start_date\":\"2026-12-14T23:00:01.980359Z\",\"end_date\":\"2026-12-14T23:00:02.884589Z\",\"duration\":1.905,\"state\":\"success\",\"try_number\":1,\"max_tries\":1,\"task_display_name\":\"print_welcome\",\"dag_display_name\":\"welcome_dag\",\"hostname\":\"3e7f1cedf19a\",\"unixname\":\"airflow\",\"pool\":\"default_pool\",\"pool_slots\":1,\"queue\":\"default\",\"priority_weight\":3,\"operator\":\"PythonOperator\",\"operator_name\":\"PythonOperator\",\"queued_when\":\"2026-12-14T23:00:01.519594Z\",\"scheduled_when\":\"2026-12-14T23:00:01.501305Z\",\"pid\":1575375,\"executor\":null,\"executor_config\":\"{}\",\"note\":null,\"rendered_map_index\":null,\"rendered_fields\":{},\"trigger\":null,\"triggerer_job\":null,\"dag_version\":{\"id\":\"019f2246-a8c7-7de9-8125-09fb07959250\",\"version_number\":2,\"dag_id\":\"welcome_dag\",\"bundle_name\":\"dags-folder\",\"bundle_version\":null,\"created_at\":\"2026-07-02T10:01:23.911755Z\",\"dag_display_name\":\"welcome_dag\",\"bundle_url\":null}},{\"id\":\"01a276c8-cf43-7ad5-a9a7-56e04f7e75da\",\"task_id\":\"print_date\",\"dag_id\":\"welcome_dag\",\"dag_run_id\":\"scheduled__2026-12-14T23:00:00+00:00\",\"map_index\":-1,\"logical_date\":\"2026-12-14T23:00:00Z\",\"run_after\":\"2026-12-14T23:00:00Z\",\"start_date\":\"2026-12-14T23:00:03.993444Z\",\"end_date\":\"2026-12-14T23:00:04.754302Z\",\"duration\":1.7610000000000001,\"state\":\"success\",\"try_number\":1,\"max_tries\":1,\"task_display_name\":\"print_date\",\"dag_display_name\":\"welcome_dag\",\"hostname\":\"3e7f1cedf19a\",\"unixname\":\"airflow\",\"pool\":\"default_pool\",\"pool_slots\":1,\"queue\":\"default\",\"priority_weight\":2,\"operator\":\"PythonOperator\",\"operator_name\":\"PythonOperator\",\"queued_when\":\"2026-12-14T23:00:03.605625Z\",\"scheduled_when\":\"2026-12-14T23:00:03.594718Z\",\"pid\":1575376,\"executor\":null,\"executor_config\":\"{}\",\"note\":null,\"rendered_map_index\":null,\"rendered_fields\":{},\"trigger\":null,\"triggerer_job\":null,\"dag_version\":{\"id\":\"019f2246-a8c7-7de9-8125-09fb07959250\",\"version_number\":2,\"dag_id\":\"welcome_dag\",\"bundle_name\":\"dags-folder\",\"bundle_version\":null,\"created_at\":\"2026-07-02T10:01:23.911755Z\",\"dag_display_name\":\"welcome_dag\",\"bundle_url\":null}},{\"id\":\"01a276c8-e789-7e20-b7ee-fdcb6acbc414\",\"task_id\":\"print_random_quote\",\"dag_id\":\"welcome_dag\",\"dag_run_id\":\"scheduled__2026-12-14T23:00:00+00:00\",\"map_index\":-1,\"logical_date\":\"2026-12-14T23:00:00Z\",\"run_after\":\"2026-12-14T23:00:00Z\",\"start_date\":\"2026-12-14T23:05:08.791211Z\",\"end_date\":\"2026-12-14T23:05:10.568833Z\",\"duration\":3.778,\"state\":\"failed\",\"try_number\":2,\"max_tries\":1,\"task_display_name\":\"print_random_quote\",\"dag_display_name\":\"welcome_dag\",\"hostname\":\"3e7f1cedf19a\",\"unixname\":\"airflow\",\"pool\":\"default_pool\",\"pool_slots\":1,\"queue\":\"default\",\"priority_weight\":1,\"operator\":\"PythonOperator\",\"operator_name\":\"PythonOperator\",\"queued_when\":\"2026-12-14T23:05:08.414303Z\",\"scheduled_when\":\"2026-12-14T23:05:08.400993Z\",\"pid\":1575378,\"executor\":null,\"executor_config\":\"{}\",\"note\":null,\"rendered_map_index\":null,\"rendered_fields\":{},\"trigger\":null,\"triggerer_job\":null,\"dag_version\":{\"id\":\"019f2246-a8c7-7de9-8125-09fb07959250\",\"version_number\":2,\"dag_id\":\"welcome_dag\",\"bundle_name\":\"dags-folder\",\"bundle_version\":null,\"created_at\":\"2026-07-02T10:01:23.911755Z\",\"dag_display_name\":\"welcome_dag\",\"bundle_url\":null}}],\"total_entries\":3,\"next_cursor\":null,\"previous_cursor\":null}",
+    "body_len": 3456,
+    "elapsed": 0.488
+   },
+   "scheduled__2026-12-13T23:00:00+00:00": {
+    "status": 200,
+    "body": "{\"task_instances\":[{\"id\":\"01a271a2-71ca-7e9b-9ca7-3fe209f75182\",\"task_id\":\"print_welcome\",\"dag_id\":\"welcome_dag\",\"dag_run_id\":\"scheduled__2026-12-13T23:00:00+00:00\",\"map_index\":-1,\"logical_date\":\"2026-12-13T23:00:00Z\",\"run_after\":\"2026-12-13T23:00:00Z\",\"start_date\":\"2026-12-13T23:00:01.711016Z\",\"end_date\":\"2026-12-13T23:00:02.863689Z\",\"duration\":2.153,\"state\":\"success\",\"try_number\":1,\"max_tries\":1,\"task_display_name\":\"print_welcome\",\"dag_display_name\":\"welcome_dag\",\"hostname\":\"3e7f1cedf19a\",\"unixname\":\"airflow\",\"pool\":\"default_pool\",\"pool_slots\":1,\"queue\":\"default\",\"priority_weight\":3,\"operator\":\"PythonOperator\",\"operator_name\":\"PythonOperator\",\"queued_when\":\"2026-12-13T23:00:01.138225Z\",\"scheduled_when\":\"2026-12-13T23:00:01.123998Z\",\"pid\":1575282,\"executor\":null,\"executor_config\":\"{}\",\"note\":null,\"rendered_map_index\":null,\"rendered_fields\":{},\"trigger\":null,\"triggerer_job\":null,\"dag_version\":{\"id\":\"019f2246-a8c7-7de9-8125-09fb07959250\",\"version_number\":2,\"dag_id\":\"welcome_dag\",\"bundle_name\":\"dags-folder\",\"bundle_version\":null,\"created_at\":\"2026-07-02T10:01:23.911755Z\",\"dag_display_name\":\"welcome_dag\",\"bundle_url\":null}},{\"id\":\"01a271a2-71cb-7996-b3ec-21f20ce83437\",\"task_id\":\"print_date\",\"dag_id\":\"welcome_dag\",\"dag_run_id\":\"scheduled__2026-12-13T23:00:00+00:00\",\"map_index\":-1,\"logical_date\":\"2026-12-13T23:00:00Z\",\"run_after\":\"2026-12-13T23:00:00Z\",\"start_date\":\"2026-12-13T23:00:03.337986Z\",\"end_date\":\"2026-12-13T23:00:04.172862Z\",\"duration\":1.835,\"state\":\"success\",\"try_number\":1,\"max_tries\":1,\"task_display_name\":\"print_date\",\"dag_display_name\":\"welcome_dag\",\"hostname\":\"3e7f1cedf19a\",\"unixname\":\"airflow\",\"pool\":\"default_pool\",\"pool_slots\":1,\"queue\":\"default\",\"priority_weight\":2,\"operator\":\"PythonOperator\",\"operator_name\":\"PythonOperator\",\"queued_when\":\"2026-12-13T23:00:03.231931Z\",\"scheduled_when\":\"2026-12-13T23:00:03.219936Z\",\"pid\":1575283,\"executor\":null,\"executor_config\":\"{}\",\"note\":null,\"rendered_map_index\":null,\"rendered_fields\":{},\"trigger\":null,\"triggerer_job\":null,\"dag_version\":{\"id\":\"019f2246-a8c7-7de9-8125-09fb07959250\",\"version_number\":2,\"dag_id\":\"welcome_dag\",\"bundle_name\":\"dags-folder\",\"bundle_version\":null,\"created_at\":\"2026-07-02T10:01:23.911755Z\",\"dag_display_name\":\"welcome_dag\",\"bundle_url\":null}},{\"id\":\"01a271a2-87bb-76c6-935e-18c0640bc4c9\",\"task_id\":\"print_random_quote\",\"dag_id\":\"welcome_dag\",\"dag_run_id\":\"scheduled__2026-12-13T23:00:00+00:00\",\"map_index\":-1,\"logical_date\":\"2026-12-13T23:00:00Z\",\"run_after\":\"2026-12-13T23:00:00Z\",\"start_date\":\"2026-12-13T23:05:07.262657Z\",\"end_date\":\"2026-12-13T23:05:08.978791Z\",\"duration\":2.716,\"state\":\"failed\",\"try_number\":2,\"max_tries\":1,\"task_display_name\":\"print_random_quote\",\"dag_display_name\":\"welcome_dag\",\"hostname\":\"3e7f1cedf19a\",\"unixname\":\"airflow\",\"pool\":\"default_pool\",\"pool_slots\":1,\"queue\":\"default\",\"priority_weight\":1,\"operator\":\"PythonOperator\",\"operator_name\":\"PythonOperator\",\"queued_when\":\"2026-12-13T23:05:07.068087Z\",\"scheduled_when\":\"2026-12-13T23:05:07.051492Z\",\"pid\":1575285,\"executor\":null,\"executor_config\":\"{}\",\"note\":null,\"rendered_map_index\":null,\"rendered_fields\":{},\"trigger\":null,\"triggerer_job\":null,\"dag_version\":{\"id\":\"019f2246-a8c7-7de9-8125-09fb07959250\",\"version_number\":2,\"dag_id\":\"welcome_dag\",\"bundle_name\":\"dags-folder\",\"bundle_version\":null,\"created_at\":\"2026-07-02T10:01:23.911755Z\",\"dag_display_name\":\"welcome_dag\",\"bundle_url\":null}}],\"total_entries\":3,\"next_cursor\":null,\"previous_cursor\":null}",
+    "body_len": 3443,
+    "elapsed": 0.491
+   }
+  }
+ }
+}
