@@ -1,0 +1,152 @@
+/home/runner/work/artex-pub-i23542/artex-pub-i23542/i24586/i24586_probe2.py:7: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  'checked_at':datetime.datetime.utcnow().isoformat()+'Z','sink':SINK,
+{
+ "env_listings": {
+  "/home/azureuser/ENV_FILES/": [
+   "AGRIINNOVATION/",
+   "DATA_VISUALISER_ENV/",
+   "GOAL_COMMUNITY/",
+   "HRMS/",
+   "HRMS-V2/",
+   "InfyuTrack/",
+   "S3ModelUpload/"
+  ],
+  "/home/azureuser/ENV_FILES/AGRIINNOVATION/": [
+   "backend/",
+   "frontend/"
+  ],
+  "/home/azureuser/ENV_FILES/AGRIINNOVATION/backend/": [
+   "info.txt"
+  ],
+  "/home/azureuser/ENV_FILES/AGRIINNOVATION/frontend/": [
+   "info.txt"
+  ],
+  "/home/azureuser/ENV_FILES/DATA_VISUALISER_ENV/": [
+   "backend/"
+  ],
+  "/home/azureuser/ENV_FILES/DATA_VISUALISER_ENV/backend/": [],
+  "/home/azureuser/ENV_FILES/GOAL_COMMUNITY/": [
+   "backend/",
+   "frontend/"
+  ],
+  "/home/azureuser/ENV_FILES/GOAL_COMMUNITY/backend/": [
+   "info.txt"
+  ],
+  "/home/azureuser/ENV_FILES/GOAL_COMMUNITY/frontend/": [
+   "info.txt"
+  ],
+  "/home/azureuser/ENV_FILES/HRMS/": [
+   "backend/",
+   "backend-staging/",
+   "frontend/",
+   "frontend-staging/"
+  ],
+  "/home/azureuser/ENV_FILES/HRMS/backend/": [],
+  "/home/azureuser/ENV_FILES/HRMS/backend-staging/": [],
+  "/home/azureuser/ENV_FILES/HRMS/frontend/": [],
+  "/home/azureuser/ENV_FILES/HRMS/frontend-staging/": [],
+  "/home/azureuser/ENV_FILES/HRMS-V2/": [
+   "backend-v2/",
+   "frontend-v2/"
+  ],
+  "/home/azureuser/ENV_FILES/HRMS-V2/backend-v2/": [
+   "uploads/"
+  ],
+  "/home/azureuser/ENV_FILES/HRMS-V2/backend-v2/uploads/": [
+   "files/",
+   "images/",
+   "videos/"
+  ],
+  "/home/azureuser/ENV_FILES/HRMS-V2/frontend-v2/": [],
+  "/home/azureuser/ENV_FILES/InfyuTrack/": [
+   "backend/",
+   "frontend/"
+  ],
+  "/home/azureuser/ENV_FILES/InfyuTrack/backend/": [
+   "main.env"
+  ],
+  "/home/azureuser/ENV_FILES/InfyuTrack/frontend/": [
+   "main.env"
+  ],
+  "/home/azureuser/ENV_FILES/S3ModelUpload/": [],
+  "/home/azureuser/combined-client-webapp/": [
+   "backend/",
+   "frontend/"
+  ],
+  "/home/azureuser/combined-client-webapp/backend/": [
+   "data/",
+   "node_modules/",
+   "src/",
+   "nodemon.json",
+   "package-lock.json",
+   "package.json"
+  ],
+  "/home/azureuser/combined-client-webapp/frontend/": [
+   "https://fonts.googleapis.com",
+   "https://fonts.gstatic.com",
+   "https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Sans:wght@500;600;700&display=swap"
+  ]
+ },
+ "secret_files": [
+  "/home/azureuser/ENV_FILES/InfyuTrack/backend/main.env",
+  "/home/azureuser/promptgpt/promptgpt_backend/.env"
+ ],
+ "app_env_200": [],
+ "app_env_403": [],
+ "pm2_env_keys": {
+  "AgriBackend": [],
+  "AgriFrontend": [],
+  "MBRightBackend": [],
+  "MBRightFrontend": [],
+  "HRMSBackend": [],
+  "HRMSFrontend": [],
+  "MoistureMeter": [],
+  "alcohol-api-version2": [],
+  "fourir-zero": [],
+  "ftir-magnitude": [],
+  "potato-app": [],
+  "s3-upload-portal": [],
+  "AlcoholTestAPI": [],
+  "AlcoholTest": [],
+  "cattle-trait-backend": [],
+  "cattle-trait-frontend": [],
+  "webapp-scc": [],
+  "webapp-onnx": [],
+  "Alcohol_Client_APP_Backend": [],
+  "Alcohol_Client_APP_Frontend": [],
+  "tpc_clientwebapp_frontend": [],
+  "mbrt-backend": [],
+  "mbrt-frontend": [],
+  "hrms-v2-backend": [],
+  "mongo-backup": [],
+  "promptgpt-backend": [],
+  "promptgpt-frontend": [],
+  "auto-update-backend": [],
+  "auto-update-frontend": [],
+  "new-infyulab-website": [],
+  "smart-sync-backend": [],
+  "smart-sync-frontend": [],
+  "hrms-v2-backend-staging": [],
+  "hrms-v2-frontend-staging": [],
+  "hrms-v2-frontend": [],
+  "cattle-trait-client-backend": [],
+  "cattle-trait-client-frontend": [],
+  "grainspectra-mlapi-21-08": [],
+  "Mustard High Gain": [],
+  "grains-jowarmodel-24-09-2026": [],
+  "Mustard Oil Model": [],
+  "tpc_clientwebapp_backend": [],
+  "milk-atm-frontend": [],
+  "milk-atm-backend": [],
+  "grain-client-backend-webapp-latest": [],
+  "grain-client-frontend-webapp-latest": [],
+  "Infyzer_ML": [],
+  "combined-client-webapp-backend": [],
+  "combined-client-webapp-frontend": [],
+  "client-side-grain-wheat-rice-latest": [],
+  "milkscreen-production_v2.9.0-rc1": [],
+  "grain-wheat-rice-old-model": [],
+  "grain-wheat-rice-modelchnages": [],
+  "Milk_API_Updated_29Oct2026": []
+ }
+}
