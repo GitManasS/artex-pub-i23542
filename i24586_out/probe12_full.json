@@ -1,0 +1,16 @@
+{
+ "intent": "i24586",
+ "phase": "probe12",
+ "target": "4.240.92.88",
+ "checked_at": "2026-12-15T05:15:48.790417Z",
+ "sink": "0fa7c7f4-06c3-4b48-aa87-55e8cf43ae7c",
+ "errors": [],
+ "shell": {},
+ "external": {},
+ "logins": [
+  {
+   "status": "HTTP/1.1 200 OK",
+   "body": "{\"message\":\"ok\",\"code\":200,\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk4MTQ5LCJuYmYiOjE3OTczMTE3NDksIml"
+  }
+ ]
+}

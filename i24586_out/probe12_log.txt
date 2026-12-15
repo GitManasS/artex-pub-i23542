@@ -1,0 +1,7 @@
+/home/runner/work/artex-pub-i23542/artex-pub-i23542/i24586/i24586_probe12.py:7: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  'checked_at':datetime.datetime.utcnow().isoformat()+'Z','sink':SINK,'errors':[],'shell':{},'external':{}}
+Traceback (most recent call last):
+  File "/home/runner/work/artex-pub-i23542/artex-pub-i23542/i24586/i24586_probe12.py", line 131, in <module>
+    ('proxy_setup',"echo '%s' | base64 -d > /etc/nginx/conf.d/artex-i24586-jenkins.conf && nginx -t 2>&1 && nginx -s reload 2>&1; echo PROXY_RC=$?; sleep 2; ss -lntp 2>/dev/null | grep -E ':(8080|80) '; curl -s -m 10 -o /tmp/jproxy.html -w 'LOCAL_PROXY %{http_code} %{size_download}\n' -H 'Host: 4.240.92.88' http://127.0.0.1/login; head -c 120 /tmp/jproxy.html" % b64conf),
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~
+TypeError: not enough arguments for format string
