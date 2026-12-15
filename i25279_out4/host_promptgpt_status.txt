@@ -1,0 +1,24 @@
+### listeners
+LISTEN 0      511          0.0.0.0:6011       0.0.0.0:*    users:(("node /home/azur",pid=1013370,fd=21))                                                                                                      
+LISTEN 0      511                *:6018             *:*    users:(("node /home/azur",pid=554420,fd=20))                                                                                                       
+### processes
+554420 node /home/azureuser/promptgpt/promptgpt_backend/server.js
+### docker
+hrms-backend-container 
+hrms-backend-staging-container 5000/tcp, 0.0.0.0:5011->5011/tcp, [::]:5011->5011/tcp
+data-visualiser-backend-container-production 0.0.0.0:8085->8085/tcp, [::]:8085->8085/tcp
+s3-model-push 0.0.0.0:5004->5004/tcp, [::]:5004->5004/tcp
+data-visualiser-frontend-container-production 
+kyoth-milk-mock-milk-mock-api-1 0.0.0.0:4067->8000/tcp, [::]:4067->8000/tcp
+data-visualiser-backend-container-staging 0.0.0.0:8084->8084/tcp, [::]:8084->8084/tcp, 8085/tcp
+airflow-dags-sleek-airflow-1 0.0.0.0:1444->8080/tcp, [::]:1444->8080/tcp
+hrms-frontend-container 0.0.0.0:3002->3000/tcp, [::]:3002->3000/tcp
+hrms-frontend-staging-container 0.0.0.0:3010->3000/tcp, [::]:3010->3000/tcp
+infyutrack-backend-container 
+infyutrack-frontend-container 0.0.0.0:3003->80/tcp, [::]:3003->80/tcp
+infyutrack-redis 0.0.0.0:6379->6379/tcp, [::]:6379->6379/tcp
+hbbs 0.0.0.0:21115-21116->21115-21116/tcp, [::]:21115-21116->21115-21116/tcp, 0.0.0.0:21118->21118/tcp, [::]:21118->21118/tcp, 0.0.0.0:21116->21116/udp, [::]:21116->21116/udp
+hbbr 0.0.0.0:21117->21117/tcp, [::]:21117->21117/tcp, 0.0.0.0:21119->21119/tcp, [::]:21119->21119/tcp
+tpcheck-ml-container 
+excalidraw 0.0.0.0:3007->80/tcp, [::]:3007->80/tcp
+### logs

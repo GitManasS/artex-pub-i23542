@@ -1,0 +1,5 @@
+PROMPT> == infyulabsllm.openai.azure.com
+20.192.153.177  api50002805a99b4b1da3fee512ea7f80d2l1ihgyq7d50c0bwdwzosh.southindia.cloudapp.azure.com infyulabsllm.openai.azure.com f9buhpfwcparfchz.ai-gateway.ma1-04.azure-api.net aoaihub-ma1-grp-shr-01.trafficmanager.net aoaihub-ma1-shr-01-southindia-01.regional.azure-api.net
+== infyulabsllm.cognitiveservices.azure.com
+== infyulabsllm.vault.azure.net
+== infyulabsllm.services.ai.azure.com
