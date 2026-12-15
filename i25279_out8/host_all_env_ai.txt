@@ -1,0 +1,313 @@
+/home/azureuser/hrms-v2/backend/services/ai.js:33://  1) v1 API (recommended): AZURE_OPENAI_BASE_URL = https://<res>.openai.azure.com/openai/v1
+/home/azureuser/hrms-v2/backend/.env:79:OPENAI_API_KEY=G87LaqXQNgabgiivarTGVJMD3laBbfs1nAXBhC5VN27eiNgQFEF7JQQJ99BIAC77bzfXJ3w3AAABACOGdW7E
+/home/azureuser/hrms-v2/backend/.env.example:84:AZURE_OPENAI_BASE_URL=https://<resource>.openai.azure.com/openai/v1/
+/home/azureuser/hrms-v2/backend/.env.example:90:AZURE_OPENAI_ENDPOINT=                                  # https://<resource>.openai.azure.com
+/home/azureuser/hrms-v2-staging/backend/services/ai.js:33://  1) v1 API (recommended): AZURE_OPENAI_BASE_URL = https://<res>.openai.azure.com/openai/v1
+/home/azureuser/hrms-v2-staging/backend/.env.example:79:AZURE_OPENAI_BASE_URL=https://<resource>.openai.azure.com/openai/v1/
+/home/azureuser/hrms-v2-staging/backend/.env.example:85:AZURE_OPENAI_ENDPOINT=                                  # https://<resource>.openai.azure.com
+/home/azureuser/promptgpt/promptgpt_backend/config/openai.config.js:5:  baseURL: process.env.AZURE_OPENAI_BASE_URL || "https://infyulabsllm.openai.azure.com/openai/v1/"
+/home/azureuser/promptgpt/promptgpt_backend/services/embedding.service.js:5:  return base.includes("azure") || base.includes("openai.azure.com");
+/home/azureuser/promptgpt/promptgpt_backend/.env:2:AZURE_OPENAI_API_KEY=G87LaqXQNgabgiivarTGVJMD3laBbfs1nAXBhC5VN27eiNgQFEF7JQQJ99BIAC77bzfXJ3w3AAABACOGdW7E
+/home/azureuser/promptgpt/promptgpt_backend/.env:3:AZURE_OPENAI_BASE_URL=https://infyulabsllm.openai.azure.com/openai/v1/
+/home/azureuser/promptgpt/promptgpt_backend/.env.example:3:AZURE_OPENAI_BASE_URL=https://infyulabsllm.openai.azure.com/openai/v1/
+__DONE_63a56f3480__
+PROMPT> ### /home/azureuser/RustDesk/rustdesk-server/.env
+DATABASE_URL=sqlite://./db_v2.sqlite3
+### /home/azureuser/community-frontend/.env
+VITE_BASE_URL=https://community.infyulabs.com
+### /home/azureuser/community-backend/.env
+### /home/azureuser/auto-update-app/backend/.env
+AWS_ACCESS_KEY_ID=AKIAVWV2FK4ZLS4YBTC5
+AWS_SECRET_ACCESS_KEY=poM8lLRvA1COGMU8KRQZieB1JGwj1lLjCbGccHx0
+# Optional key prefix inside bucket
+### /home/azureuser/auto-update-app/backend/.env.example
+AWS_ACCESS_KEY_ID=
+AWS_SECRET_ACCESS_KEY=
+# Optional key prefix inside bucket
+### /home/azureuser/auto-update-app/frontend/.env
+### /home/azureuser/auto-update-app/frontend/.env.example
+### /home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-dekstop-agent/.env
+# JWT_TOKEN=
+### /home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-dekstop-agent/.env.example
+# JWT_TOKEN=
+### /home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Frontend/.env
+### /home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Frontend/.env.example
+### /home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/.env
+AWS_ACCESS_KEY_ID=AKIAVWV2FK4ZL5PV3ETI
+AWS_SECRET_ACCESS_KEY=MLTNVWkTAPLXVL9fMWk5+cVRlSr9/g30OXhPHo3H
+### /home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/.env.example
+AWS_ACCESS_KEY_ID=your_access_key
+AWS_SECRET_ACCESS_KEY="your_secret_access_key"
+### /home/azureuser/CattleTraitFrontendApp/.env
+VITE_API_BASE_URL=https://cattle-trait.infyulabs.com
+### /home/azureuser/CattleTraitFrontendApp/.env.example
+### /home/azureuser/s3-upload-portal/.env
+AWS_ACCESS_KEY_ID=AKIAVWV2FK4ZC7L3XOR3
+AWS_SECRET_ACCESS_KEY=gArbyO/H5yC+6Ga+DUvdqGY7ZgHRFbN2yVyVlT+b
+### /home/azureuser/milkscreen_production_api_v2.9.0-rc1/.env.example
+### /home/azureuser/milk-atm/backend/.env
+RAZORPAY_KEY_ID=
+RAZORPAY_KEY_SECRET=
+### /home/azureuser/milk-atm/backend/.env.example
+RAZORPAY_KEY_ID=
+RAZORPAY_KEY_SECRET=
+### /home/azureuser/milk-atm/frontend/.env
+### /home/azureuser/milk-atm/frontend/.env.example
+### /home/azureuser/Milk_API_Updated_29Oct2026/milk_api/.env
+# Generate a private API key with: python scripts/create_env.py
+MILK_API_KEY=T2sosUWyimPbR-k-cT9Vs4gNz3OWr8Q_lT-VMgq8B8E
+### /home/azureuser/Milk_API_Updated_29Oct2026/milk_api/.env.example
+# Generate a private API key with: python scripts/create_env.py
+MILK_API_KEY=
+### /home/azureuser/Kyoth_Milk_API_Mock_Updated_29Oct2026/.env
+MILK_API_KEY=T2sosUWyimPbR-k-cT9Vs4gNz3OWr8Q_lT-VMgq8B8E
+MOCK_ADMIN_KEY=baB5wc1xq-eG-bfheLKccA-l9lFErTjgqUvVEmuipDM
+### /home/azureuser/Kyoth_Milk_API_Mock_Updated_29Oct2026/.env.example
+# Generate private keys using `python scripts/create_env.py`, or set unique keys manually.
+# Minimum 16 characters for MOCK_ADMIN_KEY; it MUST differ from MILK_API_KEY.
+MILK_API_KEY=REPLACE_WITH_STRONG_INSTRUMENT_API_SECRET
+MOCK_ADMIN_KEY=REPLACE_WITH_DIFFERENT_STRONG_ADMIN_SECRET
+### /home/azureuser/Alcohol-Client-WebApp/Alcohol_Client_APP_Frontend/.env
+REACT_APP_BASE_URL=
+### /home/azureuser/Alcohol-Client-WebApp/Alcohol_Client_APP_Backend/.env
+### /home/azureuser/cattle-trait-client/Cow-traits-client-frontend/.env
+VITE_API_BASE_URL=http://4.240.92.88:8238/api/v1
+VITE_UPLOAD_BASE_URL=http://4.240.92.88:8238
+### /home/azureuser/cattle-trait-client/Cow-traits-client-frontend/.env.example
+VITE_API_BASE_URL=http://localhost:5000/api/v1
+VITE_UPLOAD_BASE_URL=http://localhost:5000
+### /home/azureuser/cattle-trait-client/Cow-traits-client-backend/.env
+AWS_ACCESS_KEY_ID=AKIAVWV2FK4ZHTB2EWHR
+AWS_SECRET_ACCESS_KEY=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
+AWS_S3_PUBLIC_BASE_URL=
+AWS_S3_KEY_PREFIX=client-cow-traits-data
+### /home/azureuser/cattle-trait-client/Cow-traits-client-backend/.env.example
+AWS_ACCESS_KEY_ID=
+AWS_SECRET_ACCESS_KEY=
+# https://<bucket>.s3.<region>.amazonaws.com/<key>
+AWS_S3_PUBLIC_BASE_URL=
+AWS_S3_KEY_PREFIX=client-cow-traits-data
+# Azure Blob (future)
+AZURE_STORAGE_CONNECTION_STRING=
+AZURE_STORAGE_CONTAINER=cattle-images
+### /home/azureuser/hrms-v2/backend/.env.bak-cors
+ACCESS_TOKEN_TTL=8h
+#FRONTEND_BASE_URL=http://4.240.92.88:6010
+#BACKEND_BASE_URL=http://4.240.92.88:6011
+FRONTEND_BASE_URL=https://hrms-v2.infyulabs.com
+BACKEND_BASE_URL=https://hrms-v2.infyulabs.com
+AWS_S3_SECRETKEY=/eXEEsGs/wAuC1u01hUURJi0pDtLkYX9u7pb1gMX
+ANTHROPIC_API_KEY=
+AI_MODEL_CHEAP=claude-haiku-4-5
+AI_MODEL_BALANCED=claude-sonnet-4-6
+AI_DAILY_CAP_TOKENS=200000
+AZURE_TENANT_ID=
+### /home/azureuser/hrms-v2/backend/.env
+ACCESS_TOKEN_TTL=30d
+#FRONTEND_BASE_URL=http://4.240.92.88:6010
+#BACKEND_BASE_URL=http://4.240.92.88:6011
+FRONTEND_BASE_URL=https://hrms-v2.infyulabs.com
+BACKEND_BASE_URL=https://hrms-v2.infyulabs.com
+AWS_S3_SECRETKEY=fklntvdIqgxHsinD/LE2DZqO0QCn3u2kTqks7aLa
+ANTHROPIC_API_KEY=
+AI_MODEL_CHEAP=claude-haiku-4-5
+AI_MODEL_BALANCED=claude-sonnet-4-6
+AI_DAILY_CAP_TOKENS=200000
+AZURE_TENANT_ID=
+AZURE_OPENAI_EMBEDDING_DEPLOYMENT=text-embedding-3-small
+# Or use OpenAI embeddings while chat stays on Anthropic:
+# NOTE: OPENAI_API_KEY must be a real OpenAI key (starts with sk-).
+# Azure keys need AZURE_OPENAI_API_KEY + AZURE_OPENAI_ENDPOINT/BASE_URL instead.
+OPENAI_API_KEY=G87LaqXQNgabgiivarTGVJMD3laBbfs1nAXBhC5VN27eiNgQFEF7JQQJ99BIAC77bzfXJ3w3AAABACOGdW7E
+OPENAI_EMBEDDING_MODEL=gpt-4.1
+# Use free local embeddings (recommended when cloud key is missing/invalid):
+### /home/azureuser/hrms-v2/backend/.env.example
+# must be set or the server will not boot / key features will fail.
+# -------- Token lifetimes (optional, have defaults) --------
+ACCESS_TOKEN_TTL=8h                                     # default 8h
+FRONTEND_BASE_URL=http://localhost:3001
+BACKEND_BASE_URL=http://localhost:5555
+AWS_S3_SECRETKEY=
+# LOCAL_UPLOAD_BASE_URL=https://yourdomain.com/uploads
+# Anthropic API key for chatbot, OCR receipt scanning, letter drafter.
+# Get one at: https://console.anthropic.com
+# Cost posture: defaults to Claude Haiku (cheapest capable model). Per-user daily
+# token cap protects against abuse. If unset, AI routes return 503 gracefully.
+# Provider switch: "anthropic" (default) or "azure-openai".
+AI_PROVIDER=anthropic                                  # "anthropic" (default) or "azure-openai"
+AI_DAILY_CAP_TOKENS=200000                             # per-user per-day soft cap (BOTH providers)
+# Optional extra token controls (BOTH providers):
+MAX_TOKENS=                                            # hard ceiling on output tokens per call (e.g. 150)
+# --- Anthropic (AI_PROVIDER=anthropic) ---
+ANTHROPIC_API_KEY=
+AI_MODEL_CHEAP=claude-haiku-4-5                         # used by chat, OCR, letter drafter
+AI_MODEL_BALANCED=claude-sonnet-4-6                     # reserved for heavier tasks
+### /home/azureuser/hrms-v2/frontend/.env
+#REACT_APP_BASE_URL=/api
+#REACT_APP_BASE_URL=https://hrms-v2.infyulabs.com
+REACT_APP_MAPS_CO_API_KEY=69eb4eed138cf453098986elo60550e
+### /home/azureuser/hrms-v2/frontend/.env.example
+REACT_APP_BASE_URL=
+# Geocoding API key (maps.co) used for attendance location lookup.
+REACT_APP_MAPS_CO_API_KEY=
+# SECURITY: never put the Azure OpenAI / Anthropic / any LLM or DB key here.
+# go through the backend (/api/ai/*); the provider key lives in backend/.env only.
+### /home/azureuser/combined-client-webapp/backend/.env
+AWS_S3_SECRETKEY=/eXEEsGs/wAuC1u01hUURJi0pDtLkYX9u7pb1gMX
+### /home/azureuser/combined-client-webapp/backend/.env.example
+# DATA_VISUALISER_TOKEN=
+### /home/azureuser/combined-client-webapp/frontend/.env
+#REACT_APP_BASE_URL=http://4.240.92.88:7010
+### /home/azureuser/combined-client-webapp/frontend/.env.example
+# Do NOT use REACT_APP_BASE_URL — this is a Vite app, not Create React App.
+### /home/azureuser/TPC_Client_WebApp/TPC-CLIENT-WEBAPP_BACKEND/.env
+### /home/azureuser/TPC_Client_WebApp/TPC-CLIENT-WEBAPP_BACKEND/.env.example
+### /home/azureuser/TPC_Client_WebApp/TPC-CLIENT-WEBAPP_FRONTEND/.env
+### /home/azureuser/TPC_Client_WebApp/TPC-CLIENT-WEBAPP_FRONTEND/.env.example
+### /home/azureuser/MongoBackup/InfyU_DB_Backup/.env
+AWS_ACCESS_KEY_ID=AKIAVWV2FK4ZMKQDQ62C
+AWS_SECRET_ACCESS_KEY=2YkTX9jgeHMVEWnZUq20b1rUukU33wSmR/TCKUt8
+### /home/azureuser/Kyoth_Milk_API_Mock_backup_before_CaptureQC_20261029T102702Z/.env
+MILK_API_KEY=T2sosUWyimPbR-k-cT9Vs4gNz3OWr8Q_lT-VMgq8B8E
+MOCK_ADMIN_KEY=baB5wc1xq-eG-bfheLKccA-l9lFErTjgqUvVEmuipDM
+### /home/azureuser/Kyoth_Milk_API_Mock_backup_before_CaptureQC_20261029T102702Z/.env.example
+# Generate private keys using `python scripts/create_env.py`, or set unique keys manually.
+# Minimum 16 characters for MOCK_ADMIN_KEY; it MUST differ from MILK_API_KEY.
+MILK_API_KEY=REPLACE_WITH_STRONG_INSTRUMENT_API_SECRET
+MOCK_ADMIN_KEY=REPLACE_WITH_DIFFERENT_STRONG_ADMIN_SECRET
+### /home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/.env
+AWS_ACCESS_KEY_ID=AKIAVWV2FK4ZISJLGT6P
+AWS_SECRET_ACCESS_KEY=WO53ZTMiAGpsjkyhmsb1rJXaJbvjMxTv+u5Niy/S
+### /home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/.env.example
+AWS_ACCESS_KEY_ID=your_access_key_here
+### /home/azureuser/grain-client-webapp-v2/backend/.env
+### /home/azureuser/grain-client-webapp-v2/backend/.env.example
+### /home/azureuser/grain-client-webapp-v2/frontend/.env
+VITE_API_BASE_URL=http://4.240.92.88:7052/api
+### /home/azureuser/grain-client-webapp-v2/frontend/.env.example
+VITE_API_BASE_URL=http://localhost:5050/api
+# VITE_API_BASE_URL=http://4.240.92.88:7052/api
+### /home/azureuser/MBRT_WEBAPP/.env
+### /home/azureuser/MBRT_WEBAPP/MBRT_WEBAPP_FRONTEND/.env
+### /home/azureuser/MBRT_WEBAPP/MBRT_WEBAPP_FRONTEND/.env.example
+### /home/azureuser/MBRT_WEBAPP/MBRT_WEBAPP_FRONTEND/.env.production
+### /home/azureuser/MBRT_WEBAPP/MBRT_WEBAPP_BACKEND/.env
+### /home/azureuser/MBRT_WEBAPP/MBRT_WEBAPP_BACKEND/.env.example
+### /home/azureuser/ENV_FILES/DATA_VISUALISER_ENV/.env.staging
+REACT_APP_BASE_URL=https://staging-data-visualiser.infyulabs.com
+### /home/azureuser/ENV_FILES/DATA_VISUALISER_ENV/.env.production
+REACT_APP_BASE_URL=https://data-visualiser.infyulabs.com
+### /home/azureuser/ENV_FILES/HRMS-V2/backend-v2/.env
+ACCESS_TOKEN_TTL=8h
+#FRONTEND_BASE_URL=http://4.240.92.88:6010
+#BACKEND_BASE_URL=http://4.240.92.88:6011
+FRONTEND_BASE_URL=https://hrms-v2.infyulabs.com
+BACKEND_BASE_URL=https://hrms-v2.infyulabs.com
+AWS_S3_SECRETKEY=/eXEEsGs/wAuC1u01hUURJi0pDtLkYX9u7pb1gMX
+ANTHROPIC_API_KEY=
+AI_MODEL_CHEAP=claude-haiku-4-5
+AI_MODEL_BALANCED=claude-sonnet-4-6
+AI_DAILY_CAP_TOKENS=200000
+AZURE_TENANT_ID=
+### /home/azureuser/ENV_FILES/HRMS-V2/backend-v2/.env.save
+ACCESS_TOKEN_TTL=8h
+FRONTEND_BASE_URL=http://localhost:3001
+BACKEND_BASE_URL=http://localhost:5555
+AWS_S3_SECRETKEY=/eXEEsGs/wAuC1u01hUURJi0pDtLkYX9u7pb1gMX
+# Get a key at https://console.anthropic.com → API Keys → Create
+# Defaults to Claude Haiku 4.5 (cheapest). Daily per-user cap protects against abuse.
+# Without a key: chatbot answers 15 common queries from DB, OCR uses tesseract.js,
+ANTHROPIC_API_KEY=
+AI_MODEL_CHEAP=claude-haiku-4-5
+AI_MODEL_BALANCED=claude-sonnet-4-6
+AI_DAILY_CAP_TOKENS=200000
+AZURE_TENANT_ID=
+### /home/azureuser/ENV_FILES/HRMS-V2/frontend-v2/.env
+#REACT_APP_BASE_URL=/api
+#REACT_APP_BASE_URL=https://hrms-v2.infyulabs.com
+REACT_APP_MAPS_CO_API_KEY=69eb4eed138cf453098986elo60550e
+### /home/azureuser/ENV_FILES/GOAL_COMMUNITY/backend/.env
+### /home/azureuser/ENV_FILES/GOAL_COMMUNITY/frontend/.env
+VITE_BASE_URL=https://community.infyulabs.com
+### /home/azureuser/ENV_FILES/S3ModelUpload/.env
+AWS_ACCESS_KEY_ID=AKIAVWV2FK4ZAYAYSLGQ
+AWS_SECRET_ACCESS_KEY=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
+### /home/azureuser/ENV_FILES/HRMS/frontend-staging/.env
+#REACT_APP_BASE_URL=http://4.240.92.88:5011
+REACT_APP_BASE_URL=https://staging-hrms.infyulabs.com
+REACT_APP_MAPS_CO_API_KEY=69eb4eed138cf453098986elo60550e
+### /home/azureuser/ENV_FILES/HRMS/backend-staging/.env
+FRONTEND_BASE_URL=https://hrms.infyulabs.com
+AWS_S3_SECRETKEY=/eXEEsGs/wAuC1u01hUURJi0pDtLkYX9u7pb1gMX
+### /home/azureuser/ENV_FILES/HRMS/backend/.env
+FRONTEND_BASE_URL=https://hrms.infyulabs.com
+AWS_S3_SECRETKEY=/eXEEsGs/wAuC1u01hUURJi0pDtLkYX9u7pb1gMX
+### /home/azureuser/ENV_FILES/HRMS/frontend/.env
+REACT_APP_BASE_URL=https://hrms.infyulabs.com
+REACT_APP_MAPS_CO_API_KEY=69eb4eed138cf453098986elo60550e
+### /home/azureuser/ENV_FILES/AGRIINNOVATION/backend/.env
+AWS_S3_SECRETKEY=85CJqo6fM/HpdrRygpM0hv4/uZln4t5yIbGIZyrI
+WEATHER_API_KEY=4a5228f9f3cf72f42587af286a31d335
+BASE_URL=https://agriinnovationlabs.com
+#BASE_URL=http://localhost:3000
+RAZORPAY_KEY=rzp_test_YKDppHMYTvXiAr
+TWILIO_AUTH_TOKEN=196a1175cbb478f353b8052a295c38f1
+### /home/azureuser/ENV_FILES/AGRIINNOVATION/frontend/.env
+VITE_BASE_URL=https://futureagriinnovationlabs.in
+### /home/azureuser/hrms-v2-staging/backend/.env
+ACCESS_TOKEN_TTL=8h
+#FRONTEND_BASE_URL=http://4.240.92.88:6010
+#BACKEND_BASE_URL=http://4.240.92.88:6011
+FRONTEND_BASE_URL=https://hrms-v2-staging.infyulabs.com
+BACKEND_BASE_URL=https://hrms-v2-staging.infyulabs.com
+AWS_S3_SECRETKEY=3e7RTWfrVE3Ypr6i/nPuupMIEUmQPoiCfvJ6AZX8
+ANTHROPIC_API_KEY=
+AI_MODEL_CHEAP=claude-haiku-4-5
+AI_MODEL_BALANCED=claude-sonnet-4-6
+AI_DAILY_CAP_TOKENS=200000
+AZURE_TENANT_ID=
+### /home/azureuser/hrms-v2-staging/backend/.env.example
+# must be set or the server will not boot / key features will fail.
+# -------- Token lifetimes (optional, have defaults) --------
+ACCESS_TOKEN_TTL=8h                                     # default 8h
+FRONTEND_BASE_URL=http://localhost:3001
+BACKEND_BASE_URL=http://localhost:5555
+AWS_S3_SECRETKEY=
+# LOCAL_UPLOAD_BASE_URL=https://yourdomain.com/uploads
+# Anthropic API key for chatbot, OCR receipt scanning, letter drafter.
+# Get one at: https://console.anthropic.com
+# Cost posture: defaults to Claude Haiku (cheapest capable model). Per-user daily
+# token cap protects against abuse. If unset, AI routes return 503 gracefully.
+# Provider switch: "anthropic" (default) or "azure-openai".
+AI_PROVIDER=anthropic                                  # "anthropic" (default) or "azure-openai"
+AI_DAILY_CAP_TOKENS=200000                             # per-user per-day soft cap (BOTH providers)
+# Optional extra token controls (BOTH providers):
+MAX_TOKENS=                                            # hard ceiling on output tokens per call (e.g. 150)
+# --- Anthropic (AI_PROVIDER=anthropic) ---
+ANTHROPIC_API_KEY=
+AI_MODEL_CHEAP=claude-haiku-4-5                         # used by chat, OCR, letter drafter
+AI_MODEL_BALANCED=claude-sonnet-4-6                     # reserved for heavier tasks
+### /home/azureuser/hrms-v2-staging/frontend/.env
+#REACT_APP_BASE_URL=/api
+#REACT_APP_BASE_URL=https://hrms-v2.infyulabs.com
+REACT_APP_MAPS_CO_API_KEY=69eb4eed138cf453098986elo60550e
+### /home/azureuser/hrms-v2-staging/frontend/.env.example
+REACT_APP_BASE_URL=
+# Geocoding API key (maps.co) used for attendance location lookup.
+REACT_APP_MAPS_CO_API_KEY=
+# SECURITY: never put the Azure OpenAI / Anthropic / any LLM or DB key here.
+# go through the backend (/api/ai/*); the provider key lives in backend/.env only.
+### /home/azureuser/promptgpt/promptgpt_backend/.env
+AZURE_OPENAI_API_KEY=G87LaqXQNgabgiivarTGVJMD3laBbfs1nAXBhC5VN27eiNgQFEF7JQQJ99BIAC77bzfXJ3w3AAABACOGdW7E
+AZURE_OPENAI_BASE_URL=https://infyulabsllm.openai.azure.com/openai/v1/
+AZURE_OPENAI_MODEL=gpt-4.1
+MAX_TOKENS=150
+# Azure: embedding *deployment* name (often not the same as the public model name)
+AZURE_EMBEDDING_DEPLOYMENT=text-embedding-3-small
+RAG_ASK_MAX_TOKENS=512
+# Example pricing controls (USD per 1K tokens). Update to your actual pricing.
+### /home/azureuser/promptgpt/promptgpt_backend/.env.example
+AZURE_OPENAI_API_KEY=your_api_key_here
+AZURE_OPENAI_BASE_URL=https://infyulabsllm.openai.azure.com/openai/v1/
+AZURE_OPENAI_MODEL=gpt-4.1
+MAX_TOKENS=100

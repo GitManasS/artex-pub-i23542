@@ -1,0 +1,12 @@
+PROMPT> ### remotes
+fatal: detected dubious ownership in repository at '/home/azureuser/promptgpt/promptgpt_backend'
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory /home/azureuser/promptgpt/promptgpt_backend
+### log
+fatal: detected dubious ownership in repository at '/home/azureuser/promptgpt/promptgpt_backend'
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory /home/azureuser/promptgpt/promptgpt_backend
+### env history
+### other repos with azure env
