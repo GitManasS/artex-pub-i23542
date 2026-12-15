@@ -1,0 +1,71 @@
+{
+ "vantage": "github-actions-ubuntu-latest",
+ "intent": "i23800",
+ "phase": "A-readonly-airflow",
+ "checked_at": "2026-12-15T02:12:13.805625Z",
+ "tcp": {
+  "1444": {
+   "open": true,
+   "rtt": 0.212
+  },
+  "443": {
+   "open": true,
+   "rtt": 0.204
+  },
+  "8080": {
+   "open": false,
+   "err": "TimeoutError('timed out')",
+   "elapsed": 10.003
+  },
+  "22": {
+   "open": false,
+   "err": "TimeoutError('timed out')",
+   "elapsed": 10.01
+  }
+ },
+ "http": {
+  "root": {
+   "status": 200,
+   "headers": {
+    "date": "Tue, 15 Dec 2026 02:12:33 GMT",
+    "server": "uvicorn",
+    "content-length": "586",
+    "content-type": "text/html; charset=utf-8",
+    "vary": "Accept-Encoding",
+    "connection": "close"
+   },
+   "body": "<!doctype html>\n<html style=\"height: 100%\" dir=\"ltr\" lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <base href=\"/\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"./static/pin_32.png\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Airflow</title>\n    <script type=\"module\" crossorigin src=\"./static/assets/index-C6RXW4nO.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"./static/assets/preload-helper-DeRbloyc.js\">\n    \n  </head>\n  <body style=\"height: 100%\">\n    <div id=\"root\" style=\"height: 100%\"></div>\n  </body>\n</html>",
+   "body_len": 586,
+   "elapsed": 0.414
+  },
+  "version": {
+   "status": 200,
+   "headers": {
+    "date": "Tue, 15 Dec 2026 02:12:34 GMT",
+    "server": "uvicorn",
+    "content-length": "88",
+    "content-type": "application/json",
+    "vary": "Accept-Encoding",
+    "connection": "close"
+   },
+   "body": "{\"version\":\"3.2.2\",\"git_version\":\".dev0+cde4885818be51a6cdcfdf9275e100bf070025de.dirty\"}",
+   "body_len": 88,
+   "elapsed": 0.407
+  },
+  "token": {
+   "status": 201,
+   "headers": {
+    "date": "Tue, 15 Dec 2026 02:12:34 GMT",
+    "server": "uvicorn",
+    "content-length": "374",
+    "content-type": "application/json",
+    "vary": "Accept-Encoding",
+    "connection": "close"
+   },
+   "body": "{\"access_token\":\"eyJhbGciOiJIUzUxMiIsImtpZCI6Im5vdC11c2VkIiwidHlwIjoiSldUIn0.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJhZG1pbiIsInRlYW1zIjpbXSwianRpIjoiZDYwZjk5YjdlMTczNDIxMDkwYTVlYWQzOTRlZWRkMmQiLCJhdWQiOiJhcGFjaGUtYWlyZmxvdyIsIm5iZiI6MTc5NzMwMDc1NSwiZXhwIjoxNzk3Mzg3MTU1LCJpYXQiOjE3OTczMDA3NTV9.8vhDdKAb5ZCI-_SkYDM6S7snjhYVSKrBrUbLQqCtamNBz-T01BIq0zGiru0MsRFNYCrziwWzgHv0ESqHSEZJZQ\"}",
+   "body_len": 374,
+   "elapsed": 0.409
+  }
+ },
+ "sink": "575bad89-212d-46d0-9d51-89e43d7aef4a"
+}
