@@ -1,0 +1,11 @@
+{
+ "intent": "i25279",
+ "phase": "probe2_local_identity",
+ "checked_at": "2026-12-15T05:40:31.313927Z",
+ "errors": [],
+ "shell": {
+  "initial": "root@Infyu-Production:/run/nginx-ui# ",
+  "setup": "stty -echo; PS1='PROMPT> '\r\nPROMPT> "
+ },
+ "summary": {}
+}

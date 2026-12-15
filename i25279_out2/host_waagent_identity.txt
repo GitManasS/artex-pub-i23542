@@ -1,0 +1,33 @@
+### waagent files
+total 148
+drwx------ 13 root root 4096 Dec 14 05:52 .
+drwxr-xr-x 52 root root 4096 Dec  7 10:43 ..
+-r--------  1 root root 1282 Jun 24  2025 45DA6559240F06F5116B63B826FD3D49FE756BBC.crt
+-r--------  1 root root 1860 Jun 24  2025 45DA6559240F06F5116B63B826FD3D49FE756BBC.prv
+-r--------  1 root root 1067 Dec 12 02:19 8D7DC7A13363BA83768E043A4C6B956395535B69.crt
+-r--------  1 root root 1282 Dec 12 02:19 A79FF9BB0DC1CFE532F671577C67909F0C37C8E7.crt
+-r--------  1 root root 1860 Dec 12 02:19 A79FF9BB0DC1CFE532F671577C67909F0C37C8E7.prv
+-r--------  1 root root 5086 Dec 12 02:19 Certificates.p7m
+-r--------  1 root root 4209 Dec 12 02:19 Certificates.pem
+-r--------  1 root root 5259 Dec 12 02:19 Certificates.xml
+-rw-r--r--  1 root root   33 Dec 12 02:19 GoalState.1.xml
+drwxr-xr-x  4 root root 4096 Apr 28  2025 Microsoft.Azure.ActiveDirectory.AADSSHLoginForLinux-1.0.3019.1
+drwxr-xr-x  5 root root 4096 Dec 11 11:26 Microsoft.CPlat.Core.RunCommandHandlerLinux-1.3.28
+drwxr-xr-x  5 root root 4096 Dec 15 05:05 Microsoft.CPlat.Core.RunCommandLinux-1.0.12
+drwxr-xr-x  6 root root 4096 Dec 14 05:52 Microsoft.OSTCExtensions.VMAccessForLinux-1.5.25
+-rw-r--r--  1 root root   12 Dec 11 11:19 Protocol
+-rw-r--r--  1 root root  921 Dec 12 02:19 SharedConfig.xml
+-r--------  1 root root 1127 Dec 12 02:19 TransportCert.pem
+-r--------  1 root root 1704 Dec 12 02:19 TransportPrivate.pem
+drwxr-xr-x  3 root root 4096 Dec 12 02:19 WALinuxAgent-2.16.0.2
+-rw-r--r--  1 root root   13 Dec 11 11:19 WireServerEndpoint
+drwx------  2 root root 4096 Dec 15 05:40 events
+-rw-r--r--  1 root root   44 Dec 15 05:05 fast_track.json
+drwxr-xr-x  3 root root 4096 Dec 15 05:05 history
+-rw-r--r--  1 root root   66 Apr 28  2025 initial_goal_state
+drwxr-xr-x  3 root root 4096 Apr 28  2025 logcollector
+-rw-------  1 root root 2113 Dec 12 02:19 microsoft_root_certificate.pem
+-r--------  1 root root 1438 May 23  2025 ovf-env.xml
+-rw-r--r--  1 root root    2 Apr 28  2025 partition
+### identity refs
+### extension refs

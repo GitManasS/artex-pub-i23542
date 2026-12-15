@@ -1,0 +1,6 @@
+### az cli
+az: command not found
+
+### azure dirs
+### token caches
+### env
