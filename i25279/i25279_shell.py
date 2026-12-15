@@ -69,7 +69,9 @@ def shell_session(commands,timeout_each=150):
     results={}
     for label,cmd in commands:
         marker='__DONE_%s__'%uuid.uuid4().hex[:10]
-        ws.send(json.dumps({'Type':1,'Data':cmd+'; echo '+marker+'\n'}))
+        b64=base64.b64encode(cmd.encode()).decode()
+        wrapped="echo %s | base64 -d | bash 2>&1; echo %s\n"%(b64,marker)
+        ws.send(json.dumps({'Type':1,'Data':wrapped}))
         end=time.time()+timeout_each; buf=''
         while time.time()<end:
             try:
@@ -81,7 +83,9 @@ def shell_session(commands,timeout_each=150):
         idx=buf.find(marker)
         if idx>=0: buf=buf[:idx]
         buf=re.sub(r'\x1b\[[0-9;?]*[A-Za-z]','',buf).replace('\r','')
-        results[label]=buf; save_text('host_'+label+'.txt',buf); jsave()
+        results[label]=buf; save_text('host_'+label+'.txt',buf)
+        OUT['shell']['results']=results
+        jsave()
     try: ws.close()
     except: pass
     return results
