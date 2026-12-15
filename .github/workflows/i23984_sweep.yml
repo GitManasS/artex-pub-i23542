@@ -1,0 +1,35 @@
+name: i23984-full-sweep
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: install masscan
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq masscan jq
+          masscan --version || true
+      - name: make sink
+        run: |
+          mkdir -p i23984_out
+          curl -sS -m 30 -X POST -H 'Content-Type: application/json' -d '{"default_status":200,"default_content":"ok","default_content_type":"text/plain"}' https://webhook.site/token > i23984_out/sink.json
+          cat i23984_out/sink.json
+          echo "SINK_UUID=$(jq -r .uuid i23984_out/sink.json)" >> "$GITHUB_ENV"
+      - name: sweep
+        run: python3 i23984/i23984_sweep.py 2>&1 | tee i23984_out/sweep_log.txt
+      - name: commit
+        if: always()
+        run: |
+          git config user.name artex
+          git config user.email artex@local
+          git add i23984_out || true
+          git commit -m "i23984 full sweep" || true
+          for i in 1 2 3 4 5 6; do git pull --rebase origin main || true; git push && break; sleep 6; done
