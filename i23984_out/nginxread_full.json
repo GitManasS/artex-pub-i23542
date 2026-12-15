@@ -1,0 +1,182 @@
+{
+ "intent": "i23984",
+ "phase": "nginxread",
+ "target": "4.240.92.88",
+ "checked_at": "2026-12-15T03:42:01.952622Z",
+ "sink": "5bd4378c-bd1b-44c2-8c29-7fd68ccd85ab",
+ "reads": {
+  "/api/configs/nginx.conf": {
+   "status": "HTTP/1.1 200 OK",
+   "length": 1778,
+   "body": "{\"name\":\"nginx.conf\",\"content\":\"user www-data;\\nworker_processes auto;\\npid /run/nginx.pid;\\nerror_log /var/log/nginx/error.log;\\ninclude /etc/nginx/modules-enabled/*.conf;\\n\\nevents {\\n\\tworker_connections 768;\\n\\t# multi_accept on;\\n}\\n\\nhttp {\\n\\n\\t##\\n\\t# Basic Settings\\n\\t##\\n\\n\\tsendfile on;\\n\\ttcp_nopush on;\\n\\ttypes_hash_max_size 2048;\\n\\t# server_tokens off;\\n\\n\\t# server_names_hash_bucket_size 64;\\n\\t# server_name_in_redirect off;\\n\\n\\tinclude /etc/nginx/mime.types;\\n\\tdefault_type application/octet-stream;\\n\\n\\t##\\n\\t# SSL Settings\\n\\t##\\n\\n\\tssl_protocols TLSv1 TLSv1.1 TLSv1.2 TLSv1.3; # Dropping SSLv3, ref: POODLE\\n\\tssl_prefer_server_ciphers on;\\n\\n\\t##\\n\\t# Logging Settings\\n\\t##\\n\\n\\taccess_log /var/log/nginx/access.log;\\n\\n\\t##\\n\\t# Gzip Settings\\n\\t##\\n\\n\\tgzip on;\\n\\n\\t# gzip_vary on;\\n\\t# gzip_proxied any;\\n\\t# gzip_comp_level 6;\\n\\t# gzip_buffers 16 8k;\\n\\t# gzip_http_version 1.1;\\n\\t# gzip_types text/plain text/css application/json application/javascript text/xml application/xml application/xml+rss text/javascript;\\n\\n\\t##\\n\\t# Virtual Host Configs\\n\\t##\\n\\n\\tinclude /etc/nginx/conf.d/*.conf;\\n\\tinclude /etc/nginx/sites-enabled/*;\\n}\\n\\n\\n#mail {\\n#\\t# See sample authentication script at:\\n#\\t# http://wiki.nginx.org/ImapAuthenticateWithApachePhpScript\\n#\\n#\\t# auth_http localhost/auth.php;\\n#\\t# pop3_capabilities \\\"TOP\\\" \\\"USER\\\";\\n#\\t# imap_capabilities \\\"IMAP4rev1\\\" \\\"UIDPLUS\\\";\\n#\\n#\\tserver {\\n#\\t\\tlisten     localhost:110;\\n#\\t\\tprotocol   pop3;\\n#\\t\\tproxy      on;\\n#\\t}\\n#\\n#\\tserver {\\n#\\t\\tlisten     localhost:143;\\n#\\t\\tprotocol   imap;\\n#\\t\\tproxy      on;\\n#\\t}\\n#}\\n\",\"filepath\":\"/etc/nginx/nginx.conf\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"/\",\"sync_overwrite\":false}",
+   "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "date": "Tue, 15 Dec 2026 03:42:03 GMT",
+    "content-length": "1778",
+    "connection": "close"
+   },
+   "err": null
+  },
+  "/api/configs/sites-available/Alcohol_Client_APP_Backend": {
+   "status": "HTTP/1.1 200 OK",
+   "length": 1368,
+   "body": "{\"name\":\"Alcohol_Client_APP_Backend\",\"content\":\"server {\\n    server_name client-alcohol.infyulabs.com;\\n\\n    # FRONTEND (PM2 -\\u003e serve -\\u003e 3000)\\n    location / {\\n        proxy_pass http://localhost:3000;\\n        proxy_http_version 1.1;\\n        proxy_set_header Host $host;\\n        proxy_set_header X-Forwarded-For $remote_addr;\\n        proxy_set_header X-Forwarded-Proto $scheme;\\n    }\\n\\n    # BACKEND API (PM2 -\\u003e Node -\\u003e 5007)\\n    location /api {\\n        proxy_pass http://localhost:5007;\\n        proxy_http_version 1.1;\\n        proxy_set_header Host $host;\\n        proxy_set_header X-Forwarded-For $remote_addr;\\n        proxy_set_header X-Forwarded-Proto $scheme;\\n    }\\n\\n    listen 443 ssl; # managed by Certbot\\n    ssl_certificate /etc/letsencrypt/live/client-alcohol.infyulabs.com/fullchain.pem;\\n    ssl_certificate_key /etc/letsencrypt/live/client-alcohol.infyulabs.com/privkey.pem;\\n    include /etc/letsencrypt/options-ssl-nginx.conf;\\n    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem;\\n}\\n\\nserver {\\n    listen 80;\\n    server_name client-alcohol.infyulabs.com;\\n    return 301 https://$host$request_uri;\\n}\\n\\n\",\"filepath\":\"/etc/nginx/sites-available/Alcohol_Client_APP_Backend\",\"modified_at\":\"2026-02-06T06:32:27.820767045Z\",\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"/sites-available\",\"sync_overwrite\":false}",
+   "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "date": "Tue, 15 Dec 2026 03:42:03 GMT",
+    "content-length": "1368",
+    "connection": "close"
+   },
+   "err": null
+  },
+  "/api/configs/default.bak.20261007-101004": {
+   "status": "HTTP/1.1 200 OK",
+   "length": 13031,
+   "body": "32da\r\n{\"name\":\"default.bak.20261007-101004\",\"content\":\"server {\\n    server_name hrms-v2.infyulabs.com;\\n\\n    client_max_body_size 5G;\\n\\n    #  Extend timeouts for long uploads\\n    proxy_read_timeout 600s;\\n    proxy_connect_timeout 600s;\\n    proxy_send_timeout 600s;\\n\\n    location / {\\n        proxy_pass http://localhost:6010; \\n        proxy_http_version 1.1;\\n        proxy_set_header Upgrade $http_upgrade;\\n        proxy_set_header Connection 'upgrade';\\n        proxy_set_header Host $host;\\n\\n        proxy_set_header X-Real-IP $remote_addr;\\n        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;\\n\\n\\n        proxy_cache_bypass $http_upgrade;\\n    }\\n\\n    location /api/ {\\n        proxy_pass http://localhost:6011; \\n        proxy_http_version 1.1;\\n        proxy_set_header Upgrade $http_upgrade;\\n        proxy_set_header Connection 'upgrade';\\n        proxy_set_header Host $host;\\n\\n        proxy_set_header X-Real-IP $remote_addr;\\n        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;\\n\\n        proxy_cache_bypass $http_upgrade;\\n    }\\n\\n    listen 443 ssl; # managed by Certbot\\n    ssl_certificate /etc/letsencrypt/live/hrms-v2.infyulabs.com/fullchain.pem; # managed by Certbot\\n    ssl_certificate_key /etc/letsencrypt/live/hrms-v2.infyulabs.com/privkey.pem; # managed by Certbot\\n    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot\\n    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot\\n\\n}\\n\\nserver {\\n    server_name community.infyulabs.com;\\n\\n    location / {\\n        proxy_pass http://localhost:5173;  # React frontend\\n        proxy_http_version 1.1;\\n        proxy_set_header Upgrade $http_upgrade;\\n        proxy_set_header Connection 'upgrade';\\n        proxy_set_header Host $host;\\n        proxy_cache_bypass $http_upgrade;\\n\\n    }\\n\\n    location /api/ {\\n        proxy_pass http://localhost:4000;  # Node.js backend\\n        proxy_http_version 1.1;\\n        proxy_set_header Upgrade $http_upgrade;\\n        proxy_set_header Connection 'upgrade';\\n        proxy_set_header Host $host;\\n        proxy_cache_bypass $http_upgrade;\\n    }\\n\\n    listen 443 ssl; # managed by Certbot\\n    ssl_certificate /etc/letsencrypt/live/community.infyulabs.com/fullchain.pem; # managed by Certbot\\n    ssl_certificate_key /etc/letsencrypt/live/community.infyulabs.com/privkey.pem; # managed by Certbot\\n    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot\\n    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot\\n\\n}\\n\\nserver {\\n    server_name data-visualiser.infyulabs.com;\\n    client_max_body_size 20M;\\n\\n    root /home/azureuser/Data-Visualiser/infyu-data-visualiser-frontend-production;\\n    index index.html;\\n\\n    location / {\\n        try_files $uri $uri/ /index.html;\\n\\n    }\\n\\n    location /api/ {\\n        proxy_pass http://localhost:8085;  # Node.js backend\\n        proxy_http_version 1.1;\\n        proxy_set_header Upgrade $http_upgrade;\\n        proxy_set_header Connection 'upgrade';\\n        proxy_set_header Host $host;\\n        proxy_cache_bypass $http_upgrade;\\n    }\\n\\n\\n\\n    listen 443 ssl; # managed by Certbot\\n    ssl_certificate /etc/letsencrypt/live/data-visualiser.infyulabs.com/fullchain.pem; # managed by Certbot\\n    ssl_certificate_key /etc/letsencrypt/live/data-visualiser.infyulabs.com/privkey.pem; # managed by Certbot\\n    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot\\n    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot\\n\\n}\\n\\nserver {\\n    server_name staging-data-visualiser.infyulabs.com;\\n\\n    location / {\\n        root /home/azureuser/Data-Visualiser/infyu-data-visualiser-frontend-staging/build;\\n        try_files $uri /index.html;\\n\\n    }\\n\\n    location /api/ {\\n        proxy_pass http://localhost:8084;  # Node.js backend\\n        proxy_http_version 1.1;\\n        proxy_set_header Upgrade $http_upgrade;\\n        proxy_set_header Connection 'upgrade';\\n        proxy_set_header Host $host;\\n        proxy_cache_bypass $http_upgrade;\\n    }\\n\\n\\n\\n    listen 443 ssl; # managed by Certbot\\n    ssl_certificate /etc/letsencrypt/live/staging-data-visualiser.infyulabs.com/fullchain.pem; # managed by Certbot\\n    ssl_certificate_key /etc/letsencrypt/live/staging-data-visualiser.infyulabs.com/privkey.pem; # managed by Certbot\\n    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot\\n    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot\\n\\n}\\n\\nserver {\\n    server_name tpcheck.infyulabs.com;\\n\\n    location / {\\n        proxy_pass http://localhost:5002; \\n        proxy_http_version 1.1;\\n        proxy_set_header Upgrade $http_upgrade;\\n        proxy_set_header Connection 'upgrade';\\n        proxy_set_header Host $host;\\n        proxy_cache_bypass $http_upgrade;\\n    }\\n\\n\\n    listen 443 ssl; # managed by Certbot\\n    ssl_certificate /etc/letsencrypt/live/tpcheck.infyulabs.com/fullchain.pem; # managed by Certbot\\n    ssl_certificate_key /etc/letsencrypt/live/tpcheck.infyulabs.com/privkey.pem; # managed by Certbot\\n    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot\\n    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot\\n\\n\\n\\n}\\n\\nserver {\\n    server_name alcohol.infyulabs.com;\\n\\n    location / {\\n        if ($request_method = OPTIONS ) {\\n        add_header 'Access-Control-Allow-Origin' 'https://data-visualiser.infyulabs.com' always;\\n        add_header 'Access-Control-Allow-Methods' 'GET, POST, OPTIONS, PUT, DELETE' always;\\n        add_header 'Access-Control-Allow-Headers' 'Content-Type, Authorization' always;\\n        add_header 'Access-Control-Max-Age' 86400 always;\\n        add_header 'Access-Control-Allow-Credentials' 'true' always;\\n        return 204;\\n        }\\n\\n        add_header 'Access-Control-Allow-Origin' 'https://data-visualiser.infyulabs.com' always;\\n        add_header 'Access-Control-Allow-Credentials' 'true' always;\\n\\n        proxy_pass http://localhost:5001;\\n        proxy_http_version 1.1;\\n        proxy_set_header Upgrade $http_upgrade;\\n        proxy_set_header Connection 'upgrade';\\n        proxy_set_header Host $host;\\n        proxy_cache_bypass $http_upgrade;\\n    }\\n\\n\\n\\n    listen 443 ssl; # managed by Certbot\\n    ssl_certificate /etc/letsencrypt/live/alcohol.infyulabs.com/fullchain.pem; # managed by Certbot\\n    ssl_certificate_key /etc/letsencrypt/live/alcohol.infyulabs.com/privkey.pem; # managed by Certbot\\n    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot\\n    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot\\n\\n}\\n\\nserver {\\n    server_name whiteboard.infyulabs.com;\\n\\n    location / {\\n        proxy_pass http://localhost:3007;  \\n        proxy_http_version 1.1;\\n        proxy_set_header Upgrade $http_upgrade;\\n        proxy_set_header Connection 'upgrade';\\n        proxy_set_header Host $host;\\n        proxy_cache_bypass $http_upgrade;\\n    }\\n\\n\\n\\n    listen 443 ssl; # managed by Certbot\\n    ssl_certificate /etc/letsencrypt/live/whiteboard.infyulabs.com/fullchain.pem; # managed by Certbot\\n    ssl_certificate_key /etc/letsencrypt/live/whiteboard.infyulabs.com/privkey.pem; # managed by Certbot\\n    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot\\n    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot\\n\\n}\\n\\nserver {\\n      server_name track.infyulabs.com;\\n    client_max_body_size 10M;\\n\\n    # Frontend (Docker on port 3003)\\n    location / {\\n        proxy_pass http://localhost:3003;\\n        proxy_http_version 1.1;\\n        proxy_set_header Host $host;\\n        proxy_set_header X-Real-IP $remote_addr;\\n        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;\\n    }\\n\\n    # Backend API (Docker on port 5555)\\n    location /api/ {\\n        proxy_pass http://localhost:5555;\\n        proxy_http_version 1.1;\\n        proxy_set_header Host $host;\\n        proxy_set_header X-Real-IP $remote_addr;\\n        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;\\n    }\\n\\n\\n\\n    listen 443 ssl; # managed by Certbot\\n    ssl_certificate /etc/letsencrypt/live/track.infyulabs.com/fullchain.pem; # managed by Certbot\\n    ssl_certificate_key /etc/letsencrypt/live/track.infyulabs.com/privkey.pem; # managed by Certbot\\n    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot\\n    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot\\n\\n}\\n\\nserver {\\n    server_name ml.infyulabs.com;\\n\\n    location / {\\n        proxy_pass http://localhost:5003;\\n        proxy_http_version 1.1;\\n        proxy_set_header Upgrade $http_upgrade;\\n        proxy_set_header Connection 'upgrade';\\n        proxy_set_header Host $host;\\n        proxy_cache_bypass $http_upgrade;\\n    }\\n\\n\\n\\n    listen 443 ssl; # managed by Certbot\\n    ssl_certificate /etc/letsencrypt/live/ml.infyulabs.com/fullchain.pem; # managed by Certbot\\n    ssl_certificate_key /etc/letsencrypt/live/ml.infyulabs.com/privkey.pem; # managed by Certbot\\n    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot\\n    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot\\n\\n}\\n\\nserver {\\n    listen 80;\\n    server_name staging.infyulabs.com;\\n\\n    location / {\\n        proxy_pass http://localhost:3122;\\n        proxy_http_version 1.1;\\n        proxy_set_header Upgrade $http_upgrade;\\n        proxy_set_header Connection 'upgrade';\\n        proxy_set_header Host $host;\\n        proxy_set_header X-Real-IP $remote_addr;\\n        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;\\n        proxy_cache_bypass $http_upgrade;\\n    }\\n}\\n\\n\\nserver {\\n    server_name staging-ml.infyulabs.com;\\n\\n    location / {\\n        proxy_pass http://localhost:3122;\\n        proxy_http_version 1.1;\\n        proxy_set_header Upgrade $http_upgrade;\\n        proxy_set_header Connection 'upgrade';\\n        proxy_set_header Host $host;\\n        proxy_cache_bypass $http_upgrade;\\n    }\\n\\n    listen 443 ssl; # managed by Certbot\\n    ssl_certificate /etc/letsencrypt/live/staging-ml.infyulabs.com/fullchain.pem; # managed by Certbot\\n    ssl_certificate_key /etc/letsencrypt/live/staging-ml.infyulabs.com/privkey.pem; # managed by Certbot\\n    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot\\n    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot\\n\\n}\\n\\n\\n\\n\\nserver {\\n    if ($host = community.infyulabs.com) {\\n        return 301 https://$host$request_uri;\\n    } # managed by Certbot\\n\\n\\n    listen 80;\\n    server_name community.infyulabs.com;\\n    return 404; # managed by Certbot\\n\\n\\n}\\n\\n\\nserver {\\n    if ($host = data-visualiser.infyulabs.com) {\\n        return 301 https://$host$request_uri;\\n    } # managed by Certbot\\n\\n\\n    server_name data-visualiser.infyulabs.com;\\n    listen 80;\\n    return 404; # managed by Certbot\\n\\n\\n}\\n\\n\\nserver {\\n    if ($host = tpcheck.infyulabs.com) {\\n        return 301 https://$host$request_uri;\\n    } # managed by Certbot\\n\\n\\n    server_name tpcheck.infyulabs.com;\\n    listen 80;\\n    return 404; # managed by Certbot\\n\\n\\n}\\n\\n\\nserver {\\n    if ($host = alcohol.infyulabs.com) {\\n        return 301 https://$host$request_uri;\\n    } # managed by Certbot\\n\\n\\n    server_name alcohol.infyulabs.com;\\n    listen 80;\\n    return 404; # managed by Certbot\\n\\n\\n}server {\\n    if ($host = hrms-v2.infyulabs.com) {\\n        return 301 https://$host$request_uri;\\n    } # managed by Certbot\\n\\n\\n    listen 80;\\n    server_name hrms-v2.infyulabs.com;\\n    return 404; # managed by Certbot\\n\\n\\n}\\n\\n\\nserver {\\n    if ($host = whiteboard.infyulabs.com) {\\n        return 301 https://$host$request_uri;\\n    } # managed by Certbot\\n\\n\\n    server_name whiteboard.infyulabs.com;\\n    listen 80;\\n    return 404; # managed by Certbot\\n\\n\\n}\\n\\n\\nserver {\\n    if ($host = track.infyulabs.com) {\\n        return 301 https://$host$request_uri;\\n    } # managed by Certbot\\n\\n\\n    server_name track.infyulabs.com;\\n    listen 80;\\n    return 404; # managed by Certbot\\n\\n\\n}\\n\\n\\nserver {\\n    if ($host = ml.infyulabs.com) {\\n        return 301 https://$host$request_uri;\\n    } # managed by Certbot\\n\\n\\n    server_name ml.infyulabs.com;\\n    listen 80;\\n    return 404; # managed by Certbot\\n\\n\\n}\\n\\n\\nserver {\\n    if ($host = staging-data-visualiser.infyulabs.com) {\\n        return 301 https://$host$request_uri;\\n    } # managed by Certbot\\n\\n\\n    server_name staging-data-visualiser.infyulabs.com;\\n    listen 80;\\n    return 404; # managed by Certbot\\n\\n\\n}\\n\\n\\n\\n\\nserver {\\n    if ($host = staging-ml.infyulabs.com) {\\n        return 301 https://$host$request_uri;\\n    } # managed by Certbot\\n\\n\\n    listen 80;\\n    server_name staging-ml.infyulabs.com;\\n    return 404; # managed by Certbot\\n\\n\\n}\\n\",\"filepath\":\"/etc/nginx/default.bak.20261007-101004\",\"modified_at\":\"2026-10-07T10:10:04.902445496Z\",\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"/\",\"sync_overwrite\":false}\r\n0\r\n\r\n",
+   "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "date": "Tue, 15 Dec 2026 03:42:04 GMT",
+    "connection": "close",
+    "transfer-encoding": "chunked"
+   },
+   "err": null
+  },
+  "/api/configs/..%2F..%2F..%2F..%2Fhome%2Fazureuser%2Fhrms-v2%2Fbackend%2F.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 37,
+   "body": "{\"code\":500,\"message\":\"Server Error\"}",
+   "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "date": "Tue, 15 Dec 2026 03:42:04 GMT",
+    "content-length": "37",
+    "connection": "close"
+   },
+   "err": null
+  },
+  "/api/configs/%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2fhome%2Fazureuser%2Fhrms-v2%2Fbackend%2F.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 37,
+   "body": "{\"code\":500,\"message\":\"Server Error\"}",
+   "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "date": "Tue, 15 Dec 2026 03:42:05 GMT",
+    "content-length": "37",
+    "connection": "close"
+   },
+   "err": null
+  },
+  "/api/configs/..%252f..%252f..%252f..%252fhome%252fazureuser%252fhrms-v2%252fbackend%252f.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 37,
+   "body": "{\"code\":500,\"message\":\"Server Error\"}",
+   "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "date": "Tue, 15 Dec 2026 03:42:05 GMT",
+    "content-length": "37",
+    "connection": "close"
+   },
+   "err": null
+  },
+  "/api/configs/sites-available/../../../../../home/azureuser/hrms-v2/backend/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 37,
+   "body": "{\"code\":500,\"message\":\"Server Error\"}",
+   "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "date": "Tue, 15 Dec 2026 03:42:05 GMT",
+    "content-length": "37",
+    "connection": "close"
+   },
+   "err": null
+  },
+  "/api/configs/sites-available/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/home/azureuser/hrms-v2/backend/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 37,
+   "body": "{\"code\":500,\"message\":\"Server Error\"}",
+   "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "date": "Tue, 15 Dec 2026 03:42:06 GMT",
+    "content-length": "37",
+    "connection": "close"
+   },
+   "err": null
+  },
+  "/api/configs//home/azureuser/hrms-v2/backend/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 37,
+   "body": "{\"code\":500,\"message\":\"Server Error\"}",
+   "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "date": "Tue, 15 Dec 2026 03:42:06 GMT",
+    "content-length": "37",
+    "connection": "close"
+   },
+   "err": null
+  },
+  "/api/configs/%2Fhome%2Fazureuser%2Fhrms-v2%2Fbackend%2F.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 37,
+   "body": "{\"code\":500,\"message\":\"Server Error\"}",
+   "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "date": "Tue, 15 Dec 2026 03:42:07 GMT",
+    "content-length": "37",
+    "connection": "close"
+   },
+   "err": null
+  },
+  "/api/configs?filepath=/home/azureuser/hrms-v2/backend/.env": {
+   "status": "HTTP/1.1 200 OK",
+   "length": 3372,
+   "body": "d20\r\n{\"data\":[{\"name\":\"conf.d\",\"content\":\"\",\"modified_at\":\"2025-03-31T18:38:37Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.backup.disabled\",\"content\":\"\",\"modified_at\":\"2025-08-13T10:51:46.695031086Z\",\"size\":10903,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.backup.sites-available.disabled\",\"content\":\"\",\"modified_at\":\"2025-07-10T01:52:05.694375657Z\",\"size\":13133,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.bak.20261007-101004\",\"content\":\"\",\"modified_at\":\"2026-10-07T10:10:04.902445496Z\",\"size\":12347,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.bak.disabled\",\"content\":\"\",\"modified_at\":\"2025-09-10T11:50:36.437786393Z\",\"size\":10345,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"fastcgi.conf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":1125,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"fastcgi_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":1055,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"koi-utf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":2837,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"koi-win\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":2223,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"mime.types\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":5465,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"modules-available\",\"content\":\"\",\"modified_at\":\"2025-03-31T18:38:37Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"modules-enabled\",\"content\":\"\",\"modified_at\":\"2025-03-31T18:38:37Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"nginx.conf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":1446,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"proxy_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":180,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"scgi_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":636,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"sites-available\",\"content\":\"\",\"modified_at\":\"2026-11-21T06:26:54.357222734Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"sites-enabled\",\"content\":\"\",\"modified_at\":\"2026-09-26T05:39:21.030741634Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"snippets\",\"content\":\"\",\"modified_at\":\"2026-11-21T06:26:54.369682638Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"uwsgi_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":664,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"win-utf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":3071,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false}]}\r\n0\r\n\r\n",
+   "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "date": "Tue, 15 Dec 2026 03:42:07 GMT",
+    "connection": "close",
+    "transfer-encoding": "chunked"
+   },
+   "err": null
+  },
+  "/api/configs?filepath=../../../../home/azureuser/hrms-v2/backend/.env": {
+   "status": "HTTP/1.1 200 OK",
+   "length": 3372,
+   "body": "d20\r\n{\"data\":[{\"name\":\"conf.d\",\"content\":\"\",\"modified_at\":\"2025-03-31T18:38:37Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.backup.disabled\",\"content\":\"\",\"modified_at\":\"2025-08-13T10:51:46.695031086Z\",\"size\":10903,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.backup.sites-available.disabled\",\"content\":\"\",\"modified_at\":\"2025-07-10T01:52:05.694375657Z\",\"size\":13133,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.bak.20261007-101004\",\"content\":\"\",\"modified_at\":\"2026-10-07T10:10:04.902445496Z\",\"size\":12347,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.bak.disabled\",\"content\":\"\",\"modified_at\":\"2025-09-10T11:50:36.437786393Z\",\"size\":10345,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"fastcgi.conf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":1125,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"fastcgi_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":1055,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"koi-utf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":2837,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"koi-win\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":2223,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"mime.types\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":5465,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"modules-available\",\"content\":\"\",\"modified_at\":\"2025-03-31T18:38:37Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"modules-enabled\",\"content\":\"\",\"modified_at\":\"2025-03-31T18:38:37Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"nginx.conf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":1446,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"proxy_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":180,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"scgi_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":636,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"sites-available\",\"content\":\"\",\"modified_at\":\"2026-11-21T06:26:54.357222734Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"sites-enabled\",\"content\":\"\",\"modified_at\":\"2026-09-26T05:39:21.030741634Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"snippets\",\"content\":\"\",\"modified_at\":\"2026-11-21T06:26:54.369682638Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"uwsgi_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":664,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"win-utf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":3071,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false}]}\r\n0\r\n\r\n",
+   "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "date": "Tue, 15 Dec 2026 03:42:07 GMT",
+    "connection": "close",
+    "transfer-encoding": "chunked"
+   },
+   "err": null
+  },
+  "/api/configs?path=/home/azureuser/hrms-v2/backend/.env": {
+   "status": "HTTP/1.1 200 OK",
+   "length": 3372,
+   "body": "d20\r\n{\"data\":[{\"name\":\"conf.d\",\"content\":\"\",\"modified_at\":\"2025-03-31T18:38:37Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.backup.disabled\",\"content\":\"\",\"modified_at\":\"2025-08-13T10:51:46.695031086Z\",\"size\":10903,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.backup.sites-available.disabled\",\"content\":\"\",\"modified_at\":\"2025-07-10T01:52:05.694375657Z\",\"size\":13133,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.bak.20261007-101004\",\"content\":\"\",\"modified_at\":\"2026-10-07T10:10:04.902445496Z\",\"size\":12347,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.bak.disabled\",\"content\":\"\",\"modified_at\":\"2025-09-10T11:50:36.437786393Z\",\"size\":10345,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"fastcgi.conf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":1125,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"fastcgi_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":1055,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"koi-utf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":2837,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"koi-win\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":2223,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"mime.types\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":5465,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"modules-available\",\"content\":\"\",\"modified_at\":\"2025-03-31T18:38:37Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"modules-enabled\",\"content\":\"\",\"modified_at\":\"2025-03-31T18:38:37Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"nginx.conf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":1446,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"proxy_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":180,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"scgi_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":636,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"sites-available\",\"content\":\"\",\"modified_at\":\"2026-11-21T06:26:54.357222734Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"sites-enabled\",\"content\":\"\",\"modified_at\":\"2026-09-26T05:39:21.030741634Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"snippets\",\"content\":\"\",\"modified_at\":\"2026-11-21T06:26:54.369682638Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"uwsgi_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":664,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"win-utf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":3071,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false}]}\r\n0\r\n\r\n",
+   "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "date": "Tue, 15 Dec 2026 03:42:08 GMT",
+    "connection": "close",
+    "transfer-encoding": "chunked"
+   },
+   "err": null
+  },
+  "/api/configs?dir=/home/azureuser/hrms-v2/backend": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 37,
+   "body": "{\"code\":500,\"message\":\"Server Error\"}",
+   "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "date": "Tue, 15 Dec 2026 03:42:08 GMT",
+    "content-length": "37",
+    "connection": "close"
+   },
+   "err": null
+  }
+ },
+ "login_status": {
+  "status": "HTTP/1.1 200 OK",
+  "body": "{\"message\":\"ok\",\"code\":200,\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3MzkyNTIyLCJuYmYiOjE3OTczMDYxMjIsImlhdCI6MTc5NzMwNjEyMiwianRpIjoiMSJ9.iBubove6t3TpThU597yqkTvaL_mfJPJAjfVGYhdiYz8\"}"
+ },
+ "errors": []
+}
