@@ -1,0 +1,131 @@
+PROMPT> ### index routes
+/proc/914001/root/test/app/routes/index.js
+/proc/914001/root/test/app/routes/users/index.js
+/proc/914001/root/test/app/routes/users/._campaignRoutes.js
+/proc/914001/root/test/app/routes/users/listSegmentRoutes.js
+/proc/914001/root/test/app/routes/users/._inAppCampaignRoutes.js
+/proc/914001/root/test/app/routes/users/dataManagement.js
+/proc/914001/root/test/app/routes/users/revenueAnalyticsRoutes.js
+/proc/914001/root/test/app/routes/users/._segmentRoutes.js
+/proc/914001/root/test/app/routes/users/._listSegmentRoutes.js
+/proc/914001/root/test/app/routes/users/._journeyRoutes.js
+/proc/914001/root/test/app/routes/users/._gdprRoutes.js
+/proc/914001/root/test/app/routes/users/retentionAnalyticsRoutes.js
+/proc/914001/root/test/app/routes/users/dashboardRoutes.js
+/proc/914001/root/test/app/routes/users/liveSegmentRoutes.js
+/proc/914001/root/test/app/routes/users/._analyticsRoutes.js
+/proc/914001/root/test/app/routes/users/providerRoutes.js
+/proc/914001/root/test/app/routes/users/channelIntegrationStatusRoutes.js
+/proc/914001/root/test/app/routes/users/journeyRoutes.js
+/proc/914001/root/test/app/routes/users/emailTemplateRoutes.js
+/proc/914001/root/test/app/routes/users/analyticsRoutes.js
+/proc/914001/root/test/app/routes/users/integrationRoutes.js
+/proc/914001/root/test/app/routes/users/gdprRoutes.js
+/proc/914001/root/test/app/routes/users/channelConfigRoutes.js
+/proc/914001/root/test/app/routes/users/funnelRoutes.js
+/proc/914001/root/test/app/routes/users/._funnelRoutes.js
+/proc/914001/root/test/app/routes/users/._liveSegmentRoutes.js
+/proc/914001/root/test/app/routes/users/._eventRoutes.js
+/proc/914001/root/test/app/routes/users/logFileRoutes.js
+/proc/914001/root/test/app/routes/users/._userInsights.js
+/proc/914001/root/test/app/routes/users/teamSetupRoutes.js
+/proc/914001/root/test/app/routes/users/channelConfig/emailConfigRoutes.js:7:router.post('/', emailChannelConfigController.createEmailChannelConfig);
+/proc/914001/root/test/app/routes/users/channelConfig/emailConfigRoutes.js:9:router.get('/', emailChannelConfigController.getAllEmailChannelConfigs);
+/proc/914001/root/test/app/routes/users/channelConfig/emailConfigRoutes.js:11:router.get('/client/:clientId', emailChannelConfigController.getEmailChannelConfigsByClientId);
+/proc/914001/root/test/app/routes/users/channelConfig/emailConfigRoutes.js:13:router.get('/provider/:providerId', emailChannelConfigController.getEmailChannelConfigsByProviderId);
+/proc/914001/root/test/app/routes/users/channelConfig/emailConfigRoutes.js:15:router.put('/:id', enforceOwnership(ClientProviders), emailChannelConfigController.updateEmailChannelConfig);
+/proc/914001/root/test/app/routes/users/channelConfig/emailConfigRoutes.js:17:router.delete('/:id', enforceOwnership(ClientProviders), emailChannelConfigController.deleteEmailChannelConfig);
+/proc/914001/root/test/app/routes/users/channelConfig/emailConfigRoutes.js:19:router.post('/:id/verify', enforceOwnership(ClientProviders), emailChannelConfigController.verifyEmailChannelConfig);
+/proc/914001/root/test/app/routes/users/channelConfig/pushNotificationConfigRoutes.js:7:const multerConfig = require("../../../utils/multerConfig");
+/proc/914001/root/test/app/routes/users/channelConfig/pushNotificationConfigRoutes.js:9:router.post('/', multerConfig.single("authKey"), pushNotificationConfigController.createPushChannelConfig);
+/proc/914001/root/test/app/routes/users/channelConfig/pushNotificationConfigRoutes.js:11:router.get('/', pushNotificationConfigController.getAllPushChannelConfigs);
+/proc/914001/root/test/app/routes/users/channelConfig/pushNotificationConfigRoutes.js:13:router.get('/client/:clientId', pushNotificationConfigController.getPushChannelConfigsByClientId);
+/proc/914001/root/test/app/routes/users/channelConfig/pushNotificationConfigRoutes.js:15:router.get('/provider/:providerId', pushNotificationConfigController.getPushChannelConfigsByProviderId);
+/proc/914001/root/test/app/routes/users/channelConfig/pushNotificationConfigRoutes.js:17:router.put('/:id', enforceOwnership(ClientProviders), multerConfig.single("authKey"), pushNotificationConfigController.updatePushChannelConfig);
+/proc/914001/root/test/app/routes/users/channelConfig/pushNotificationConfigRoutes.js:19:router.post('/migrate', pushNotificationConfigController.migrateExistingConfigs);
+/proc/914001/root/test/app/routes/users/channelConfig/pushNotificationConfigRoutes.js:20:router.delete('/:id', enforceOwnership(ClientProviders), pushNotificationConfigController.deletePushChannelConfig);
+/proc/914001/root/test/app/routes/users/index.js:37:router.get('/campaign/email-campaign/:id/track-open', emailCampaignController.trackEmailOpen);
+/proc/914001/root/test/app/routes/users/index.js:38:router.get('/campaign/email-campaign/:id/track-click', emailCampaignController.trackEmailClick);
+/proc/914001/root/test/app/routes/users/index.js:39:router.get('/campaign/unsubscribe', emailCampaignController.handleUnsubscribe);
+/proc/914001/root/test/app/routes/users/index.js:40:router.post('/campaign/unsubscribe', emailCampaignController.handleUnsubscribe);
+/proc/914001/root/test/app/routes/users/index.js:62:router.get('/get-push-campaign/:clientId', pushCampaignController.getPushCampaignByClientId);
+/proc/914001/root/test/app/routes/users/listSegmentRoutes.js:6:router.post('/', listSegmentController.createListSegment);
+/proc/914001/root/test/app/routes/users/listSegmentRoutes.js:9:router.get('/client/:clientId', listSegmentController.getAllListSegments);
+/proc/914001/root/test/app/routes/users/listSegmentRoutes.js:12:router.get('/:segmentId', listSegmentController.getListSegmentById);
+/proc/914001/root/test/app/routes/users/listSegmentRoutes.js:15:router.patch('/:segmentId/favorite', listSegmentController.toggleFavorite);
+/proc/914001/root/test/app/routes/users/listSegmentRoutes.js:18:router.post('/:segmentId/refresh', listSegmentController.refreshListSegment);
+/proc/914001/root/test/app/routes/users/listSegmentRoutes.js:21:router.get('/:segmentId/users', listSegmentController.getListSegmentUsers);
+/proc/914001/root/test/app/routes/users/listSegmentRoutes.js:24:router.put('/:segmentId', listSegmentController.updateListSegment);
+/proc/914001/root/test/app/routes/users/listSegmentRoutes.js:27:router.delete('/:segmentId', listSegmentController.deleteListSegment);
+/proc/914001/root/test/app/routes/users/listSegmentRoutes.js:30:router.post('/:segmentId/duplicate', listSegmentController.duplicateListSegment);
+/proc/914001/root/test/app/routes/users/listSegmentRoutes.js:33:router.patch('/:segmentId/tags', listSegmentController.updateTags);
+/proc/914001/root/test/app/routes/users/listSegmentRoutes.js:36:router.patch('/:segmentId/archive', listSegmentController.archiveListSegment);
+/proc/914001/root/test/app/routes/users/listSegmentRoutes.js:39:router.patch('/:segmentId/restore', listSegmentController.restoreListSegment);
+/proc/914001/root/test/app/routes/users/dataManagement.js:7:router.get('/system-attributes/:clientId', dataManagementController.getSystemAttributes); 
+/proc/914001/root/test/app/routes/users/dataManagement.js:10:router.get('/user-profile-attributes/:clientId', dataManagementController.getUserProfileAttributes);
+/proc/914001/root/test/app/routes/users/dataManagement.js:11:router.post('/user-profile-attributes/:clientId', dataManagementController.createAttribute);
+/proc/914001/root/test/app/routes/users/dataManagement.js:12:router.put('/user-profile-attributes/:clientId/:attributeId', dataManagementController.updateAttribute);
+/proc/914001/root/test/app/routes/users/dataManagement.js:13:router.delete('/user-profile-attributes/:clientId/:attributeId', dataManagementController.deleteAttribute);
+/proc/914001/root/test/app/routes/users/dataManagement.js:16:router.get('/attribute-values/:clientId/:attributeKey', dataManagementController.getAttributeValues);
+/proc/914001/root/test/app/routes/users/dataManagement.js:19:router.get('/custom-events/:clientId', dataManagementController.getCustomEvents);
+/proc/914001/root/test/app/routes/users/dataManagement.js:20:router.post('/custom-events/:clientId', dataManagementController.createEvent);
+/proc/914001/root/test/app/routes/users/dataManagement.js:21:router.put('/custom-events/:clientId/:eventId', dataManagementController.updateEvent);
+/proc/914001/root/test/app/routes/users/dataManagement.js:22:router.patch('/custom-events/:clientId/:eventId/status', dataManagementController.toggleEventStatus);
+/proc/914001/root/test/app/routes/users/dataManagement.js:23:router.patch('/custom-events/:clientId/:eventId/personalization', dataManagementController.toggleEventPersonalization);
+/proc/914001/root/test/app/routes/users/dataManagement.js:24:router.patch('/custom-events/:clientId/:eventId/archive', dataManagementController.archiveEvent);
+/proc/914001/root/test/app/routes/users/dataManagement.js:25:router.delete('/custom-events/:clientId/:eventId', dataManagementController.deleteEvent);
+/proc/914001/root/test/app/routes/users/dataManagement.js:28:router.get('/business-events/:clientId', dataManagementController.getBusinessEvents);
+/proc/914001/root/test/app/routes/users/dataManagement.js:29:router.post('/business-events/:clientId', dataManagementController.createBusinessEvent);
+/proc/914001/root/test/app/routes/users/dataManagement.js:32:router.get('/event-schema/:clientId/:eventKey', dataManagementController.getEventAttributeSchema);
+/proc/914001/root/test/app/routes/users/dataManagement.js:33:router.put('/event-schema/:clientId/:eventKey', dataManagementController.upsertEventAttributeSchema);
+/proc/914001/root/test/app/routes/users/dataManagement.js:34:router.delete('/event-schema/:clientId/:eventKey/:attributeName', dataManagementController.deleteEventAttribute);
+/proc/914001/root/test/app/routes/users/dataManagement.js:37:router.post('/upload-users/:clientId', dataManagementController.uploadUserData);
+/proc/914001/root/test/app/routes/users/dataManagement.js:40:router.get('/retention/:clientId', dataManagementController.getRetentionConfig);
+/proc/914001/root/test/app/routes/users/dataManagement.js:41:router.put('/retention/:clientId', dataManagementController.updateRetentionConfig);
+/proc/914001/root/test/app/routes/users/dataManagement.js:44:router.get('/event-debugger/:clientId', dataManagementController.eventDebugger);
+/proc/914001/root/test/app/routes/users/dataManagement.js:47:router.get('/event-analytics/:clientId', dataManagementController.getEventAnalytics);
+/proc/914001/root/test/app/routes/users/dataManagement.js:50:router.get('/export/:clientId', dataManagementController.bulkExport);
+/proc/914001/root/test/app/routes/users/dataManagement.js:53:router.get('/validation-rules/:clientId', dataManagementController.getValidationRules);
+/proc/914001/root/test/app/routes/users/dataManagement.js:54:router.post('/validation-rules/:clientId', dataManagementController.createValidationRule);
+/proc/914001/root/test/app/routes/users/dataManagement.js:55:router.put('/validation-rules/:clientId/:ruleId', dataManagementController.updateValidationRule);
+/proc/914001/root/test/app/routes/users/dataManagement.js:56:router.delete('/validation-rules/:clientId/:ruleId', dataManagementController.deleteValidationRule);
+/proc/914001/root/test/app/routes/users/revenueAnalyticsRoutes.js:10:router.post('/track', revenueAnalyticsController.trackRevenue);
+/proc/914001/root/test/app/routes/users/revenueAnalyticsRoutes.js:13:router.get('/overview/:clientId', revenueAnalyticsController.getRevenueOverview);
+/proc/914001/root/test/app/routes/users/revenueAnalyticsRoutes.js:16:router.get('/by-campaign/:clientId', revenueAnalyticsController.getRevenueByCampaign);
+/proc/914001/root/test/app/routes/users/revenueAnalyticsRoutes.js:19:router.get('/by-event/:clientId', revenueAnalyticsController.getEventRevenueAnalytics);
+/proc/914001/root/test/app/routes/users/revenueAnalyticsRoutes.js:26:router.get('/config/:clientId', revenueAnalyticsController.getRevenueEventConfigs);
+/proc/914001/root/test/app/routes/users/revenueAnalyticsRoutes.js:29:router.post('/config/:clientId', revenueAnalyticsController.createRevenueEventConfig);
+/proc/914001/root/test/app/routes/users/revenueAnalyticsRoutes.js:32:router.put('/config/:clientId/:configId', revenueAnalyticsController.updateRevenueEventConfig);
+/proc/914001/root/test/app/routes/users/revenueAnalyticsRoutes.js:35:router.delete('/config/:clientId/:configId', revenueAnalyticsController.deleteRevenueEventConfig);
+/proc/914001/root/test/app/routes/users/revenueAnalyticsRoutes.js:38:router.get('/config/:clientId/event-attributes/:eventKey', revenueAnalyticsController.getEventAttributes);
+/proc/914001/root/test/app/routes/users/revenueAnalyticsRoutes.js:41:router.get('/config/:clientId/auto-detected', revenueAnalyticsController.getAutoDetectedRevenueEvents);
+/proc/914001/root/test/app/routes/users/revenueAnalyticsRoutes.js:48:router.get('/events/:clientId', revenueAnalyticsController.getEventAnalytics);
+/proc/914001/root/test/app/routes/users/revenueAnalyticsRoutes.js:55:router.get('/users/:clientId', revenueAnalyticsController.getUserAnalytics);
+/proc/914001/root/test/app/routes/users/revenueAnalyticsRoutes.js:62:router.get('/campaigns/:clientId', revenueAnalyticsController.getCampaignPerformance);
+/proc/914001/root/test/app/routes/users/retentionAnalyticsRoutes.js:11:router.get('/overview/:clientId', retentionController.getRetentionOverview);
+/proc/914001/root/test/app/routes/users/retentionAnalyticsRoutes.js:14:router.get('/cohort/:clientId', retentionController.getRetentionCohort);
+/proc/914001/root/test/app/routes/users/retentionAnalyticsRoutes.js:17:router.get('/trend/:clientId', retentionController.getRetentionTrend);
+/proc/914001/root/test/app/routes/users/dashboardRoutes.js:6:router.get('/static-values/:clientId', dashboardController.staticValues);
+/proc/914001/root/test/app/routes/users/dashboardRoutes.js:8:router.get('/segments-per-month/:clientId', dashboardController.segmentsPerMonth);
+/proc/914001/root/test/app/routes/users/dashboardRoutes.js:10:router.get('/user-growth/:clientId', dashboardController.userGrowthTrend);
+/proc/914001/root/test/app/routes/users/liveSegmentRoutes.js:6:router.post('/', liveSegmentController.createLiveSegment);
+/proc/914001/root/test/app/routes/users/liveSegmentRoutes.js:9:router.get('/client/:clientId', liveSegmentController.getAllLiveSegments);
+/proc/914001/root/test/app/routes/users/liveSegmentRoutes.js:12:router.get('/:segmentId', liveSegmentController.getLiveSegmentById);
+/proc/914001/root/test/app/routes/users/liveSegmentRoutes.js:15:router.post('/:segmentId/calculate', liveSegmentController.calculateLiveSegmentUsers);
+/proc/914001/root/test/app/routes/users/liveSegmentRoutes.js:18:router.patch('/:segmentId/favorite', liveSegmentController.toggleFavorite);
+/proc/914001/root/test/app/routes/users/liveSegmentRoutes.js:21:router.put('/:segmentId', liveSegmentController.updateLiveSegment);
+/proc/914001/root/test/app/routes/users/liveSegmentRoutes.js:24:router.delete('/:segmentId', liveSegmentController.deleteLiveSegment);
+/proc/914001/root/test/app/routes/users/liveSegmentRoutes.js:27:router.get('/:segmentId/users', liveSegmentController.getLiveSegmentUsers);
+/proc/914001/root/test/app/routes/users/liveSegmentRoutes.js:30:router.post('/:segmentId/duplicate', liveSegmentController.duplicateLiveSegment);
+/proc/914001/root/test/app/routes/users/liveSegmentRoutes.js:33:router.patch('/:segmentId/tags', liveSegmentController.updateTags);
+/proc/914001/root/test/app/routes/users/liveSegmentRoutes.js:36:router.patch('/:segmentId/archive', liveSegmentController.archiveLiveSegment);
+/proc/914001/root/test/app/routes/users/liveSegmentRoutes.js:39:router.patch('/:segmentId/restore', liveSegmentController.restoreLiveSegment);
+/proc/914001/root/test/app/routes/users/providerRoutes.js:5:router.get('/', providerController.getAllProviders);
+/proc/914001/root/test/app/routes/users/providerRoutes.js:7:router.get('/:type', providerController.getProvidersByType);
+/proc/914001/root/test/app/routes/users/channelIntegrationStatusRoutes.js:6:router.get('/:clientId', channelIntegrationStatusController.getChannelIntegrationStatus);
+/proc/914001/root/test/app/routes/users/channelIntegrationStatusRoutes.js:9:router.get('/:clientId/:channelType', channelIntegrationStatusController.getChannelDetailedStatus);
+/proc/914001/root/test/app/routes/users/journeyRoutes.js:6:router.get('/client/:clientId', journeyController.listJourneys);
+/proc/914001/root/test/app/routes/users/journeyRoutes.js:9:router.get('/personalization-tokens/:clientId', journeyController.getPersonalizationTokens);
+/proc/914001/root/test/app/routes/users/journeyRoutes.js:12:router.get('/custom-events/:clientId', journeyController.getCustomEvents);
+/proc/914001/root/test/app/routes/users/journeyRoutes.js:15:router.get('/user-attributes/:clientId', journeyController.getUserAttributes);
+/proc/914001/root/test/app/routes/users/journeyRoutes.js:17:router.get('/overview/:clientId', journeyController.getJourneyOverview);

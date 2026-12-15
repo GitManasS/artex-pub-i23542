@@ -1,0 +1,100 @@
+PROMPT> ### withoutauth readings
+{"readings":[{"spectrumIndex":1,"id":"6b095cefe9b93f1ed3efcb7c","_id":"6b095cefe9b93f1ed3efcb7c","machineId":"ch583_ble_uart","deviceId":"DC:32:62:3C:3D:5D","device_id":"DC:32:62:3C:3D:5D","mappedDeviceId":"D3","mapped_device_id":"D3","farmCode":"T1","unionName":"V1||T1","location":"Gambol, 1st Floor, The Capital, science city road, Sola, Ghatlodiya Taluka, Ahmedabad, Gujarat, 380060, India -- Gambol, 1st Floor, The Capital, science city road, Sola, Ghatlodiya Taluka, Ahmedabad, Gujarat, 380060, India","scanName":"20261127_35","sampleId":"20261127_35","commodity":"Cow_Milk","consignmentId":"20261127_35-27003-ch583_ble_uart-dc:32:62:3c:3d:5d","apiVersion":"v2","capSpectrum":[[2988,3983,4855,4481,3734,1867,3610,2614,0,2739,1120,2490,2988,1618,1245,1618,2241,1867,2739,2365,4979,747,3485,3734,2490,5975,4606,4108,4357,3112,3361,4606,3112,6598,4606,4232,8216,6971,8091,10581,10705,13320,12199,17676,17552,17427,20041,19295,18921,19046,22407,23402,23527,23154,24772,25145,26390,26266,28133,30124,33112,37344,37718,42199,40954,50166,52531,57884,63859,68589,73444,76929,81162,82905,85270,86515,88506,85892,87261,88008,88506,92863,92116,93237,98589,100581,106805,110042,110042,118506,121618,124481,127842,131079,135685,134813,136556,141162,139917,144647,147137,150622,152365,153734,155975,159336,155851,156598,155353,151867,152614,159336,165809,176515,190083,200664,216100,228423,238755,243734,250456,258174,259419,263029,261784,265270,268382,270622,273859,277095,280705,280705,292531,291411,297884,299502,305353,306846,309585,305851,304108,303610,306971,306846,307593,310207,307220,307095,307718,301867,306598,304481,302490,306722,306349,305975,307842,304606,302988,299004,294896,287801,287552,288050,288050,289419,290664,292407,289544,289917,284564,280954,278340,275851,276846,277469,271992,275726,280083,277220,275975,273734,274606,272614,266266,264025,260788,255187,256681,256805,255685,259170,258299,263029,258299,262033,260539,258921,256805,253444,244108,248714,244108,243485,245477,241120,243983,244979,241867,239502,240871,239627,239004,235394,232905,233154,227676,225311,225187,220954,220456,215851,214979,209129,208755,212490,208008,206888,208382,206017,203900,205021,201660,200539,199419,195560,195187,191079,188963,181369,182988,180747,177884,176888,178880,175021,174025,173029,168299,169917,167427,164813,162573,159336,157344,154606,149751,149751,148382,144149,143900,141784,137427,139419,137427,136183,132573,130830,131826,130207,130830,130332,123734,125602,122241,119502,120996,11788
+### source 420-510
+      return res.status(404).json({ message: 'Reading not found' });
+    }
+
+    // Check permissions
+    let canEdit = false;
+    if (req.user.role === 'superadmin') {
+      canEdit = true;
+    } else if (req.user.role === 'client' && reading.clientId.toString() === req.user._id.toString()) {
+      canEdit = true;
+    } else if (req.user.role === 'manager' && reading.managerId.toString() === req.user._id.toString()) {
+      canEdit = true;
+    } else if (req.user.role === 'employee' && reading.employeeId.toString() === req.user._id.toString()) {
+      canEdit = true;
+    }
+
+    if (!canEdit) {
+      return res.status(403).json({ message: 'You do not have permission to edit this reading' });
+    }
+
+    const updateData = {};
+    if (farmCode) updateData.farmCode = farmCode;
+    if (location) updateData.location = location;
+    if (testValue !== undefined) updateData.testValue = testValue;
+
+    const updatedReading = await Reading.findByIdAndUpdate(
+      readingId,
+      updateData,
+      { new: true }
+    )
+      .populate('employeeId', 'name username')
+      .populate('managerId', 'name username')
+      .populate('clientId', 'name username');
+
+    res.json(updatedReading);
+  } catch (error) {
+    console.error('Update reading error:', error);
+    res.status(500).json({ message: 'Server error' });
+  }
+});
+
+// Delete reading without authentication (Milkocheck Client consignment list)
+router.delete('/withoutauth/:id', deleteReadingWithoutAuth);
+router.delete('/getallreadings/withoutauth/:id', deleteReadingWithoutAuth);
+router.post('/getallreadings/withoutauth/:id/delete', deleteReadingWithoutAuth);
+
+// Delete reading
+router.delete('/:id', auth, async (req, res) => {
+  try {
+    const readingId = req.params.id;
+
+    const reading = await Reading.findById(readingId);
+    if (!reading) {
+      return res.status(404).json({ message: 'Reading not found' });
+    }
+
+    // Check permissions
+    let canDelete = false;
+    if (req.user.role === 'superadmin') {
+      canDelete = true;
+    } else if (req.user.role === 'client' && reading.clientId.toString() === req.user._id.toString()) {
+      canDelete = true;
+    } else if (req.user.role === 'manager' && reading.managerId.toString() === req.user._id.toString()) {
+      canDelete = true;
+    } else if (req.user.role === 'employee' && reading.employeeId.toString() === req.user._id.toString()) {
+      canDelete = true;
+    }
+
+    if (!canDelete) {
+      return res.status(403).json({ message: 'You do not have permission to delete this reading' });
+    }
+
+    await Reading.findByIdAndDelete(readingId);
+    res.json({ message: 'Reading deleted successfully' });
+  } catch (error) {
+    console.error('Delete reading error:', error);
+    res.status(500).json({ message: 'Server error' });
+  }
+});
+
+// Get all readings without authentication - same format as /api/readings
+router.get('/getallreadings/withoutauth', async (req, res) => {
+  try {
+    let query = {};
+
+    // Apply Machine ID filter if provided (exact match, case-insensitive)
+    if (req.query.machineId && req.query.machineId.trim() !== '') {
+      query.machineId = exactFieldMatch(req.query.machineId.trim());
+    }
+
+    // Apply Farm Code filter if provided (exact match, not substring)
+    if (req.query.farmCode && req.query.farmCode.trim() !== '') {
+### env keys
+PORT=<set>
+MONGODB_URI=<set>
+JWT_SECRET=<set>
+JWT_EXPIRE=<set>
+NODE_ENV=<set>

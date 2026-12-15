@@ -1,0 +1,182 @@
+PROMPT> ### /app/app.py
+#!/usr/bin/env python3
+# filepath: app.py
+"""
+Unified Sensor-Analytics API (production entrypoint)
+Thin Flask app that wires up the modular model manager and route packages.
+"""
+
+import os
+import sys
+import logging
+from flask import Flask, jsonify
+
+# Import modular components
+from config import init_api_stats, DEFAULT_PORT
+from models import ModelManager
+from routes import register_all_routes
+from utils import notify_mattermost
+
+# Configure logging
+logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
+logger = logging.getLogger(__name__)
+
+# Flask app
+app = Flask(__name__)
+
+# Optional CORS
+try:
+    from flask_cors import CORS  # type: ignore
+    if os.getenv("ENABLE_CORS", "false").lower() in ("1", "true", "yes"):
+        CORS(app)
+        logger.info("CORS enabled globally")
+except Exception:
+    logger.debug("flask-cors not available or failed to init; continuing without CORS")
+
+# Shared API stats
+api_stats = init_api_stats()
+
+# Global model manager instance (initialized in main)
+model_manager = None
+
+
+# Error handlers
+@app.errorhandler(404)
+def not_found(error):
+    api_stats['errors_total'] += 1
+    return jsonify({'error': 'Endpoint not found'}), 404
+
+
+@app.errorhandler(500)
+def internal_error(error):
+    api_stats['errors_total'] += 1
+    return jsonify({'error': 'An internal server error occurred'}), 500
+
+
+# Bootstrap models and register routes once when module is imported under gunicorn
+try:
+    logger.info("Initializing ModelManager (production entrypoint)...")
+    model_manager = ModelManager()
+    logger.info("Loading all models...")
+    if model_manager.load_all_models():
+        logger.info("All models loaded. Registering routes...")
+        register_all_routes(app, model_manager, api_stats)
+    else:
+        logger.warning("One or more models failed to load. Routes will still be registered.")
+        register_all_routes(app, model_manager, api_stats)
+except Exception as e:
+    logger.exception(f"Failed during startup: {e}")
+
+
+# Local dev entrypoint
+if __name__ == '__main__':
+    print("=" * 60)
+    print("🚀 STARTING SENSOR ANALYTICS API (production entrypoint)")
+    print("=" * 60)
+
+    try:
+        if model_manager is None:
+            logger.info("ModelManager not initialized yet; initializing now...")
+            model_manager = ModelManager()
+            model_manager.load_all_models()
+            register_all_routes(app, model_manager, api_stats)
+
+        notify_mattermost("🚀 Sensor-analytics server started successfully.")
+        port = int(os.getenv("PORT", os.getenv("RESAZURIN_API_PORT", DEFAULT_PORT)))
+        print(f"Listening on http://0.0.0.0:{port}")
+        app.run(host='0.0.0.0', port=port, debug=False)
+    except Exception as e:
+        print(f"❌ CRITICAL: Application failed to start: {e}")
+        notify_mattermost(f"❌ CRITICAL: Server failed to start: {e}")
+        sys.exit(1)
+### config.py
+# Configuration and constants
+import os
+import datetime
+
+# ──────────────────────────────────────────────────────────────────────────────
+# WEBHOOK CONFIGURATION
+# ──────────────────────────────────────────────────────────────────────────────
+MATTERMOST_WEBHOOK_URL = "https://chat.infyulabs.com/hooks/mywmq693nbrf9kqpxrt5da3c8h"
+
+# ──────────────────────────────────────────────────────────────────────────────
+# MODEL FILE PATHS
+# ──────────────────────────────────────────────────────────────────────────────
+MBRT_MODEL_PATH = "mbrt_966_enhanced_model.joblib"
+MBRT_SCALER_PATH = "mbrt_966_enhanced_scaler.joblib"
+MBRT_SELECTOR_PATH = "mbrt_966_enhanced_selector.joblib"
+MBRT_METADATA_PATH = "mbrt_966_enhanced_metadata.json"
+GRAIN_MODEL_PATH = "moisture_mlp_sg23.joblib"
+PALM_OIL_MODEL_PATH = "rf_model_palm_v6.pkl"
+TPC_COTTON_OIL_MODEL_PATH = "enhanced_consignment_folded_model_20250911_221913.pkl"
+# Using V11 production model for compatibility with current requirements.txt
+RESAZURIN_MODEL_PATH = "model_v11style_comprehensive_20250920_152818.joblib"
+HALOGEN_ALCOHOL_MODEL_PATH = "halogen_model_production_20250831_200709.joblib"
+
+# ──────────────────────────────────────────────────────────────────────────────
+# API CONFIGURATION
+# ──────────────────────────────────────────────────────────────────────────────
+DEFAULT_PORT = 5002
+LOG_LEVEL = "INFO"
+
+# ──────────────────────────────────────────────────────────────────────────────
+# API STATISTICS INITIALIZATION
+# ──────────────────────────────────────────────────────────────────────────────
+def init_api_stats():
+    return {
+        'requests_total': 0,
+        'predictions_total': 0,
+        'errors_total': 0,
+        'start_time': datetime.datetime.now()
+    }
+### routes grep
+/proc/2639/root/app/utils/validators.py:13:        data = request.get_json(force=True)
+/proc/2639/root/app/models/resazurin_model.py:11:def predict_resazurin_color(sensor_data, model_manager):
+/proc/2639/root/app/models/halogen_model.py:11:def predict_halogen_alcohol(spectrum_data, model_manager):
+/proc/2639/root/app/models/mbrt_model.py:14:def predict_mbrt(rgb_data, model_manager):
+/proc/2639/root/app/models/mbrt_model.py:102:def predict_mbrt_with_boundary_handling(rgb_data, model_manager):
+/proc/2639/root/app/models/palm_oil_model.py:11:def predict_palm_oil_tpm(spectrum_data, model_manager):
+/proc/2639/root/app/models/tpc_model.py:17:def predict_tpc_cotton_oil(sensor_data, model_manager):
+/proc/2639/root/app/models/grain_model.py:11:def predict_grain_moisture(spectrum_data, model_manager):
+/proc/2639/root/app/routes/health_routes.py:12:    @app.route('/')
+/proc/2639/root/app/routes/health_routes.py:55:    @app.route('/health')
+/proc/2639/root/app/routes/health_routes.py:56:    def health():
+/proc/2639/root/app/routes/unified_routes.py:19:    @app.route('/predict', methods=['POST'])
+/proc/2639/root/app/routes/unified_routes.py:34:            data = request.get_json(force=True) or {}
+/proc/2639/root/app/routes/mbrt_routes.py:15:    @app.route("/mbrt", methods=["POST"])
+/proc/2639/root/app/routes/mbrt_routes.py:27:            payload = request.get_json(force=True)
+/proc/2639/root/app/routes/mbrt_routes.py:64:    @app.route("/mbrt/boundary-handler", methods=["POST"])
+/proc/2639/root/app/routes/mbrt_routes.py:75:            payload = request.get_json(force=True)
+/proc/2639/root/app/routes/other_routes.py:20:    @app.route("/grain", methods=["POST"])
+/proc/2639/root/app/routes/other_routes.py:28:            spec = request.get_json(force=True).get("spectrum", "")
+/proc/2639/root/app/routes/other_routes.py:65:    @app.route("/palmoil", methods=["POST"])
+/proc/2639/root/app/routes/other_routes.py:73:            spec = request.get_json(force=True).get("spectrum", "")
+/proc/2639/root/app/routes/other_routes.py:110:    @app.route("/cottonoil", methods=["POST"])
+/proc/2639/root/app/routes/other_routes.py:121:            spec = request.get_json(force=True).get("spectrum", "")
+/proc/2639/root/app/routes/other_routes.py:170:    @app.route("/cottonoil/model_fingerprint", methods=["GET"])
+/proc/2639/root/app/routes/other_routes.py:247:    @app.route("/cottonoil/eval_r2", methods=["POST"])
+/proc/2639/root/app/routes/other_routes.py:255:            payload = request.get_json(force=True) or {}
+/proc/2639/root/app/routes/other_routes.py:297:    @app.route("/cottonoil/debug_extractor", methods=["POST"])
+/proc/2639/root/app/routes/other_routes.py:302:            payload = request.get_json(force=True) or {}
+/proc/2639/root/app/routes/other_routes.py:349:    @app.route("/cottonoil/debug_pipeline", methods=["POST"])
+/proc/2639/root/app/routes/other_routes.py:354:            payload = request.get_json(force=True) or {}
+/proc/2639/root/app/routes/other_routes.py:403:    @app.route("/alcoholmilk", methods=["POST"])
+/proc/2639/root/app/routes/other_routes.py:411:            spectrum_str = request.get_json(force=True).get("spectrum", "")
+/proc/2639/root/app/routes/resazurin_routes.py:17:    @app.route('/resazurin', methods=['POST'])
+/proc/2639/root/app/routes/resazurin_routes.py:18:    def predict_resazurin():
+/proc/2639/root/app/routes/resazurin_routes.py:25:            data = request.get_json(force=True)
+/proc/2639/root/app/routes/resazurin_routes.py:52:    @app.route('/predict/resazurin', methods=['POST'])
+/proc/2639/root/app/routes/resazurin_routes.py:53:    def predict_resazurin_alias():
+/proc/2639/root/app/routes/resazurin_routes.py:57:    @app.route('/resazurin/model_fingerprint', methods=['GET'])
+/proc/2639/root/app/routes/resazurin_routes.py:94:    @app.route('/resazurin/debug_extractor', methods=['POST'])
+/proc/2639/root/app/routes/resazurin_routes.py:98:            data = request.get_json(force=True) or {}
+/proc/2639/root/app/routes/resazurin_routes.py:112:    @app.route('/resazurin/debug_pipeline', methods=['POST'])
+/proc/2639/root/app/routes/resazurin_routes.py:116:            data = request.get_json(force=True) or {}
+/proc/2639/root/app/routes/resazurin_routes.py:152:    @app.route('/resazurin/model/info', methods=['GET'])
+/proc/2639/root/app/routes/resazurin_routes.py:167:    @app.route('/resazurin/simple_predict', methods=['POST'])
+/proc/2639/root/app/routes/resazurin_routes.py:173:            data = request.get_json(force=True) or {}
+/proc/2639/root/app/routes/resazurin_routes.py:190:    @app.route('/resazurin/predict/batch', methods=['POST'])
+/proc/2639/root/app/routes/resazurin_routes.py:195:            data = request.get_json(force=True) or {}
+/proc/2639/root/app/routes/resazurin_routes.py:229:    @app.route('/model_fingerprint', methods=['GET'])
+/proc/2639/root/app/routes/resazurin_routes.py:234:    @app.route('/debug_extractor', methods=['POST'])
+/proc/2639/root/app/routes/resazurin_routes.py:239:    @app.route('/debug_pipeline', methods=['POST'])

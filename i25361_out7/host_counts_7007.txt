@@ -1,0 +1,4 @@
+### sessions count
+sessions 272 sample {"session_id": "111111111111_sahil123_040826_174314", "tag_id": "111111111111", "userid": "sahil123", "farmer": {"name": "F", "mobile": "1111222111"}, "status": "IN_PROGRESS", "createdAt": "2026-08-04T12:13:14.958Z", "completion": 0, "isAnnotated": false}
+### users count
+users 32 sample {"_id": "6a0d3e9ae317b5fd81802a7f", "name": "sudhir", "phone_no": "95805 36807", "place": "thaltej", "userid": "sudhir", "tag_id": ["994847887825", "123456789012"], "isdelete": false, "createdAt": "2026-05-20T04:54:50.998Z", "updatedAt": "2026-06-26T05:02:35.602Z", "__v": 2}
