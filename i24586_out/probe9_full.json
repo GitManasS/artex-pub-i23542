@@ -36,7 +36,184 @@
   "env_19": "PROMPT> ### /home/azureuser/hrms-v2/frontend/.env\nPORT=6010\n\n#REACT_APP_BASE_URL=/api\n#REACT_APP_BASE_URL=https://hrms-v2.infyulabs.com\n\nREACT_APP_MAPS_CO_API_KEY=69eb4eed138cf453098986elo60550e\n",
   "env_20": "PROMPT> ### /home/azureuser/promptgpt/promptgpt_backend/.env\nPORT=6018\nAZURE_OPENAI_API_KEY=G87LaqXQNgabgiivarTGVJMD3laBbfs1nAXBhC5VN27eiNgQFEF7JQQJ99BIAC77bzfXJ3w3AAABACOGdW7E\nAZURE_OPENAI_BASE_URL=https://infyulabsllm.openai.azure.com/openai/v1/\nAZURE_OPENAI_MODEL=gpt-4.1\nMAX_TOKENS=150\nMAX_HISTORY_MESSAGES=8\n\n\nRAG_ENABLED=true\nRAG_TOP_K=4\nRAG_MAX_CONTEXT_CHARS=6000\nRAG_CHUNK_SIZE=900\nRAG_CHUNK_OVERLAP=120\n\n\nMONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/?authSource=admin\nMONGODB_DB_NAME=promptgpt\n#MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/promptgpt?authSource=admin\nMONGODB_KNOWLEDGE_COLLECTION=knowledge_chunks\n\n# Azure: embedding *deployment* name (often not the same as the public model name)\nAZURE_EMBEDDING_DEPLOYMENT=text-embedding-3-small\n# RAG /ask tuning\nRAG_MONGO_TOP_K=5\nRAG_MONGO_MIN_SIMILARITY=0.22\nRAG_MONGO_MAX_DOCS_SCAN=20000\nRAG_MONGO_CURSOR_BATCH=500\nRAG_ASK_MAX_TOKENS=512\nRAG_INGEST_EMBED_BATCH=16\n\n# Example pricing controls (USD per 1K tokens). Update to your actual pricing.\nPROMPT_COST_PER_1K=0.01\nCOMPLETION_COST_PER_1K=0.03\n"
  },
- "reads": {},
+ "reads": {
+  "/home/azureuser/hrms-v2/backend/.env": {
+   "length": 2834,
+   "content": "PROMPT> ### /home/azureuser/hrms-v2/backend/.env\n\nNODE_ENV=development\nPORT=6011\n\nMONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/INFYU_HRMS_Version2?authSource=admin\n#MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/INFYU_HRMS_Testing_Version2?authSource=admin\n\nJWT_SECRET=a0bd54976a7628fc59859a79159fc412eb37651c91d68a9cb49e8a1fefd86072\nJWT_REFRESH_SECRET=e47545e0596407e21819952b42edae113800ee709cca74c0ed0e7cb6501338d2\nSECRET_KEY=9ff013bd5fd84a1ae2f80f9ad5a2ece05ab3f0745c7470deebc673d1c9c048b5\n\nACCESS_TOKEN_TTL=30d\nREFRESH_TOKEN_TTL=3650d\n\n\n#ALLOWED_ORIGINS=http://localhost:3001,http://localhost:3000,http://localhost:6010,http://4.240.92.88:6010\n#FRONTEND_BASE_URL=http://4.240.92.88:6010\n#BACKEND_BASE_URL=http://4.240.92.88:6011\n#SOCKET_CORS_ORIGINS=http://localhost:6010,http://4.240.92.88:6010\n\n\nALLOWED_ORIGINS=https://hrms.infyulabs.com,https://hrms-v2.infyulabs.com\n\nFRONTEND_BASE_URL=https://hrms-v2.infyulabs.com\n\nBACKEND_BASE_URL=https://hrms-v2.infyulabs.com\n\nSOCKET_CORS_ORIGINS=https://hrms.infyulabs.com,https://hrms-v2.infyulabs.com\n\n\nLOG_LEVEL=info\n\n\nCOMPANY_NAME=InfyU Labs Pvt Ltd\nCOMPANY_ADDRESS=IIT Gandhinagar , Research Park\nCOMPANY_PAN=AAACI1234F\n\n\nAWS_S3_ACCESSID=AKIAVWV2FK4ZOJEJZCOP\nAWS_S3_SECRETKEY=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\nAWS_S3_REGION=ap-south-1\nAWS_S3_BUCKETNAME=infyulabs-ayush\nAWS_SES_USERNAME=AKIAVWV2FK4ZLZ74W7Q5\nAWS_SES_PASSWORD=esmzrmAsFvRQ3n50hoZqHmH4rDtklQDGDVARm7oj\n\n\nEMAIL_USER=hello@infyulabs.com\nEMAIL_PASS=vfsq welk qbys lnwb\nAPP_PASSWORD=vfsq welk qbys lnwb\n\n\n\n\nMATTERMOST_WEBHOOK_URL=https://chat.infyulabs.com/hooks/5hcaf8hhhiyfjnd77wgn9gwokw\n\nANTHROPIC_API_KEY=\nAI_MODEL_CHEAP=claude-haiku-4-5\nAI_MODEL_BALANCED=claude-sonnet-4-6\nAI_DAILY_CAP_TOKENS=200000\n\n# -------- SSO (optional) --------\nAZURE_TENANT_ID=\nOKTA_DOMAIN=\n\nVAPID_PUBLIC_KEY=BCwrQDyCMdOHAEvp-0cnRlKHmdLUDDoTkBgBBCuU1CQaTvzj7Z_I4SNe4eaTrZoZ0an8DhhroSv1rDiQB9X5c6E\nVAPID_PRIVATE_KEY=a_5QWEKbne-22aY3yIvdyXB8WerawyIdxVaRoibRhhw\nVAPID_SUBJECT=mailto:amit@infyulabs.com\n\nADMIN_ALERT_EMAIL=amit@infyulabs.com\nGOOGLE_CLIENT_ID=155792419204-gr7hjhoe8b3kgokenm0l3ch825435gu6.apps.googleusercontent.com\nGOOGLE_CLIENT_SECRET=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\nGOOGLE_REDIRECT_URI=https://hrms.infyulabs.com/api/google/callback\n\n\nAZURE_OPENAI_EMBEDDING_DEPLOYMENT=text-embedding-3-small\n# Or use OpenAI embeddings while chat stays on Anthropic:\n# NOTE: OPENAI_API_KEY must be a real OpenAI key (starts with sk-).\n# Azure keys need AZURE_OPENAI_API_KEY + AZURE_OPENAI_ENDPOINT/BASE_URL instead.\nOPENAI_API_KEY=G87LaqXQNgabgiivarTGVJMD3laBbfs1nAXBhC5VN27eiNgQFEF7JQQJ99BIAC77bzfXJ3w3AAABACOGdW7E\nOPENAI_EMBEDDING_MODEL=gpt-4.1\n# Use free local embeddings (recommended when cloud key is missing/invalid):\nRAG_EMBEDDINGS_LOCAL=true\nLOCAL_EMBEDDING_MODEL=Xenova/all-MiniLM-L6-v2\n",
+   "secret_hits": [
+    "AKIAVWV2FK4ZLZ74W7Q5",
+    "AKIAVWV2FK4ZOJEJZCOP",
+    "ANTHROPIC_API_KEY=\nAI_MODEL_CHEAP=claude-haiku-4-5",
+    "AWS_S3_SECRETKEY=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",
+    "AWS_SES_PASSWORD=esmzrmAsFvRQ3n50hoZqHmH4rDtklQDGDVARm7oj",
+    "JWT_SECRET=a0bd54976a7628fc59859a79159fc412eb37651c91d68a9cb49e8a1fefd86072",
+    "MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/INFYU_HRMS_Testing_Version2?authSource=admin",
+    "MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/INFYU_HRMS_Version2?authSource=admin",
+    "OPENAI_API_KEY=G87LaqXQNgabgiivarTGVJMD3laBbfs1nAXBhC5VN27eiNgQFEF7JQQJ99BIAC77bzfXJ3w3AAABACOGdW7E",
+    "SECRET_KEY=9ff013bd5fd84a1ae2f80f9ad5a2ece05ab3f0745c7470deebc673d1c9c048b5"
+   ]
+  },
+  "/home/azureuser/hrms-v2-staging/backend/.env": {
+   "length": 1890,
+   "content": "\nPROMPT> ### /home/azureuser/hrms-v2-staging/backend/.env\nNODE_ENV=development\nPORT=1414\n\n#MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/INFYU_HRMS_Version2?authSource=admin\nMONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/INFYU_HRMS_Testing_Version2?authSource=admin\n\nJWT_SECRET=f179ce69340a198f44b8f6d8c32be47d8cdae7b9177d14c58d2e36a0071b41ca\nJWT_REFRESH_SECRET=f8dee0835f445309b462fbfb605b6f9569ddbd37c6eb04ff6a6fd7456397eed2\nSECRET_KEY=1341f9be5efc184360d988b789e1b709b47c5d19f4ba659e10a63171c89346f0\n\nACCESS_TOKEN_TTL=8h\nREFRESH_TOKEN_TTL=7d\n\n\n#ALLOWED_ORIGINS=http://localhost:3001,http://localhost:3000,http://localhost:6010,http://4.240.92.88:6010\n#FRONTEND_BASE_URL=http://4.240.92.88:6010\n#BACKEND_BASE_URL=http://4.240.92.88:6011\n#SOCKET_CORS_ORIGINS=http://localhost:6010,http://4.240.92.88:6010\n\n\nALLOWED_ORIGINS=https://hrms-v2-staging.infyulabs.com\n\nFRONTEND_BASE_URL=https://hrms-v2-staging.infyulabs.com\n\nBACKEND_BASE_URL=https://hrms-v2-staging.infyulabs.com\n\nSOCKET_CORS_ORIGINS=https://hrms-v2-staging.infyulabs.com\n\n\nLOG_LEVEL=info\n\n\nCOMPANY_NAME=InfyU Labs Pvt Ltd\nCOMPANY_ADDRESS=IIT Gandhinagar , Research Park\nCOMPANY_PAN=AAACI1234F\n\n\nAWS_S3_ACCESSID=AKIAVWV2FK4ZK7KUMSGO\nAWS_S3_SECRETKEY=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\nAWS_S3_REGION=ap-south-1\nAWS_S3_BUCKETNAME=infyulabs-ayush\nAWS_SES_USERNAME=AKIAVWV2FK4ZLZ74W7Q5\nAWS_SES_PASSWORD=esmzrmAsFvRQ3n50hoZqHmH4rDtklQDGDVARm7oj\n\n\nEMAIL_USER=hello@infyulabs.com\nEMAIL_PASS=vfsq welk qbys lnwb\nAPP_PASSWORD=vfsq welk qbys lnwb\n\n\nVAPID_PUBLIC_KEY=\nVAPID_PRIVATE_KEY=\nVAPID_SUBJECT=mailto:admin@yourcompany.com\n\n\nMATTERMOST_WEBHOOK_URL=https://chat.infyulabs.com/hooks/5hcaf8hhhiyfjnd77wgn9gwokw\n\nANTHROPIC_API_KEY=\nAI_MODEL_CHEAP=claude-haiku-4-5\nAI_MODEL_BALANCED=claude-sonnet-4-6\nAI_DAILY_CAP_TOKENS=200000\n\n# -------- SSO (optional) --------\nAZURE_TENANT_ID=\nOKTA_DOMAIN=\n",
+   "secret_hits": [
+    "AKIAVWV2FK4ZK7KUMSGO",
+    "AKIAVWV2FK4ZLZ74W7Q5",
+    "ANTHROPIC_API_KEY=\nAI_MODEL_CHEAP=claude-haiku-4-5",
+    "AWS_S3_SECRETKEY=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",
+    "AWS_SES_PASSWORD=esmzrmAsFvRQ3n50hoZqHmH4rDtklQDGDVARm7oj",
+    "JWT_SECRET=f179ce69340a198f44b8f6d8c32be47d8cdae7b9177d14c58d2e36a0071b41ca",
+    "MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/INFYU_HRMS_Testing_Version2?authSource=admin",
+    "MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/INFYU_HRMS_Version2?authSource=admin",
+    "SECRET_KEY=1341f9be5efc184360d988b789e1b709b47c5d19f4ba659e10a63171c89346f0"
+   ]
+  },
+  "/home/azureuser/s3-upload-portal/.env": {
+   "length": 323,
+   "content": "PROMPT> ### /home/azureuser/s3-upload-portal/.env\n# AWS Credentials\nAWS_ACCESS_KEY_ID=AKIAVWV2FK4ZC7L3XOR3\nAWS_SECRET_ACCESS_KEY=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\nAWS_REGION=ap-south-1\n\n# S3 Bucket Configuration\nS3_BUCKET_NAME=infyu-mlops-pipeline-data\nS3_BASE_PATH=Infyu_apps_code\n\n# Server Configuration\nPORT=3460\n",
+   "secret_hits": [
+    "AKIAVWV2FK4ZC7L3XOR3",
+    "AWS_SECRET_ACCESS_KEY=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"
+   ]
+  },
+  "/home/azureuser/auto-update-app/backend/.env": {
+   "length": 927,
+   "content": "PROMPT> ### /home/azureuser/auto-update-app/backend/.env\nPORT=6021\nMONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/appAuto_Update?authSource=admin\nJWT_SECRET=bc9b5a62dedf094305231d6e59f9d21e66afa21cde331dd319e1f044225eec82\n\n# Optional: restrict browser origin (comma-separated). Omit to reflect request origin in dev.\n# CORS_ORIGIN=http://localhost:5173\n# Optional one-time migration for documents missing appName (then remove):\n# LEGACY_FILL_APP_NAME=hrms\n\n# Optional demo login (POST /api/auth/login) \u2014 use your real HRMS auth in production\nADMIN_EMAIL=admin@gmail.com\nADMIN_PASSWORD=admin123\n\n# S3 APK uploads (required for POST /api/app-update/upload-apk)\nAWS_REGION=ap-south-1\nAWS_ACCESS_KEY_ID=AKIAVWV2FK4ZLS4YBTC5\nAWS_SECRET_ACCESS_KEY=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\nS3_BUCKET=infyulabs-ayush\n# Optional key prefix inside bucket\nS3_APK_PREFIX=apk/\nCORS_ORIGIN=https://autoupdate.infyulabs.com\n",
+   "secret_hits": [
+    "AKIAVWV2FK4ZLS4YBTC5",
+    "AWS_SECRET_ACCESS_KEY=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",
+    "JWT_SECRET=bc9b5a62dedf094305231d6e59f9d21e66afa21cde331dd319e1f044225eec82",
+    "MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/appAuto_Update?authSource=admin"
+   ]
+  },
+  "/home/azureuser/MongoBackup/InfyU_DB_Backup/.env": {
+   "length": 808,
+   "content": "PROMPT> ### /home/azureuser/MongoBackup/InfyU_DB_Backup/.env\nMONGO_URI=mongodb://admin:adminPassword123@20.244.45.151:27017\nCOMMUNITY_DB=mongodb://inventory-community:ymskixrUectp8pPgdyhyJhgtSNPRaCJyYqs48We6NQJzhusUVvd6kdfZczOGufysleSBNTSdOyFwACDbpgedjQ%3D%3D@inventory-community.mongo.cosmos.azure.com:10255/CommunityDB?ssl=true&retrywrites=false&maxIdleTimeMS=120000&appName=@inventory-community@\n\nAWS_ACCESS_KEY_ID=AKIAVWV2FK4ZMKQDQ62C\nAWS_SECRET_ACCESS_KEY=2YkTX9jgeHMVEWnZUq20b1rUukU33wSmR/TCKUt8\nAWS_BUCKET_NAME=infyulabs-ayush\nAWS_REGION=ap-south-1\n\nGOOGLE_DRIVE_FOLDER_ID_1=your_drive_folder_id_1\nGOOGLE_DRIVE_FOLDER_ID_2=your_drive_folder_id_2\n\n\nEMAIL_HOST=smtp.gmail.com\nEMAIL_PORT=465\nEMAIL_USER=manas@infyulabs.com\nEMAIL_PASS=nvdu jgok xpni ljyw\nEMAIL_TO=manas@infyulabs.com,ankit@infyulabs.com\n\n",
+   "secret_hits": [
+    "AKIAVWV2FK4ZMKQDQ62C",
+    "AWS_SECRET_ACCESS_KEY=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",
+    "MONGO_URI=mongodb://admin:adminPassword123@20.244.45.151:27017"
+   ]
+  },
+  "/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/.env": {
+   "length": 859,
+   "content": "PROMPT> ### /home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/.env\nPORT=6023\nNODE_ENV=production\nMONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/drive_smart_folder_sync?authSource=admin\nJWT_SECRET=7758a13fee02b770ba7c0f401185dcdde9b55766fd45c60afc07c13c530d28ca\nJWT_EXPIRES_IN=7d\n\nAWS_REGION=ap-south-1\nAWS_ACCESS_KEY_ID=AKIAVWV2FK4ZL5PV3ETI\nAWS_SECRET_ACCESS_KEY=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\nAWS_S3_BUCKET=smart-folder-sync\n\nMAX_FILE_SIZE_MB=0\nMAX_FILES_PER_UPLOAD=0\nMAX_FIELD_SIZE_MB=100\nALLOWED_FILE_TYPES=\n\nCRON_SYNC_SCHEDULE=0 0 * * *\nSYNC_FREQUENCY_HOURS=24\n\nLIFECYCLE_STANDARD_IA_DAYS=30\nLIFECYCLE_GLACIER_DAYS=90\nLIFECYCLE_DEEP_ARCHIVE_DAYS=180\n\nFRONTEND_URL=http://4.240.92.88:6024\n\n# Optional: new registrations with this email get admin role automatically\nADMIN_EMAIL=admin@example.com\n\n\n\n\n\n\n\n\n\n\n\n",
+   "secret_hits": [
+    "AKIAVWV2FK4ZL5PV3ETI",
+    "AWS_SECRET_ACCESS_KEY=MLTNVWkTAPLXVL9fMWk5+cVRlSr9/g30OXhPHo3H",
+    "JWT_SECRET=7758a13fee02b770ba7c0f401185dcdde9b55766fd45c60afc07c13c530d28ca",
+    "MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/drive_smart_folder_sync?authSource=admin"
+   ]
+  },
+  "/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/.env": {
+   "length": 576,
+   "content": "PROMPT> ### /home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/.env\n# Server Configuration\nPORT=7007\nNODE_ENV=development\n\n# MongoDB\nMONGO_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/ctc?authSource=admin\n\n# AWS S3 Configuration\nAWS_REGION=us-east-1\nAWS_ACCESS_KEY_ID=AKIAVWV2FK4ZISJLGT6P\nAWS_SECRET_ACCESS_KEY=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\nAWS_S3_REGION=ap-south-1\nAWS_S3_BUCKETNAME=infyu-mlops-pipeline-data\nAWS_S3_FOLDER_PREFIX=cattle_Test_data\nAWS_SES_USERNAME=AKIAVWV2FK4ZJOVQCMGR\nAWS_SES_PASSWORD=esmzrmAsFvRQ3n50hoZqHmH4rDtklQDGDVARm7oj\n",
+   "secret_hits": [
+    "AKIAVWV2FK4ZISJLGT6P",
+    "AKIAVWV2FK4ZJOVQCMGR",
+    "AWS_SECRET_ACCESS_KEY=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",
+    "AWS_SES_PASSWORD=esmzrmAsFvRQ3n50hoZqHmH4rDtklQDGDVARm7oj",
+    "MONGO_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/ctc?authSource=admin"
+   ]
+  },
+  "/home/azureuser/cattle-trait-client/Cow-traits-client-backend/.env": {
+   "length": 1654,
+   "content": "PROMPT> ### /home/azureuser/cattle-trait-client/Cow-traits-client-backend/.env\nNODE_ENV=production\nPORT=8238\nAPI_PREFIX=/api/v1\n\nMONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/client_cattle_traits?authSource=admin\nJWT_ACCESS_SECRET=8aa031bf83e34eb48d529906d79f80f671d88f58ec706117e04f2bfa28b2fa9b\nJWT_REFRESH_SECRET=ad65fdcb290f692ad66c148a7e1d4d12eb439415fab566818150139bac42a148\nJWT_ACCESS_EXPIRES_IN=365d\nJWT_REFRESH_EXPIRES_IN=365d\n\nML_API_URL=http://135.235.197.159:8100/predict\nML_UDDER_API_URL=http://135.235.197.159:8100/predict/udder\n\nML_API_TIMEOUT_MS=120000\n\nSTORAGE_DRIVER=s3\nUPLOAD_DIR=uploads\nMAX_FILE_SIZE_MB=10\n\nAWS_ACCESS_KEY_ID=AKIAVWV2FK4ZHTB2EWHR\nAWS_SECRET_ACCESS_KEY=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\nAWS_REGION=ap-south-1\nAWS_S3_BUCKET=client-cow-traits-data\nAWS_S3_PUBLIC_BASE_URL=\nAWS_S3_KEY_PREFIX=client-cow-traits-data\nAWS_S3_SIGNED_URL_EXPIRES_IN=3600\n\nCORS_ORIGIN=http://4.240.92.88:8239\n\nRATE_LIMIT_WINDOW_MS=900000\nRATE_LIMIT_MAX=200\n\nADMIN_EMAIL=admin@cattletraits.com\nADMIN_PASSWORD=Admin@12345\nADMIN_NAME=System Admin\n\n\nIMAGE_COMPRESSION_ENABLED=true\nIMAGE_COMPRESSION_MAX_WIDTH=1600\nIMAGE_COMPRESSION_QUALITY=75\nIMAGE_COMPRESSION_UDDER_MAX_WIDTH=1400\nIMAGE_COMPRESSION_UDDER_QUALITY=72\nIMAGE_COMPRESSION_FORM_MAX_WIDTH=1600\nIMAGE_COMPRESSION_FORM_QUALITY=78\n\n\n\n\n# Bow Weight \u2014 separate database from BovMeasure\nBOW_WEIGHT_MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/client_cattle_weight?authSource=admin\nBOW_WEIGHT_ADMIN_EMAIL=weightadmin@cattletraits.com\nBOW_WEIGHT_ADMIN_USERNAME=weightadmin\nBOW_WEIGHT_ADMIN_PASSWORD=Weight@12345\nBOW_WEIGHT_ADMIN_NAME=Bow Weight Admin\n",
+   "secret_hits": [
+    "AKIAVWV2FK4ZHTB2EWHR",
+    "AWS_SECRET_ACCESS_KEY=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",
+    "MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/client_cattle_traits?authSource=admin",
+    "MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/client_cattle_weight?authSource=admin"
+   ]
+  },
+  "/home/azureuser/milk-atm/backend/.env": {
+   "length": 933,
+   "content": "PROMPT> ### /home/azureuser/milk-atm/backend/.env\nNODE_ENV=production\nPORT=7001\nAPI_PREFIX=/api/v1\n\nMONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/Milk-ATM?authSource=admin\nJWT_ACCESS_SECRET=267b3d22020e809ad6cd4c6a99cd885dc28fc8e18dc3b4d74d1a8aed8b702485\nJWT_REFRESH_SECRET=213a22b567bbb1b9d3fd5886480b06987437d53393a439b8928e100dd0bf6579\nJWT_ACCESS_EXPIRES=15m\nJWT_REFRESH_EXPIRES=7d\nJWT_DEVICE_SECRET=b3e032295ee0095c361f2fbfae98e17caa8553b4a70123bb4eda8787b14bbbe1\nJWT_DEVICE_EXPIRES=30d\n\nCOOKIE_SECURE=true\n\nCORS_ORIGINS=http://4.240.92.88:7002\n\nRATE_LIMIT_WINDOW_MS=60000\nRATE_LIMIT_MAX=200\n\nHEARTBEAT_OFFLINE_MS=60000\n\nRAZORPAY_KEY_ID=\nRAZORPAY_KEY_SECRET=\nRAZORPAY_WEBHOOK_SECRET=\n\nAI_SERVICE_URL=http://127.0.0.1:8001\nAI_SERVICE_TIMEOUT_MS=4000\n\nSEED_ADMIN_EMAIL=admin@milkatm.local\nSEED_ADMIN_PASSWORD=CHANGE_THIS_PASSWORD\n\nSEED_VENDOR_EMAIL=vendor@milkatm.local\nSEED_VENDOR_PASSWORD=CHANGE_THIS_PASSWORD\n",
+   "secret_hits": [
+    "MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/Milk-ATM?authSource=admin"
+   ]
+  },
+  "/home/azureuser/combined-client-webapp/backend/.env": {
+   "length": 1605,
+   "content": "PROMPT> ### /home/azureuser/combined-client-webapp/backend/.env\nMONGODB_HOST_NAME=localhost\nMONGODB_PORT=27017\nMONGODB_NAME=Infyu_device_visualizer\nJWT_SECRET=f0f22af6e42790e777a9e3a410b41dc06399323175b3ab11975ad6f8c74f7182\nSECRET_KEY=@Infyu345bksBJHAS3478\n\nPORT=7010\n\nALLOWED_URL=http://4.240.92.88:7011\n\n\n\nMONGO_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/Data_visualiser_Production?authSource=admin\nALCOHOL_CLIENT_MONGO_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/Alcohol_Client?authSource=admin\n\n\nPROD_DB_URL=  mongodb://aloobazaar-db:hKrPfa33XZoRZmYB1B8Tk457Bb8UYxs5CgCGcHKOeRsn6eRyuwJ2R7TP0CVego784o9biOTRRmTRACDbPVLN6Q%3D%3D@aloobazaar-db.mongo.cosmos.azure.com:10255/Aloo_Bazaar_shared?ssl=true&replicaSet=globaldb&retrywrites=false&maxIdleTimeMS=120000&appName=@aloobazaar-db@\nSTAGING_DB_URL= mongodb://infyu:Infyu123@20.244.46.211:27017/admin?authSource=admin\n\n# AWS S3 Configuration (Fixed the bucket name variable)\nAWS_S3_ACCESSID=AKIAVWV2FK4ZOGNTUMPA\nAWS_S3_SECRETKEY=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\nAWS_S3_REGION=ap-south-1\nAWS_S3_BUCKETNAME_DATA_VISUALISER=infyulabs-ayush\n\n# AWS SES Configuration (for email services if needed)\nAWS_SES_USERNAME=AKIAVWV2FK4ZLZ74W7Q5\nAWS_SES_PASSWORD=esmzrmAsFvRQ3n50hoZqHmH4rDtklQDGDVARm7oj\nREPLICA_TRI_SPECTRUM_ML_URL=https://alcohol-test-uv-new.infyulabs.com/tpcheck/predict\n\n\n\nADMIN_EMAIL=admin@infyulabs.com\nADMIN_PASSWORD=Admin@123\nADMIN_USERNAME=admin\n\nALCOHOL_API_BASE=https://client-alcohol.infyulabs.com\nTPCHECK_API_BASE=https://data-visualiser.infyulabs.com\nGRAIN_API_BASE=https://data-visualiser.infyulabs.com\n",
+   "secret_hits": [
+    "AKIAVWV2FK4ZLZ74W7Q5",
+    "AKIAVWV2FK4ZOGNTUMPA",
+    "AWS_S3_SECRETKEY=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",
+    "AWS_SES_PASSWORD=esmzrmAsFvRQ3n50hoZqHmH4rDtklQDGDVARm7oj",
+    "JWT_SECRET=f0f22af6e42790e777a9e3a410b41dc06399323175b3ab11975ad6f8c74f7182",
+    "MONGO_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/Alcohol_Client?authSource=admin",
+    "MONGO_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/Data_visualiser_Production?authSource=admin",
+    "SECRET_KEY=@Infyu345bksBJHAS3478"
+   ]
+  },
+  "/home/azureuser/grain-client-webapp-v2/backend/.env": {
+   "length": 297,
+   "content": "PROMPT> ### /home/azureuser/grain-client-webapp-v2/backend/.env\nPORT=7052\n\nMONGO_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/Data_visualiser_Production?authSource=admin\nJWT_SECRET=7c3158c9856ac61ca95a53cc8e30da1f37caa3089a75dc5ef5bb42c32c99f78a\n\nCLIENT_ORIGIN=http://4.240.92.88:7053\n",
+   "secret_hits": [
+    "JWT_SECRET=7c3158c9856ac61ca95a53cc8e30da1f37caa3089a75dc5ef5bb42c32c99f78a",
+    "MONGO_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/Data_visualiser_Production?authSource=admin"
+   ]
+  },
+  "/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/.env": {
+   "length": 178,
+   "content": "PROMPT> ### /home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/.env\ncat: /home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/.env: No such file or directory\n",
+   "secret_hits": []
+  },
+  "/home/azureuser/milkscreen_production_api_v2.9.0-rc1/.env": {
+   "length": 160,
+   "content": "PROMPT> ### /home/azureuser/milkscreen_production_api_v2.9.0-rc1/.env\ncat: /home/azureuser/milkscreen_production_api_v2.9.0-rc1/.env: No such file or directory\n",
+   "secret_hits": []
+  },
+  "/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/.env": {
+   "length": 776,
+   "content": "PROMPT> ### /home/azureuser/Milk_API_Updated_29Oct2026/milk_api/.env\n# Generate a private API key with: python scripts/create_env.py\n# The generator refuses to overwrite an existing .env.\nMILK_API_KEY=T2sosUWyimPbR-k-cT9Vs4gNz3OWr8Q_lT-VMgq8B8E\nMILK_ALLOW_INSECURE_DEV=false\nMILK_DOCS_ENABLED=true\n# Accepted milk captures per contributing run: default 3, supported 2-16.\n# One burst is unsupported by the unchanged multi-burst noise estimator.\nMILK_MIN_USABLE_BURSTS=3\nMILK_MAX_REQUEST_BYTES=67108864\nMILK_MAX_RUNS=64\nMILK_MAX_SAMPLES=32\nMILK_MAX_CAPTURES_PER_RUN=16\nMILK_MAX_CAPTURE_SAMPLES=100000\nMILK_MAX_TOTAL_CAPTURE_SAMPLES=4000000\nMILK_MAX_SPECTRUM_POINTS=8193\n# Used only by compose.https.yaml. Point this host's DNS at your server first.\nMILK_DOMAIN=api.example.com\n",
+   "secret_hits": [
+    "API_KEY=T2sosUWyimPbR-k-cT9Vs4gNz3OWr8Q_lT-VMgq8B8E"
+   ]
+  },
+  "/home/azureuser/webapp_scc/webapp_scc/.env": {
+   "length": 130,
+   "content": "PROMPT> ### /home/azureuser/webapp_scc/webapp_scc/.env\ncat: /home/azureuser/webapp_scc/webapp_scc/.env: No such file or directory\n",
+   "secret_hits": []
+  },
+  "/home/azureuser/webapp_onnx/webapp_onnx/.env": {
+   "length": 134,
+   "content": "PROMPT> ### /home/azureuser/webapp_onnx/webapp_onnx/.env\ncat: /home/azureuser/webapp_onnx/webapp_onnx/.env: No such file or directory\n",
+   "secret_hits": []
+  },
+  "/home/azureuser/.aws/credentials": {
+   "length": 111,
+   "content": "\nPROMPT> ### /home/azureuser/.aws/credentials\ncat: /home/azureuser/.aws/credentials: No such file or directory\n",
+   "secret_hits": []
+  },
+  "/home/azureuser/.ssh/authorized_keys": {
+   "length": 3003,
+   "content": "PROMPT> ### /home/azureuser/.ssh/authorized_keys\nssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQCqu6GmrmhbmPaXkG0+MI7TLQG4URqskYdMzOLq/h0Vhewm8QyYFn4lyLHUdB+nK+7tcHuoUPxJzk4eSoHIRhQYOlAz/jgs1QFXewPYXPnuGEe+nrlwD9j+dKqAi4Q4GcqC4fOQqw0rN9E7/ijQeHNM/gOSsoHsljqguPKoOcLtc2hkZ9Y5d8ua3xs+bPEdavf753FjNur14PxDHsKjIA38ETGtjTCnXzknmESzdgK9GbRMaFRy0lSZncs2Pn6y+QGSIHTWdN3Pei1y7AYYdwZQ4pQlEH4+bvmyHmAGKA7CPkWSKspRxpD+fl/be4Pme8fUAbz9hsGF0103fuyKKxytDuTBPTNd+oJUeLMfu25Ew5Xg0JsU1AoAt3SRgv867/yWIXWqSKDwnwE/4A+fVTdKYFdofztv9tio6MATNSeBRnu+0vd3sas2TGBIlryzr/57JrrA/2FRcZDqZhCtdKdkO2a6ErZFruCVWWb0YcGlbHu3mVRZCA9LXWYSsDast0k= generated-by-azure\nssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDoOJlAYEa1ZiHgtOb10jG8n7pERMo4QftmRS4UG/Z6McZMh0Qej6d74krN7zlBKEAZR22/d0ApjXgkzNMZyZBig9Aklw0RMKi9WlvlIBQysjEQExDdyULijxEJ3oANHSKBJ0B+2Rh+AceJEDgnFFCvQ6fI539vyA/RzMYXxilMt12Bq/oiYU+U2LZaFofJv4DejNvntMNwvxnpU1gw5Bxb3gbGLzsLcCjeO5HIRx9vyDtjXTtJunUsrZKKK/F/d1q2v/H206OPEqAaSm+1JHXGJpyOmIhlPsoBqnpnGRu0MZhyF8WIGk51i+VCLB1e9pD2/42R8N+wu3pU5i7GsItuzx2QLLjSTiSadHKZpp/iv8saN6S7ilt7sZ8xupTrSZWl4KV8IO8XLOQGBs2sP8Ecqb2ZgDAoNIwt9rEdMMYXjfKW4V3q/fMreKIYJh8v5HpclPHVVTJlsKJyDmPKZxrbf+JPV+SI3KbECGvtUZerHQ5Z08Kz2sh6ClAkukb0RQU= generated-by-azure\nssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQC8l73eToOjotr98npZiDvyfU5rdJUBbjsJVsLXGj1nYhsVP7+nZ4b5x6aBodE/304NY/uJBr2NrsOMlJaKDR6+8IxkAa6YrD1WHQxIDjW2BF3tj/yZ8hjwjJqU4Q8adKqsJ+5aK+IPXDwP5IJQpNqnWvWXxj03DCA5nnUq/vG83FPKM14VMRJ0oR90K27utikLD8+C6llNOktrgiAvhffkKcindfIbKCF9K/r7d58xK8O9g3xFIKkss+YR2F9JsfVXIsnVcBw9zCYni02Uv1GY2r337d3kKQzYJEBE+4cFozapNQJv6ojcbhkKo+JP3deOLFnI3l4c1/5ErU8rQ7j9twu0qpFUZZxHm+lGrb5Az9YNw2gk//vk7zHkiB3uVDh4ZeazcFFEdgKxq/Xdj45ZfprlaL8i5GKKZAeJxqlBYCInA17OQA7DP/erLKJ90WU3bGWbtfHgg99lQDwXP7UFagq9DiJyz43sn11TCO8GqBt0uZY/IDbXwO06bak+prU= generated-by-azure\nssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDR3gjLJX9vyE3RPXpmmFL2ifRj3jtiUmR+2ilzFaYffn28KOJ6fMkMyMCf9F8AWg4cG/pUl/at6lElFk0Q9G2umpSRMO0SEnlELGHUQYgETCFwaQo9CQJNi8Mk+hYNTLkhOhuyyNcC1I3HvE1w6BevA2+nJKezvBweiRUDfm0JC0Tg6sn+aB5wcrtyzXH2d3tEFfD6vROy8I63hlQtpflB62k8NVzoNPDegSoEbCB6rmKY3zJTkoDYfaHzVcT5eX6GswYIjxqMOTKMiJiBnPN+QYFFMRqOtdIzCWLTNaFV+jhVLwQLCvenNkRXfUPcPxu2jXUrDv8XZD3QA6xLFteNiv/F7CRZq4KRCqi35Vk1MCPW1vtRHZJaWyq7swHX2e+mobhuKAzqt+mBV+0V/BnjtEo1jcbf3WXpDLxE0VOcTlvejUI3NqheKoxO8R7N9Nomt5RBscH5wzj5yVitsFunoWzydTvfTyxBHc7r0P0a1Hbf86GaI1BVvMIZ4fGXIU0= generated-by-azure\nssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDAaxbOc7FomYgEZk6FJtx5WY90sfQITOLvCbRPkz4wMkzdAi6A5qXTPQRiS+wQzj5Jn1Q/E5mgUw1v50+kLbLs1Rm5EdLh1GcTaFp3qyZFTuT7gEYRHTWoejn2LVWQtqEZ23E54QatIN4tu8tYmpyBXn9pmqDlzud23IddaM9S6w0NNDurEy2qsybu6SWC6nvkzY37+RW178oQTuCv4mbDncFJklK4628kW014kKSej9jO3YIResuokhUoCnFGu23B6agudh70oxLG/9JZrL8mT8FjGb+oTVpIZEkx02OR/i33U3CcZJSXUV7/YRLOsjfL53QC1/lBKcvlPRKmNz+mHrx8sXrjJCBNBDlhkvPiek3pVYjru9YiNrOp1FO5tXhP9Z5yRs/hItolcqoyrcHlsdlYGC0cPM5dejcEHNJD/oKH/dsV0nBgFTmFMbBFW7iK1Uq5QQXOBut3v1M90bt68yUG8hNw3wge1susJ4aPwuCWoocvdHkIX0RPp0O8cRU= generated-by-azure\nssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOBob6/sG1eIrbY7rcbM4+QCCprCqN1jRo+1tOY1m3Hp artex-i24586\n",
+   "secret_hits": []
+  },
+  "/root/.aws/credentials": {
+   "length": 90,
+   "content": "PROMPT> ### /root/.aws/credentials\ncat: /root/.aws/credentials: No such file or directory\n",
+   "secret_hits": []
+  },
+  "/home/azureuser/hrms-v2/frontend/.env": {
+   "length": 195,
+   "content": "PROMPT> ### /home/azureuser/hrms-v2/frontend/.env\nPORT=6010\n\n#REACT_APP_BASE_URL=/api\n#REACT_APP_BASE_URL=https://hrms-v2.infyulabs.com\n\nREACT_APP_MAPS_CO_API_KEY=69eb4eed138cf453098986elo60550e\n",
+   "secret_hits": [
+    "API_KEY=69eb4eed138cf453098986elo60550e"
+   ]
+  },
+  "/home/azureuser/promptgpt/promptgpt_backend/.env": {
+   "length": 1100,
+   "content": "PROMPT> ### /home/azureuser/promptgpt/promptgpt_backend/.env\nPORT=6018\nAZURE_OPENAI_API_KEY=G87LaqXQNgabgiivarTGVJMD3laBbfs1nAXBhC5VN27eiNgQFEF7JQQJ99BIAC77bzfXJ3w3AAABACOGdW7E\nAZURE_OPENAI_BASE_URL=https://infyulabsllm.openai.azure.com/openai/v1/\nAZURE_OPENAI_MODEL=gpt-4.1\nMAX_TOKENS=150\nMAX_HISTORY_MESSAGES=8\n\n\nRAG_ENABLED=true\nRAG_TOP_K=4\nRAG_MAX_CONTEXT_CHARS=6000\nRAG_CHUNK_SIZE=900\nRAG_CHUNK_OVERLAP=120\n\n\nMONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/?authSource=admin\nMONGODB_DB_NAME=promptgpt\n#MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/promptgpt?authSource=admin\nMONGODB_KNOWLEDGE_COLLECTION=knowledge_chunks\n\n# Azure: embedding *deployment* name (often not the same as the public model name)\nAZURE_EMBEDDING_DEPLOYMENT=text-embedding-3-small\n# RAG /ask tuning\nRAG_MONGO_TOP_K=5\nRAG_MONGO_MIN_SIMILARITY=0.22\nRAG_MONGO_MAX_DOCS_SCAN=20000\nRAG_MONGO_CURSOR_BATCH=500\nRAG_ASK_MAX_TOKENS=512\nRAG_INGEST_EMBED_BATCH=16\n\n# Example pricing controls (USD per 1K tokens). Update to your actual pricing.\nPROMPT_COST_PER_1K=0.01\nCOMPLETION_COST_PER_1K=0.03\n",
+   "secret_hits": [
+    "AZURE_OPENAI_API_KEY=G87LaqXQNgabgiivarTGVJMD3laBbfs1nAXBhC5VN27eiNgQFEF7JQQJ99BIAC77bzfXJ3w3AAABACOGdW7E",
+    "MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/?authSource=admin",
+    "MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/promptgpt?authSource=admin"
+   ]
+  }
+ },
  "logins": [
   {
    "status": "HTTP/1.1 200 OK",
