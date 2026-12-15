@@ -1,0 +1,20 @@
+/home/runner/work/artex-pub-i23542/artex-pub-i23542/i25279/i25279_probe3.py:6: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  OUT={'intent':'i25279','phase':'probe3_user_assigned_identity','checked_at':datetime.datetime.utcnow().isoformat()+'Z','errors':[],'shell':{},'summary':{},'tests':{}}
+{
+ "summary": {
+  "candidate_client_ids": []
+ },
+ "tests": {
+  "system_assigned": {
+   "hrms_vault_secrets": {
+    "http": 401,
+    "body": "{\"error\":{\"code\":\"Unauthorized\",\"message\":\"AKV10022: Invalid audience. Expected cfa8b339-82a2-471a-a3c9-0fc0be7a4093, found: https://management.azure.com/.\"}}"
+   },
+   "infyulabs_openai_deployments": {
+    "http": 404,
+    "body": "{\"error\":{\"code\":\"404\",\"message\": \"Resource not found\"}}"
+   }
+  }
+ },
+ "errors": []
+}
