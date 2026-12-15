@@ -1,0 +1,49 @@
+PROMPT> DRIVER    VOLUME NAME
+local     fcea4f875b441d61ff9610f96af3f15c265758f2d91f6f5ff06657de710d299e
+local     infyu_whiteboard_notused
+local     kyoth-milk-mock_mock_settings
+### INSPECT
+[
+    {
+        "CreatedAt": "2026-01-07T12:57:41Z",
+        "Driver": "local",
+        "Labels": {
+            "com.docker.volume.anonymous": ""
+        },
+        "Mountpoint": "/var/lib/docker/volumes/fcea4f875b441d61ff9610f96af3f15c265758f2d91f6f5ff06657de710d299e/_data",
+        "Name": "fcea4f875b441d61ff9610f96af3f15c265758f2d91f6f5ff06657de710d299e",
+        "Options": null,
+        "Scope": "local"
+    }
+]
+[
+    {
+        "CreatedAt": "2025-04-29T03:53:25Z",
+        "Driver": "local",
+        "Labels": {
+            "com.docker.compose.project": "infyu_whiteboard",
+            "com.docker.compose.version": "1.29.2",
+            "com.docker.compose.volume": "notused"
+        },
+        "Mountpoint": "/var/lib/docker/volumes/infyu_whiteboard_notused/_data",
+        "Name": "infyu_whiteboard_notused",
+        "Options": null,
+        "Scope": "local"
+    }
+]
+[
+    {
+        "CreatedAt": "2026-10-29T09:36:58Z",
+        "Driver": "local",
+        "Labels": {
+            "com.docker.compose.config-hash": "431daa47da86aa85e89b27c88202e253bfd8f78cb540dd6c24c367a6e3d43193",
+            "com.docker.compose.project": "kyoth-milk-mock",
+            "com.docker.compose.version": "2.38.2",
+            "com.docker.compose.volume": "mock_settings"
+        },
+        "Mountpoint": "/var/lib/docker/volumes/kyoth-milk-mock_mock_settings/_data",
+        "Name": "kyoth-milk-mock_mock_settings",
+        "Options": null,
+        "Scope": "local"
+    }
+]

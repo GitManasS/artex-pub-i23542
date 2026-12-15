@@ -1,0 +1,57 @@
+PROMPT> === 7e1cf4dbbb89 /hrms-backend-container
+[]
+
+=== b0a0c3eaa25a /hrms-backend-staging-container
+[]
+
+=== e40679bfea75 /data-visualiser-backend-container-production
+[]
+
+=== 0f94ca3e70da /s3-model-push
+[]
+
+=== 4df1526d1bba /data-visualiser-frontend-container-production
+[]
+
+=== 1bdced8b9d21 /kyoth-milk-mock-milk-mock-api-1
+[{"Type":"volume","Name":"kyoth-milk-mock_mock_settings","Source":"/var/lib/docker/volumes/kyoth-milk-mock_mock_settings/_data","Destination":"/service/data","Driver":"local","Mode":"rw","RW":true,"Propagation":""}]
+
+=== ca8b0d0546b0 /data-visualiser-backend-container-staging
+[]
+
+=== 3e7f1cedf19a /airflow-dags-sleek-airflow-1
+[{"Type":"bind","Source":"/home/azureuser/Airflow-Dags/airflow","Destination":"/opt/airflow","Mode":"rw","RW":true,"Propagation":"rprivate"}]
+
+=== 6fba9677dff5 /hrms-backend-container-old-key
+[]
+
+=== 9d2dbaed5a17 /hrms-backend-staging-container-old-key
+[]
+
+=== 10e75f339329 /hrms-frontend-container
+[]
+
+=== 0386110a7d75 /hrms-frontend-staging-container
+[]
+
+=== 560a578fe15f /infyutrack-backend-container
+[]
+
+=== c1c853e0da69 /infyutrack-frontend-container
+[]
+
+=== 576935f0dbe6 /infyutrack-redis
+[{"Type":"volume","Name":"fcea4f875b441d61ff9610f96af3f15c265758f2d91f6f5ff06657de710d299e","Source":"/var/lib/docker/volumes/fcea4f875b441d61ff9610f96af3f15c265758f2d91f6f5ff06657de710d299e/_data","Destination":"/data","Driver":"local","Mode":"","RW":true,"Propagation":""}]
+
+=== cb82c2d25cf8 /hbbs
+[{"Type":"bind","Source":"/home/azureuser/RustDesk/rustdesk-server/hbbs","Destination":"/root","Mode":"rw","RW":true,"Propagation":"rprivate"}]
+
+=== 58cefc756c4b /hbbr
+[{"Type":"bind","Source":"/home/azureuser/RustDesk/rustdesk-server/hbbr","Destination":"/root","Mode":"rw","RW":true,"Propagation":"rprivate"}]
+
+=== 93dc905e3639 /tpcheck-ml-container
+[]
+
+=== aa9fbaf41e33 /excalidraw
+[{"Type":"bind","Source":"/home/azureuser/WhiteBoard/InfyU_Whiteboard/package.json","Destination":"/opt/node_app/package.json","Mode":"rw","RW":true,"Propagation":"rprivate"},{"Type":"bind","Source":"/home/azureuser/WhiteBoard/InfyU_Whiteboard/yarn.lock","Destination":"/opt/node_app/yarn.lock","Mode":"rw","RW":true,"Propagation":"rprivate"},{"Type":"bind","Source":"/home/azureuser/WhiteBoard/InfyU_Whiteboard","Destination":"/opt/node_app/app","Mode":"delegated","RW":true,"Propagation":"rprivate"},{"Type":"volume","Name":"infyu_whiteboard_notused","Source":"/var/lib/docker/volumes/infyu_whiteboard_notused/_data","Destination":"/opt/node_app/app/node_modules","Driver":"local","Mode":"rw","RW":true,"Propagation":""}]
+

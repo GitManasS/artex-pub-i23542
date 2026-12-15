@@ -1,0 +1,42 @@
+7e1cf4dbbb89 hrms-backend-container hrms-backend Up 15 hours
+b0a0c3eaa25a hrms-backend-staging-container hrms-backend-staging Up 15 hours
+e40679bfea75 data-visualiser-backend-container-production data-visualiser-backend-image-production Up 15 hours
+0f94ca3e70da s3-model-push infyus3modelpush-uploader Up 20 hours
+4df1526d1bba data-visualiser-frontend-container-production data-visualiser-frontend-image-production Restarting (0) 55 seconds ago
+1bdced8b9d21 kyoth-milk-mock-milk-mock-api-1 kyoth-milk-mock-milk-mock-api Up 2 weeks
+ca8b0d0546b0 data-visualiser-backend-container-staging data-visualiser-backend-image-staging Up 15 hours
+3e7f1cedf19a airflow-dags-sleek-airflow-1 sleek-airflow:latest Up 5 months
+6fba9677dff5 hrms-backend-container-old-key hrms-backend Exited (1) 15 hours ago
+9d2dbaed5a17 hrms-backend-staging-container-old-key hrms-backend-staging Exited (1) 15 hours ago
+10e75f339329 hrms-frontend-container hrms-frontend Up 6 months
+0386110a7d75 hrms-frontend-staging-container hrms-frontend-staging Up 6 months
+560a578fe15f infyutrack-backend-container infyutrack-backend-image Up 15 hours
+c1c853e0da69 infyutrack-frontend-container infyutrack-frontend-image Up 8 months
+576935f0dbe6 infyutrack-redis redis:alpine Up 11 months
+cb82c2d25cf8 hbbs rustdesk/rustdesk-server:latest Up 3 weeks
+58cefc756c4b hbbr rustdesk/rustdesk-server:latest Up 11 months
+93dc905e3639 tpcheck-ml-container tpcheck-ml-image Up 11 months
+aa9fbaf41e33 excalidraw infyu_whiteboard_excalidraw Up 11 months
+### IMAGES
+sha256:09ade395714c62ae3f4cc57e9840beb2794701a1f3889cec2540b47bec076e04 data-visualiser-backend-image-production:latest 1.51GB 19 hours ago
+sha256:ac0b9ce72b5b8fed0a4e57cf8b08f7e9ef27ebf6b01b2391a03b020c03c9909e data-visualiser-frontend-image-production:latest 1.16GB 26 hours ago
+sha256:59830117358b03c3d1d22fdc9f7f3c9ed3b018303d3eff07030ccf2a1acdf3ac kyoth-milk-mock-milk-mock-api:latest 343MB 6 weeks ago
+sha256:b92841763c5c2140a20eeb2a44e94ebb0e80fd51d9d6b5895ea72fa999525d68 alpine:latest 8.42MB 7 weeks ago
+sha256:c4f3a1dea6ce07c440b0239b0271d9ad5ae5ad5824bfe9465752c2329f6e82e9 data-visualiser-backend-image-staging:latest 1.52GB 2 months ago
+sha256:a530dbc136dfd6a4e2164d3e323e6616439e79b9ac791d33f09be7319b6c841a sleek-airflow:latest 2.29GB 5 months ago
+sha256:7b3ab4ec692c07c744dd268a390d49be8770004509c118d678572d0c6ff3c8d7 hrms-backend:latest 357MB 6 months ago
+sha256:d5b5ec2ad0bd64ef3946f627633461537cfa2d9a53c9cbe1ce05fc939d68cd17 hrms-backend-staging:latest 357MB 6 months ago
+sha256:48573ba48f602d2dc4d4c4b864982fcff8edd6fd9ecbf8c647fde3833af1e6ea hrms-frontend:latest 848MB 6 months ago
+sha256:0d41694da84e832c2fc0c32170362162f79a8b414693f74511b2bf474149478d hrms-frontend-staging:latest 848MB 6 months ago
+sha256:d03645a31d2c6d09143f1906fe0cc27c888bbe2954007c77a9fcee7a1e83070f infyutrack-backend-image:latest 875MB 7 months ago
+sha256:730b6b798ff1acab0676229dfe5d82ffa871daa7c66f24ce20049cd3de794c56 infyutrack-frontend-image:latest 69.5MB 8 months ago
+sha256:87eb6f673bbde64c2b88885555deac84a57af19f958ca73373c7f023191bc04c data-visualiser-frontend-image-staging:latest 1.78GB 10 months ago
+sha256:778c3ea605c2c786ad6f7b9efe50c065903b1b4c7a4f5b2c6d76507b01402470 redis:alpine 94.7MB 13 months ago
+sha256:30b68f0a62b81c76abc544fff93e9663363ed3ac4af6fb89e1b66a16e667d93d tpcheck-ml-image:latest 1.34GB 15 months ago
+sha256:d849701f93b0904291c389f337bc9108ca3322baa90ee804952e7704d8e999ab infyus3modelpush-uploader:latest 143MB 15 months ago
+sha256:d849701f93b0904291c389f337bc9108ca3322baa90ee804952e7704d8e999ab infyus3modelpush_uploader:latest 143MB 15 months ago
+sha256:284fb81d1dc3395e26fa59c702b25ff04eab4973a5510b1c71315cacff2c286d ml_moisture:latest 1.37GB 15 months ago
+sha256:4c4e1379eabaf7f69515442ea22cf047447909f19139a7e0eb7799aaabf4d48a infyu_db_backup_backup:latest 629MB 17 months ago
+sha256:071e46a4b224a8223264de2a6c183d0b395ebd547e0b8c99e2ee0005f0e56fde infyzer-ml:latest 1.3GB 17 months ago
+sha256:d16fa2fc4139b654cf219ba1a1ea835b3352d81f1534f52a9cc7b049902f886f infyu_whiteboard_excalidraw:latest 94.8MB 19 months ago
+sha256:9227b43758be86f5b77a951f2d9cca6d887779e801c992ad6592617046897c26 rustdesk/rustdesk-server:latest 12.8MB 22 months ago

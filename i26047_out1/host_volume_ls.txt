@@ -1,0 +1,14 @@
+PROMPT> ##### VOLUME /var/lib/docker/volumes/fcea4f875b441d61ff9610f96af3f15c265758f2d91f6f5ff06657de710d299e/_data
+total 26624
+drwxr-xr-x 2  999 azureuser     4096 Dec 15 07:28 .
+drwx-----x 3 root root          4096 Jan  7  2026 ..
+-rw------- 1  999 azureuser 27251913 Dec 15 07:28 dump.rdb
+##### VOLUME /var/lib/docker/volumes/infyu_whiteboard_notused/_data
+total 8
+drwxr-xr-x 2 root root 4096 Apr 29  2025 .
+drwx-----x 3 root root 4096 Apr 29  2025 ..
+##### VOLUME /var/lib/docker/volumes/kyoth-milk-mock_mock_settings/_data
+total 12
+drwxr-xr-x 2 10001 10001 4096 Nov 27 20:19 .
+drwx-----x 3 root  root  4096 Oct 29 09:36 ..
+-rw------- 1 10001 10001  248 Nov 27 20:19 config.json
