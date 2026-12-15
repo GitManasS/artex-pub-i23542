@@ -1,0 +1,40 @@
+{
+ "commands": [
+  [
+   "docker_ps_images",
+   "docker ps -a --format '{{.ID}} {{.Names}} {{.Image}} {{.Status}}' 2>&1; echo '### IMAGES'; docker images --no-trunc --format '{{.ID}} {{.Repository}}:{{.Tag}} {{.Size}} {{.CreatedSince}}' 2>&1"
+  ],
+  [
+   "docker_history_all",
+   "for i in $(docker images -q | sort -u); do echo \"===== IMAGE $i $(docker image inspect -f '{{index .RepoTags 0}}' $i 2>/dev/null) =====\"; timeout 35 docker history --no-trunc \"$i\" 2>&1 | grep -inE 'sk-ant|anthropic|AKIA|AIza|claude|bedrock|vertex|azure|PRIVATE KEY|\\.env|secret|api[_-]?key|ENV |COPY|ADD ' | cut -c1-400 | head -25; done"
+  ],
+  [
+   "docker_volumes",
+   "docker volume ls 2>&1; echo '### INSPECT'; for v in $(docker volume ls -q); do docker volume inspect \"$v\" 2>&1; done | head -c 60000"
+  ],
+  [
+   "docker_mounts",
+   "for c in $(docker ps -aq); do echo \"=== $c $(docker inspect -f '{{.Name}}' $c 2>/dev/null)\"; docker inspect -f '{{json .Mounts}}' $c 2>&1 | head -c 3500; echo; done"
+  ],
+  [
+   "volume_ls",
+   "timeout 110 bash -c 'for m in $(docker volume inspect -f \"{{.Mountpoint}}\" $(docker volume ls -q) 2>/dev/null); do echo \"##### VOLUME $m\"; ls -la \"$m\" 2>&1 | head -25; done'"
+  ],
+  [
+   "compose_residue_list",
+   "find /home /opt /srv /root /var/www -xdev -type f \\( -iname 'docker-compose*.yml' -o -iname 'docker-compose*.yaml' -o -iname '*stack*.yml' -o -iname 'docker-config.json' -o -iname '*.bak' -o -iname '*.zip' -o -iname '*.tar.gz' -o -iname '*.tgz' -o -iname '*.tar' \\) -printf '%s %p\\n' 2>/dev/null | sort -k2 | head -300"
+  ],
+  [
+   "compose_config_grep",
+   "timeout 110 bash -c 'find /home /opt /srv /root /var/www -xdev -type f \\( -iname 'docker-compose*.yml' -o -iname 'docker-compose*.yaml' -o -iname '*stack*.yml' -o -iname 'docker-config.json' -o -iname '*.bak' \\) -size -10M 2>/dev/null | while read f; do echo \"--- $f\"; grep -IaoE \"sk-ant-[A-Za-z0-9_-]{10,}|AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z_-]{35}|BEGIN [A-Z ]*PRIVATE KEY|service_account|client_email|private_key_id|ANTHROPIC_API_KEY|AZURE_OPENAI_API_KEY|OPENAI_API_KEY|AWS_SECRET_ACCESS_KEY|AWS_S3_SECRETKEY|[Cc]laude|[Bb]edrock|[Vv]ertex|[Aa]nthropic\" \"$f\" 2>/dev/null | sort -u | head -12; done | head -c 60000'"
+  ],
+  [
+   "source_config_grep",
+   "timeout 110 bash -c 'find /home /opt /srv /root /var/www -xdev -type f \\( -iname \"*.json\" -o -iname \"*.yml\" -o -iname \"*.yaml\" -o -iname \"*.ini\" -o -iname \"*.conf\" -o -iname \"*.config\" \\) -size -5M 2>/dev/null | grep -vE \"/node_modules/|/venv/|/site-packages/|/\\.git/\" | head -400 | while read f; do H=$(grep -IaoE \"sk-ant-[A-Za-z0-9_-]{10,}|AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z_-]{35}|BEGIN [A-Z ]*PRIVATE KEY|service_account|client_email|private_key_id|ANTHROPIC_API_KEY|AZURE_OPENAI_API_KEY|OPENAI_API_KEY|AWS_SECRET_ACCESS_KEY|AWS_S3_SECRETKEY|[Cc]laude|[Bb]edrock|[Vv]ertex|[Aa]nthropic\" \"$f\" 2>/dev/null | sort -u | head -8); [ -n \"$H\" ] && { echo \"--- $f\"; echo \"$H\"; }; done | head -c 60000'"
+  ],
+  [
+   "archives_grep",
+   "timeout 110 bash -c 'find /home /opt /srv /root /var/www -xdev -type f \\( -iname '*.zip' -o -iname '*.tar.gz' -o -iname '*.tgz' \\) -size -30M 2>/dev/null | head -40 | while read f; do echo \"=== ARCHIVE $f\"; case \"$f\" in *.zip) unzip -p \"$f\";; *) tar -xOzf \"$f\";; esac | grep -aoE \"sk-ant-[A-Za-z0-9_-]{10,}|AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z_-]{35}|BEGIN [A-Z ]*PRIVATE KEY|service_account|client_email|private_key_id|ANTHROPIC_API_KEY|AZURE_OPENAI_API_KEY|OPENAI_API_KEY|AWS_SECRET_ACCESS_KEY|AWS_S3_SECRETKEY|[Cc]laude|[Bb]edrock|[Vv]ertex|[Aa]nthropic\" 2>/dev/null | sort -u | head -20; done | head -c 40000'"
+  ]
+ ]
+}
