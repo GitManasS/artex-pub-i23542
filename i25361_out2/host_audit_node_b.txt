@@ -1,0 +1,289 @@
+PROMPT> ##### /home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/routes/uploads.ts:11:router.post('/presign', async (req: Request, res: Response) => {
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/routes/uploads.ts:64:router.post('/confirm', async (req: Request, res: Response) => {
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/routes/auth.ts:16:// router.post('/login', async (req: Request, res: Response) => {
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/routes/auth.ts:83:// router.post('/farmerdetail', authenticate, async (req: AuthRequest, res: Response) => {
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/routes/auth.ts:228:router.post('/login', async (req: Request, res: Response) => {
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/routes/auth.ts:332:router.post('/farmerdetail', authenticate, async (req: AuthRequest, res: Response) => {
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/routes/sessions.ts:38:router.post('/', authenticate, async (req: AuthRequest, res: Response) => {
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/routes/sessions.ts:158:router.get('/', async (req: Request, res: Response) => {
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/routes/sessions.ts:311:router.get('/:session_id', async (req: Request, res: Response) => {
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/routes/sessions.ts:339:router.get('/:session_id/media-urls', async (req: Request, res: Response) => {
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/routes/sessions.ts:423:router.get('/:session_id/download-zip', async (req: Request, res: Response) => {
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/routes/sessions.ts:527:router.get('/:session_id/download-image/:type/:index', async (req: Request, res: Response) => {
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/routes/sessions.ts:596:router.patch('/:session_id/annotated', async (req: Request, res: Response) => {
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/routes/sessions.ts:635:router.patch('/:session_id/delete', async (req: Request, res: Response) => {
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/routes/sessions.ts:666:router.post('/bulk-download', async (req: Request, res: Response) => {
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/routes/users.ts:11:router.post('/', async (req: Request, res: Response) => {
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/routes/users.ts:68:router.post('/login', async (req: Request, res: Response) => {
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/routes/users.ts:163:router.get('/', async (req: Request, res: Response) => {
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/routes/users.ts:182:router.get('/:userid', async (req: Request, res: Response) => {
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/routes/users.ts:209:router.patch('/:userid/delete', async (req: Request, res: Response) => {
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/routes/users.ts:256:router.get('/:userid/sessions', async (req: Request, res: Response) => {
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/index.ts:13:app.use(cors());
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/index.ts:14:app.use(express.json());
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/index.ts:15:app.use(express.urlencoded({ extended: true }));
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/index.ts:18:app.use((req, res, next) => {
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/index.ts:24:app.get('/health', (req: Request, res: Response) => {
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/index.ts:29:app.use('/', authRouter); // Login and farmerdetail endpoints
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/index.ts:30:app.use('/sessions', sessionsRouter);
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/index.ts:31:app.use('/uploads', uploadsRouter);
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/index.ts:32:app.use('/users', usersRouter);
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/index.ts:35:app.use((req: Request, res: Response) => {
+-- sinks --
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/routes/auth.ts:2:// import jwt, { SignOptions } from 'jsonwebtoken';
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/routes/auth.ts:214:import jwt, { SignOptions } from 'jsonwebtoken';
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/middleware/auth.ts:2:import jwt from 'jsonwebtoken';
+/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/src/middleware/auth.ts:46:    const decoded = jwt.verify(token, config.jwtSecret) as {
+##### /home/azureuser/cattle-trait-client/Cow-traits-client-backend
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/app.js:20:app.use(
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/app.js:25:app.use(
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/app.js:31:app.use(compression());
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/app.js:32:app.use(express.json({ limit: '2mb' }));
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/app.js:33:app.use(express.urlencoded({ extended: true, limit: '2mb' }));
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/app.js:34:app.use(mongoSanitize());
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/app.js:37:  app.use(
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/app.js:44:app.use(
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/app.js:49:app.use(`${config.apiPrefix}/docs`, swaggerUi.serve, swaggerUi.setup(swaggerSpec));
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/app.js:50:app.get(`${config.apiPrefix}/docs.json`, (req, res) => res.json(swaggerSpec));
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/app.js:52:app.use(config.apiPrefix, apiLimiter);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/app.js:53:app.use(config.apiPrefix, routes);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/app.js:55:app.get('/', (req, res) => {
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/app.js:64:app.use(notFoundHandler);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/app.js:65:app.use(errorHandler);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/auth.routes.js:8:router.post('/login', authLimiter, validate(loginSchema), authController.login);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/auth.routes.js:9:router.post('/refresh', authLimiter, validate(refreshSchema), authController.refresh);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/auth.routes.js:10:router.post('/logout', authenticate, authController.logout);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/auth.routes.js:11:router.get('/me', authenticate, authController.me);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/index.js:13:router.get('/health', (req, res) => {
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/index.js:21:router.use('/auth', authRoutes);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/index.js:22:router.use('/users', userRoutes);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/index.js:23:router.use('/client', clientRoutes);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/index.js:24:router.use('/farmers', farmerRoutes);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/index.js:25:router.use('/predictions', predictionRoutes);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/index.js:26:router.use('/mobile', mobileRoutes);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/index.js:27:router.use('/search', searchRoutes);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/index.js:28:router.use('/weight', weightRoutes);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/farmer.routes.js:9:router.use(authenticate, authorize(USER_ROLES.ADMIN, USER_ROLES.CLIENT));
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/farmer.routes.js:11:router.post('/', validate(farmerSchema), farmerController.create);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/farmer.routes.js:12:router.get('/', farmerController.list);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/farmer.routes.js:13:router.get('/:id', farmerController.getById);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/farmer.routes.js:14:router.put('/:id', validate(updateFarmerSchema), farmerController.update);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/farmer.routes.js:15:router.delete('/:id', farmerController.remove);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/mobile.routes.js:51:router.use(authenticate, authorize(USER_ROLES.ADMIN, USER_ROLES.CLIENT));
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/mobile.routes.js:53:router.get(
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/mobile.routes.js:59:router.post(
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/mobile.routes.js:66:router.post(
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/mobile.routes.js:72:router.post(
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/mobile.routes.js:79:router.post('/bulk-sync', mobileController.bulkSync);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/mobile.routes.js:80:router.post('/sync', uploadMeasureSync, mobileController.syncBatch);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/mobile.routes.js:81:router.post('/results', mobileController.saveResults);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/mobile.routes.js:83:router.post('/sessions/:id/form', uploadSessionForm, mobileController.uploadForm);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/mobile.routes.js:85:router.get('/session/:id', mobileController.getSession);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/mobile.routes.js:86:router.get('/history', validate(sessionQuerySchema, 'query'), mobileController.history);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/mobile.routes.js:87:router.get('/history/:sessionId', mobileController.historySession);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/mobile.routes.js:88:router.get('/profile', mobileController.profile);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/user.routes.js:14:router.use(authenticate, authorize(USER_ROLES.ADMIN));
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/user.routes.js:16:router.post('/register', validate(registerUserSchema), userController.register);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/user.routes.js:17:router.get('/', userController.list);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/user.routes.js:18:router.get('/:id', userController.getById);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/user.routes.js:19:router.put('/:id', validate(updateUserSchema), userController.update);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/user.routes.js:20:router.delete('/:id', userController.remove);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/user.routes.js:21:router.patch('/status', validate(userStatusSchema), userController.updateStatus);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/user.routes.js:22:router.patch('/:id/reset-password', validate(resetPasswordSchema), userController.resetPassword);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/search.routes.js:9:router.use(authenticate, authorize(USER_ROLES.ADMIN, USER_ROLES.CLIENT));
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/search.routes.js:15:router.get('/', validate(sessionQuerySchema, 'query'), predictionController.list);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/client.routes.js:8:router.use(authenticate, authorize(USER_ROLES.CLIENT, USER_ROLES.ADMIN));
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/client.routes.js:10:router.get('/dashboard', clientController.dashboard);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/client.routes.js:11:router.get('/profile', clientController.profile);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/prediction.routes.js:16:router.use(authenticate, authorize(USER_ROLES.ADMIN, USER_ROLES.CLIENT));
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/prediction.routes.js:18:router.get('/dashboard/stats', predictionController.dashboard);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/prediction.routes.js:19:router.get(
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/prediction.routes.js:24:router.get('/', validate(sessionQuerySchema, 'query'), predictionController.list);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/prediction.routes.js:25:router.get('/:id', predictionController.getById);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/prediction.routes.js:26:router.get('/:id/report', predictionController.downloadReport);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/prediction.routes.js:27:router.get('/:id/images-zip', predictionController.downloadSessionImagesZip);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/prediction.routes.js:28:router.get('/:id/images/:type', predictionController.downloadSessionImage);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/prediction.routes.js:29:router.post(
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/prediction.routes.js:35:router.patch(
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/prediction.routes.js:45:router.post(
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/routes/prediction.routes.js:51:router.delete('/:id', authorize(USER_ROLES.ADMIN), predictionController.remove);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/bow-weight/weight.routes.js:177:router.post('/auth/login', authLimiter, validate(loginSchema), login);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/bow-weight/weight.routes.js:178:router.post('/auth/refresh', authLimiter, validate(refreshSchema), refresh);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/bow-weight/weight.routes.js:179:router.post('/auth/logout', authenticateWeight, logout);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/bow-weight/weight.routes.js:180:router.get('/auth/me', authenticateWeight, me);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/bow-weight/weight.routes.js:182:router.get('/dashboard', authenticateWeight, dashboard);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/bow-weight/weight.routes.js:183:router.get('/history', authenticateWeight, validate(listQuerySchema, 'query'), history);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/bow-weight/weight.routes.js:184:router.get('/history/:sessionId', authenticateWeight, historySession);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/bow-weight/weight.routes.js:185:router.get('/consignments', authenticateWeight, validate(listQuerySchema, 'query'), listConsignments);
+-- sinks --
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/utils/token.js:1:const jwt = require('jsonwebtoken');
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/utils/token.js:15:const verifyAccessToken = (token) => jwt.verify(token, config.jwt.accessSecret);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/utils/token.js:17:const verifyRefreshToken = (token) => jwt.verify(token, config.jwt.refreshSecret);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/services/MLService.js:163:      const response = await axios.post(url, form, {
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/services/StorageService.js:369:        const response = await axios.get(pathOrUrl, {
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/middleware/upload.js:2:const multer = require('multer');
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/middleware/upload.js:11:const storage = multer.memoryStorage();
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/middleware/upload.js:21:const upload = multer({
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/middleware/upload.js:43:  if (err instanceof multer.MulterError) {
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/middleware/upload.js:104:const formUpload = multer({
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/middleware/upload.js:131:  const handler = multer({
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/middleware/upload.js:141:    if (err instanceof multer.MulterError) {
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/bow-weight/authMiddleware.js:1:const jwt = require('jsonwebtoken');
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/bow-weight/authMiddleware.js:18:    decoded = jwt.verify(token, config.jwt.accessSecret);
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/bow-weight/weight.routes.js:50:const multer = require('multer');
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/bow-weight/weight.routes.js:65:const upload = multer({
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/bow-weight/weight.routes.js:66:  storage: multer.memoryStorage(),
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/bow-weight/weight.routes.js:82:    if (err instanceof multer.MulterError) {
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/bow-weight/WeightAuthService.js:1:const jwt = require('jsonwebtoken');
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/bow-weight/WeightAuthService.js:73:    decoded = jwt.verify(refreshToken, config.jwt.refreshSecret);
+##### /home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/app.js:17:app.use(helmet());
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/app.js:18:app.use(cors({ origin: process.env.FRONTEND_URL || 'http://4.240.92.88:6024', credentials: true }));
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/app.js:19:app.use(morgan('dev'));
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/app.js:20:app.use(express.json({ limit: '10mb' }));
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/app.js:21:app.use(express.urlencoded({ extended: true, limit: '10mb' }));
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/app.js:28:app.use('/api', limiter);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/app.js:30:app.get('/api/health', (_req, res) => {
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/app.js:34:app.use('/api/auth', authRoutes);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/app.js:35:app.use('/api/uploads', uploadRoutes);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/app.js:36:app.use('/api/sync-logs', syncRoutes);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/app.js:37:app.use('/api/versions', versionRoutes);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/app.js:38:app.use('/api/archives', archiveRoutes);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/app.js:39:app.use('/api/admin', adminRoutes);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/app.js:40:app.use('/api/agent', agentRoutes);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/app.js:42:app.use(notFound);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/app.js:43:app.use(errorHandler);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/adminRoutes.js:16:router.use(protect, authorize('admin'));
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/adminRoutes.js:18:router.get('/dashboard', getDashboard);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/adminRoutes.js:19:router.get('/users', getUsers);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/adminRoutes.js:20:router.get('/users/:userId', getUserDetails);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/adminRoutes.js:21:router.patch('/users/:userId/role', updateUserRole);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/adminRoutes.js:22:router.get('/uploads', getUploads);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/adminRoutes.js:23:router.get('/sync-logs', getSyncLogs);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/adminRoutes.js:24:router.get('/versions', getVersions);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/adminRoutes.js:25:router.get('/archives', getArchives);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/uploadRoutes.js:19:router.use(protect);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/uploadRoutes.js:21:router.get('/dashboard', getDashboard);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/uploadRoutes.js:22:router.post('/folder', uploadMiddleware.array('files'), handleMulterError, uploadMetadataValidation, runValidation, uploadFolder);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/uploadRoutes.js:23:router.get('/', getUploads);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/uploadRoutes.js:24:router.get('/:id', getUpload);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/uploadRoutes.js:25:router.get('/:id/manifest', getLatestManifest);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/uploadRoutes.js:26:router.post('/:id/check-changes', checkChanges);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/uploadRoutes.js:27:router.post('/:id/skipped', reportSkippedSync);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/uploadRoutes.js:28:router.patch('/:id/auto-sync', toggleAutoSync);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/uploadRoutes.js:29:router.post('/:id/sync', uploadMiddleware.array('files'), handleMulterError, manualSync);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/archiveRoutes.js:7:router.use(protect);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/archiveRoutes.js:8:router.get('/', getArchives);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/archiveRoutes.js:9:router.post('/:id/restore', requestRestore);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/versionRoutes.js:13:router.use(protect);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/versionRoutes.js:14:router.get('/', getAllUserVersions);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/versionRoutes.js:15:router.get('/:uploadId', getVersions);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/versionRoutes.js:16:router.get('/:uploadId/compare', compareVersions);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/versionRoutes.js:17:router.post('/:uploadId/restore/:versionNumber', restoreVersion);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/versionRoutes.js:18:router.get('/:uploadId/download', getDownloadUrl);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/agentRoutes.js:20:router.use(protect);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/agentRoutes.js:22:router.post('/devices/register', registerDevice);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/agentRoutes.js:23:router.get('/devices', getDevices);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/agentRoutes.js:24:router.delete('/devices/:deviceId', revokeDevice);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/agentRoutes.js:25:router.post('/link', linkFolder);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/agentRoutes.js:26:router.delete('/link/:uploadId', unlinkFolder);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/agentRoutes.js:27:router.get('/links', getLinks);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/agentRoutes.js:28:router.post('/heartbeat', heartbeat);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/agentRoutes.js:29:router.get('/installer/info', getInstallerInfo);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/agentRoutes.js:30:router.get('/installer/download', downloadInstaller);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/agentRoutes.js:32:router.get('/uploads/:id/manifest', getLatestManifest);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/agentRoutes.js:33:router.post('/uploads/:id/check-changes', checkChanges);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/agentRoutes.js:34:router.post('/uploads/:id/skipped', reportSkippedSync);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/syncRoutes.js:7:router.use(protect);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/syncRoutes.js:8:router.get('/', getSyncLogs);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/syncRoutes.js:9:router.get('/:id', getSyncLog);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/authRoutes.js:21:router.post('/register', registerValidation, runValidation, register);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/authRoutes.js:22:router.post('/login', loginValidation, runValidation, login);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/authRoutes.js:23:router.post('/forgot-password', forgotPasswordValidation, runValidation, forgotPassword);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/authRoutes.js:24:router.post('/reset-password/:token', resetPassword);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/authRoutes.js:25:router.get('/profile', protect, getProfile);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/routes/authRoutes.js:26:router.put('/settings', protect, settingsValidation, runValidation, updateSettings);
+-- sinks --
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/utils/hash.js:11:  const data = fs.readFileSync(filePath);
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/services/authService.js:1:import jwt from 'jsonwebtoken';
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/controllers/agentController.js:136:    res.sendFile(installer.filePath, { dotfiles: 'deny' }, (err) => {
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/middleware/upload.js:4:import multer from 'multer';
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/middleware/upload.js:15:const storage = multer.diskStorage({
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/middleware/upload.js:55:export const uploadMiddleware = multer({
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/middleware/upload.js:62:  if (err instanceof multer.MulterError) {
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/middleware/auth.js:1:import jwt from 'jsonwebtoken';
+/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/src/middleware/auth.js:17:    const decoded = jwt.verify(token, process.env.JWT_SECRET);
+##### /home/azureuser/Milk_API_Updated_29Oct2026/milk_api
+-- sinks --
+/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/.venv/lib/python3.12/site-packages/pip/_vendor/urllib3/contrib/emscripten/emscripten_fetch_worker.js:70:      const response = await fetch(event.data.url, event.data.fetchParams);
+##### /home/azureuser/combined-client-webapp/backend
+/home/azureuser/combined-client-webapp/backend/src/routes/client.js:9:router.use(authRequired, clientOnly);
+/home/azureuser/combined-client-webapp/backend/src/routes/client.js:11:router.get("/dashboard", (req, res) => {
+/home/azureuser/combined-client-webapp/backend/src/routes/client.js:41:router.get("/devices", (req, res) => {
+/home/azureuser/combined-client-webapp/backend/src/routes/client.js:61:router.get("/overview", async (req, res) => {
+/home/azureuser/combined-client-webapp/backend/src/routes/client.js:70:router.get("/readings/:deviceCode", async (req, res) => {
+/home/azureuser/combined-client-webapp/backend/src/routes/auth.js:51:router.post("/login", (req, res) => {
+/home/azureuser/combined-client-webapp/backend/src/routes/auth.js:82:router.get("/me", require("../middleware/auth").authRequired, (req, res) => {
+/home/azureuser/combined-client-webapp/backend/src/routes/admin.js:16:router.use(authRequired, adminOnly);
+/home/azureuser/combined-client-webapp/backend/src/routes/admin.js:67:router.get("/dashboard", (req, res) => {
+/home/azureuser/combined-client-webapp/backend/src/routes/admin.js:71:router.get("/overview", async (req, res) => {
+/home/azureuser/combined-client-webapp/backend/src/routes/admin.js:82:router.get("/devices", (req, res) => {
+/home/azureuser/combined-client-webapp/backend/src/routes/admin.js:95:router.post("/devices", (req, res) => {
+/home/azureuser/combined-client-webapp/backend/src/routes/admin.js:126:router.patch("/devices/:id", (req, res) => {
+/home/azureuser/combined-client-webapp/backend/src/routes/admin.js:151:router.get("/clients", (req, res) => {
+/home/azureuser/combined-client-webapp/backend/src/routes/admin.js:155:router.get("/clients/:id", (req, res) => {
+/home/azureuser/combined-client-webapp/backend/src/routes/admin.js:163:router.post("/clients", (req, res) => {
+/home/azureuser/combined-client-webapp/backend/src/routes/admin.js:207:router.put("/clients/:id", (req, res) => {
+/home/azureuser/combined-client-webapp/backend/src/routes/admin.js:267:router.delete("/clients/:id", (req, res) => {
+/home/azureuser/combined-client-webapp/backend/src/routes/admin.js:325:router.get("/readings", async (req, res) => {
+/home/azureuser/combined-client-webapp/backend/src/routes/admin.js:337:router.get("/clients/:id/overview", async (req, res) => {
+/home/azureuser/combined-client-webapp/backend/src/routes/admin.js:358:router.get("/clients/:id/readings/:deviceCode", async (req, res) => {
+/home/azureuser/combined-client-webapp/backend/src/server.js:19:app.use(cors({ origin: true, credentials: true }));
+/home/azureuser/combined-client-webapp/backend/src/server.js:20:app.use(express.json({ limit: "2mb" }));
+/home/azureuser/combined-client-webapp/backend/src/server.js:22:app.get("/api/health", (req, res) => {
+/home/azureuser/combined-client-webapp/backend/src/server.js:34:app.use("/api/auth", authRoutes);
+/home/azureuser/combined-client-webapp/backend/src/server.js:35:app.use("/api/admin", adminRoutes);
+/home/azureuser/combined-client-webapp/backend/src/server.js:36:app.use("/api/client", clientRoutes);
+/home/azureuser/combined-client-webapp/backend/src/server.js:38:app.use((err, req, res, next) => {
+-- sinks --
+/home/azureuser/combined-client-webapp/backend/src/services/overviewService.js:18:  const saved = JSON.parse(fs.readFileSync(CACHE_FILE, "utf8"));
+/home/azureuser/combined-client-webapp/backend/src/services/overviewService.js:30:      fs.writeFileSync(CACHE_FILE, JSON.stringify(Object.fromEntries(cache)));
+/home/azureuser/combined-client-webapp/backend/src/services/syncStore.js:38:      const saved = JSON.parse(fs.readFileSync(file, "utf8"));
+/home/azureuser/combined-client-webapp/backend/src/services/syncStore.js:55:    fs.writeFileSync(
+/home/azureuser/combined-client-webapp/backend/src/services/tpcheckService.js:89:    const res = await fetch(url);
+/home/azureuser/combined-client-webapp/backend/src/services/tpcheckService.js:107:  const res = await fetch(`${TPCHECK_API_BASE}/api/mobile-auth/login`, {
+/home/azureuser/combined-client-webapp/backend/src/services/tpcheckService.js:134:  const res = await fetch(url, {
+/home/azureuser/combined-client-webapp/backend/src/services/alcoholService.js:115:    const res = await fetch(url);
+/home/azureuser/combined-client-webapp/backend/src/services/alcoholService.js:143:  const res = await fetch(url);
+/home/azureuser/combined-client-webapp/backend/src/services/grainService.js:71:  const res = await fetch(`${GRAIN_API_BASE}/api/client-grainspectra/login`, {
+/home/azureuser/combined-client-webapp/backend/src/services/grainService.js:85:  const res = await fetch(url, {
+/home/azureuser/combined-client-webapp/backend/src/services/grainService.js:158:  const res = await fetch(url, {
+/home/azureuser/combined-client-webapp/backend/src/routes/auth.js:3:const jwt = require("jsonwebtoken");
+/home/azureuser/combined-client-webapp/backend/src/db.js:71:  return JSON.parse(fs.readFileSync(dbPath, "utf8"));
+/home/azureuser/combined-client-webapp/backend/src/db.js:75:  fs.writeFileSync(dbPath, JSON.stringify(state, null, 2), "utf8");
+/home/azureuser/combined-client-webapp/backend/src/middleware/auth.js:1:const jwt = require("jsonwebtoken");
+/home/azureuser/combined-client-webapp/backend/src/middleware/auth.js:10:    const payload = jwt.verify(token, process.env.JWT_SECRET || "dev_secret");
+##### /home/azureuser/grain-client-webapp-v2/backend
+/home/azureuser/grain-client-webapp-v2/backend/src/routes/index.js:11:router.post('/auth/login', auth.login);
+/home/azureuser/grain-client-webapp-v2/backend/src/routes/index.js:12:router.get('/auth/me', requireAuth, auth.me);
+/home/azureuser/grain-client-webapp-v2/backend/src/routes/index.js:14:router.get('/dashboard', requireAuth, dashboard.summary);
+/home/azureuser/grain-client-webapp-v2/backend/src/routes/index.js:16:router.get('/clients', requireAuth, requireAdmin, clients.list);
+/home/azureuser/grain-client-webapp-v2/backend/src/routes/index.js:17:router.post('/clients', requireAuth, requireAdmin, clients.create);
+/home/azureuser/grain-client-webapp-v2/backend/src/routes/index.js:18:router.put('/clients/:id', requireAuth, requireAdmin, clients.update);
+/home/azureuser/grain-client-webapp-v2/backend/src/routes/index.js:19:router.patch('/clients/:id/password', requireAuth, requireAdmin, clients.resetPassword);
+/home/azureuser/grain-client-webapp-v2/backend/src/routes/index.js:21:router.get('/consignments', requireAuth, consignments.list);
+/home/azureuser/grain-client-webapp-v2/backend/src/routes/index.js:22:router.get('/consignments/:consignmentId/download', requireAuth, consignments.download);
+/home/azureuser/grain-client-webapp-v2/backend/src/routes/index.js:23:router.get('/consignments/:consignmentId', requireAuth, consignments.detail);
+/home/azureuser/grain-client-webapp-v2/backend/src/routes/index.js:24:router.delete('/consignments/:consignmentId', requireAuth, requireAdmin, consignments.remove);
+/home/azureuser/grain-client-webapp-v2/backend/src/routes/index.js:26:router.get('/settings/:userId', requireAuth, requireAdmin, settings.getForUser);
+/home/azureuser/grain-client-webapp-v2/backend/src/routes/index.js:27:router.put('/settings/:userId', requireAuth, requireAdmin, settings.saveForUser);
+/home/azureuser/grain-client-webapp-v2/backend/server.js:20:app.use(
+/home/azureuser/grain-client-webapp-v2/backend/server.js:26:app.use(express.json({ limit: '2mb' }));
+/home/azureuser/grain-client-webapp-v2/backend/server.js:28:app.get('/api/health', (_req, res) => {
+/home/azureuser/grain-client-webapp-v2/backend/server.js:32:app.use('/api', routes);
+/home/azureuser/grain-client-webapp-v2/backend/server.js:34:app.use((err, _req, res, _next) => {
+-- sinks --
+/home/azureuser/grain-client-webapp-v2/backend/src/controllers/auth.controller.js:2:const jwt = require('jsonwebtoken');
+/home/azureuser/grain-client-webapp-v2/backend/src/middleware/auth.js:1:const jwt = require('jsonwebtoken');
+/home/azureuser/grain-client-webapp-v2/backend/src/middleware/auth.js:12:    const payload = jwt.verify(token, process.env.JWT_SECRET);

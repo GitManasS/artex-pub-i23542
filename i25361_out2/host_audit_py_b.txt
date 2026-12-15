@@ -1,0 +1,174 @@
+PROMPT> ##### /home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy
+/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/api/app_v2.py:27:app = FastAPI(title="GrainSpectra API", version="3.1.0",
+/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/api/app_v2.py:81:@app.get("/health")
+/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/api/app_v2.py:86:@app.get("/capabilities")
+/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/api/app_v2.py:106:@app.get("/metadata")
+/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/api/app_v2.py:111:@app.post("/predict", response_model=PredictResponse)
+-- sinks --
+/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/upgrade_mustard_v28.py:72:meta = json.load(open("models/model_metadata.json"))
+/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/upgrade_mustard_v28.py:91:json.dump(meta, open("models/model_metadata.json", "w"), indent=2)
+/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/train_v25_grades.py:16:meta=json.load(open("models/model_metadata.json")); meta["version"]="2.7.0"
+/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/train_v25_grades.py:49:json.dump(meta,open("models/model_metadata.json","w"),indent=2)
+/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/train_v31_promote.py:20:meta=json.load(open("models/model_metadata.json")); meta["version"]="3.1.0"
+/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/train_v31_promote.py:31:json.dump(meta,open("models/model_metadata.json","w"),indent=2)
+/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/grainspectra/predict_v2.py:57:    with open(_MODELS_DIR / "model_metadata.json") as f:
+/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/train_v2.py:118:    with open(out / "model_metadata.json", "w") as f:
+/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/train_v23_extras.py:22:meta=json.load(open("models/model_metadata.json")); meta["version"]="2.3.0"
+/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/train_v23_extras.py:77:json.dump(meta,open("models/model_metadata.json","w"),indent=2)
+/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/examples/client_example.py:31:    r = requests.post(f"{base_url}/predict", json=req, timeout=10)
+##### /home/azureuser/grainspectra_jowar_model/grainspectra_deploy
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/api/app_v2.py:33:app = FastAPI(title="GrainSpectra API", version=VERSION,
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/api/app_v2.py:106:@app.get("/health")
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/api/app_v2.py:111:@app.get("/capabilities")
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/api/app_v2.py:146:@app.get("/metadata")
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/api/app_v2.py:151:@app.post("/predict", response_model=PredictResponse)
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/examples/mustard_highgain_bundle/mustard_highgain_standalone.py:184:    app = FastAPI(title="GrainSpectra mustard high-gain standalone", version="3.3.0")
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/examples/mustard_highgain_bundle/mustard_highgain_standalone.py:190:    @app.get("/health")
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/examples/mustard_highgain_bundle/mustard_highgain_standalone.py:194:    @app.post("/predict_mustard")
+-- sinks --
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/train_v33_highgain.py:110:meta = json.load(open("models/model_metadata.json"))
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/train_v33_highgain.py:140:    shutil.copy(src, "models/gain_transfer_R.npy")
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/train_v33_highgain.py:165:json.dump(meta, open("models/model_metadata.json", "w"), indent=2)
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/upgrade_mustard_v28.py:72:meta = json.load(open("models/model_metadata.json"))
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/upgrade_mustard_v28.py:91:json.dump(meta, open("models/model_metadata.json", "w"), indent=2)
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/train_v25_grades.py:16:meta=json.load(open("models/model_metadata.json")); meta["version"]="2.7.0"
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/train_v25_grades.py:60:json.dump(meta,open("models/model_metadata.json","w"),indent=2)
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/train_v31_promote.py:40:meta=json.load(open("models/model_metadata.json")); meta["version"]="3.1.0"
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/train_v31_promote.py:52:json.dump(meta,open("models/model_metadata.json","w"),indent=2)
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/grainspectra/predict_v2.py:95:    with open(_MODELS_DIR / "model_metadata.json") as f:
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/train_v2.py:118:    with open(out / "model_metadata.json", "w") as f:
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/train_v23_extras.py:22:meta=json.load(open("models/model_metadata.json")); meta["version"]="2.3.0"
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/train_v23_extras.py:77:json.dump(meta,open("models/model_metadata.json","w"),indent=2)
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/examples/mustard_highgain_bundle/mustard_highgain_standalone.py:213:        req = json.load(open(a.file))
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/examples/mustard_moisture_hg_standalone.py:73:    req = json.load(open(path))
+/home/azureuser/grainspectra_jowar_model/grainspectra_deploy/examples/client_example.py:31:    r = requests.post(f"{base_url}/predict", json=req, timeout=10)
+##### /home/azureuser/Mustard Oil Model/grainspectra_mustard_deploy/grainspectra_mustard_deploy
+/home/azureuser/Mustard Oil Model/grainspectra_mustard_deploy/grainspectra_mustard_deploy/api/app_v2.py:33:app = FastAPI(title="GrainSpectra Mustard API", version=VERSION,
+/home/azureuser/Mustard Oil Model/grainspectra_mustard_deploy/grainspectra_mustard_deploy/api/app_v2.py:108:@app.get("/health")
+/home/azureuser/Mustard Oil Model/grainspectra_mustard_deploy/grainspectra_mustard_deploy/api/app_v2.py:113:@app.get("/capabilities")
+/home/azureuser/Mustard Oil Model/grainspectra_mustard_deploy/grainspectra_mustard_deploy/api/app_v2.py:148:@app.get("/metadata")
+/home/azureuser/Mustard Oil Model/grainspectra_mustard_deploy/grainspectra_mustard_deploy/api/app_v2.py:153:@app.post("/predict", response_model=PredictResponse)
+-- sinks --
+/home/azureuser/Mustard Oil Model/grainspectra_mustard_deploy/grainspectra_mustard_deploy/grainspectra/predict_v2.py:96:    with open(_MODELS_DIR / "model_metadata.json") as f:
+/home/azureuser/Mustard Oil Model/grainspectra_mustard_deploy/grainspectra_mustard_deploy/examples/client_example.py:6:import urllib.error
+/home/azureuser/Mustard Oil Model/grainspectra_mustard_deploy/grainspectra_mustard_deploy/examples/client_example.py:7:import urllib.request
+/home/azureuser/Mustard Oil Model/grainspectra_mustard_deploy/grainspectra_mustard_deploy/examples/client_example.py:15:    req = urllib.request.Request(BASE + "/predict", data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
+/home/azureuser/Mustard Oil Model/grainspectra_mustard_deploy/grainspectra_mustard_deploy/examples/client_example.py:17:        with urllib.request.urlopen(req) as r:
+/home/azureuser/Mustard Oil Model/grainspectra_mustard_deploy/grainspectra_mustard_deploy/examples/client_example.py:19:    except urllib.error.HTTPError as e:
+##### /home/azureuser/client-side-grain-wheat_rice_latest/client_site_api-56a1ee02/client_site_api
+/home/azureuser/client-side-grain-wheat_rice_latest/client_site_api-56a1ee02/client_site_api/client_api.py:121:app = FastAPI(title="GrainSpectra Client-Site API", version=VERSION,
+/home/azureuser/client-side-grain-wheat_rice_latest/client_site_api-56a1ee02/client_site_api/client_api.py:125:@app.get("/health")
+/home/azureuser/client-side-grain-wheat_rice_latest/client_site_api-56a1ee02/client_site_api/client_api.py:131:@app.get("/devices")
+/home/azureuser/client-side-grain-wheat_rice_latest/client_site_api-56a1ee02/client_site_api/client_api.py:141:@app.get("/capabilities")
+/home/azureuser/client-side-grain-wheat_rice_latest/client_site_api-56a1ee02/client_site_api/client_api.py:148:@app.post("/predict")
+-- sinks --
+/home/azureuser/client-side-grain-wheat_rice_latest/client_site_api-56a1ee02/client_site_api/enroll_device.py:56:    reg = json.load(open(BASE / "registry.json"))
+/home/azureuser/client-side-grain-wheat_rice_latest/client_site_api-56a1ee02/client_site_api/enroll_device.py:58:    xl = pd.ExcelFile(a.pairs)
+/home/azureuser/client-side-grain-wheat_rice_latest/client_site_api-56a1ee02/client_site_api/enroll_device.py:92:    meta = json.load(open(BASE / "metadata.json"))
+/home/azureuser/client-side-grain-wheat_rice_latest/client_site_api-56a1ee02/client_site_api/enroll_device.py:123:               "method": "subtract-D-in-preprocessed-space"}, open(BASE / f"{map_id}.meta.json", "w"), indent=2)
+/home/azureuser/client-side-grain-wheat_rice_latest/client_site_api-56a1ee02/client_site_api/enroll_device.py:139:    json.dump(reg, open(BASE / "registry.json", "w"), indent=2)
+/home/azureuser/client-side-grain-wheat_rice_latest/client_site_api-56a1ee02/client_site_api/client_api.py:33:REG = json.load(open(BASE / "registry.json"))
+/home/azureuser/client-side-grain-wheat_rice_latest/client_site_api-56a1ee02/client_site_api/client_api.py:34:META = json.load(open(BASE / "metadata.json"))
+/home/azureuser/client-side-grain-wheat_rice_latest/client_site_api-56a1ee02/client_site_api/client_api.py:56:                       json.load(open(BASE / f"{mid}.meta.json")) if (BASE / f"{mid}.meta.json").exists() else {})
+##### /home/azureuser/Infyzer_ML/demo-server/demo
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/views.py:33:        app.add_url_rule(
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/views.py:50:    #: ``add_url_rule`` by default.
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/views.py:55:    #: ``add_url_rule`` by default.
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/views.py:160:        app.add_url_rule(
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/sessions.py:136:        app = Flask(__name__)
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/sansio/scaffold.py:338:        rule and options. Calls :meth:`add_url_rule`, which has more
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/sansio/scaffold.py:362:            self.add_url_rule(rule, endpoint, f, **options)
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/sansio/scaffold.py:368:    def add_url_rule(
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/sansio/scaffold.py:391:            app.add_url_rule("/", view_func=index)
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/sansio/scaffold.py:411:            app.add_url_rule("/", endpoint="index")
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/sansio/scaffold.py:439:        :meth:`add_url_rule`.
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/sansio/scaffold.py:443:            app.add_url_rule("/ex", endpoint="example")
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/sansio/blueprints.py:87:    def add_url_rule(
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/sansio/blueprints.py:110:        self.app.add_url_rule(
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/sansio/blueprints.py:324:            state.add_url_rule(
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/sansio/blueprints.py:413:    def add_url_rule(
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/sansio/blueprints.py:421:        """Register a URL rule with the blueprint. See :meth:`.Flask.add_url_rule` for
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/sansio/blueprints.py:434:            lambda s: s.add_url_rule(
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/sansio/app.py:76:        app = Flask(__name__)
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/sansio/app.py:93:            app = Flask('yourapplication')
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/sansio/app.py:94:            app = Flask(__name__.split('.')[0])
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/sansio/app.py:254:    #: :meth:`add_url_rule`.  Defaults to :class:`werkzeug.routing.Rule`.
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/sansio/app.py:403:        #:    app = Flask(__name__)
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/sansio/app.py:605:    def add_url_rule(
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/app.py:79:class Flask(App):
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/app.py:96:        app = Flask(__name__)
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/app.py:113:            app = Flask('yourapplication')
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/app.py:114:            app = Flask(__name__.split('.')[0])
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/flask/app.py:266:            self.add_url_rule(
+/home/azureuser/Infyzer_ML/demo-server/demo/app.py:33:app = Flask(__name__)
+-- sinks --
+/home/azureuser/Infyzer_ML/demo-server/demo/kiwi_prediction.py:16:    # filename=open(r'C:/Users/shive/OneDrive/Desktop/Mango Classification UV/1/mango1592931075388.txt')
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/cachecontrol/adapter.py:19:    from pip._vendor.urllib3 import HTTPResponse
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/cachecontrol/heuristics.py:13:    from pip._vendor.urllib3 import HTTPResponse
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/cachecontrol/filewrapper.py:7:from tempfile import NamedTemporaryFile
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/cachecontrol/filewrapper.py:37:        self.__buf = NamedTemporaryFile("rb+", delete=True)
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/cachecontrol/filewrapper.py:113:            # urllib executes this read to toss the CRLF at the end
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/cachecontrol/controller.py:28:    from pip._vendor.urllib3 import HTTPResponse
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/cachecontrol/controller.py:228:        #       urllib3 response object. This may not be best since we
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/cachecontrol/caches/file_cache.py:8:import tempfile
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/cachecontrol/caches/file_cache.py:68:            with open(name, "rb") as fh:
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/cachecontrol/caches/file_cache.py:90:            (fd, name) = tempfile.mkstemp(dir=dirname)
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/cachecontrol/caches/file_cache.py:102:                os.remove(name)
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/cachecontrol/caches/file_cache.py:126:            return open(name, "rb")
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/cachecontrol/serialize.py:11:from pip._vendor.urllib3 import HTTPResponse
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/cachecontrol/serialize.py:89:        """Verify our vary headers match and construct a real urllib3
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/pkg_resources/__init__.py:65:import tempfile
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/pkg_resources/__init__.py:440:            with open(plist, 'rb') as fh:
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/pkg_resources/__init__.py:1714:            exec(code, namespace, namespace)
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/pkg_resources/__init__.py:1725:            exec(script_code, namespace, namespace)
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/pkg_resources/__init__.py:1883:        return open(self._fn(self.module_path, resource_name), 'rb')
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/pkg_resources/__init__.py:1886:        with open(path, 'rb') as stream:
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/pkg_resources/__init__.py:1939:        with zipfile.ZipFile(path) as zfile:
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/pkg_resources/__init__.py:2043:                '"os.rename" and "os.unlink" are not supported on this platform'
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/pkg_resources/__init__.py:2098:        with open(file_path, 'rb') as f:
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/pkg_resources/__init__.py:2173:        with open(self.path, encoding='utf-8', errors="replace") as f:
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/pkg_resources/__init__.py:3551:        return tempfile.mkstemp(*args, **kw)
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/pkg_resources/__init__.py:3580:        with open(file, "r", encoding="utf-8") as f:
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/pkg_resources/__init__.py:3601:        with open(file, "r", encoding=fallback_encoding) as f:
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/truststore/_api.py:39:    # urllib3 holds on to its own reference of ssl.SSLContext
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/truststore/_api.py:42:        import pip._vendor.urllib3.util.ssl_ as urllib3_ssl
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/truststore/_api.py:44:        setattr(urllib3_ssl, "SSLContext", SSLContext)
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/truststore/_api.py:70:        import pip._vendor.urllib3.util.ssl_ as urllib3_ssl
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/truststore/_api.py:72:        urllib3_ssl.SSLContext = _original_SSLContext
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/pygments/formatters/__init__.py:91:    this method is equivalent to running ``eval()`` on the input file. The formatter is
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/pygments/formatters/__init__.py:102:        with open(filename, 'rb') as f:
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/pygments/formatters/__init__.py:103:            exec(f.read(), custom_namespace)
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/pygments/unistring.py:115:    with open(__file__, encoding='utf-8') as fp:
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/pygments/unistring.py:139:    with open(__file__, 'w', encoding='utf-8') as fp:
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/pygments/lexers/__init__.py:153:        with open(filename, 'rb') as f:
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/pygments/lexers/__init__.py:154:            exec(f.read(), custom_namespace)
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/http2/connection.py:144:        # TODO SKIPPABLE_HEADERS from urllib3 are ignored.
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/http2/__init__.py:6:    "inject_into_urllib3",
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/http2/__init__.py:7:    "extract_from_urllib3",
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/http2/__init__.py:15:def inject_into_urllib3() -> None:
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/http2/__init__.py:20:            "urllib3 v2 supports h2 version 4.x.x, currently "
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/http2/__init__.py:22:            "See: https://github.com/urllib3/urllib3/issues/3290"
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/http2/__init__.py:26:    from .. import connection as urllib3_connection
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/http2/__init__.py:27:    from .. import util as urllib3_util
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/http2/__init__.py:29:    from ..util import ssl_ as urllib3_util_ssl
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/http2/__init__.py:33:    orig_HTTPSConnection = urllib3_connection.HTTPSConnection
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/http2/__init__.py:36:    urllib3_connection.HTTPSConnection = HTTP2Connection  # type: ignore[misc]
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/http2/__init__.py:39:    urllib3_util.ALPN_PROTOCOLS = ["h2"]
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/http2/__init__.py:40:    urllib3_util_ssl.ALPN_PROTOCOLS = ["h2"]
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/http2/__init__.py:43:def extract_from_urllib3() -> None:
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/http2/__init__.py:44:    from .. import connection as urllib3_connection
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/http2/__init__.py:45:    from .. import util as urllib3_util
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/http2/__init__.py:47:    from ..util import ssl_ as urllib3_util_ssl
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/http2/__init__.py:50:    urllib3_connection.HTTPSConnection = orig_HTTPSConnection  # type: ignore[misc]
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/http2/__init__.py:52:    urllib3_util.ALPN_PROTOCOLS = ["http/1.1"]
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/http2/__init__.py:53:    urllib3_util_ssl.ALPN_PROTOCOLS = ["http/1.1"]
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/poolmanager.py:8:from urllib.parse import urljoin
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/poolmanager.py:177:        :class:`urllib3.connectionpool.ConnectionPool` instances.
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/poolmanager.py:183:        from pip._vendor import urllib3
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/poolmanager.py:185:        http = urllib3.PoolManager(num_pools=2)
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/poolmanager.py:206:        # PoolManager handles redirects itself in PoolManager.urlopen().
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/poolmanager.py:251:        Create a new :class:`urllib3.connectionpool.ConnectionPool` based on host, port, scheme, and
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/poolmanager.py:298:        Get a :class:`urllib3.connectionpool.ConnectionPool` based on the host, port, and scheme.
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/poolmanager.py:301:        ``urllib3.connectionpool.port_by_scheme``. If ``pool_kwargs`` is
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/poolmanager.py:323:        Get a :class:`urllib3.connectionpool.ConnectionPool` based on the request context.
+/home/azureuser/Infyzer_ML/demo-server/demo/venv_v2/lib/python3.10/site-packages/pip/_vendor/urllib3/poolmanager.py:331:                "This will raise an error in urllib3 v3.0.",

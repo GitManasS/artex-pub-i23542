@@ -1,0 +1,47 @@
+PROMPT> ##### /home/azureuser/webapp_scc/webapp_scc
+/home/azureuser/webapp_scc/webapp_scc/app.py:200:app = Flask(__name__)
+-- sinks --
+##### /home/azureuser/webapp_onnx/webapp_onnx
+/home/azureuser/webapp_onnx/webapp_onnx/app.py:22:# app = Flask(__name__)
+/home/azureuser/webapp_onnx/webapp_onnx/app.py:264:app = Flask(__name__)
+-- sinks --
+/home/azureuser/webapp_onnx/webapp_onnx/eval_webapp_onnx.py:73:    r = requests.post(url, json=payload, timeout=timeout_s)
+/home/azureuser/webapp_onnx/webapp_onnx/app.py:58:#             with open(METADATA_PATH, 'r') as f:
+/home/azureuser/webapp_onnx/webapp_onnx/app.py:331:        with open(METADATA_PATH, "r") as f:
+##### /home/azureuser/Alcohol-Test
+/home/azureuser/Alcohol-Test/app.py:8:app = Flask(__name__)
+-- sinks --
+##### /home/azureuser/Alcohol-Test-UV-Version2/webapp
+/home/azureuser/Alcohol-Test-UV-Version2/webapp/validate_requirements.py:108:        app = Flask(__name__)
+/home/azureuser/Alcohol-Test-UV-Version2/webapp/app.py:32:app = Flask(__name__)
+-- sinks --
+/home/azureuser/Alcohol-Test-UV-Version2/webapp/advanced_spectral_predictor.py:296:        with open(filepath, 'wb') as f:
+/home/azureuser/Alcohol-Test-UV-Version2/webapp/advanced_spectral_predictor.py:303:        with open(filepath, 'rb') as f:
+/home/azureuser/Alcohol-Test-UV-Version2/webapp/advanced_spectral_predictor.py:304:            model_data = pickle.load(f)
+##### /home/azureuser/Alcohol-Test-UV-New
+/home/azureuser/Alcohol-Test-UV-New/api.py:49:app = Flask(__name__)
+-- sinks --
+/home/azureuser/Alcohol-Test-UV-New/ai_agent/diff_utils.py:13:    with open(file_path, "w", encoding="utf-8") as f:
+/home/azureuser/Alcohol-Test-UV-New/ai_agent/index_repo.py:18:                with open(path, "r", encoding="utf-8") as f:
+/home/azureuser/Alcohol-Test-UV-New/ai_agent/executor.py:14:        with open(file_path, "r", encoding="utf-8") as f:
+/home/azureuser/Alcohol-Test-UV-New/ai_agent/planner.py:20:    response = requests.post(
+/home/azureuser/Alcohol-Test-UV-New/ai_agent/validator.py:1:import subprocess
+/home/azureuser/Alcohol-Test-UV-New/ai_agent/validator.py:8:        result = subprocess.run(
+/home/azureuser/Alcohol-Test-UV-New/ai_agent/agent.py:12:    response = requests.post(
+/home/azureuser/Alcohol-Test-UV-New/tpcheck_new_svc/registry.py:25:    with open(MANIFEST_PATH, encoding="utf-8") as fh:
+/home/azureuser/Alcohol-Test-UV-New/tpcheck_new_svc/deliverable_snv_sg1.py:83:        with open(cfg_path, encoding="utf-8") as fh:
+/home/azureuser/Alcohol-Test-UV-New/tpcheck_new_svc/deliverable_snv_sg1.py:85:        with open(wld_path, encoding="utf-8") as fh:
+/home/azureuser/Alcohol-Test-UV-New/tpcheck_new_svc/no_oil_gate_core.py:92:        with open(refs_path, encoding="utf-8") as fh:
+/home/azureuser/Alcohol-Test-UV-New/tpcheck_new_svc/no_oil_gate_core.py:98:                with open(cfg_path, encoding="utf-8") as fh:
+/home/azureuser/Alcohol-Test-UV-New/models/tpcheck_new/no_oil_gate_v3/no_oil_gate.py:92:        with open(refs_path, encoding="utf-8") as fh:
+/home/azureuser/Alcohol-Test-UV-New/models/tpcheck_new/no_oil_gate_v3/no_oil_gate.py:98:                with open(cfg_path, encoding="utf-8") as fh:
+/home/azureuser/Alcohol-Test-UV-New/endpoints/temp_alcohol_endpoint.py:201:    with open(manifest_path, "r", encoding="utf-8") as fh:
+/home/azureuser/Alcohol-Test-UV-New/endpoints/temp_alcohol_endpoint.py:220:        with open(config_path, "r", encoding="utf-8") as fh:
+/home/azureuser/Alcohol-Test-UV-New/endpoints/alcohol_2.py:120:    with open(manifest_path, "r", encoding="utf-8") as fh:
+/home/azureuser/Alcohol-Test-UV-New/endpoints/alcohol_2.py:142:        with open(config_path, "r", encoding="utf-8") as fh:
+/home/azureuser/Alcohol-Test-UV-New/tpcheck_svc/deliverable_ab.py:68:        with open(refs_path, encoding="utf-8") as fh:
+/home/azureuser/Alcohol-Test-UV-New/tpcheck_svc/deliverable_ab.py:81:                with open(routing_path, encoding="utf-8") as fh:
+/home/azureuser/Alcohol-Test-UV-New/tpcheck_svc/deliverable_pooled.py:74:        with open(refs_path, encoding="utf-8") as fh:
+/home/azureuser/Alcohol-Test-UV-New/tpcheck_svc/deliverable_auto3.py:73:        with open(refs_path, encoding="utf-8") as fh:
+/home/azureuser/Alcohol-Test-UV-New/tpcheck_svc/registry.py:70:    with open(MANIFEST_PATH, encoding="utf-8") as fh:
+/home/azureuser/Alcohol-Test-UV-New/tpcheck_svc/deliverable_v2.py:48:        with open(refs_path, encoding="utf-8") as fh:

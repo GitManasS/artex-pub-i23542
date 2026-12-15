@@ -1,0 +1,211 @@
+PROMPT> ##### /home/azureuser/s3-upload-portal
+/home/azureuser/s3-upload-portal/server.js:33:app.use(cors());
+/home/azureuser/s3-upload-portal/server.js:34:app.use(express.json());
+/home/azureuser/s3-upload-portal/server.js:35:app.use(express.static('public'));
+/home/azureuser/s3-upload-portal/server.js:95:app.get('/', (req, res) => {
+/home/azureuser/s3-upload-portal/server.js:100:app.post('/api/upload', upload.single('file'), async (req, res) => {
+/home/azureuser/s3-upload-portal/server.js:136:app.post('/api/upload-multiple', upload.array('files', 10000), async (req, res) => {
+/home/azureuser/s3-upload-portal/server.js:194:app.get('/api/files', async (req, res) => {
+/home/azureuser/s3-upload-portal/server.js:217:app.get('/api/health', (req, res) => {
+/home/azureuser/s3-upload-portal/server.js:235:app.use((err, req, res, next) => {
+-- sinks --
+/home/azureuser/s3-upload-portal/server.js:4:const multer = require('multer');
+/home/azureuser/s3-upload-portal/server.js:37:// Configure multer for DISK storage (required for large files)
+/home/azureuser/s3-upload-portal/server.js:38:const storage = multer.diskStorage({
+/home/azureuser/s3-upload-portal/server.js:49:const upload = multer({ 
+/home/azureuser/s3-upload-portal/server.js:56:    const fileStream = fs.createReadStream(filePath);
+/home/azureuser/s3-upload-portal/server.js:87:            fs.unlinkSync(filePath);
+/home/azureuser/s3-upload-portal/server.js:96:    res.sendFile(path.join(__dirname, 'public', 'index.html'));
+/home/azureuser/s3-upload-portal/server.js:236:    if (err instanceof multer.MulterError) {
+##### /home/azureuser/InfyUS3ModelPush
+/home/azureuser/InfyUS3ModelPush/server.js:13:app.use(express.static('public'));
+/home/azureuser/InfyUS3ModelPush/server.js:42:app.post('/upload', checkAuth, upload.single('file'), async (req, res) => {
+/home/azureuser/InfyUS3ModelPush/server.js:127:app.post('/upload-multiple', checkAuth, upload.array('files', 50), async (req, res) => {
+-- sinks --
+/home/azureuser/InfyUS3ModelPush/server.js:2:const multer = require('multer');
+/home/azureuser/InfyUS3ModelPush/server.js:28:const storage = multer.memoryStorage();
+/home/azureuser/InfyUS3ModelPush/server.js:29:const upload = multer({ storage });
+##### /home/azureuser/hrms-v2/backend
+/home/azureuser/hrms-v2/backend/services/notificationService.js:11: * req.app.get("io")) and can be null (we degrade gracefully — DB write still happens).
+/home/azureuser/hrms-v2/backend/routes/preJoiningRoutes.js:7:router.get("/:token", c.preJoiningGet);
+/home/azureuser/hrms-v2/backend/routes/preJoiningRoutes.js:8:router.post("/:token/submit", c.preJoiningSubmit);
+/home/azureuser/hrms-v2/backend/routes/timesheetRoutes.js:95:router.post("/", authMiddleware, timesheetController.createTimesheet);
+/home/azureuser/hrms-v2/backend/routes/timesheetRoutes.js:96:router.post("/from-chat", authMiddleware, timesheetController.submitTimesheetFromChat);
+/home/azureuser/hrms-v2/backend/routes/timesheetRoutes.js:98:router.get("/", authMiddleware, timesheetController.getTimesheets);
+/home/azureuser/hrms-v2/backend/routes/timesheetRoutes.js:100:router.get(
+/home/azureuser/hrms-v2/backend/routes/timesheetRoutes.js:106:router.put(
+/home/azureuser/hrms-v2/backend/routes/timesheetRoutes.js:112:router.delete(
+/home/azureuser/hrms-v2/backend/routes/timesheetRoutes.js:118:router.get(
+/home/azureuser/hrms-v2/backend/routes/timesheetRoutes.js:125:router.post("/:id/approve", authMiddleware, timesheetController.approveTimesheet);
+/home/azureuser/hrms-v2/backend/routes/timesheetRoutes.js:126:router.post("/:id/reject", authMiddleware, timesheetController.rejectTimesheet);
+/home/azureuser/hrms-v2/backend/routes/timesheetRoutes.js:128:router.post("/:id/resubmit", authMiddleware, timesheetController.resubmitTimesheet);
+/home/azureuser/hrms-v2/backend/routes/timesheetRoutes.js:130:router.post("/:id/unlock", authMiddleware, timesheetController.unlockTimesheet);
+/home/azureuser/hrms-v2/backend/routes/timesheetRoutes.js:132:router.get("/weekly-totals", authMiddleware, timesheetController.weeklyTotals);
+/home/azureuser/hrms-v2/backend/routes/reportsRoutes.js:6:router.use(requireCritical());
+/home/azureuser/hrms-v2/backend/routes/reportsRoutes.js:8:router.get("/attendance-summary", c.attendanceSummary);
+/home/azureuser/hrms-v2/backend/routes/reportsRoutes.js:9:router.get("/attendance-weekly", requireRole("admin", "hr"), c.attendanceWeekly);
+/home/azureuser/hrms-v2/backend/routes/reportsRoutes.js:10:router.get("/leave-utilization", c.leaveUtilization);
+/home/azureuser/hrms-v2/backend/routes/reportsRoutes.js:11:router.get("/headcount", c.headcount);
+/home/azureuser/hrms-v2/backend/routes/reportsRoutes.js:12:router.get("/attrition", c.attrition);
+/home/azureuser/hrms-v2/backend/routes/reportsRoutes.js:13:router.get("/payroll-summary", requireRole("admin", "hr"), c.payrollSummary);
+/home/azureuser/hrms-v2/backend/routes/reportsRoutes.js:14:router.get("/expenses-by-category", c.expensesByCategory);
+/home/azureuser/hrms-v2/backend/routes/reportsRoutes.js:17:router.get("/schedules", c.listSchedules);
+/home/azureuser/hrms-v2/backend/routes/reportsRoutes.js:18:router.post("/schedules", requireRole("admin", "hr"), c.upsertSchedule);
+/home/azureuser/hrms-v2/backend/routes/reportsRoutes.js:19:router.delete("/schedules/:id", requireRole("admin", "hr"), c.deleteSchedule);
+/home/azureuser/hrms-v2/backend/routes/reportsRoutes.js:20:router.post("/schedules/:id/run-now", requireRole("admin", "hr"), c.runScheduleNow);
+/home/azureuser/hrms-v2/backend/routes/reportsRoutes.js:23:router.get("/:reportType/export", c.exportReport);
+/home/azureuser/hrms-v2/backend/routes/employeeRoutes.js:278:router.get("/logineduser/myprofile", employeeController.getProfile);
+/home/azureuser/hrms-v2/backend/routes/employeeRoutes.js:279:router.put("/myprofile/reset-password", employeeController.resetPassword);
+/home/azureuser/hrms-v2/backend/routes/employeeRoutes.js:280:router.get("/documents/getdocuments", employeeController.getEmployeeDocuments);
+/home/azureuser/hrms-v2/backend/routes/employeeRoutes.js:281:router.get("/all/managers", employeeController.getManagersByRole);
+/home/azureuser/hrms-v2/backend/routes/employeeRoutes.js:282:router.get("/all/admin", employeeController.getAdminByRole);
+/home/azureuser/hrms-v2/backend/routes/employeeRoutes.js:283:router.get("/all/storemanager", employeeController.getStoreManagerByRole);
+/home/azureuser/hrms-v2/backend/routes/employeeRoutes.js:284:router.get("/employees/:managerID", employeeController.getEmployeesByManager);
+/home/azureuser/hrms-v2/backend/routes/employeeRoutes.js:285:router.get("/leaves/remainingleaves", employeeController.getRemainingLeavesOfLoggedInUser);
+/home/azureuser/hrms-v2/backend/routes/employeeRoutes.js:287:router.put(
+/home/azureuser/hrms-v2/backend/routes/employeeRoutes.js:303:router.post(
+/home/azureuser/hrms-v2/backend/routes/employeeRoutes.js:320:router.get("/", requireCritical(), employeeController.getAllEmployees);
+/home/azureuser/hrms-v2/backend/routes/employeeRoutes.js:321:router.get("/:id", employeeController.getEmployeeById);
+/home/azureuser/hrms-v2/backend/routes/employeeRoutes.js:322:router.delete("/:id", requireRole("admin", "hr"), employeeController.deleteEmployee);
+/home/azureuser/hrms-v2/backend/routes/employeeRoutes.js:323:router.put("/:id", canEditEmployee, employeeController.updateEmployee);
+/home/azureuser/hrms-v2/backend/routes/employeeRoutes.js:324:router.get("/:id/leavebalance", employeeController.getLeaveBalance);
+/home/azureuser/hrms-v2/backend/routes/employeeRoutes.js:325:router.put("/:id/archive", requireRole("admin", "hr"), employeeController.archiveEmployee);
+/home/azureuser/hrms-v2/backend/routes/ssoRoutes.js:5:router.get("/status", c.providerStatus);
+/home/azureuser/hrms-v2/backend/routes/ssoRoutes.js:6:router.get("/:provider/start", c.startSso);
+/home/azureuser/hrms-v2/backend/routes/ssoRoutes.js:7:router.get("/:provider/callback", c.ssoCallback);
+/home/azureuser/hrms-v2/backend/routes/securityRoutes.js:20:router.get("/audit-log", requireRole("admin", "hr"), c.listAuditLog);
+/home/azureuser/hrms-v2/backend/routes/securityRoutes.js:22:router.get("/password-policy", c.getPasswordPolicy);
+/home/azureuser/hrms-v2/backend/routes/securityRoutes.js:23:router.put("/password-policy", requireRole("admin"), c.updatePasswordPolicy);
+/home/azureuser/hrms-v2/backend/routes/securityRoutes.js:24:router.post("/password-policy/validate", c.validatePassword);
+/home/azureuser/hrms-v2/backend/routes/securityRoutes.js:27:router.post("/2fa/setup", strictLimiter, c.twoFactorSetup);
+/home/azureuser/hrms-v2/backend/routes/securityRoutes.js:28:router.post("/2fa/enable", strictLimiter, c.twoFactorEnable);
+/home/azureuser/hrms-v2/backend/routes/securityRoutes.js:29:router.post("/2fa/disable", strictLimiter, c.twoFactorDisable);
+/home/azureuser/hrms-v2/backend/routes/securityRoutes.js:30:router.post("/2fa/verify", strictLimiter, c.twoFactorVerify);
+/home/azureuser/hrms-v2/backend/routes/securityRoutes.js:31:router.get("/2fa/status", c.twoFactorStatus);
+/home/azureuser/hrms-v2/backend/routes/securityRoutes.js:33:router.post("/2fa/backup-codes/regenerate", strictLimiter, c.regenerateBackupCodes);
+/home/azureuser/hrms-v2/backend/routes/securityRoutes.js:35:router.put("/2fa/recovery", strictLimiter, c.setRecoveryChannel);
+/home/azureuser/hrms-v2/backend/routes/securityRoutes.js:37:router.get("/sessions", c.listMySessions);
+/home/azureuser/hrms-v2/backend/routes/securityRoutes.js:38:router.post("/sessions/:id/revoke", c.revokeSession);
+/home/azureuser/hrms-v2/backend/routes/securityRoutes.js:39:router.post("/sessions/revoke-all", c.revokeAllSessions);
+/home/azureuser/hrms-v2/backend/routes/securityRoutes.js:41:router.post("/sessions/revoke-others", c.revokeOtherSessions);
+/home/azureuser/hrms-v2/backend/routes/securityRoutes.js:44:router.get("/audit-log/export", requireRole("admin", "hr"), c.exportAuditLog);
+/home/azureuser/hrms-v2/backend/routes/securityRoutes.js:45:router.post("/audit-log/retention", requireRole("admin"), c.setAuditRetention);
+/home/azureuser/hrms-v2/backend/routes/securityRoutes.js:47:router.post("/change-password", strictLimiter, c.changeMyPassword);
+/home/azureuser/hrms-v2/backend/routes/notificationRoutes.js:27:router.post('/send', requireRole('admin', 'hr', 'manager'), NotificationController.sendNotification);   //ok
+/home/azureuser/hrms-v2/backend/routes/notificationRoutes.js:40:router.get('/fetch', NotificationController.getNotifications);    //ok
+/home/azureuser/hrms-v2/backend/routes/notificationRoutes.js:42:router.post('/dismiss', NotificationController.dismissNotification);
+/home/azureuser/hrms-v2/backend/routes/notificationRoutes.js:43:router.post('/read', NotificationController.markRead);
+/home/azureuser/hrms-v2/backend/routes/notificationRoutes.js:46:router.get('/preferences', NotificationController.getPreferences);
+/home/azureuser/hrms-v2/backend/routes/notificationRoutes.js:47:router.put('/preferences', NotificationController.setPreferences);
+/home/azureuser/hrms-v2/backend/routes/notificationRoutes.js:48:router.post('/snooze', NotificationController.snooze);
+/home/azureuser/hrms-v2/backend/routes/holidayRoutes.js:24:router.get("/", holidayController.getHolidays); //ok
+/home/azureuser/hrms-v2/backend/routes/holidayRoutes.js:35:router.post("/holidays", requireRole("admin", "hr"), holidayController.createHoliday); //ok
+/home/azureuser/hrms-v2/backend/routes/holidayRoutes.js:53:router.delete("/:id", requireRole("admin", "hr"), holidayController.deleteHoliday); //ok
+/home/azureuser/hrms-v2/backend/routes/holidayRoutes.js:64:router.post("/tasks", holidayController.createTask); //ok
+/home/azureuser/hrms-v2/backend/routes/holidayRoutes.js:75:router.get("/events", holidayController.getEvents); //ok
+/home/azureuser/hrms-v2/backend/routes/holidayRoutes.js:86:router.get("/logineduser/events", holidayController.getloginedUserEvents); //ok
+/home/azureuser/hrms-v2/backend/routes/holidayRoutes.js:104:router.put("/edittask/:taskId", holidayController.editTask); //ok
+/home/azureuser/hrms-v2/backend/routes/holidayRoutes.js:122:router.delete("/deletetask/:taskId", holidayController.deleteTask); //ok
+-- sinks --
+/home/azureuser/hrms-v2/backend/utils/integrationCatalog.js:112:    description: "POSTs a JSON payload to your endpoint when selected HRMS events fire. Add a shared secret to sign requests.",
+/home/azureuser/hrms-v2/backend/utils/workflowEngine.js:47:        await axios.post(step.config.webhookUrl, _body, { headers: _headers, timeout: 10000 });
+/home/azureuser/hrms-v2/backend/utils/webhookDispatcher.js:8:  return axios.post(webhookUrl, { text, blocks }, { timeout: 10000 });
+/home/azureuser/hrms-v2/backend/utils/webhookDispatcher.js:12:  return axios.post(webhookUrl, { "@type": "MessageCard", "@context": "https://schema.org/extensions", text }, { timeout: 10000 });
+/home/azureuser/hrms-v2/backend/utils/webhookDispatcher.js:21:  return axios.post(url, body, { headers, timeout: 10000 });
+/home/azureuser/hrms-v2/backend/utils/companyPayslipDefaults.js:36:      const buf = fs.readFileSync(logoPath);
+/home/azureuser/hrms-v2/backend/utils/googleCalendar.js:43:  const res = await fetch("https://oauth2.googleapis.com/token", {
+/home/azureuser/hrms-v2/backend/utils/googleCalendar.js:56:    const r = await fetch("https://www.googleapis.com/oauth2/v2/userinfo", { headers: { Authorization: `Bearer ${accessToken}` } });
+/home/azureuser/hrms-v2/backend/utils/googleCalendar.js:93:  const res = await fetch(`https://www.googleapis.com/calendar/v3${path}`, {
+/home/azureuser/hrms-v2/backend/utils/mattermostAttendance.js:44:    await axios.post(
+/home/azureuser/hrms-v2/backend/utils/authHelper.js:1:const jwt = require("jsonwebtoken");
+/home/azureuser/hrms-v2/backend/utils/authHelper.js:13:    const decoded = jwt.verify(token, process.env.JWT_SECRET);
+/home/azureuser/hrms-v2/backend/scripts/seedRemaining.js:7: * attendance approval requests.
+/home/azureuser/hrms-v2/backend/scripts/seedRunner.js:26:const { spawnSync } = require("child_process");
+/home/azureuser/hrms-v2/backend/tests/attendance.test.js:1:const jwt = require("jsonwebtoken");
+/home/azureuser/hrms-v2/backend/services/mcp/tools.js:183:    description: "List the authenticated employee's own pending leave requests.",
+/home/azureuser/hrms-v2/backend/services/mcp/server.js:539:      if (!d.count) return "You have no pending leave requests. Apply at **/ApplyForLeave**.";
+/home/azureuser/hrms-v2/backend/services/mcp/server.js:542:        ...d.requests.slice(0, 5).map(
+/home/azureuser/hrms-v2/backend/services/rag/embeddings.js:88:  const res = await axios.post(
+/home/azureuser/hrms-v2/backend/services/rag/embeddings.js:121:  const res = await axios.post(url, body, {
+/home/azureuser/hrms-v2/backend/services/rag/indexer.js:12:  const buf = fs.readFileSync(filePath);
+/home/azureuser/hrms-v2/backend/services/rag/chunker.js:28:    const m = /^(#{1,4})\s+(.+)$/.exec(line);
+/home/azureuser/hrms-v2/backend/services/chatbot/timesheetDraft.js:133:  while ((match = taskRegex.exec(text)) !== null) {
+/home/azureuser/hrms-v2/backend/services/ai.js:116:  const res = await axios.post(ANTHROPIC_API_URL, body, {
+/home/azureuser/hrms-v2/backend/services/ai.js:175:  const res = await axios.post(url, body, {
+/home/azureuser/hrms-v2/backend/routes/employeeRoutes.js:8:const multer = require("multer");
+/home/azureuser/hrms-v2/backend/routes/employeeRoutes.js:23:const upload = multer({
+/home/azureuser/hrms-v2/backend/routes/employeeRoutes.js:24:  storage: multer.memoryStorage(),
+/home/azureuser/hrms-v2/backend/routes/selfServiceRoutes.js:3:const multer = require("multer");
+/home/azureuser/hrms-v2/backend/routes/selfServiceRoutes.js:7:const upload = multer({ storage: multer.memoryStorage() });
+/home/azureuser/hrms-v2/backend/routes/reimbursementRoutes.js:4:const multer = require("multer");
+/home/azureuser/hrms-v2/backend/routes/reimbursementRoutes.js:5:const upload = multer({ storage: multer.memoryStorage() });
+/home/azureuser/hrms-v2/backend/routes/calendarFeedRoutes.js:10:const jwt = require("jsonwebtoken");
+/home/azureuser/hrms-v2/backend/routes/calendarFeedRoutes.js:39:    try { payload = jwt.verify(token, process.env.JWT_SECRET); } catch (_) { return res.status(401).send("Invalid or expired feed token"); }
+/home/azureuser/hrms-v2/backend/routes/messagemail.js:4:const multer = require('multer');
+/home/azureuser/hrms-v2/backend/routes/messagemail.js:8:const upload = multer({
+/home/azureuser/hrms-v2/backend/routes/messagemail.js:9:  storage: multer.memoryStorage(),
+/home/azureuser/hrms-v2/backend/routes/chatRoute.js:4:const multer = require("multer");
+/home/azureuser/hrms-v2/backend/routes/chatRoute.js:5:const upload = multer({ storage: multer.memoryStorage() });
+/home/azureuser/hrms-v2/backend/routes/aiRoutes.js:2:const multer = require("multer");
+/home/azureuser/hrms-v2/backend/routes/aiRoutes.js:7:const upload = multer({
+/home/azureuser/hrms-v2/backend/routes/aiRoutes.js:8:  storage: multer.memoryStorage(),
+/home/azureuser/hrms-v2/backend/routes/googleRoutes.js:9:const jwt = require("jsonwebtoken");
+/home/azureuser/hrms-v2/backend/routes/googleRoutes.js:43:    const payload = jwt.verify(String(state), process.env.JWT_SECRET);
+/home/azureuser/hrms-v2/backend/routes/authRoutes.js:114:        const jwt = require('jsonwebtoken');
+/home/azureuser/hrms-v2/backend/routes/authRoutes.js:117:          const payload = jwt.verify(token, process.env.JWT_SECRET);
+/home/azureuser/hrms-v2/backend/controllers/NotificationController.js:1:const jwt = require("jsonwebtoken");
+/home/azureuser/hrms-v2/backend/controllers/NotificationController.js:21:    const decoded = jwt.verify(token, process.env.JWT_SECRET);
+/home/azureuser/hrms-v2/backend/controllers/NotificationController.js:131:    const decoded = jwt.verify(token, process.env.JWT_SECRET);
+/home/azureuser/hrms-v2/backend/controllers/NotificationController.js:172:    const { employeeid } = jwt.verify(token, process.env.JWT_SECRET).employee;
+/home/azureuser/hrms-v2/backend/controllers/NotificationController.js:203:    const decoded = jwt.verify(token, process.env.JWT_SECRET);
+/home/azureuser/hrms-v2/backend/controllers/inventoryController.js:2:const jwt = require("jsonwebtoken");
+/home/azureuser/hrms-v2/backend/controllers/inventoryController.js:316:    const decoded = jwt.verify(token, process.env.JWT_SECRET);
+/home/azureuser/hrms-v2/backend/controllers/leaveController.js:6:const jwt = require("jsonwebtoken");
+/home/azureuser/hrms-v2/backend/controllers/leaveController.js:69:    const decoded = jwt.verify(token, process.env.JWT_SECRET);
+/home/azureuser/hrms-v2/backend/controllers/leaveController.js:229:    await axios.post(
+/home/azureuser/hrms-v2/backend/controllers/reimbursementController.js:1:const multer = require("multer");
+/home/azureuser/hrms-v2/backend/controllers/reimbursementController.js:4:const jwt = require("jsonwebtoken");
+/home/azureuser/hrms-v2/backend/controllers/reimbursementController.js:15:const upload = multer({ storage: multer.memoryStorage() });
+/home/azureuser/hrms-v2/backend/controllers/reimbursementController.js:278:    const decoded = jwt.verify(token, process.env.JWT_SECRET);
+/home/azureuser/hrms-v2/backend/controllers/integrationStoreController.js:148:    const r = await withTimeout(fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) }));
+/home/azureuser/hrms-v2/backend/controllers/integrationStoreController.js:153:    const r = await withTimeout(fetch("https://api.github.com/user", { headers: { Authorization: `token ${sec("token")}`, "User-Agent": "InfyU-HRMS", Accept: "application/vnd.github+json" } }));
+/home/azureuser/hrms-v2/backend/controllers/integrationStoreController.js:162:    const r = await withTimeout(fetch(`${base}/rest/api/3/myself`, { headers: { Authorization: `Basic ${auth}`, Accept: "application/json" } }));
+/home/azureuser/hrms-v2/backend/controllers/chat.js:1:const multer = require("multer");
+/home/azureuser/hrms-v2/backend/controllers/chat.js:3:const jwt = require("jsonwebtoken");
+/home/azureuser/hrms-v2/backend/controllers/chat.js:8:const upload = multer({ storage: multer.memoryStorage() });
+/home/azureuser/hrms-v2/backend/controllers/chat.js:53:    const decoded = jwt.verify(token, process.env.JWT_SECRET);
+/home/azureuser/hrms-v2/backend/controllers/chat.js:275:  const decoded = jwt.verify(token, process.env.JWT_SECRET);
+/home/azureuser/hrms-v2/backend/controllers/chat.js:333:    const decoded = jwt.verify(token, process.env.JWT_SECRET);
+/home/azureuser/hrms-v2/backend/controllers/overtimeController.js:1:const jwt = require("jsonwebtoken");
+/home/azureuser/hrms-v2/backend/controllers/overtimeController.js:29:    const decoded = jwt.verify(token, process.env.JWT_SECRET);
+/home/azureuser/hrms-v2/backend/controllers/salarySlipController.js:5:const jwt = require("jsonwebtoken");
+/home/azureuser/hrms-v2/backend/controllers/salarySlipController.js:284:    const decoded = jwt.verify(token, process.env.JWT_SECRET);
+/home/azureuser/hrms-v2/backend/controllers/salarySlipController.js:426:    const decoded = jwt.verify(token, process.env.JWT_SECRET);
+/home/azureuser/hrms-v2/backend/controllers/attendanceRegularizationController.js:1:const jwt = require("jsonwebtoken");
+/home/azureuser/hrms-v2/backend/controllers/attendanceRegularizationController.js:78:    const decoded = jwt.verify(token, process.env.JWT_SECRET);
+/home/azureuser/hrms-v2/backend/controllers/attendanceRegularizationController.js:339:      return res.status(403).json({ msg: "Only managers can view their team's regularization requests." });
+/home/azureuser/hrms-v2/backend/controllers/attendanceRegularizationController.js:346:    const employeeIds = [...new Set(requests.map((r) => r.employeeId))];
+/home/azureuser/hrms-v2/backend/controllers/attendanceRegularizationController.js:359:    const list = requests.map((r) => ({
+/home/azureuser/hrms-v2/backend/controllers/attendanceRegularizationController.js:376:      return res.status(403).json({ msg: "Only managers can review regularization requests." });
+##### /home/azureuser/promptgpt/promptgpt_backend
+/home/azureuser/promptgpt/promptgpt_backend/routes/ask.routes.js:6:router.post("/ask", postAsk);
+/home/azureuser/promptgpt/promptgpt_backend/routes/knowledge.routes.js:12:router.get("/knowledge/status", getKnowledgeStatus);
+/home/azureuser/promptgpt/promptgpt_backend/routes/knowledge.routes.js:13:router.post("/knowledge/ingest", upload.single("file"), postIngestPdf);
+/home/azureuser/promptgpt/promptgpt_backend/routes/chat.routes.js:6:router.post("/chat", postChat);
+/home/azureuser/promptgpt/promptgpt_backend/server.js:13:app.use(cors());
+/home/azureuser/promptgpt/promptgpt_backend/server.js:14:app.use(express.json({ limit: "1mb" }));
+/home/azureuser/promptgpt/promptgpt_backend/server.js:15:app.use(morgan("dev"));
+/home/azureuser/promptgpt/promptgpt_backend/server.js:17:app.get("/health", (req, res) => {
+/home/azureuser/promptgpt/promptgpt_backend/server.js:21:app.use("/api", chatRoutes);
+/home/azureuser/promptgpt/promptgpt_backend/server.js:22:app.use("/api", knowledgeRoutes);
+/home/azureuser/promptgpt/promptgpt_backend/server.js:23:app.use("/api", askRoutes);
+/home/azureuser/promptgpt/promptgpt_backend/server.js:25:app.use((req, res) => {
+/home/azureuser/promptgpt/promptgpt_backend/server.js:32:app.use((err, req, res, next) => {
+-- sinks --
+/home/azureuser/promptgpt/promptgpt_backend/scripts/ingest-embeddings-mongo.js:29:  const raw = fs.readFileSync(jsonPath, "utf8");
+/home/azureuser/promptgpt/promptgpt_backend/scripts/ingest-pdf.js:29:  const buffer = fs.readFileSync(resolved);
+/home/azureuser/promptgpt/promptgpt_backend/services/knowledge.store.js:8:    const raw = fs.readFileSync(DATA_PATH, "utf8");
+/home/azureuser/promptgpt/promptgpt_backend/services/knowledge.store.js:18:  fs.writeFileSync(DATA_PATH, JSON.stringify(chunks, null, 2), "utf8");
+/home/azureuser/promptgpt/promptgpt_backend/routes/knowledge.routes.js:2:const multer = require("multer");
+/home/azureuser/promptgpt/promptgpt_backend/routes/knowledge.routes.js:5:const upload = multer({
+/home/azureuser/promptgpt/promptgpt_backend/routes/knowledge.routes.js:6:  storage: multer.memoryStorage(),
