@@ -1,0 +1,57 @@
+PROMPT> ##### IMAGE infyu_db_backup 4c4e1379eabaf7f69515442ea22cf047447909f19139a7e0eb7799aaabf4d48a
+### LAYER blobs/sha256/ace34d1d784c01e3f9d156687089e8f58f786e23ccd097bdbbf337d6d28b3783
+-- whiteouts:
+### LAYER blobs/sha256/206f13f5e3179e2addf8227aeed4c85cb94d95776d4cc2540f9e19c41914c43c
+-- whiteouts:
+### LAYER blobs/sha256/cd1cd7c2e57b8121f760e24ee1943adf4b9dea43ce5940b71f80ffdeace35f0e
+-- whiteouts:
+### LAYER blobs/sha256/9b95ddc8a1403d1f6fc68bd1ea2daa65a247c2a922a985dfce6aec5574be803a
+-- whiteouts:
+-- app content matches:
+--- opt/yarn-v1.22.22/lib/cli.js
+AWS_SECRET_ACCESS_KEY
+Claude
+vertex
+### LAYER blobs/sha256/e1e93a4fa4fdd7848ab14c10ec7ccf2f6e14d5fedb6b80edce58dad4de95a900
+-- whiteouts:
+### LAYER blobs/sha256/06f2bbd2e31c5d9d5f798a3fac15f0485114acb79516e7389da21be6ca29ef84
+-- whiteouts:
+var/lib/apt/lists/.wh.auxfiles
+### LAYER blobs/sha256/8ebf9115b7c9da48f81cd84446a32d94f3fe1b966316503f59540b9cbeb49f27
+-- whiteouts:
+### LAYER blobs/sha256/060c8a2351799b78b9b8ab3de6bd35b8c58bc123978a82f7f646e6c1eeaeebd3
+-- whiteouts:
+### LAYER blobs/sha256/f49f4d1b8f3f26a9524469bca76706c4400e9a552d6f57305d6c61933591084c
+-- whiteouts:
+### LAYER blobs/sha256/cdfbf8ffd4475548cfea9ddb76e409850a67e5a50c6093371c398697c86f266a
+-- whiteouts:
+-- env files:
+usr/src/app/.env
+--- blobs/sha256/cdfbf8ffd4475548cfea9ddb76e409850a67e5a50c6093371c398697c86f266a :: usr/src/app/.env
+MONGO_URI=mongodb://admin:adminPassword123@20.244.45.151:27017
+COMMUNITY_DB=mongodb://inventory-community:ymskixrUectp8pPgdyhyJhgtSNPRaCJyYqs48We6NQJzhusUVvd6kdfZczOGufysleSBNTSdOyFwACDbpgedjQ%3D%3D@inventory-community.mongo.cosmos.azure.com:10255/CommunityDB?ssl=true&retrywrites=false&maxIdleTimeMS=120000&appName=@inventory-community@
+
+AWS_ACCESS_KEY_ID=AKIAVWV2FK4ZPKPXXLGQ
+AWS_SECRET_ACCESS_KEY=85CJqo6fM/HpdrRygpM0hv4/uZln4t5yIbGIZyrI
+AWS_BUCKET_NAME=infyulabs-ayush
+AWS_REGION=ap-south-1
+
+GOOGLE_DRIVE_FOLDER_ID_1=your_drive_folder_id_1
+GOOGLE_DRIVE_FOLDER_ID_2=your_drive_folder_id_2
+
+
+EMAIL_HOST=smtp.gmail.com
+EMAIL_PORT=465
+EMAIL_USER=deependra@infyulabs.com
+EMAIL_PASS=rxwz pxro jqle yadu
+EMAIL_TO=deependra@infyulabs.com,manas@infyulabs.com,ankit@infyulabs.com
+
+
+-- app content matches:
+--- usr/src/app/.env
+AKIAVWV2FK4ZPKPXXLGQ
+AWS_SECRET_ACCESS_KEY
+--- usr/src/app/server.js
+AWS_SECRET_ACCESS_KEY
+##### DONE infyu_db_backup
+ALL_DONE
