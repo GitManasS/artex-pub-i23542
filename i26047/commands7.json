@@ -1,0 +1,16 @@
+{
+ "commands": [
+  [
+   "docker_diff_all",
+   "for c in $(docker ps -aq); do echo \"=== $c $(docker inspect -f '{{.Name}} {{.Config.Image}}' $c 2>/dev/null)\"; timeout 15 docker diff $c 2>/dev/null | grep -Ei '\\.env|secret|credential|config|\\.json|\\.ya?ml|\\.pem|id_rsa|backup|dump|\\.sql|\\.rdb|\\.zip|\\.tar\\.gz|/data/db|uploads' | head -25; done"
+  ],
+  [
+   "container_data_dirs",
+   "for c in $(docker ps -q); do echo \"=== $c $(docker inspect -f '{{.Name}}' $c 2>/dev/null)\"; timeout 18 docker exec $c sh -c 'for d in /data/db /data /backups /backup /app/uploads /uploads /var/lib/mysql /var/lib/mongodb /usr/src/app/uploads /app/backups; do if [ -d \"$d\" ]; then echo \"-- $d\"; find \"$d\" -maxdepth 2 -type f -size -20M 2>/dev/null | head -15; fi; done' 2>&1 | head -50; done"
+  ],
+  [
+   "host_db_dumps",
+   "timeout 120 bash -c 'echo '\\''### dump files'\\''; find /tmp /var/tmp /home/azureuser/MongoBackup -maxdepth 4 -type f \\( -iname '\\''*dump*'\\'' -o -iname '\\''*.sql'\\'' -o -iname '\\''*.rdb'\\'' -o -iname '\\''*.json.gz'\\'' \\) -size -100M -printf '\\''%s %p\\n'\\'' 2>/dev/null | head -40; echo '\\''### content grep'\\''; for f in /tmp/mongo_dump.json /tmp/redis_queue_dump.json.gz; do [ -f \"$f\" ] || continue; echo \"--- $f\"; case \"$f\" in *.gz) gzip -dc \"$f\";; *) cat \"$f\";; esac 2>/dev/null | grep -aoE \"sk-ant-[A-Za-z0-9_-]{10,}|AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z_-]{35}|BEGIN [A-Z ]*PRIVATE KEY|service_account|client_email|private_key_id|ANTHROPIC_API_KEY|AZURE_OPENAI_API_KEY|OPENAI_API_KEY|AWS_SECRET_ACCESS_KEY|AWS_S3_SECRETKEY|[Cc]laude|[Bb]edrock|[Vv]ertex|[Aa]nthropic\" | sort -u | head -30; done'"
+  ]
+ ]
+}
