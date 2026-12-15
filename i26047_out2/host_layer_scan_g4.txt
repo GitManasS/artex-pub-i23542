@@ -1,0 +1,73 @@
+PROMPT> ##### IMAGE hrms_frontend 48573ba48f602d2dc4d4c4b864982fcff8edd6fd9ecbf8c647fde3833af1e6ea
+/dev/root       123G   89G   35G  73% /
+-- manifest:
+[{"Config":"blobs/sha256/48573ba48f602d2dc4d4c4b864982fcff8edd6fd9ecbf8c647fde3833af1e6ea","RepoTags":null,"Layers":["blobs/sha256/08000c18d16dadf9553d747a58cf44023423a9ab010aab96cf263d2216b8b350","blobs/sha256/0b1f26057bd0491a50f56fd7f2983bd3ad478511f12fff2b361a97c50cb5828b","blobs/sha256/f3b40b0cdb1caad1db11b8589c814f85b3e69f3ed33f64a686e465e74a47c9f0","blobs/sha256/82140d9a70a706b719632fec8e4d083419fc62159f94afec80dcabc52e0ed0d2","blobs/sha256/5fe32900586a4f03db484b50f6d79edd0ef2c64c0c0bd57a9ae84800b4105686","blobs/sha256/397514971bcd6b015e452bf847f3d0cb308c1ea738065f4e7c44f300f5b56cc6","blobs/sha256/5b1c58aa2e8c34ac6e88c1375852f566fc0b50ed769a6bb7ab04472a94acbce5","blobs/sha256/1ea9de8904a7f01d99b4bf72ce1df088e0ef8ae0aba6b1c1dca680f051217d90"],"LayerSources":{"sha256:08000c18d16dadf9553d747a58cf44023423a9ab010aab96cf263d2216b8b350":{"mediaType":"application/vnd.oci.image.layer.v1.tar","size":8120832,"digest":"sha256:08000c18d16dadf9553d747a58cf44023423a9ab010aab96cf263d2216b8b350"},"sha256:0b1f26057bd0491a50f56fd7f2983bd3ad478511f12fff2b361a97c50cb5828b":{"mediaType":"application/vnd.oci.image.layer.v1.tar","size":115915776,"digest":"sha256:0b1f26057bd0491a50f56fd7f2983bd3ad478511f12fff2b361a97c50cb5828b"},"sha256:1ea9de8904a7f01d99b4bf72ce1df088e0ef8ae0aba6b1c1dca680f051217d90":{"mediaType":"application/vnd.oci.image.layer.v1.tar","size":39444992,"digest":"sha256:1ea9de8904a7f01d99b4bf72ce1df088e0ef8ae0aba6b1c1dca680f051217d90"},"sha256:397514971bcd6b015e452bf847f3d0cb30
+### LAYER blobs/sha256/08000c18d16dadf9553d747a58cf44023423a9ab010aab96cf263d2216b8b350
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/0b1f26057bd0491a50f56fd7f2983bd3ad478511f12fff2b361a97c50cb5828b
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/f3b40b0cdb1caad1db11b8589c814f85b3e69f3ed33f64a686e465e74a47c9f0
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/82140d9a70a706b719632fec8e4d083419fc62159f94afec80dcabc52e0ed0d2
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/5fe32900586a4f03db484b50f6d79edd0ef2c64c0c0bd57a9ae84800b4105686
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/397514971bcd6b015e452bf847f3d0cb308c1ea738065f4e7c44f300f5b56cc6
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/5b1c58aa2e8c34ac6e88c1375852f566fc0b50ed769a6bb7ab04472a94acbce5
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/1ea9de8904a7f01d99b4bf72ce1df088e0ef8ae0aba6b1c1dca680f051217d90
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+##### IMAGE hrms_frontend_staging 0d41694da84e832c2fc0c32170362162f79a8b414693f74511b2bf474149478d
+/dev/root       123G   86G   38G  70% /
+-- manifest:
+[{"Config":"blobs/sha256/0d41694da84e832c2fc0c32170362162f79a8b414693f74511b2bf474149478d","RepoTags":null,"Layers":["blobs/sha256/08000c18d16dadf9553d747a58cf44023423a9ab010aab96cf263d2216b8b350","blobs/sha256/0b1f26057bd0491a50f56fd7f2983bd3ad478511f12fff2b361a97c50cb5828b","blobs/sha256/f3b40b0cdb1caad1db11b8589c814f85b3e69f3ed33f64a686e465e74a47c9f0","blobs/sha256/82140d9a70a706b719632fec8e4d083419fc62159f94afec80dcabc52e0ed0d2","blobs/sha256/5fe32900586a4f03db484b50f6d79edd0ef2c64c0c0bd57a9ae84800b4105686","blobs/sha256/397514971bcd6b015e452bf847f3d0cb308c1ea738065f4e7c44f300f5b56cc6","blobs/sha256/5b1c58aa2e8c34ac6e88c1375852f566fc0b50ed769a6bb7ab04472a94acbce5","blobs/sha256/9749cba029c736cbdcd4e6282af0e1f3417a9792cbc6048e2265077caa6e684e"],"LayerSources":{"sha256:08000c18d16dadf9553d747a58cf44023423a9ab010aab96cf263d2216b8b350":{"mediaType":"application/vnd.oci.image.layer.v1.tar","size":8120832,"digest":"sha256:08000c18d16dadf9553d747a58cf44023423a9ab010aab96cf263d2216b8b350"},"sha256:0b1f26057bd0491a50f56fd7f2983bd3ad478511f12fff2b361a97c50cb5828b":{"mediaType":"application/vnd.oci.image.layer.v1.tar","size":115915776,"digest":"sha256:0b1f26057bd0491a50f56fd7f2983bd3ad478511f12fff2b361a97c50cb5828b"},"sha256:397514971bcd6b015e452bf847f3d0cb308c1ea738065f4e7c44f300f5b56cc6":{"mediaType":"application/vnd.oci.image.layer.v1.tar","size":862720,"digest":"sha256:397514971bcd6b015e452bf847f3d0cb308c1ea738065f4e7c44f300f5b56cc6"},"sha256:5b1c58aa2e8c34ac6e88c1375852f566fc0b
+### LAYER blobs/sha256/08000c18d16dadf9553d747a58cf44023423a9ab010aab96cf263d2216b8b350
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/0b1f26057bd0491a50f56fd7f2983bd3ad478511f12fff2b361a97c50cb5828b
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/f3b40b0cdb1caad1db11b8589c814f85b3e69f3ed33f64a686e465e74a47c9f0
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/82140d9a70a706b719632fec8e4d083419fc62159f94afec80dcabc52e0ed0d2
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/5fe32900586a4f03db484b50f6d79edd0ef2c64c0c0bd57a9ae84800b4105686
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/397514971bcd6b015e452bf847f3d0cb308c1ea738065f4e7c44f300f5b56cc6
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/5b1c58aa2e8c34ac6e88c1375852f566fc0b50ed769a6bb7ab04472a94acbce5
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/9749cba029c736cbdcd4e6282af0e1f3417a9792cbc6048e2265077caa6e684e
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+ALL_DONE
