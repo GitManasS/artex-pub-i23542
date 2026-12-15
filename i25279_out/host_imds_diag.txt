@@ -1,0 +1,23 @@
+PROMPT> ### proxy env
+### route
+default via 10.6.0.1 dev eth0 proto dhcp src 10.6.0.4 metric 100 
+10.6.0.0/24 dev eth0 proto kernel scope link src 10.6.0.4 metric 100 
+10.6.0.1 dev eth0 proto dhcp scope link src 10.6.0.4 metric 100 
+168.63.129.16 via 10.6.0.1 dev eth0 proto dhcp src 10.6.0.4 metric 100 
+169.254.169.254 via 10.6.0.1 dev eth0 proto dhcp src 10.6.0.4 metric 100 
+### imds raw
+* Connected to 169.254.169.254 (169.254.169.254) port 80
+> GET /metadata/instance?api-version=2021-02-01 HTTP/1.1
+> Host: 169.254.169.254
+> User-Agent: curl/8.5.0
+> Accept: */*
+> 
+< HTTP/1.1 400 Bad Request
+< Content-Type: application/json; charset=utf-8
+< Server: IMDS/150.870.65.2288
+< x-ms-request-id: 99a24615-102b-4146-b149-e1e9f874222a
+< Date: Tue, 15 Dec 2026 05:37:23 GMT
+< Content-Length: 68
+< 
+{ [68 bytes data]
+* Connection #0 to host 169.254.169.254 left intact

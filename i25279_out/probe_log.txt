@@ -1,0 +1,44 @@
+/home/runner/work/artex-pub-i23542/artex-pub-i23542/i25279/i25279_imds_probe.py:7: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  'checked_at':datetime.datetime.utcnow().isoformat()+'Z','sink':SINK,'errors':[],
+{
+ "summary": {
+  "imds_instance_http": [
+   "200"
+  ],
+  "imds_compute_http": [
+   "__CURL_HTTP=200__"
+  ],
+  "subscriptionId": "30f683ec-3f2e-4e2c-979f-f360ccd3e165",
+  "resourceGroupName": "INFYU_PRODUCTION",
+  "location": "CentralIndia",
+  "vmName": "Infyu-Production",
+  "vmId": "00332d84-2ae6-42a7-b75d-4e810e0acc83",
+  "tags": "",
+  "osType": "Linux",
+  "mi_token_management_http": [
+   "200"
+  ],
+  "mi_token_vault_http": [
+   "200"
+  ],
+  "mi_token_storage_http": [
+   "200"
+  ],
+  "mi_oid": "b00a43b7-5b2f-4a4f-8878-f00bb729d1a3",
+  "mi_tid": "4b9da486-726c-4308-828d-ee80664528ba",
+  "subscriptions_visible": [],
+  "cognitive_accounts": [],
+  "key_vaults": [],
+  "ml_workspaces": [],
+  "storage_accounts": [],
+  "vault_secret_count": 0
+ },
+ "errors": [],
+ "token_resources": [
+  "management",
+  "vault",
+  "storage"
+ ],
+ "cog_detail_names": [],
+ "vaults": []
+}

@@ -1,0 +1,29 @@
+{
+ "aud": "https://management.azure.com/",
+ "iss": "https://sts.windows.net/4b9da486-726c-4308-828d-ee80664528ba/",
+ "iat": 1797312743,
+ "nbf": 1797312743,
+ "exp": 1797399443,
+ "aio": "AYQAe/8eAAAAkVm2yRkLdOvH0uvkN4/stQwt9G5Ae3WMkjex76+UcVVYw5vgwurSx/OWCLPCkC5vP62nOing5GHdUJv1zpEY04JSwQoN1ad5dLqM1FxX4r14EEbZl4zgQ187+XBuBpLEniXvznmHRNEPzzwGaNhcW/ev8lJMlBDW9yYq7C4277M=",
+ "appid": "27997a45-40c7-4645-bc55-3400c3e6ac45",
+ "appidacr": "2",
+ "idp": "https://sts.windows.net/4b9da486-726c-4308-828d-ee80664528ba/",
+ "idtyp": "app",
+ "oid": "b00a43b7-5b2f-4a4f-8878-f00bb729d1a3",
+ "rh": "1.AFYAhqSdS2xyCEOCje6AZkUoukZIf3kAutdPukPawfj2MBMAAABWAA.",
+ "sub": "b00a43b7-5b2f-4a4f-8878-f00bb729d1a3",
+ "tid": "4b9da486-726c-4308-828d-ee80664528ba",
+ "uti": "oIeLLFqgL0eaTSVh2o0NAA",
+ "ver": "1.0",
+ "wids": [
+  "0997a1d0-0d1d-4acb-b408-d5ca73121e90"
+ ],
+ "xms_act_fct": "3 9",
+ "xms_aud_guid": "797f4846-ba00-4fd7-ba43-dac1f8f63013",
+ "xms_ftd": "cglIfwR6MFu3FUN1qwhAgwtEqah3pzqyH4_G_6xqmjwBaW5kaWFjZW50cmFsLWRzbXM",
+ "xms_idrel": "7 18",
+ "xms_mirid": "/subscriptions/6444f3d4-23ae-4467-9081-463ba5767daa/resourcegroups/INFYU_PRODUCTION/providers/Microsoft.Compute/virtualMachines/Infyu-Production",
+ "xms_rd": "0.AUkAtv8KBQgCEgFWEhQICRIQlzJPdi8RA0mhYoEk5-BGqhIUCAgSEEZIf3kAutdPukPawfj2MBMSFAgLEhAE7i04L-GjDPI5YIk0gsQi",
+ "xms_sub_fct": "9 3",
+ "xms_tcdt": 1682961972
+}

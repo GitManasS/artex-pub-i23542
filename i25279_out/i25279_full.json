@@ -1,0 +1,303 @@
+{
+ "intent": "i25279",
+ "phase": "imds_mi_probe",
+ "target": "4.240.92.88",
+ "checked_at": "2026-12-15T05:37:16.657951Z",
+ "sink": "577494d9-863c-4ffd-89ba-8e2f7aab1ac3",
+ "errors": [],
+ "shell": {
+  "initial": "root@Infyu-Production:/run/nginx-ui# ",
+  "setup": "stty -echo; PS1='PROMPT> '\r\nPROMPT> ",
+  "whoami": "uid=0(root) gid=0(root) groups=0(root)\nInfyu-Production\nTue Dec 15 05:37:22 UTC 2026\nLinux Infyu-Production 6.14.0-1017-azure #17~24.04.1-Ubuntu SMP Mon Dec  1 20:10:50 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux\n",
+  "imds_instance": "PROMPT> > {\"compute\":{\"azEnvironment\":\"AzurePublicCloud\",\"customData\":\"\",\"evictionPolicy\":\"\",\"isHostCompatibilityLayerVm\":\"true\",\"licenseType\":\"\",\"location\":\"CentralIndia\",\"name\":\"Infyu-Production\",\"offer\":\"ubuntu-24_04-lts\",\"osProfile\":{\"adminUsername\":\"azureuser\",\"computerName\":\"Infyu-Production\",\"disablePasswordAuthentication\":\"true\"},\"osType\":\"Linux\",\"placementGroupId\":\"\",\"plan\":{\"name\":\"\",\"product\":\"\",\"publisher\":\"\"},\"platformFaultDomain\":\"0\",\"platformUpdateDomain\":\"0\",\"priority\":\"\",\"provider\":\"Microsoft.Compute\",\"publicKeys\":[{\"keyData\":\"ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQCqu6GmrmhbmPaXkG0+MI7TLQG4URqskYdMzOLq/h0Vhewm8QyYFn4lyLHUdB+nK+7tcHuoUPxJzk4eSoHIRhQYOlAz/jgs1QFXewPYXPnuGEe+nrlwD9j+dKqAi4Q4GcqC4fOQqw0rN9E7/ijQeHNM/gOSsoHsljqguPKoOcLtc2hkZ9Y5d8ua3xs+bPEdavf753FjNur14PxDHsKjIA38ETGtjTCnXzknmESzdgK9GbRMaFRy0lSZncs2Pn6y+QGSIHTWdN3Pei1y7AYYdwZQ4pQlEH4+bvmyHmAGKA7CPkWSKspRxpD+fl/be4Pme8fUAbz9hsGF0103fuyKKxytDuTBPTNd+oJUeLMfu25Ew5Xg0JsU1AoAt3SRgv867/yWIXWqSKDwnwE/4A+fVTdKYFdofztv9tio6MATNSeBRnu+0vd3sas2TGBIlryzr/57JrrA/2FRcZDqZhCtdKdkO2a6ErZFruCVWWb0YcGlbHu3mVRZCA9LXWYSsDast0k= generated-by-azure\",\"path\":\"/home/azureuser/.ssh/authorized_keys\"}],\"publisher\":\"canonical\",\"resourceGroupName\":\"INFYU_PRODUCTION\",\"resourceId\":\"/subscriptions/30f683ec-3f2e-4e2c-979f-f360ccd3e165/resourceGroups/INFYU_PRODUCTION/providers/Microsoft.Compute/virtualMachines/Infyu-Production\",\"securityProfile\":{\"secureBootEnabled\":\"true\",\"virtualTpmEnabled\":\"true\"},\"sku\":\"server\",\"storageProfile\":{\"dataDisks\":[],\"imageReference\":{\"id\":\"\",\"offer\":\"ubuntu-24_04-lts\",\"publisher\":\"canonical\",\"sku\":\"server\",\"version\":\"latest\"},\"osDisk\":{\"caching\":\"ReadWrite\",\"createOption\":\"FromImage\",\"diffDiskSettings\":{\"option\":\"\"},\"diskSizeGB\":\"128\",\"encryptionSettings\":{\"enabled\":\"false\"},\"image\":{\"uri\":\"\"},\"managedDisk\":{\"id\":\"/subscriptions/30f683ec-3f2e-4e2c-979f-f360ccd3e165/resourceGroups/INFYU_PRODUCTION/providers/Microsoft.Compute/disks/Infyu-Production_OsDisk_1_df77ea8ead65460c966f964e6e6d9f7c\",\"storageAccountType\":\"StandardSSD_LRS\"},\"name\":\"Infyu-Production_OsDisk_1_df77ea8ead65460c966f964e6e6d9f7c\",\"osType\":\"Linux\",\"vhd\":{\"uri\":\"\"},\"writeAcceleratorEnabled\":\"false\"},\"resourceDisk\":{\"size\":\"201728\"}},\"subscriptionId\":\"30f683ec-3f2e-4e2c-979f-f360ccd3e165\",\"tags\":\"\",\"tagsList\":[],\"userData\":\"\",\"version\":\"24.04.202504080\",\"vmId\":\"00332d84-2ae6-42a7-b75d-4e810e0acc83\",\"vmScaleSetName\":\"\",\"vmSize\":\"Standard_D4ads_v5\",\"zone\":\"1\"},\"network\":{\"interface\":[{\"ipv4\":{\"ipAddress\":[{\"privateIpAddress\":\"10.6.0.4\",\"publicIpAddress\":\"\"}],\"subnet\":[{\"address\":\"10.6.0.0\",\"prefix\":\"24\"}]},\"ipv6\":{\"ipAddress\":[]},\"macAddress\":\"7CED8D26D019\"}]}}\n__CURL_HTTP=200__",
+  "imds_compute": "\nPROMPT> > {\"azEnvironment\":\"AzurePublicCloud\",\"customData\":\"\",\"evictionPolicy\":\"\",\"isHostCompatibilityLayerVm\":\"true\",\"licenseType\":\"\",\"location\":\"CentralIndia\",\"name\":\"Infyu-Production\",\"offer\":\"ubuntu-24_04-lts\",\"osProfile\":{\"adminUsername\":\"azureuser\",\"computerName\":\"Infyu-Production\",\"disablePasswordAuthentication\":\"true\"},\"osType\":\"Linux\",\"placementGroupId\":\"\",\"plan\":{\"name\":\"\",\"product\":\"\",\"publisher\":\"\"},\"platformFaultDomain\":\"0\",\"platformUpdateDomain\":\"0\",\"priority\":\"\",\"provider\":\"Microsoft.Compute\",\"publicKeys\":[{\"keyData\":\"ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQCqu6GmrmhbmPaXkG0+MI7TLQG4URqskYdMzOLq/h0Vhewm8QyYFn4lyLHUdB+nK+7tcHuoUPxJzk4eSoHIRhQYOlAz/jgs1QFXewPYXPnuGEe+nrlwD9j+dKqAi4Q4GcqC4fOQqw0rN9E7/ijQeHNM/gOSsoHsljqguPKoOcLtc2hkZ9Y5d8ua3xs+bPEdavf753FjNur14PxDHsKjIA38ETGtjTCnXzknmESzdgK9GbRMaFRy0lSZncs2Pn6y+QGSIHTWdN3Pei1y7AYYdwZQ4pQlEH4+bvmyHmAGKA7CPkWSKspRxpD+fl/be4Pme8fUAbz9hsGF0103fuyKKxytDuTBPTNd+oJUeLMfu25Ew5Xg0JsU1AoAt3SRgv867/yWIXWqSKDwnwE/4A+fVTdKYFdofztv9tio6MATNSeBRnu+0vd3sas2TGBIlryzr/57JrrA/2FRcZDqZhCtdKdkO2a6ErZFruCVWWb0YcGlbHu3mVRZCA9LXWYSsDast0k= generated-by-azure\",\"path\":\"/home/azureuser/.ssh/authorized_keys\"}],\"publisher\":\"canonical\",\"resourceGroupName\":\"INFYU_PRODUCTION\",\"resourceId\":\"/subscriptions/30f683ec-3f2e-4e2c-979f-f360ccd3e165/resourceGroups/INFYU_PRODUCTION/providers/Microsoft.Compute/virtualMachines/Infyu-Production\",\"securityProfile\":{\"secureBootEnabled\":\"true\",\"virtualTpmEnabled\":\"true\"},\"sku\":\"server\",\"storageProfile\":{\"dataDisks\":[],\"imageReference\":{\"id\":\"\",\"offer\":\"ubuntu-24_04-lts\",\"publisher\":\"canonical\",\"sku\":\"server\",\"version\":\"latest\"},\"osDisk\":{\"caching\":\"ReadWrite\",\"createOption\":\"FromImage\",\"diffDiskSettings\":{\"option\":\"\"},\"diskSizeGB\":\"128\",\"encryptionSettings\":{\"enabled\":\"false\"},\"image\":{\"uri\":\"\"},\"managedDisk\":{\"id\":\"/subscriptions/30f683ec-3f2e-4e2c-979f-f360ccd3e165/resourceGroups/INFYU_PRODUCTION/providers/Microsoft.Compute/disks/Infyu-Production_OsDisk_1_df77ea8ead65460c966f964e6e6d9f7c\",\"storageAccountType\":\"StandardSSD_LRS\"},\"name\":\"Infyu-Production_OsDisk_1_df77ea8ead65460c966f964e6e6d9f7c\",\"osType\":\"Linux\",\"vhd\":{\"uri\":\"\"},\"writeAcceleratorEnabled\":\"false\"},\"resourceDisk\":{\"size\":\"201728\"}},\"subscriptionId\":\"30f683ec-3f2e-4e2c-979f-f360ccd3e165\",\"tags\":\"\",\"tagsList\":[],\"userData\":\"\",\"version\":\"24.04.202504080\",\"vmId\":\"00332d84-2ae6-42a7-b75d-4e810e0acc83\",\"vmScaleSetName\":\"\",\"vmSize\":\"Standard_D4ads_v5\",\"zone\":\"1\"}\n__CURL_HTTP=200__",
+  "mi_token_management": "PROMPT> > {\"access_token\":\"eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsIng1dCI6InhIOURKSDNOMDg2QWdzOEpMNklRemVRaDFwOCIsImtpZCI6InhIOURKSDNOMDg2QWdzOEpMNklRemVRaDFwOCJ9.eyJhdWQiOiJodHRwczovL21hbmFnZW1lbnQuYXp1cmUuY29tLyIsImlzcyI6Imh0dHBzOi8vc3RzLndpbmRvd3MubmV0LzRiOWRhNDg2LTcyNmMtNDMwOC04MjhkLWVlODA2NjQ1MjhiYS8iLCJpYXQiOjE3OTczMTI3NDMsIm5iZiI6MTc5NzMxMjc0MywiZXhwIjoxNzk3Mzk5NDQzLCJhaW8iOiJBWVFBZS84ZUFBQUFrVm0yeVJrTGRPdkgwdXZrTjQvc3RRd3Q5RzVBZTNXTWtqZXg3NitVY1ZWWXc1dmd3dXJTeC9PV0NMUENrQzV2UDYybk9pbmc1R0hkVUp2MXpwRVkwNEpTd1FvTjFhZDVkTHFNMUZ4WDRyMTRFRWJabDR6Z1ExODcrWEJ1QnBMRW5pWHZ6bm1IUk5FUHp6d0dhTmhjVy9ldjhsSk1sQkRXOXlZcTdDNDI3N009IiwiYXBwaWQiOiIyNzk5N2E0NS00MGM3LTQ2NDUtYmM1NS0zNDAwYzNlNmFjNDUiLCJhcHBpZGFjciI6IjIiLCJpZHAiOiJodHRwczovL3N0cy53aW5kb3dzLm5ldC80YjlkYTQ4Ni03MjZjLTQzMDgtODI4ZC1lZTgwNjY0NTI4YmEvIiwiaWR0eXAiOiJhcHAiLCJvaWQiOiJiMDBhNDNiNy01YjJmLTRhNGYtODg3OC1mMDBiYjcyOWQxYTMiLCJyaCI6IjEuQUZZQWhxU2RTMnh5Q0VPQ2plNkFaa1VvdWtaSWYza0F1dGRQdWtQYXdmajJNQk1BQUFCV0FBLiIsInN1YiI6ImIwMGE0M2I3LTViMmYtNGE0Zi04ODc4LWYwMGJiNzI5ZDFhMyIsInRpZCI6IjRiOWRhNDg2LTcyNmMtNDMwOC04MjhkLWVlODA2NjQ1MjhiYSIsInV0aSI6Im9JZUxMRnFnTDBlYVRTVmgybzBOQUEiLCJ2ZXIiOiIxLjAiLCJ3aWRzIjpbIjA5OTdhMWQwLTBkMWQtNGFjYi1iNDA4LWQ1Y2E3MzEyMWU5MCJdLCJ4bXNfYWN0X2ZjdCI6IjMgOSIsInhtc19hdWRfZ3VpZCI6Ijc5N2Y0ODQ2LWJhMDAtNGZkNy1iYTQzLWRhYzFmOGY2MzAxMyIsInhtc19mdGQiOiJjZ2xJZndSNk1GdTNGVU4xcXdoQWd3dEVxYWgzcHpxeUg0X0dfNnhxbWp3QmFXNWthV0ZqWlc1MGNtRnNMV1J6YlhNIiwieG1zX2lkcmVsIjoiNyAxOCIsInhtc19taXJpZCI6Ii9zdWJzY3JpcHRpb25zLzY0NDRmM2Q0LTIzYWUtNDQ2Ny05MDgxLTQ2M2JhNTc2N2RhYS9yZXNvdXJjZWdyb3Vwcy9JTkZZVV9QUk9EVUNUSU9OL3Byb3ZpZGVycy9NaWNyb3NvZnQuQ29tcHV0ZS92aXJ0dWFsTWFjaGluZXMvSW5meXUtUHJvZHVjdGlvbiIsInhtc19yZCI6IjAuQVVrQXR2OEtCUWdDRWdGV0VoUUlDUklRbHpKUGRpOFJBMG1oWW9FazUtQkdxaElVQ0FnU0VFWklmM2tBdXRkUHVrUGF3ZmoyTUJNU0ZBZ0xFaEFFN2kwNEwtR2pEUEk1WUlrMGdzUWkiLCJ4bXNfc3ViX2ZjdCI6IjkgMyIsInhtc190Y2R0IjoxNjgyOTYxOTcyfQ.L_6KE8FxLAMq18iHrcEmh49j4Y3g-W8IgzlyAWe1aqY_Y7AsNe5-BBJZFjjsnecppUVCRVMAWfifqKGSRIxVp6Z72zJlQ8gAJ7jGiM7MqOUQp9DKUgH8jg7TBfss5A7AOO-K0YK-rYge-T0t_CKhehz8SfzB2HKTe6CJA7PLUgfa8X6DSty6RAbqTwCQCJB-_EdSd_NQV5sy67xnNJ695MHsYj9tEGZVw15-g-voU4zUuxIMDJbw8jUS76C5Z2aZlTbEbFqMwgPyi2kvlZueDWxrvMqJVtuwC1y2wUzR1LSZxW_xfHIQyyCI9vXkLMTA_ZrrAFgjKId8_LQRZ_WMXw\",\"client_id\":\"27997a45-40c7-4645-bc55-3400c3e6ac45\",\"expires_in\":\"86400\",\"expires_on\":\"1797399443\",\"ext_expires_in\":\"86399\",\"not_before\":\"1797312743\",\"resource\":\"https://management.azure.com/\",\"token_type\":\"Bearer\"}\n__CURL_HTTP=200__",
+  "mi_token_vault": "PROMPT> > {\"access_token\":\"eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsIng1dCI6InhIOURKSDNOMDg2QWdzOEpMNklRemVRaDFwOCIsImtpZCI6InhIOURKSDNOMDg2QWdzOEpMNklRemVRaDFwOCJ9.eyJhdWQiOiJjZmE4YjMzOS04MmEyLTQ3MWEtYTNjOS0wZmMwYmU3YTQwOTMiLCJpc3MiOiJodHRwczovL3N0cy53aW5kb3dzLm5ldC80YjlkYTQ4Ni03MjZjLTQzMDgtODI4ZC1lZTgwNjY0NTI4YmEvIiwiaWF0IjoxNzk3MzEyNzQzLCJuYmYiOjE3OTczMTI3NDMsImV4cCI6MTc5NzM5OTQ0MywiYWlvIjoiQVRRQXkvOGVBQUFBNjNlMUkrL3ErdVdLK1BMV3lnc0ZRaVFWbm8vOXNGSW4vNVpISUtJTnhTSjRnN3Ryd0MrNzUxbFFra2Z3bE9sYiIsImFwcGlkIjoiMjc5OTdhNDUtNDBjNy00NjQ1LWJjNTUtMzQwMGMzZTZhYzQ1IiwiYXBwaWRhY3IiOiIyIiwiaWRwIjoiaHR0cHM6Ly9zdHMud2luZG93cy5uZXQvNGI5ZGE0ODYtNzI2Yy00MzA4LTgyOGQtZWU4MDY2NDUyOGJhLyIsImlkdHlwIjoiYXBwIiwib2lkIjoiYjAwYTQzYjctNWIyZi00YTRmLTg4NzgtZjAwYmI3MjlkMWEzIiwicmgiOiIxLkFGWUFocVNkUzJ4eUNFT0NqZTZBWmtVb3VqbXpxTS1pZ2hwSG84a1B3TDU2UUpNQUFBQldBQS4iLCJzdWIiOiJiMDBhNDNiNy01YjJmLTRhNGYtODg3OC1mMDBiYjcyOWQxYTMiLCJ0aWQiOiI0YjlkYTQ4Ni03MjZjLTQzMDgtODI4ZC1lZTgwNjY0NTI4YmEiLCJ1dGkiOiI4Q25rUDBzTVBFcU1QRkxpUnZvY0FBIiwidmVyIjoiMS4wIiwieG1zX2FjdF9mY3QiOiI5IDMiLCJ4bXNfYXVkX2d1aWQiOiJjZmE4YjMzOS04MmEyLTQ3MWEtYTNjOS0wZmMwYmU3YTQwOTMiLCJ4bXNfZnRkIjoiVmNVeE8td2YxZWJTeU9LaVZZX2V3NXBlbVQ1eUxRU0pGaTd4TXZEMk1nOEJhVzVrYVdGalpXNTBjbUZzTFdSemJYTSIsInhtc19pZHJlbCI6IjcgMTQiLCJ4bXNfbWlyaWQiOiIvc3Vic2NyaXB0aW9ucy82NDQ0ZjNkNC0yM2FlLTQ0NjctOTA4MS00NjNiYTU3NjdkYWEvcmVzb3VyY2Vncm91cHMvSU5GWVVfUFJPRFVDVElPTi9wcm92aWRlcnMvTWljcm9zb2Z0LkNvbXB1dGUvdmlydHVhbE1hY2hpbmVzL0luZnl1LVByb2R1Y3Rpb24iLCJ4bXNfcmQiOiIwLjQyTGxZQkppREJNUzRlQVVFc2haSjhlOXQ1ek52OXMyNnQwaFo1M2pRaUljM0VJQ3ZvbXRyWmU5ZUJqN0pqYjdIempodlF3QSIsInhtc19zdWJfZmN0IjoiOSAzIn0.IEbicSsAsLOn-N6xz9agoJglRZy5fJIL854jX0LoQ4kPLLp8MJjBSgQ85NcaCtOVQVH9ga1X1aGVbWXpJ4L4xt8fbyvWyeOFJA7t-J_XDJXCAew4yDY-saY0bXObPM640w-9Xz5PGpYPHYTAXOu7DMg7oyheWY0P2xDCgcN3JFLSMRqYwjEQiBn7Q1o09xuJZGO8Li5WDPcuc2naFMIv7EYxu9ne7OO_0h90N1MzWxnplyxpUK_s6FAcxOO_nSbozjyJX_7Ie-wLxfbindO3DA6nC1ACBuNw3WV9v5no08C4HRqvMRqtWYab9Ld3SzhvS6f872_J6AN1pUY6m-2nXg\",\"client_id\":\"27997a45-40c7-4645-bc55-3400c3e6ac45\",\"expires_in\":\"86400\",\"expires_on\":\"1797399443\",\"ext_expires_in\":\"86399\",\"not_before\":\"1797312743\",\"resource\":\"https://vault.azure.net\",\"token_type\":\"Bearer\"}\n__CURL_HTTP=200__",
+  "mi_token_storage": "PROMPT> > {\"access_token\":\"eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsIng1dCI6InhIOURKSDNOMDg2QWdzOEpMNklRemVRaDFwOCIsImtpZCI6InhIOURKSDNOMDg2QWdzOEpMNklRemVRaDFwOCJ9.eyJhdWQiOiJodHRwczovL3N0b3JhZ2UuYXp1cmUuY29tLyIsImlzcyI6Imh0dHBzOi8vc3RzLndpbmRvd3MubmV0LzRiOWRhNDg2LTcyNmMtNDMwOC04MjhkLWVlODA2NjQ1MjhiYS8iLCJpYXQiOjE3OTczMTI3NDMsIm5iZiI6MTc5NzMxMjc0MywiZXhwIjoxNzk3Mzk5NDQzLCJhaW8iOiJBVFFBeS84ZUFBQUFqa3VxY2RqNzE4YjNTUmhaZS9oZGZ6V2JSYzdlSk5WUnVzN21zUTVVRDM4YjUzWHZWRGM5dlZIUERHSmlBTTBsIiwiYXBwaWQiOiIyNzk5N2E0NS00MGM3LTQ2NDUtYmM1NS0zNDAwYzNlNmFjNDUiLCJhcHBpZGFjciI6IjIiLCJpZHAiOiJodHRwczovL3N0cy53aW5kb3dzLm5ldC80YjlkYTQ4Ni03MjZjLTQzMDgtODI4ZC1lZTgwNjY0NTI4YmEvIiwiaWR0eXAiOiJhcHAiLCJvaWQiOiJiMDBhNDNiNy01YjJmLTRhNGYtODg3OC1mMDBiYjcyOWQxYTMiLCJyaCI6IjEuQVZZQWhxU2RTMnh5Q0VPQ2plNkFaa1VvdW9HbUJ1VFU4NmhDa0xiQ3NDbEpldkVBQUFCV0FBLiIsInN1YiI6ImIwMGE0M2I3LTViMmYtNGE0Zi04ODc4LWYwMGJiNzI5ZDFhMyIsInRpZCI6IjRiOWRhNDg2LTcyNmMtNDMwOC04MjhkLWVlODA2NjQ1MjhiYSIsInV0aSI6IjhDbmtQMHNNUEVxTVBGTGlUX29jQUEiLCJ2ZXIiOiIxLjAiLCJ4bXNfYWNiIjpbIllKQTRwakFTSG83SmpUU0NFc3dRUFM2RDg4T2V4dHErcysrV3lSOXRwbjQ9IiwiQmtjQTBzVDB1Z010aHRTcEhvUENQdWViVGJBalhTSGNOREdqTnhpRDU1MD0iXSwieG1zX2FjdF9mY3QiOiIzIDkiLCJ4bXNfYXVkX2d1aWQiOiJlNDA2YTY4MS1mM2Q0LTQyYTgtOTBiNi1jMmIwMjk0OTdhZjEiLCJ4bXNfZnRkIjoiZ08xUnFjWE9Va0NETUlma0NoMm1jdWh3MzVNS09EQXk1cVlZVmVNM1Q5d0JhVzVrYVdGalpXNTBjbUZzTFdSemJYTSIsInhtc19pZHJlbCI6IjcgMzAiLCJ4bXNfbWlyaWQiOiIvc3Vic2NyaXB0aW9ucy82NDQ0ZjNkNC0yM2FlLTQ0NjctOTA4MS00NjNiYTU3NjdkYWEvcmVzb3VyY2Vncm91cHMvSU5GWVVfUFJPRFVDVElPTi9wcm92aWRlcnMvTWljcm9zb2Z0LkNvbXB1dGUvdmlydHVhbE1hY2hpbmVzL0luZnl1LVByb2R1Y3Rpb24iLCJ4bXNfcmQiOiIwLkFVa0F0djhLQlFnQ0VnRldFaFFJQ1JJUVcyU09yczlFWGtpY1JYbXQyNmc1QmhJVUNBZ1NFSUdtQnVUVTg2aENrTGJDc0NsSmV2RVNGQWdMRWhDMUtrVTFKV1ZNTGRvNE1rUUJkaVp6IiwieG1zX3N1Yl9mY3QiOiIzIDkifQ.adizZkfKqkuVysu0oi4fWFDgw5LC5bL47xUMr_696qK6ISUJYmFrRItIYsszstFib3uKPsPKbG7zrO2YcGlWxoI7i9Fvj5e9EaNCoB6SESGyh7x4RjHV0WoLD5brnNs47hhdMig452keyfWXozbTNM_cJn4uZp0SA_nmE0uVUo1_oHUn4nEMd6sJbEE3a-NOycGDEyaJy7anqn6e32qUnVGGkIV8lDfd93ag7H-SXSz66xNWzuND7XLjZl3HtHYLyvobQVhIc_vVHkCsgE5RMUCM5V7V_OTQLj_zQ_d9IP7_CfscU5F8F1vIxsPSj4nLcEoDfJ6Zfkha7ODXxOypaw\",\"client_id\":\"27997a45-40c7-4645-bc55-3400c3e6ac45\",\"expires_in\":\"86400\",\"expires_on\":\"1797399443\",\"ext_expires_in\":\"86399\",\"not_before\":\"1797312743\",\"resource\":\"https://storage.azure.com/\",\"token_type\":\"Bearer\"}\n__CURL_HTTP=200__",
+  "imds_diag": "PROMPT> ### proxy env\n### route\ndefault via 10.6.0.1 dev eth0 proto dhcp src 10.6.0.4 metric 100 \n10.6.0.0/24 dev eth0 proto kernel scope link src 10.6.0.4 metric 100 \n10.6.0.1 dev eth0 proto dhcp scope link src 10.6.0.4 metric 100 \n168.63.129.16 via 10.6.0.1 dev eth0 proto dhcp src 10.6.0.4 metric 100 \n169.254.169.254 via 10.6.0.1 dev eth0 proto dhcp src 10.6.0.4 metric 100 \n### imds raw\n* Connected to 169.254.169.254 (169.254.169.254) port 80\n> GET /metadata/instance?api-version=2021-02-01 HTTP/1.1\n> Host: 169.254.169.254\n> User-Agent: curl/8.5.0\n> Accept: */*\n> \n< HTTP/1.1 400 Bad Request\n< Content-Type: application/json; charset=utf-8\n< Server: IMDS/150.870.65.2288\n< x-ms-request-id: 99a24615-102b-4146-b149-e1e9f874222a\n< Date: Tue, 15 Dec 2026 05:37:23 GMT\n< Content-Length: 68\n< \n{ [68 bytes data]\n* Connection #0 to host 169.254.169.254 left intact\n"
+ },
+ "tokens": {
+  "management": {
+   "client_id": "27997a45-40c7-4645-bc55-3400c3e6ac45",
+   "expires_in": "86400",
+   "expires_on": "1797399443",
+   "ext_expires_in": "86399",
+   "not_before": "1797312743",
+   "resource": "https://management.azure.com/",
+   "token_type": "Bearer",
+   "access_token_len": 2186,
+   "claims": {
+    "aud": "https://management.azure.com/",
+    "iss": "https://sts.windows.net/4b9da486-726c-4308-828d-ee80664528ba/",
+    "iat": 1797312743,
+    "nbf": 1797312743,
+    "exp": 1797399443,
+    "aio": "AYQAe/8eAAAAkVm2yRkLdOvH0uvkN4/stQwt9G5Ae3WMkjex76+UcVVYw5vgwurSx/OWCLPCkC5vP62nOing5GHdUJv1zpEY04JSwQoN1ad5dLqM1FxX4r14EEbZl4zgQ187+XBuBpLEniXvznmHRNEPzzwGaNhcW/ev8lJMlBDW9yYq7C4277M=",
+    "appid": "27997a45-40c7-4645-bc55-3400c3e6ac45",
+    "appidacr": "2",
+    "idp": "https://sts.windows.net/4b9da486-726c-4308-828d-ee80664528ba/",
+    "idtyp": "app",
+    "oid": "b00a43b7-5b2f-4a4f-8878-f00bb729d1a3",
+    "rh": "1.AFYAhqSdS2xyCEOCje6AZkUoukZIf3kAutdPukPawfj2MBMAAABWAA.",
+    "sub": "b00a43b7-5b2f-4a4f-8878-f00bb729d1a3",
+    "tid": "4b9da486-726c-4308-828d-ee80664528ba",
+    "uti": "oIeLLFqgL0eaTSVh2o0NAA",
+    "ver": "1.0",
+    "wids": [
+     "0997a1d0-0d1d-4acb-b408-d5ca73121e90"
+    ],
+    "xms_act_fct": "3 9",
+    "xms_aud_guid": "797f4846-ba00-4fd7-ba43-dac1f8f63013",
+    "xms_ftd": "cglIfwR6MFu3FUN1qwhAgwtEqah3pzqyH4_G_6xqmjwBaW5kaWFjZW50cmFsLWRzbXM",
+    "xms_idrel": "7 18",
+    "xms_mirid": "/subscriptions/6444f3d4-23ae-4467-9081-463ba5767daa/resourcegroups/INFYU_PRODUCTION/providers/Microsoft.Compute/virtualMachines/Infyu-Production",
+    "xms_rd": "0.AUkAtv8KBQgCEgFWEhQICRIQlzJPdi8RA0mhYoEk5-BGqhIUCAgSEEZIf3kAutdPukPawfj2MBMSFAgLEhAE7i04L-GjDPI5YIk0gsQi",
+    "xms_sub_fct": "9 3",
+    "xms_tcdt": 1682961972
+   }
+  },
+  "vault": {
+   "client_id": "27997a45-40c7-4645-bc55-3400c3e6ac45",
+   "expires_in": "86400",
+   "expires_on": "1797399443",
+   "ext_expires_in": "86399",
+   "not_before": "1797312743",
+   "resource": "https://vault.azure.net",
+   "token_type": "Bearer",
+   "access_token_len": 1915,
+   "claims": {
+    "aud": "cfa8b339-82a2-471a-a3c9-0fc0be7a4093",
+    "iss": "https://sts.windows.net/4b9da486-726c-4308-828d-ee80664528ba/",
+    "iat": 1797312743,
+    "nbf": 1797312743,
+    "exp": 1797399443,
+    "aio": "ATQAy/8eAAAA63e1I+/q+uWK+PLWygsFQiQVno/9sFIn/5ZHIKINxSJ4g7trwC+751lQkkfwlOlb",
+    "appid": "27997a45-40c7-4645-bc55-3400c3e6ac45",
+    "appidacr": "2",
+    "idp": "https://sts.windows.net/4b9da486-726c-4308-828d-ee80664528ba/",
+    "idtyp": "app",
+    "oid": "b00a43b7-5b2f-4a4f-8878-f00bb729d1a3",
+    "rh": "1.AFYAhqSdS2xyCEOCje6AZkUoujmzqM-ighpHo8kPwL56QJMAAABWAA.",
+    "sub": "b00a43b7-5b2f-4a4f-8878-f00bb729d1a3",
+    "tid": "4b9da486-726c-4308-828d-ee80664528ba",
+    "uti": "8CnkP0sMPEqMPFLiRvocAA",
+    "ver": "1.0",
+    "xms_act_fct": "9 3",
+    "xms_aud_guid": "cfa8b339-82a2-471a-a3c9-0fc0be7a4093",
+    "xms_ftd": "VcUxO-wf1ebSyOKiVY_ew5pemT5yLQSJFi7xMvD2Mg8BaW5kaWFjZW50cmFsLWRzbXM",
+    "xms_idrel": "7 14",
+    "xms_mirid": "/subscriptions/6444f3d4-23ae-4467-9081-463ba5767daa/resourcegroups/INFYU_PRODUCTION/providers/Microsoft.Compute/virtualMachines/Infyu-Production",
+    "xms_rd": "0.42LlYBJiDBMS4eAUEshZJ8e9t5zNv9s26t0hZ53jQiIc3EICvomtrZe9eBj7Jjb7HzjhvQwA",
+    "xms_sub_fct": "9 3"
+   }
+  },
+  "storage": {
+   "client_id": "27997a45-40c7-4645-bc55-3400c3e6ac45",
+   "expires_in": "86400",
+   "expires_on": "1797399443",
+   "ext_expires_in": "86399",
+   "not_before": "1797312743",
+   "resource": "https://storage.azure.com/",
+   "token_type": "Bearer",
+   "access_token_len": 2086,
+   "claims": {
+    "aud": "https://storage.azure.com/",
+    "iss": "https://sts.windows.net/4b9da486-726c-4308-828d-ee80664528ba/",
+    "iat": 1797312743,
+    "nbf": 1797312743,
+    "exp": 1797399443,
+    "aio": "ATQAy/8eAAAAjkuqcdj718b3SRhZe/hdfzWbRc7eJNVRus7msQ5UD38b53XvVDc9vVHPDGJiAM0l",
+    "appid": "27997a45-40c7-4645-bc55-3400c3e6ac45",
+    "appidacr": "2",
+    "idp": "https://sts.windows.net/4b9da486-726c-4308-828d-ee80664528ba/",
+    "idtyp": "app",
+    "oid": "b00a43b7-5b2f-4a4f-8878-f00bb729d1a3",
+    "rh": "1.AVYAhqSdS2xyCEOCje6AZkUouoGmBuTU86hCkLbCsClJevEAAABWAA.",
+    "sub": "b00a43b7-5b2f-4a4f-8878-f00bb729d1a3",
+    "tid": "4b9da486-726c-4308-828d-ee80664528ba",
+    "uti": "8CnkP0sMPEqMPFLiT_ocAA",
+    "ver": "1.0",
+    "xms_acb": [
+     "YJA4pjASHo7JjTSCEswQPS6D88Oextq+s++WyR9tpn4=",
+     "BkcA0sT0ugMthtSpHoPCPuebTbAjXSHcNDGjNxiD550="
+    ],
+    "xms_act_fct": "3 9",
+    "xms_aud_guid": "e406a681-f3d4-42a8-90b6-c2b029497af1",
+    "xms_ftd": "gO1RqcXOUkCDMIfkCh2mcuhw35MKODAy5qYYVeM3T9wBaW5kaWFjZW50cmFsLWRzbXM",
+    "xms_idrel": "7 30",
+    "xms_mirid": "/subscriptions/6444f3d4-23ae-4467-9081-463ba5767daa/resourcegroups/INFYU_PRODUCTION/providers/Microsoft.Compute/virtualMachines/Infyu-Production",
+    "xms_rd": "0.AUkAtv8KBQgCEgFWEhQICRIQW2SOrs9EXkicRXmt26g5BhIUCAgSEIGmBuTU86hCkLbCsClJevESFAgLEhC1KkU1JWVMLdo4MkQBdiZz",
+    "xms_sub_fct": "3 9"
+   }
+  }
+ },
+ "arm": {
+  "imds_instance": {
+   "compute": {
+    "azEnvironment": "AzurePublicCloud",
+    "customData": "",
+    "evictionPolicy": "",
+    "isHostCompatibilityLayerVm": "true",
+    "licenseType": "",
+    "location": "CentralIndia",
+    "name": "Infyu-Production",
+    "offer": "ubuntu-24_04-lts",
+    "osProfile": {
+     "adminUsername": "azureuser",
+     "computerName": "Infyu-Production",
+     "disablePasswordAuthentication": "true"
+    },
+    "osType": "Linux",
+    "placementGroupId": "",
+    "plan": {
+     "name": "",
+     "product": "",
+     "publisher": ""
+    },
+    "platformFaultDomain": "0",
+    "platformUpdateDomain": "0",
+    "priority": "",
+    "provider": "Microsoft.Compute",
+    "publicKeys": [
+     {
+      "keyData": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQCqu6GmrmhbmPaXkG0+MI7TLQG4URqskYdMzOLq/h0Vhewm8QyYFn4lyLHUdB+nK+7tcHuoUPxJzk4eSoHIRhQYOlAz/jgs1QFXewPYXPnuGEe+nrlwD9j+dKqAi4Q4GcqC4fOQqw0rN9E7/ijQeHNM/gOSsoHsljqguPKoOcLtc2hkZ9Y5d8ua3xs+bPEdavf753FjNur14PxDHsKjIA38ETGtjTCnXzknmESzdgK9GbRMaFRy0lSZncs2Pn6y+QGSIHTWdN3Pei1y7AYYdwZQ4pQlEH4+bvmyHmAGKA7CPkWSKspRxpD+fl/be4Pme8fUAbz9hsGF0103fuyKKxytDuTBPTNd+oJUeLMfu25Ew5Xg0JsU1AoAt3SRgv867/yWIXWqSKDwnwE/4A+fVTdKYFdofztv9tio6MATNSeBRnu+0vd3sas2TGBIlryzr/57JrrA/2FRcZDqZhCtdKdkO2a6ErZFruCVWWb0YcGlbHu3mVRZCA9LXWYSsDast0k= generated-by-azure",
+      "path": "/home/azureuser/.ssh/authorized_keys"
+     }
+    ],
+    "publisher": "canonical",
+    "resourceGroupName": "INFYU_PRODUCTION",
+    "resourceId": "/subscriptions/30f683ec-3f2e-4e2c-979f-f360ccd3e165/resourceGroups/INFYU_PRODUCTION/providers/Microsoft.Compute/virtualMachines/Infyu-Production",
+    "securityProfile": {
+     "secureBootEnabled": "true",
+     "virtualTpmEnabled": "true"
+    },
+    "sku": "server",
+    "storageProfile": {
+     "dataDisks": [],
+     "imageReference": {
+      "id": "",
+      "offer": "ubuntu-24_04-lts",
+      "publisher": "canonical",
+      "sku": "server",
+      "version": "latest"
+     },
+     "osDisk": {
+      "caching": "ReadWrite",
+      "createOption": "FromImage",
+      "diffDiskSettings": {
+       "option": ""
+      },
+      "diskSizeGB": "128",
+      "encryptionSettings": {
+       "enabled": "false"
+      },
+      "image": {
+       "uri": ""
+      },
+      "managedDisk": {
+       "id": "/subscriptions/30f683ec-3f2e-4e2c-979f-f360ccd3e165/resourceGroups/INFYU_PRODUCTION/providers/Microsoft.Compute/disks/Infyu-Production_OsDisk_1_df77ea8ead65460c966f964e6e6d9f7c",
+       "storageAccountType": "StandardSSD_LRS"
+      },
+      "name": "Infyu-Production_OsDisk_1_df77ea8ead65460c966f964e6e6d9f7c",
+      "osType": "Linux",
+      "vhd": {
+       "uri": ""
+      },
+      "writeAcceleratorEnabled": "false"
+     },
+     "resourceDisk": {
+      "size": "201728"
+     }
+    },
+    "subscriptionId": "30f683ec-3f2e-4e2c-979f-f360ccd3e165",
+    "tags": "",
+    "tagsList": [],
+    "userData": "",
+    "version": "24.04.202504080",
+    "vmId": "00332d84-2ae6-42a7-b75d-4e810e0acc83",
+    "vmScaleSetName": "",
+    "vmSize": "Standard_D4ads_v5",
+    "zone": "1"
+   },
+   "network": {
+    "interface": [
+     {
+      "ipv4": {
+       "ipAddress": [
+        {
+         "privateIpAddress": "10.6.0.4",
+         "publicIpAddress": ""
+        }
+       ],
+       "subnet": [
+        {
+         "address": "10.6.0.0",
+         "prefix": "24"
+        }
+       ]
+      },
+      "ipv6": {
+       "ipAddress": []
+      },
+      "macAddress": "7CED8D26D019"
+     }
+    ]
+   }
+  },
+  "subscriptions": {
+   "http": 200,
+   "json": {
+    "value": [],
+    "count": {
+     "type": "Total",
+     "value": 0
+    }
+   }
+  },
+  "cognitive_details": [],
+  "ml_details": []
+ },
+ "vault": {
+  "results": []
+ },
+ "summary": {
+  "imds_instance_http": [
+   "200"
+  ],
+  "imds_compute_http": [
+   "__CURL_HTTP=200__"
+  ],
+  "subscriptionId": "30f683ec-3f2e-4e2c-979f-f360ccd3e165",
+  "resourceGroupName": "INFYU_PRODUCTION",
+  "location": "CentralIndia",
+  "vmName": "Infyu-Production",
+  "vmId": "00332d84-2ae6-42a7-b75d-4e810e0acc83",
+  "tags": "",
+  "osType": "Linux",
+  "mi_token_management_http": [
+   "200"
+  ],
+  "mi_token_vault_http": [
+   "200"
+  ],
+  "mi_token_storage_http": [
+   "200"
+  ],
+  "mi_oid": "b00a43b7-5b2f-4a4f-8878-f00bb729d1a3",
+  "mi_tid": "4b9da486-726c-4308-828d-ee80664528ba",
+  "subscriptions_visible": [],
+  "cognitive_accounts": [],
+  "key_vaults": [],
+  "ml_workspaces": [],
+  "storage_accounts": [],
+  "vault_secret_count": 0
+ },
+ "public_key_status": "HTTP/1.1 200 OK",
+ "logins": [
+  {
+   "status": "HTTP/1.1 200 OK",
+   "body": "{\"message\":\"ok\",\"code\":200,\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk5NDM3LCJuYmYiOjE3OTczMTMwMzcsImlhdCI6MTc5NzMxMzAzNywianRpIjoiMSJ9.gAG9CAZlU-eTqBMSskkJnBH_2-0qjKo5g_q_DmGknIc\"}"
+  }
+ ],
+ "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk5NDM3LCJuYmYiOjE3OTczMTMwMzcsImlhdCI6MTc5NzMxMzAzNywianRpIjoiMSJ9.gAG9CAZlU-eTqBMSskkJnBH_2-0qjKo5g_q_DmGknIc"
+}

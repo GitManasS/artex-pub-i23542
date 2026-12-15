@@ -1,0 +1,29 @@
+{
+ "aud": "https://storage.azure.com/",
+ "iss": "https://sts.windows.net/4b9da486-726c-4308-828d-ee80664528ba/",
+ "iat": 1797312743,
+ "nbf": 1797312743,
+ "exp": 1797399443,
+ "aio": "ATQAy/8eAAAAjkuqcdj718b3SRhZe/hdfzWbRc7eJNVRus7msQ5UD38b53XvVDc9vVHPDGJiAM0l",
+ "appid": "27997a45-40c7-4645-bc55-3400c3e6ac45",
+ "appidacr": "2",
+ "idp": "https://sts.windows.net/4b9da486-726c-4308-828d-ee80664528ba/",
+ "idtyp": "app",
+ "oid": "b00a43b7-5b2f-4a4f-8878-f00bb729d1a3",
+ "rh": "1.AVYAhqSdS2xyCEOCje6AZkUouoGmBuTU86hCkLbCsClJevEAAABWAA.",
+ "sub": "b00a43b7-5b2f-4a4f-8878-f00bb729d1a3",
+ "tid": "4b9da486-726c-4308-828d-ee80664528ba",
+ "uti": "8CnkP0sMPEqMPFLiT_ocAA",
+ "ver": "1.0",
+ "xms_acb": [
+  "YJA4pjASHo7JjTSCEswQPS6D88Oextq+s++WyR9tpn4=",
+  "BkcA0sT0ugMthtSpHoPCPuebTbAjXSHcNDGjNxiD550="
+ ],
+ "xms_act_fct": "3 9",
+ "xms_aud_guid": "e406a681-f3d4-42a8-90b6-c2b029497af1",
+ "xms_ftd": "gO1RqcXOUkCDMIfkCh2mcuhw35MKODAy5qYYVeM3T9wBaW5kaWFjZW50cmFsLWRzbXM",
+ "xms_idrel": "7 30",
+ "xms_mirid": "/subscriptions/6444f3d4-23ae-4467-9081-463ba5767daa/resourcegroups/INFYU_PRODUCTION/providers/Microsoft.Compute/virtualMachines/Infyu-Production",
+ "xms_rd": "0.AUkAtv8KBQgCEgFWEhQICRIQW2SOrs9EXkicRXmt26g5BhIUCAgSEIGmBuTU86hCkLbCsClJevESFAgLEhC1KkU1JWVMLdo4MkQBdiZz",
+ "xms_sub_fct": "3 9"
+}
