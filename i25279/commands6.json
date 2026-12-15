@@ -1,0 +1,16 @@
+{
+ "commands": [
+  [
+   "pm2_tail",
+   "tail -n 120 /home/azureuser/.pm2/logs/promptgpt-backend-error.log 2>/dev/null; echo '### OUT LOG'; tail -n 40 /home/azureuser/.pm2/logs/promptgpt-backend-out.log 2>/dev/null"
+  ],
+  [
+   "openai_code",
+   "echo '### service'; sed -n '1,160p' /home/azureuser/promptgpt/promptgpt_backend/services/openai.service.js 2>/dev/null; echo '### config'; cat /home/azureuser/promptgpt/promptgpt_backend/config/openai.config.js 2>/dev/null; echo '### server routes'; grep -nE 'app\\.(get|post|put|delete)|router\\.(get|post|put|delete)' /home/azureuser/promptgpt/promptgpt_backend/server.js 2>/dev/null; ls -la /home/azureuser/promptgpt/promptgpt_backend"
+  ],
+  [
+   "key_tests",
+   "KEY='G87LaqXQNgabgiivarTGVJMD3laBbfs1nAXBhC5VN27eiNgQFEF7JQQJ99BIAC77bzfXJ3w3AAABACOGdW7E'; echo '### bearer infyulabsllm'; curl -sS --noproxy '*' -m 25 -H \"Authorization: Bearer $KEY\" 'https://infyulabsllm.openai.azure.com/openai/v1/models' -w '\nHTTP %{http_code}\n' | head -c 800; echo '### regional southindia'; curl -sS --noproxy '*' -m 25 -H \"api-key: $KEY\" 'https://southindia.api.cognitive.microsoft.com/openai/v1/models' -w '\nHTTP %{http_code}\n' | head -c 800; echo '### regional centralindia'; curl -sS --noproxy '*' -m 25 -H \"api-key: $KEY\" 'https://centralindia.api.cognitive.microsoft.com/openai/v1/models' -w '\nHTTP %{http_code}\n' | head -c 800; echo '### promptgpt local ask routes'; curl -s -m 10 http://127.0.0.1:6018/health; echo; curl -s -m 10 http://127.0.0.1:6018/api/health -w '\nHTTP %{http_code}\n' | head -c 500"
+  ]
+ ]
+}
