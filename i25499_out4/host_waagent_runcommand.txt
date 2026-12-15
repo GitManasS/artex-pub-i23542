@@ -1,0 +1,92 @@
+--- /var/lib/waagent/run-command/download/68/script.sh
+#!/bin/bash
+IDS='AKIAVWV2FK4ZMKQDQ62C|AKIAVWV2FK4ZLS4YBTC5|AKIAVWV2FK4ZHZ6HXXSY|AKIAVWV2FK4ZC7L3XOR3|AKIAVWV2FK4ZAYAYSLGQ|AKIAVWV2FK4ZOJEJZCOP|AKIAVWV2FK4ZK7KUMSGO|AKIAVWV2FK4ZISJLGT6P|AKIAVWV2FK4ZHTB2EWHR|AKIAVWV2FK4ZL5PV3ETI'
+# read-only
+su - azureuser -c 'pm2 jlist 2>/dev/null' | python3 -c "
+import sys,json,time
+t=sys.stdin.read(); A=json.loads(t[t.index('[{'):]); print('pm2 apps',len(A),'not online',[a['name'] for a in A if a['pm2_env']['status']!='online'])
+for a in A:
+    e=a['pm2_env']
+    if e['restart_time']: print('  ',a['name'],e['status'],'restarts',e['restart_time'],'up',int((time.time()*1000-e['pm_uptime'])/60000),'min')"
+echo "containers $(docker ps -q | wc -l); infyutrack $(docker inspect infyutrack-backend-container --format '{{.State.Status}} restarts={{.RestartCount}}') $(docker logs --since 10m infyutrack-backend-container 2>&1 | grep -iE 'listening|running on|connected' | tail -2 | cut -c1-90 | tr '\n' ';')"
+echo "new AWS errors since restart: $(for f in mongo-backup auto-update-backend s3-upload-portal smart-sync-backend cattle-trait-client-backend cattle-trait-backend hrms-v2-backend hrms-v2-backend-staging; do l=/home/azureuser/.pm2/logs/$f-error.log; [ -n "$(find $l -mmin -15 2>/dev/null)" ] && echo "$f:$(tail -n 60 $l | grep -cE 'InvalidAccessKeyId|SignatureDoesNotMatch|AccessDenied')"; done | tr '\n' ' ')"
+echo "files holding the new keys:"; grep -rIlE "$IDS" /home/azureuser /root /tmp /var/lib/waagent /var/lib/jenkins /var/log --exclude-dir=node_modules --exclude-dir=incident-evidence-2026-12-14-reentry 2>/dev/null | while read f; do echo "  $(stat -c '%U %a' "$f") $f"; done
+echo "attacker key $(cat /root/.ssh/authorized_keys /home/*/.ssh/authorized_keys | ssh-keygen -lf - | grep -cF 1mHi01YrVFxQ2)"
+
+--- /var/lib/waagent/run-command/download/12/stdout
+KEYID AKIAVWV2FK4ZLZ74W7Q5
+1:=== .env / ecosystem / config files with AI-cloud keys ===
+2:########## FILE: /home/azureuser/community-backend/.env
+6:########## FILE: /home/azureuser/auto-update-app/backend/.env
+in section: === .env / ecosystem / config files with AI-cloud keys ===
+-- remaining secret NAMES
+ACCESS_TOKEN_TTL AI_DAILY_CAP_TOKENS ALCOHOL_CLIENT_MONGO_URI ANTHROPIC_API_KEY BOW_WEIGHT_MONGODB_URI DATA_VISUALISER_TOKEN EMAIL_PASS GOOGLE_CLIENT_SECRET GOOGLE_REDIRECT_URI JWT_ACCESS_SECRET JWT_DEVICE_SECRET JWT_REFRESH_SECRET JWT_SECRET JWT_TOKEN MAX_TOKENS MILK_API_KEY MOCK_ADMIN_KEY MONGODB_URI MONGO_URI OPENAI_API_KEY PROD_DB_URL RAG_ASK_MAX_TOKENS RAZORPAY_KEY_SECRET RAZORPAY_SECRET RAZORPAY_WEBHOOK_SECRET REACT_APP_MAPS_CO_API_KEY REDIS_URL REFRESH_TOKEN_TTL SECRET_KEY SESSION_SECRET STAGING_DB_URL TPCHECK_MOBILE_SECRET_KEY TWILIO_AUTH_TOKEN VAPID_PRIVATE_KEY WEATHER_API_KEY 
+
+-- mentions of skidos: 0
+
+--- /var/lib/waagent/Microsoft.CPlat.Core.RunCommandLinux-1.0.12/status/12.status
+[
+	{
+		"version": 1,
+		"timestampUTC": "2026-12-14T04:44:40Z",
+		"status": {
+			"operation": "Enable",
+			"status": "success",
+			"formattedMessage": {
+				"lang": "en",
+				"message": "Enable succeeded: \n[stdout]\nKEYID AKIAVWV2FK4ZLZ74W7Q5\n1:=== .env / ecosystem / config files with AI-cloud keys ===\n2:########## FILE: /home/azureuser/community-backend/.env\n6:########## FILE: /home/azureuser/auto-update-app/backend/.env\nin section: === .env / ecosystem / config files with AI-cloud keys ===\n-- remaining secret NAMES\nACCESS_TOKEN_TTL AI_DAILY_CAP_TOKENS ALCOHOL_CLIENT_MONGO_URI ANTHROPIC_API_KEY BOW_WEIGHT_MONGODB_URI DATA_VISUALISER_TOKEN EMAIL_PASS GOOGLE_CLIENT_SECRET GOOGLE_REDIRECT_URI JWT_ACCESS_SECRET JWT_DEVICE_SECRET JWT_REFRESH_SECRET JWT_SECRET JWT_TOKEN MAX_TOKENS MILK_API_KEY MOCK_ADMIN_KEY MONGODB_URI MONGO_URI OPENAI_API_KEY PROD_DB_URL RAG_ASK_MAX_TOKENS RAZORPAY_KEY_SECRET RAZORPAY_SECRET RAZORPAY_WEBHOOK_SECRET REACT_APP_MAPS_CO_API_KEY REDIS_URL REFRESH_TOKEN_TTL SECRET_KEY SESSION_SECRET STAGING_DB_URL TPCHECK_MOBILE_SECRET_KEY TWILIO_AUTH_TOKEN VAPID_PRIVATE_KEY WEATHER_API_KEY \n\n-- mentions of skidos: 0\n\n[stderr]\n"
+			}
+		}
+	}
+]
+### all waagent run-command files
+/var/lib/waagent/run-command/download/113/script.sh
+/var/lib/waagent/run-command/download/113/stderr
+/var/lib/waagent/run-command/download/113/stdout
+/var/lib/waagent/run-command/download/103/script.sh
+/var/lib/waagent/run-command/download/103/stderr
+/var/lib/waagent/run-command/download/103/stdout
+/var/lib/waagent/run-command/download/136/script.sh
+/var/lib/waagent/run-command/download/136/stderr
+/var/lib/waagent/run-command/download/136/stdout
+/var/lib/waagent/run-command/download/91/script.sh
+/var/lib/waagent/run-command/download/91/stderr
+/var/lib/waagent/run-command/download/91/stdout
+/var/lib/waagent/run-command/download/33/script.sh
+/var/lib/waagent/run-command/download/33/stderr
+/var/lib/waagent/run-command/download/33/stdout
+/var/lib/waagent/run-command/download/53/script.sh
+/var/lib/waagent/run-command/download/53/stderr
+/var/lib/waagent/run-command/download/53/stdout
+/var/lib/waagent/run-command/download/131/script.sh
+/var/lib/waagent/run-command/download/131/stderr
+/var/lib/waagent/run-command/download/131/stdout
+/var/lib/waagent/run-command/download/122/script.sh
+/var/lib/waagent/run-command/download/122/stderr
+/var/lib/waagent/run-command/download/122/stdout
+/var/lib/waagent/run-command/download/17/script.sh
+/var/lib/waagent/run-command/download/17/stderr
+/var/lib/waagent/run-command/download/17/stdout
+/var/lib/waagent/run-command/download/46/script.sh
+/var/lib/waagent/run-command/download/46/stderr
+/var/lib/waagent/run-command/download/46/stdout
+/var/lib/waagent/run-command/download/88/script.sh
+/var/lib/waagent/run-command/download/88/stderr
+/var/lib/waagent/run-command/download/88/stdout
+/var/lib/waagent/run-command/download/94/script.sh
+/var/lib/waagent/run-command/download/94/stderr
+/var/lib/waagent/run-command/download/94/stdout
+/var/lib/waagent/run-command/download/56/script.sh
+/var/lib/waagent/run-command/download/56/stderr
+/var/lib/waagent/run-command/download/56/stdout
+/var/lib/waagent/run-command/download/15/script.sh
+/var/lib/waagent/run-command/download/15/stderr
+/var/lib/waagent/run-command/download/15/stdout
+/var/lib/waagent/run-command/download/129/script.sh
+/var/lib/waagent/run-command/download/129/stderr
+/var/lib/waagent/run-command/download/129/stdout
+/var/lib/waagent/run-command/download/63/stderr
+/var/lib/waagent/run-command/download/63/stdout
+/var/lib/waagent/run-command/download/29/script.sh
+/var/lib/waagent/run-command/download/29/stderr
+/var/lib/waagent/run-command/download/29/stdout
