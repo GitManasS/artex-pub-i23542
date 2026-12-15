@@ -1,0 +1,64 @@
+=== /tmp/mongo_dump.json
+     "anthropicApiKeyEnc": "",
+      "name": "Claude 101 Workshop - IND ",
+      "description": "Topic: Claude 101 Workshop - IND \nDescription: CL48\n\nJoin from PC, Mac, iPad, or Android:\nhttps://us06web.zoom.us/w/81506157542?tk=ZlXjLRQKwpewFHkJGU5EDtRqUtmpqqoSJjEJYTwEsv4.DQkAAAAS-iVD5hZzZVFNVV9jclRIMjIzMm5nU1Biald3AAAAAAAAAA
+      "name": "Claude 101 Workshop - IND",
+      "description": "Topic: Claude 101 Workshop - IND\nDescription: CL64\n\nJoin from PC, Mac, iPad, or Android:\nhttps://us06web.zoom.us/w/81418678891?tk=ux4Ymp6odoLRwTEPTWMk7txLa4BF5vl5V4MT_syEevE.DQkAAAAS9O5yaxZ1SWZ6RGJNdVRlNjA3WEQxQ01uMjFRAAAAAAAAAAA
+      "anthropicApiKeyEnc": "",
+        "message": "I have shared FourIR manual with you via claude",
+        "message": "https://claude.ai/code/artifact/bc9877cb-a71c-480c-8c9f-c44e18d12f30",
+      "journeyName": "E2E Test Journey - Claude",
+          "name": "Lavans-l\u00e8s-Saint-Claude",
+          "name": "Saint-Claude",
+          "name": "Valfin-l\u00e8s-Saint-Claude",
+          "name": "Saint-Claude-de-Diray",
+          "name": "Claude",
+      "campaignName": "Integration Test Push - Claude",
+      "segmentName": "Integration Test Segment - Claude",
+      "description": "Full integration test segment created by Claude",
+=== /tmp/mongo_dump.out
+=== /tmp/mongo_summary.json.gz
+     "anthropicApiKeyEnc": "",
+        "match": "Claude",
+        "context": "Claude 101 Workshop - IND "
+        "match": "Claude",
+        "context": "Topic: Claude 101 Workshop - IND \nDescription: CL48\n\nJoin from PC, Mac, iPad, or Android:\nhttps://us06web.zoom.us/w/81506157542?tk=ZlXjLRQKwpewFHkJGU5EDtRqUtmpqqoSJjEJYTwEsv"
+        "match": "Claude",
+        "context": "Claude 101 Workshop - IND"
+        "match": "Claude",
+        "context": "Topic: Claude 101 Workshop - IND\nDescription: CL64\n\nJoin from PC, Mac, iPad, or Android:\nhttps://us06web.zoom.us/w/81418678891?tk=ux4Ymp6odoLRwTEPTWMk7txLa4BF5vl5V4MT_syEevE"
+        "match": "claude",
+        "context": "I have shared FourIR manual with you via claude"
+        "match": "claude",
+        "context": "https://claude.ai/code/artifact/bc9877cb-a71c-480c-8c9f-c44e18d12f30"
+        "match": "Claude",
+        "context": "E2E Test Journey - Claude"
+        "match": "Claude",
+        "context": "Lavans-l\u00e8s-Saint-Claude"
+        "match": "Claude",
+        "context": "Saint-Claude"
+        "match": "Claude",
+        "context": "Valfin-l\u00e8s-Saint-Claude"
+        "match": "Claude",
+        "context": "Saint-Claude-de-Diray"
+        "match": "Claude",
+        "context": "Claude"
+=== /tmp/mongo_dump.json.gz
+     "anthropicApiKeyEnc": "",
+      "name": "Claude 101 Workshop - IND ",
+      "description": "Topic: Claude 101 Workshop - IND \nDescription: CL48\n\nJoin from PC, Mac, iPad, or Android:\nhttps://us06web.zoom.us/w/81506157542?tk=ZlXjLRQKwpewFHkJGU5EDtRqUtmpqqoSJjEJYTwEsv4.DQkAAAAS-iVD5hZzZVFNVV9jclRIMjIzMm5nU1Biald3AAAAAAAAAA
+      "name": "Claude 101 Workshop - IND",
+      "description": "Topic: Claude 101 Workshop - IND\nDescription: CL64\n\nJoin from PC, Mac, iPad, or Android:\nhttps://us06web.zoom.us/w/81418678891?tk=ux4Ymp6odoLRwTEPTWMk7txLa4BF5vl5V4MT_syEevE.DQkAAAAS9O5yaxZ1SWZ6RGJNdVRlNjA3WEQxQ01uMjFRAAAAAAAAAAA
+      "anthropicApiKeyEnc": "",
+        "message": "I have shared FourIR manual with you via claude",
+        "message": "https://claude.ai/code/artifact/bc9877cb-a71c-480c-8c9f-c44e18d12f30",
+      "journeyName": "E2E Test Journey - Claude",
+          "name": "Lavans-l\u00e8s-Saint-Claude",
+          "name": "Saint-Claude",
+          "name": "Valfin-l\u00e8s-Saint-Claude",
+          "name": "Saint-Claude-de-Diray",
+          "name": "Claude",
+      "campaignName": "Integration Test Push - Claude",
+      "segmentName": "Integration Test Segment - Claude",
+      "description": "Full integration test segment created by Claude",
+=== /tmp/redis_queue_dump.json.gz

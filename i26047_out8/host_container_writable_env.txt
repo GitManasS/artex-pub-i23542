@@ -1,0 +1,106 @@
+PROMPT> === e40679bfea75 /data-visualiser-backend-container-production
+--- /usr/src/app/.env
+
+MONGODB_HOST_NAME=20.244.45.151
+MONGODB_PORT=27017
+MONGODB_NAME=Data_visualiser_Production
+JWT_SECRET=12f95cace6617df0533183d0777c5f62c35eac2494c93d47626edf666ac67a67
+PORT=8085
+SECRET_KEY=@Infyu345bksBJHAS3478
+ALLOWED_URL=https://your-production-frontend.com
+MONGO_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/Data_visualiser_Production?authSource=admin
+
+AWS_S3_ACCESSID=AKIAVWV2FK4ZOGNTUMPA
+AWS_S3_SECRETKEY=/eXEEsGs/wAuC1u01hUURJi0pDtLkYX9u7pb1gMX
+AWS_S3_REGION=ap-south-1
+AWS_S3_BUCKETNAME_DATA_VISUALISER=infyulabs-ayush
+AWS_SES_USERNAME=AKIAVWV2FK4ZLZ74W7Q5
+AWS_SES_PASSWORD=esmzrmAsFvRQ3n50hoZqHmH4rDtklQDGDVARm7oj
+--- /usr/src/app/.env.production
+
+MONGODB_HOST_NAME=20.244.45.151
+MONGODB_PORT=27017
+MONGODB_NAME=Data_visualiser_Production
+JWT_SECRET=12f95cace6617df0533183d0777c5f62c35eac2494c93d47626edf666ac67a67
+PORT=8085
+SECRET_KEY=@Infyu345bksBJHAS3478
+ALLOWED_URL=https://your-production-frontend.com
+MONGO_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/Data_visualiser_Production?authSource=admin
+
+AWS_S3_ACCESSID=AKIAVWV2FK4ZOGNTUMPA
+AWS_S3_SECRETKEY=/eXEEsGs/wAuC1u01hUURJi0pDtLkYX9u7pb1gMX
+AWS_S3_REGION=ap-south-1
+AWS_S3_BUCKETNAME_DATA_VISUALISER=infyulabs-ayush
+AWS_SES_USERNAME=AKIAVWV2FK4ZLZ74W7Q5
+AWS_SES_PASSWORD=esmzrmAsFvRQ3n50hoZqHmH4rDtklQDGDVARm7oj
+=== ca8b0d0546b0 /data-visualiser-backend-container-staging
+--- /usr/src/app/.env
+
+MONGODB_HOST_NAME=20.244.46.211
+MONGODB_PORT=27017
+MONGODB_NAME=Data_visualiser_Staging
+JWT_SECRET=de75d19f0d62f7c38bd3caa1b8cb9ddc29575e2f17ed9f8c0fff80bda2f2d088
+PORT=8084
+SECRET_KEY=@Infyu345bksBJHAS3478
+ALLOWED_URL=https://your-staging-frontend.com
+STAGING_DB_URL=mongodb://infyu:Infyu123@20.244.46.211:27017/admin?authSource=admin
+
+AWS_S3_ACCESSID=AKIAVWV2FK4ZOGNTUMPA
+AWS_S3_SECRETKEY=/eXEEsGs/wAuC1u01hUURJi0pDtLkYX9u7pb1gMX
+AWS_S3_REGION=ap-south-1
+AWS_S3_BUCKETNAME_DATA_VISUALISER=infyulabs-ayush
+AWS_SES_USERNAME=AKIAVWV2FK4ZLZ74W7Q5
+AWS_SES_PASSWORD=esmzrmAsFvRQ3n50hoZqHmH4rDtklQDGDVARm7oj
+--- /usr/src/app/.env.production
+
+MONGODB_HOST_NAME=20.244.45.151
+MONGODB_PORT=27017
+MONGODB_NAME=Data_visualiser_Production
+JWT_SECRET=de75d19f0d62f7c38bd3caa1b8cb9ddc29575e2f17ed9f8c0fff80bda2f2d088
+PORT=8085
+SECRET_KEY=@Infyu345bksBJHAS3478
+ALLOWED_URL=https://your-production-frontend.com
+MONGO_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/Data_visualiser_Production?authSource=admin
+
+AWS_S3_ACCESSID=AKIAVWV2FK4ZOGNTUMPA
+AWS_S3_SECRETKEY=/eXEEsGs/wAuC1u01hUURJi0pDtLkYX9u7pb1gMX
+AWS_S3_REGION=ap-south-1
+AWS_S3_BUCKETNAME_DATA_VISUALISER=infyulabs-ayush
+AWS_SES_USERNAME=AKIAVWV2FK4ZLZ74W7Q5
+AWS_SES_PASSWORD=esmzrmAsFvRQ3n50hoZqHmH4rDtklQDGDVARm7oj
+--- /usr/src/app/.env.staging
+
+MONGODB_HOST_NAME=20.244.46.211
+MONGODB_PORT=27017
+MONGODB_NAME=Data_visualiser_Staging
+JWT_SECRET=de75d19f0d62f7c38bd3caa1b8cb9ddc29575e2f17ed9f8c0fff80bda2f2d088
+PORT=8084
+SECRET_KEY=@Infyu345bksBJHAS3478
+ALLOWED_URL=https://your-staging-frontend.com
+STAGING_DB_URL=mongodb://infyu:Infyu123@20.244.46.211:27017/admin?authSource=admin
+
+AWS_S3_ACCESSID=AKIAVWV2FK4ZOGNTUMPA
+AWS_S3_SECRETKEY=/eXEEsGs/wAuC1u01hUURJi0pDtLkYX9u7pb1gMX
+AWS_S3_REGION=ap-south-1
+AWS_S3_BUCKETNAME_DATA_VISUALISER=infyulabs-ayush
+AWS_SES_USERNAME=AKIAVWV2FK4ZLZ74W7Q5
+AWS_SES_PASSWORD=esmzrmAsFvRQ3n50hoZqHmH4rDtklQDGDVARm7oj
+=== 560a578fe15f /infyutrack-backend-container
+--- /test/app/.env
+#MONGODB_URI=mongodb://localhost:27017/InfyuTrack
+#ONGODB_URI=mongodb://host.docker.internal:27017/Infyu_Track
+MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/InfyuTrack?authSource=admin
+
+PORT=5555
+JWT_SECRET=39746236187e71830a9ed1d8aa48141cd01b56387ba34e03c9cce851a0d4d8fe
+ALLOWED_URL=http://localhost:3000,http://localhost:3001,http://localhost:3002,https://sklink-api.skidos.com
+
+AWS_S3_ACCESSID=AKIAVWV2FK4ZHZ6HXXSY
+AWS_S3_SECRETKEY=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
+AWS_S3_REGION=ap-south-1
+AWS_S3_BUCKETNAME=infyulabs-ayush
+AWS_SES_USERNAME=AKIAVWV2FK4ZLZ74W7Q5
+AWS_SES_PASSWORD=esmzrmAsFvRQ3n50hoZqHmH4rDtklQDGDVARm7oj
+
+=== 7e1cf4dbbb89 /hrms-backend-container
+=== b0a0c3eaa25a /hrms-backend-staging-container
