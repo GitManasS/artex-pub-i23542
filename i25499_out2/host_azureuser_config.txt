@@ -1,0 +1,10 @@
+PROMPT> ### .config
+/home/azureuser/.config/google-chrome-for-testing/Crash Reports/settings.dat
+--- /home/azureuser/.config/google-chrome-for-testing/Crash
+head: cannot open '/home/azureuser/.config/google-chrome-for-testing/Crash' for reading: No such file or directory
+
+--- Reports/settings.dat
+head: cannot open 'Reports/settings.dat' for reading: No such file or directory
+
+--- /home/azureuser/.streamlit/machine_id_v4
+b614623b-6f5f-4e2e-bf71-2eda865e805a

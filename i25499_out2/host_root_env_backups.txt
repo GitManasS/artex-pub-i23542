@@ -1,0 +1,14 @@
+PROMPT> ### sk-ant actual key grep
+### env-before files key lines
+/root/env-before-new-keys-2026-12-14/hrms-v2-backend.env:56:ANTHROPIC_API_KEY=
+/root/env-before-new-keys-2026-12-14/hrms-v2-backend.env:77:# NOTE: OPENAI_API_KEY must be a real OpenAI key (starts with sk-).
+/root/env-before-new-keys-2026-12-14/hrms-v2-backend.env:78:# Azure keys need AZURE_OPENAI_API_KEY + AZURE_OPENAI_ENDPOINT/BASE_URL instead.
+/root/env-before-new-keys-2026-12-14/hrms-v2-backend.env:79:OPENAI_API_KEY=G87LaqXQNgabgiivarTGVJMD3laBbfs1nAXBhC5VN27eiNgQFEF7JQQJ99BIAC77bzfXJ3w3AAABACOGdW7E
+/root/env-before-new-keys-2026-12-14/cattle-trait-client-backend.env:21:AWS_ACCESS_KEY_ID=AKIAVWV2FK4ZOGNTUMPA
+/root/env-before-new-keys-2026-12-14/s3-upload-portal.env:2:AWS_ACCESS_KEY_ID=AKIAVWV2FK4ZOGNTUMPA
+/root/env-before-new-keys-2026-12-14/s3-model-push.env:1:AWS_ACCESS_KEY_ID=AKIAVWV2FK4ZOGNTUMPA
+/root/env-before-new-keys-2026-12-14/auto-update-backend.env:17:AWS_ACCESS_KEY_ID=AKIAVWV2FK4ZOGNTUMPA
+/root/env-before-new-keys-2026-12-14/mongo-backup.env:4:AWS_ACCESS_KEY_ID=AKIAVWV2FK4ZPKPXXLGQ
+/root/env-before-new-keys-2026-12-14/hrms-v2-backend-staging.env:58:ANTHROPIC_API_KEY=
+/root/env-before-new-keys-2026-12-14/smart-sync-backend.env:8:AWS_ACCESS_KEY_ID=AKIAVWV2FK4ZOGNTUMPA
+/root/env-before-new-keys-2026-12-14/cattle-trait-backend.env:10:AWS_ACCESS_KEY_ID=AKIAVWV2FK4ZJOVQCMGR

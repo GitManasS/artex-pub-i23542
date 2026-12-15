@@ -1,0 +1,24 @@
+PROMPT> ### root docker dir
+  1392323      4 drwx------   3 root     root         4096 May  1  2025 /root/.docker
+  1392324      4 drwx------   6 root     root         4096 Oct 29 11:15 /root/.docker/buildx
+  1392330      4 drwx------   2 root     root         4096 Oct 29 11:15 /root/.docker/buildx/activity
+  1404395      4 -rw-------   1 root     root           62 Oct 29 11:15 /root/.docker/buildx/current
+  1392326      4 drwx------   2 root     root         4096 May  1  2025 /root/.docker/buildx/defaults
+  1392331      0 -rw-------   1 root     root            0 May  1  2025 /root/.docker/buildx/.lock
+  1392335      4 drwx------   4 root     root         4096 Oct 29 09:35 /root/.docker/buildx/refs
+  1392325      4 drwx------   2 root     root         4096 May  1  2025 /root/.docker/buildx/instances
+  1392332      4 -rw-------   1 root     root           16 May  1  2025 /root/.docker/buildx/.buildNodeID
+  1392343      0 -rw-------   1 root     root            0 May  1  2025 /root/.docker/.token_seed.lock
+  1392345      4 -rw-------   1 root     root           74 Oct 29 11:15 /root/.docker/.token_seed
+### azureuser docker dir
+  2111626      4 drwx------   3 azureuser azureuser     4096 Apr 29  2025 /home/azureuser/.docker
+  2111627      4 drwx------   6 azureuser azureuser     4096 Jul  1 10:29 /home/azureuser/.docker/buildx
+  2111630      4 drwx------   2 azureuser azureuser     4096 Jul  1 10:29 /home/azureuser/.docker/buildx/activity
+  2097275      4 -rw-------   1 azureuser azureuser       62 Jul  1 10:29 /home/azureuser/.docker/buildx/current
+  2111629      4 drwx------   2 azureuser azureuser     4096 Apr 29  2025 /home/azureuser/.docker/buildx/defaults
+  2111631      0 -rw-------   1 azureuser azureuser        0 Apr 29  2025 /home/azureuser/.docker/buildx/.lock
+  2111634      4 drwx------   4 azureuser azureuser     4096 Jul  1 09:52 /home/azureuser/.docker/buildx/refs
+  2111628      4 drwx------   2 azureuser azureuser     4096 Apr 29  2025 /home/azureuser/.docker/buildx/instances
+  2111632      4 -rw-------   1 azureuser azureuser       16 Apr 29  2025 /home/azureuser/.docker/buildx/.buildNodeID
+  2111638      0 -rw-------   1 azureuser azureuser        0 Apr 29  2025 /home/azureuser/.docker/.token_seed.lock
+  2111639      4 -rw-------   1 azureuser azureuser       74 Jul  1 10:29 /home/azureuser/.docker/.token_seed

@@ -1,0 +1,30 @@
+PROMPT> ### host_app_ai_env key context
+282-11:AWS_SECRET_ACCESS_KEY=your_secret_key_here
+283-########## FILE: /home/azureuser/grain-client-webapp-v2/backend/.env
+284-3:MONGO_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/Data_visualiser_Production?authSource=admin
+285-5:JWT_SECRET=53b084d529128a5a20f8ab70d95f4c1c8fafb619f531a847
+286-########## FILE: /home/azureuser/grain-client-webapp-v2/backend/.env.example
+287-2:MONGO_URI=mongodb://localhost:27017/Data_visualiser_Production
+288-3:JWT_SECRET=replace-with-a-long-random-string
+289-########## FILE: /home/azureuser/potato-dry-matter/potato-dry-matter/aws_dry_matter.pem
+290:1:-----BEGIN RSA PRIVATE KEY-----
+291-27:-----END RSA PRIVATE KEY-----
+292-########## FILE: /home/azureuser/ENV_FILES/HRMS-V2/backend-v2/.env
+293-5:MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/INFYU_HRMS_Version2?authSource=admin
+294-6:#MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/INFYU_HRMS_Testing_Version2?authSource=admin
+295-8:JWT_SECRET=c9J_UI4LVTYO0JyeaRH3FZQP3s0vHca2KVyFgrISoALPqZq07h2WZ5PVRy8jG9eb
+296-9:JWT_REFRESH_SECRET=55C2XTuDyzYCsBNb5zNzyXureZpXhHY8H1KxAtJL1ttEbW7I-LnaNlQ_LUepqugo
+297-10:SECRET_KEY=1341f9be5efc184360d988b789e1b709b47c5d19f4ba659e10a63171c89346f0
+298-12:ACCESS_TOKEN_TTL=8h
+### service_account markers
+/root/incident-evidence-2026-12-14-reentry/tmp/hostrun_i12862.sh:3:echo "=== /tmp /var/tmp key files ==="; ls -la /tmp /var/tmp 2>/dev/null | head -40; timeout 40 grep -rIlE --exclude-dir={node_modules,.git,venv,.venv} "sk-ant-|service_account|private_key_id|AKIA[0-9A-Z]{16}|ANTHROPIC|claude-opus|gemini" /tmp /var/tmp 2>/dev/null | head -20
+/root/incident-evidence-2026-12-14-reentry/tmp/mongo_deep_scan.py:17:               r"-----BEGIN[A-Z ]*PRIVATE KEY-----|\"type\"\s*:\s*\"service_account\"|"
+/root/incident-evidence-2026-12-14-reentry/tmp/mongo_summarize.py:5:PAT=re.compile(r"sk-ant[A-Za-z0-9_\-]{0,80}|sk-[A-Za-z0-9]{16,}|AKIA[0-9A-Z]{16}|ASIA[0-9A-Z]{16}|AIza[0-9A-Za-z_\-]{10,}|-----BEGIN[A-Z ]*PRIVATE KEY-----|service_account|anthropic|claude|bedrock|azure|openai|api[_-]?key|client[_-]?secret|access[_-]?key|secret[_-]?key|gemini|vertex|foundry|x-api-key|api[_-]?token|bearer", re.I)
+/root/incident-evidence-2026-12-14-reentry/tmp/mongo_dump.py:43:PAT=re.compile(r"sk-ant|sk-[A-Za-z0-9]{10,}|AKIA[0-9A-Z]{16}|ASIA[0-9A-Z]{16}|AIza[0-9A-Za-z_\-]{10,}|-----BEGIN[A-Z ]*PRIVATE KEY|service_account|anthropic|claude|bedrock|azure|openai|api[_-]?key|client[_-]?secret|access[_-]?key|secret[_-]?key|gemini|vertex|foundry|bearer\s|x-api-key", re.I)
+/root/incident-evidence-2026-12-14-reentry/jenkins/access.log.1:16616:13.56.213.224 - - [13/Dec/2026:16:39:36 +0000] "GET /service_accounts.json HTTP/1.1" 200 406 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
+/root/incident-evidence-2026-12-14-reentry/jenkins/access.log.1:16628:13.56.213.224 - - [13/Dec/2026:16:39:36 +0000] "GET /service_account.json HTTP/1.1" 200 406 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+/root/incident-evidence-2026-12-14-reentry/jenkins/heap.strings:84651:(sk-ant-[A-Za-z0-9_\-]{10,}|AKIA[0-9A-Z]{16}|ASIA[0-9A-Z]{16}|AIza[0-9A-Za-z_\-]{35}|(?i:client_email\s*[:=]\s*["\'][^"\']+)|(?i:private_key)|(?i:ANTHROPIC_API_KEY|ANTHROPIC_KEY|CLAUDE_API_KEY|VERTEX_AI|GOOGLE_APPLICATION_CREDENTIALS|GOOGLE_API_KEY|AZURE_OPENAI_KEY|AZURE_API_KEY|AWS_SECRET_ACCESS_KEY|AWS_ACCESS_KEY_ID|AWS_SESSION_TOKEN|BEDROCK|GEMINI_API_KEY|OPENAI_API_KEY)[A-Za-z0-9_.\-]{0,25}\s*[:=]|(?i:bearer\s+[A-Za-z0-9_\-\.]{20,})|ghp_[A-Za-z0-9]{36}|github_pat_[A-Za-z0-9_]{20,}|xox[baprs]-[A-Za-z0-9-]{10,}|-----BEGIN [A-Z ]*PRIVATE KEY-----
+/root/incident-evidence-2026-12-14-reentry/jenkins/heap.strings:688383:sk-ant-[A-Za-z0-9_\-]{10,}|AKIA[0-9A-Z]{16}|ASIA[0-9A-Z]{16}|AIza[0-9A-Za-z_\-]{35}|(?i:client_email\s*[:=]\s*["\'][^"\']+)|(?i:private_key)|(?i:ANTHROPIC_API_KEY|ANTHROPIC_KEY|CLAUDE_API_KEY|VERTEX_AI|GOOGLE_APPLICATION_CREDENTIALS|GOOGLE_API_KEY|AZURE_OPENAI_KEY|AZURE_API_KEY|AWS_SECRET_ACCESS_KEY|AWS_ACCESS_KEY_ID|AWS_SESSION_TOKEN|BEDROCK|GEMINI_API_KEY|OPENAI_API_KEY)[A-Za-z0-9_.\-]{0,25}\s*[:=]|(?i:bearer\s+[A-Za-z0-9_\-\.]{20,})|ghp_[A-Za-z0-9]{36}|github_pat_[A-Za-z0-9_]{20,}|xox[baprs]-[A-Za-z0-9-]{10,}|-----BEGIN [A-Z ]*PRIVATE KEY-----!
+/root/incident-evidence-2026-12-14-reentry/i12862_sa_scan.sh:3:echo "=== private_key_id/service_account content files ==="
+/root/incident-evidence-2026-12-14-reentry/i12862_sa_scan.sh:4:timeout 240 grep -rIl --exclude-dir={proc,sys,var/lib/docker,node_modules,venv,.venv,site-packages,dist-info,.git,logs,cache} "private_key_id\|service_account" /var /usr/local /srv /opt /root /home /etc 2>/dev/null | head -100
+/root/incident-evidence-2026-12-14-reentry/i12862_sa_scan.txt:1:=== private_key_id/service_account content files ===

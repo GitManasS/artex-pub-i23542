@@ -1,0 +1,35 @@
+PROMPT> /home/azureuser/.docker:
+total 16
+drwx------  3 azureuser azureuser 4096 Apr 29  2025 .
+drwxrwxrwx 74 azureuser azureuser 4096 Dec 14 13:05 ..
+-rw-------  1 azureuser azureuser   74 Jul  1 10:29 .token_seed
+-rw-------  1 azureuser azureuser    0 Apr 29  2025 .token_seed.lock
+drwx------  6 azureuser azureuser 4096 Jul  1 10:29 buildx
+
+/root/.docker:
+total 16
+drwx------  3 root root 4096 May  1  2025 .
+drwx------ 19 root root 4096 Dec 15 03:54 ..
+-rw-------  1 root root   74 Oct 29 11:15 .token_seed
+-rw-------  1 root root    0 May  1  2025 .token_seed.lock
+drwx------  6 root root 4096 Oct 29 11:15 buildx
+--- /root/.docker/.token_seed
+/root/.docker/.token_seed: JSON text data
+{
+  "registry-1.docker.io": {
+    "Seed": "6wzsi+H5cyWkZL3FP1nMxA=="
+  }
+}
+--- /root/.docker/.token_seed.lock
+/root/.docker/.token_seed.lock: empty
+
+--- /home/azureuser/.docker/.token_seed
+/home/azureuser/.docker/.token_seed: JSON text data
+{
+  "registry-1.docker.io": {
+    "Seed": "fEzYTSB095WmcZ/nEMsBqQ=="
+  }
+}
+--- /home/azureuser/.docker/.token_seed.lock
+/home/azureuser/.docker/.token_seed.lock: empty
+
