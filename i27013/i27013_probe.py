@@ -12,6 +12,15 @@ META = {'intent': 'i27013', 'checked_at': datetime.now(timezone.utc).isoformat()
 def jsave():
     (OUTDIR / 'run_meta.json').write_text(json.dumps(META, indent=1, default=str))
 
+def tcp_probe(port, timeout=12):
+    t = time.time()
+    try:
+        s = socket.create_connection((TARGET, port), timeout=timeout)
+        s.close()
+        return {'open': True, 'elapsed': round(time.time() - t, 3)}
+    except Exception as e:
+        return {'open': False, 'error': repr(e), 'elapsed': round(time.time() - t, 3)}
+
 def http(port, method, path, body=None, headers=None, timeout=30, maxread=5_000_000):
     try:
         s = socket.create_connection((TARGET, port), timeout=timeout)
@@ -36,6 +45,8 @@ def http(port, method, path, body=None, headers=None, timeout=30, maxread=5_000_
     except Exception as e:
         return {'err': repr(e), 'status': '', 'body': b''}
 
+META['tcp_probes'] = {str(p): tcp_probe(p) for p in (9000, 443, 80, 1444, 22)}
+
 # Nginx UI login (same primitive as finding 25258)
 pk = http(PORT, 'GET', '/api/crypto/public_key')
 pub = None
@@ -52,7 +63,9 @@ if pub:
              json.dumps({'encrypted_params': base64.b64encode(enc).decode()}))
     try: tok = json.loads(r['body'].decode()).get('token')
     except Exception: pass
-META['nginxui_login_status'] = pk['status']
+META['nginxui_login_status'] = pk.get('status')
+META['nginxui_public_key_error'] = pk.get('err')
+META['nginxui_public_key_body_head'] = (pk.get('body') or b'')[:300].decode(errors='replace')
 META['nginxui_token_minted'] = bool(tok)
 if not tok:
     META['errors'].append('no Nginx UI token')
