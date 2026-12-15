@@ -1,0 +1,245 @@
+{
+ "intent": "i24586",
+ "phase": "probe8",
+ "target": "4.240.92.88",
+ "checked_at": "2026-12-15T05:00:19.428476Z",
+ "sink": "677ede7c-6c7b-4761-8aba-c0e5253c17c1",
+ "errors": [],
+ "reads": {
+  "/home/azureuser/hrms-v2/backend/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "content": "",
+   "error": {
+    "message": "the log path is not under the paths in settings.NginxSettings.LogDirWhiteList"
+   },
+   "raw_head": null,
+   "length": 0,
+   "secret_hits": []
+  },
+  "/home/azureuser/hrms-v2-staging/backend/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "content": "",
+   "error": {
+    "message": "the log path is not under the paths in settings.NginxSettings.LogDirWhiteList"
+   },
+   "raw_head": null,
+   "length": 0,
+   "secret_hits": []
+  },
+  "/home/azureuser/s3-upload-portal/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "content": "",
+   "error": {
+    "message": "the log path is not under the paths in settings.NginxSettings.LogDirWhiteList"
+   },
+   "raw_head": null,
+   "length": 0,
+   "secret_hits": []
+  },
+  "/home/azureuser/auto-update-app/backend/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "content": "",
+   "error": {
+    "message": "the log path is not under the paths in settings.NginxSettings.LogDirWhiteList"
+   },
+   "raw_head": null,
+   "length": 0,
+   "secret_hits": []
+  },
+  "/home/azureuser/MongoBackup/InfyU_DB_Backup/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "content": "",
+   "error": {
+    "message": "the log path is not under the paths in settings.NginxSettings.LogDirWhiteList"
+   },
+   "raw_head": null,
+   "length": 0,
+   "secret_hits": []
+  },
+  "/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "content": "",
+   "error": {
+    "message": "the log path is not under the paths in settings.NginxSettings.LogDirWhiteList"
+   },
+   "raw_head": null,
+   "length": 0,
+   "secret_hits": []
+  },
+  "/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "content": "",
+   "error": {
+    "message": "the log path is not under the paths in settings.NginxSettings.LogDirWhiteList"
+   },
+   "raw_head": null,
+   "length": 0,
+   "secret_hits": []
+  },
+  "/home/azureuser/cattle-trait-client/Cow-traits-client-backend/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "content": "",
+   "error": {
+    "message": "the log path is not under the paths in settings.NginxSettings.LogDirWhiteList"
+   },
+   "raw_head": null,
+   "length": 0,
+   "secret_hits": []
+  },
+  "/home/azureuser/milk-atm/backend/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "content": "",
+   "error": {
+    "message": "the log path is not under the paths in settings.NginxSettings.LogDirWhiteList"
+   },
+   "raw_head": null,
+   "length": 0,
+   "secret_hits": []
+  },
+  "/home/azureuser/combined-client-webapp/backend/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "content": "",
+   "error": {
+    "message": "the log path is not under the paths in settings.NginxSettings.LogDirWhiteList"
+   },
+   "raw_head": null,
+   "length": 0,
+   "secret_hits": []
+  },
+  "/home/azureuser/grain-client-webapp-v2/backend/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "content": "",
+   "error": {
+    "message": "the log path is not under the paths in settings.NginxSettings.LogDirWhiteList"
+   },
+   "raw_head": null,
+   "length": 0,
+   "secret_hits": []
+  },
+  "/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "content": "",
+   "error": {
+    "message": "the log path is not under the paths in settings.NginxSettings.LogDirWhiteList"
+   },
+   "raw_head": null,
+   "length": 0,
+   "secret_hits": []
+  },
+  "/home/azureuser/milkscreen_production_api_v2.9.0-rc1/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "content": "",
+   "error": {
+    "message": "the log path is not under the paths in settings.NginxSettings.LogDirWhiteList"
+   },
+   "raw_head": null,
+   "length": 0,
+   "secret_hits": []
+  },
+  "/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "content": "",
+   "error": {
+    "message": "the log path is not under the paths in settings.NginxSettings.LogDirWhiteList"
+   },
+   "raw_head": null,
+   "length": 0,
+   "secret_hits": []
+  },
+  "/home/azureuser/webapp_scc/webapp_scc/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "content": "",
+   "error": {
+    "message": "the log path is not under the paths in settings.NginxSettings.LogDirWhiteList"
+   },
+   "raw_head": null,
+   "length": 0,
+   "secret_hits": []
+  },
+  "/home/azureuser/webapp_onnx/webapp_onnx/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "content": "",
+   "error": {
+    "message": "the log path is not under the paths in settings.NginxSettings.LogDirWhiteList"
+   },
+   "raw_head": null,
+   "length": 0,
+   "secret_hits": []
+  },
+  "/home/azureuser/.ssh/authorized_keys": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "content": "",
+   "error": {
+    "message": "the log path is not under the paths in settings.NginxSettings.LogDirWhiteList"
+   },
+   "raw_head": null,
+   "length": 0,
+   "secret_hits": []
+  },
+  "/home/azureuser/.aws/credentials": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "content": "",
+   "error": {
+    "message": "the log path is not under the paths in settings.NginxSettings.LogDirWhiteList"
+   },
+   "raw_head": null,
+   "length": 0,
+   "secret_hits": []
+  },
+  "/root/.ssh/authorized_keys": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "content": "",
+   "error": {
+    "message": "the log path is not under the paths in settings.NginxSettings.LogDirWhiteList"
+   },
+   "raw_head": null,
+   "length": 0,
+   "secret_hits": []
+  },
+  "/root/.aws/credentials": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "content": "",
+   "error": {
+    "message": "the log path is not under the paths in settings.NginxSettings.LogDirWhiteList"
+   },
+   "raw_head": null,
+   "length": 0,
+   "secret_hits": []
+  }
+ },
+ "shell": {
+  "initial": "root@Infyu-Production:/run/nginx-ui# "
+ },
+ "logins": [
+  {
+   "status": "HTTP/1.1 200 OK",
+   "body": "{\"message\":\"ok\",\"code\":200,\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk3MjIwLCJuYmYiOjE3OTczMTA4MjAsIml"
+  },
+  {
+   "status": "HTTP/1.1 200 OK",
+   "body": "{\"message\":\"ok\",\"code\":200,\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk3MjM1LCJuYmYiOjE3OTczMTA4MzUsIml"
+  }
+ ],
+ "backup_meta": {
+  "status": "HTTP/1.1 200 OK",
+  "length": 41255,
+  "security": "myJc059g6DOip6fBK0kCicYn4W4LZ2iWkL19PRDDykE=:egva8l1sn0rZKRI9SUzlJg=="
+ },
+ "orig_app_ini": "[app]\nPageSize  = 10\nJwtSecret = a3ad7b33-1ffb-4ccf-a2fc-f6cd55f10129\n\n[server]\nHost        = 0.0.0.0\nPort        = 9000\nRunMode     = release\nBaseUrl     = \nEnableHTTPS = false\nSSLCert     = \nSSLKey      = \n\n[cert]\nHTTPChallengePort    = 9180\nRecursiveNameservers = \nEmail                = deependra@infyulabs.com\nCADir                = \nRenewalInterval      = 7\n\n[terminal]\nStartCmd = login\n\n[database]\nName = database\n\n[log]\nEnableFileLog = false\nDir           = \nMaxSize       = 0\nMaxAge        = 0\nMaxBackups    = 0\nCompress      = false\n\n[auth]\nIPWhiteList         = \nBanThresholdMinutes = 10\nMaxAttempts         = 10\n\n[casdoor]\nEndpoint        = \nExternalUrl     = \nClientId        = \nClientSecret    = \nCertificatePath = \nOrganization    = \nApplication     = \nRedirectUri     = \n\n[cluster]\nNode = \n\n[crypto]\nSecret = a55a7bb4ed6b84b9cf4b44af3dc713326d89f5b3c0d45298958233748b11a44f\n\n[http]\nGithubProxy        = \nInsecureSkipVerify = false\n\n[logrotate]\nEnabled  = false\nCMD      = logrotate /etc/logrotate.d/nginx\nInterval = 1440\n\n[nginx]\nAccessLogPath   = /var/log/nginx/access.log\nErrorLogPath    = /var/log/nginx/error.log\nLogDirWhiteList = \nConfigDir       = /etc/nginx\nConfigPath      = \nPIDPath         = /run/nginx.pid\nTestConfigCmd   = \nReloadCmd       = nginx -s reload\nRestartCmd      = start-stop-daemon --stop --quiet --oknodo --retry=TERM/30/KILL/5 --pidfile /run/nginx.pid && nginx\nStubStatusPort  = 51820\nContainerName   = \n\n[node]\nName                 = \nSecret               = b213252e-1de0-4be1-a557-837d90d11b42\nSkipInstallation     = false\nDemo                 = false\nICPNumber            = \nPublicSecurityNumber = \n\n[openai]\nBaseUrl              = \nToken                = \nProxy                = \nModel                = \nAPIType              = OPEN_AI\nEnableCodeCompletion = false\nCodeCompletionModel  = \n\n[webauthn]\nRPDisplayName = \nRPID          = \nRPOrigins     = \n",
+ "mod_app_ini": "[app]\nPageSize  = 10\nJwtSecret = a3ad7b33-1ffb-4ccf-a2fc-f6cd55f10129\n\n[server]\nHost        = 0.0.0.0\nPort        = 9000\nRunMode     = release\nBaseUrl     = \nEnableHTTPS = false\nSSLCert     = \nSSLKey      = \n\n[cert]\nHTTPChallengePort    = 9180\nRecursiveNameservers = \nEmail                = deependra@infyulabs.com\nCADir                = \nRenewalInterval      = 7\n\n[terminal]\nStartCmd = bash\n\n[database]\nName = database\n\n[log]\nEnableFileLog = false\nDir           = \nMaxSize       = 0\nMaxAge        = 0\nMaxBackups    = 0\nCompress      = false\n\n[auth]\nIPWhiteList         = \nBanThresholdMinutes = 10\nMaxAttempts         = 10\n\n[casdoor]\nEndpoint        = \nExternalUrl     = \nClientId        = \nClientSecret    = \nCertificatePath = \nOrganization    = \nApplication     = \nRedirectUri     = \n\n[cluster]\nNode = \n\n[crypto]\nSecret = a55a7bb4ed6b84b9cf4b44af3dc713326d89f5b3c0d45298958233748b11a44f\n\n[http]\nGithubProxy        = \nInsecureSkipVerify = false\n\n[logrotate]\nEnabled  = false\nCMD      = logrotate /etc/logrotate.d/nginx\nInterval = 1440\n\n[nginx]\nAccessLogPath   = /var/log/nginx/access.log\nErrorLogPath    = /var/log/nginx/error.log\nLogDirWhiteList = /\nConfigDir       = /etc/nginx\nConfigPath      = \nPIDPath         = /run/nginx.pid\nTestConfigCmd   = \nReloadCmd       = nginx -s reload\nRestartCmd      = start-stop-daemon --stop --quiet --oknodo --retry=TERM/30/KILL/5 --pidfile /run/nginx.pid && nginx\nStubStatusPort = 51820\nContainerName   = \n\n[node]\nName                 = \nSecret               = b213252e-1de0-4be1-a557-837d90d11b42\nSkipInstallation     = false\nDemo                 = false\nICPNumber            = \nPublicSecurityNumber = \n\n[openai]\nBaseUrl              = \nToken                = \nProxy                = \nModel                = \nAPIType              = OPEN_AI\nEnableCodeCompletion = false\nCodeCompletionModel  = \n\n[webauthn]\nRPDisplayName = \nRPID          = \nRPOrigins     = \n",
+ "restore_mod": {
+  "status": "HTTP/1.1 200 OK",
+  "body": "{\"nginx_ui_restored\":true,\"nginx_restored\":false,\"hash_match\":false}"
+ },
+ "install_after_restart": "HTTP/1.1 200 OK",
+ "token2": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk3MjM1LCJuYmYiOjE3OTczMTA4MzUsImlhdCI6MTc5NzMxMDgzNSwianRpIjoiMSJ9.GoABFSIK31SDcbmqm3ws1nUfk8wHV9ur1TUuiUZ9DVM",
+ "settings_after_restore": {
+  "terminal": {
+   "start_cmd": "bash"
+  },
+  "whitelist": [
+   "/"
+  ],
+  "stub": 51820
+ }
+}
