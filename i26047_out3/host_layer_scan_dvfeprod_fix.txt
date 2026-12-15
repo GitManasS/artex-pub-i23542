@@ -1,0 +1,134 @@
+##### IMAGE dv_frontend_prod ac0b9ce72b5b8fed0a4e57cf8b08f7e9ef27ebf6b01b2391a03b020c03c9909e
+### LAYER blobs/sha256/f06a042ab2cdded37f93960b6115f8f9353d0fdb3648c09731744a180e847cd7
+-- whiteouts/env-config files:
+etc/ssl/cert.pem
+etc/ssl1.1/cert.pem
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/203675d3ec1c3acfce8c0140e0bee617137c37d76d6eb82108225b5119bbbf00
+-- whiteouts/env-config files:
+usr/local/lib/node_modules/npm/node_modules/node-gyp/gyp/release-please-config.json
+usr/local/lib/node_modules/npm/node_modules/node-gyp/release-please-config.json
+-- hardgate matches:
+AKIA1JDQACQCATIAFGDQ
+AKIASACKAKUARCSDCAAI
+AKIASACKAKUARCSDCABI
+BEGIN PRIVATE KEY
+Claude
+-- env file contents:
+### LAYER blobs/sha256/1004bec7893e507dd4dbba4e7e692b20948c37d4cc458029d72b0301a46c5a6a
+-- whiteouts/env-config files:
+-- hardgate matches:
+AWS_SECRET_ACCESS_KEY
+Claude
+vertex
+-- env file contents:
+### LAYER blobs/sha256/11c20121daf374ca5c505921ab93292da2f5c0c16b8e3c063a84bc5c4fd22ce4
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/4a1e3c93b622265b54cfbcab93f7098c30eb41c755b519356bb35585ba1c5914
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/55539c64d183a2bf0298f117a64a070d186520ae08c1406cbc1b2853b54f71af
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/c782a7979c99b4a44b8a76dac74c656e36ec491be80108e2ab76b2a45bfc5de2
+-- whiteouts/env-config files:
+usr/src/app/node_modules/@babel/traverse/tsconfig.overrides.json
+usr/src/app/node_modules/@bcoe/v8-coverage/dist/lib/tsconfig.json
+usr/src/app/node_modules/@bcoe/v8-coverage/tsconfig.json
+usr/src/app/node_modules/@emotion/is-prop-valid/types/tsconfig.json
+usr/src/app/node_modules/@emotion/memoize/types/tsconfig.json
+usr/src/app/node_modules/@surma/rollup-plugin-off-main-thread/tests/fixtures/amd-function-name/config.json
+usr/src/app/node_modules/@surma/rollup-plugin-off-main-thread/tests/fixtures/import-worker-url-custom-scheme/config.json
+usr/src/app/node_modules/@surma/rollup-plugin-off-main-thread/tests/fixtures/public-path/config.json
+usr/src/app/node_modules/adler-32/types/tsconfig.json
+usr/src/app/node_modules/array-buffer-byte-length/tsconfig.json
+usr/src/app/node_modules/array-includes/tsconfig.json
+usr/src/app/node_modules/async-function/tsconfig.json
+usr/src/app/node_modules/available-typed-arrays/tsconfig.json
+usr/src/app/node_modules/big-integer/tsconfig.json
+usr/src/app/node_modules/call-bind-apply-helpers/tsconfig.json
+usr/src/app/node_modules/call-bound/tsconfig.json
+usr/src/app/node_modules/cfb/types/tsconfig.json
+usr/src/app/node_modules/chart.js/types/tests/tsconfig.json
+usr/src/app/node_modules/codepage/types/tsconfig.json
+usr/src/app/node_modules/crc-32/types/tsconfig.json
+usr/src/app/node_modules/data-view-buffer/tsconfig.json
+usr/src/app/node_modules/data-view-byte-length/tsconfig.json
+usr/src/app/node_modules/data-view-byte-offset/tsconfig.json
+usr/src/app/node_modules/define-data-property/tsconfig.json
+usr/src/app/node_modules/dotenv/types/tsconfig.json
+usr/src/app/node_modules/dunder-proto/tsconfig.json
+usr/src/app/node_modules/es-abstract-get/tsconfig.json
+usr/src/app/node_modules/es-define-property/tsconfig.json
+usr/src/app/node_modules/es-errors/tsconfig.json
+usr/src/app/node_modules/es-object-atoms/tsconfig.json
+usr/src/app/node_modules/es-set-tostringtag/tsconfig.json
+usr/src/app/node_modules/es-shim-unscopables/tsconfig.json
+usr/src/app/node_modules/es-to-primitive/tsconfig.json
+usr/src/app/node_modules/eslint-import-resolver-node/node_modules/resolve/tsconfig.json
+usr/src/app/node_modules/eslint-module-utils/tsconfig.json
+usr/src/app/node_modules/eslint-plugin-react/node_modules/resolve/tsconfig.json
+usr/src/app/node_modules/fast-uri/tsconfig.json
+usr/src/app/node_modules/fastq/test/tsconfig.json
+usr/src/app/node_modules/for-each/tsconfig.json
+usr/src/app/node_modules/frac/types/tsconfig.json
+-- hardgate matches:
+AIzaWyq3weNPitGBei60GhioItuYB20xVd1XAA7
+AIzaqUxbSzbraHDtvp8gepFGihC9TzUVUGjl27V
+Anthropic
+BEGIN ENCRYPTED PRIVATE KEY
+BEGIN PRIVATE KEY
+BEGIN RSA PRIVATE KEY
+Claude
+OPENAI_API_KEY
+Vertex
+bedrock
+claude
+client_email
+vertex
+-- env file contents:
+### LAYER blobs/sha256/808cc8124252d7e3928aaefaf563ca843c976b3013190b4cf6372109e9e474d9
+-- whiteouts/env-config files:
+usr/src/app/.env
+usr/src/app/jsconfig.json
+-- hardgate matches:
+-- env file contents:
+--- blobs/sha256/808cc8124252d7e3928aaefaf563ca843c976b3013190b4cf6372109e9e474d9 :: usr/src/app/.env
+GENERATE_SOURCEMAP=false
+REACT_APP_BASE_URL=https://data-visualiser.infyulabs.com
+
+### LAYER blobs/sha256/6e1ab670280f92cda38abd1fc20a7c92abf1c3558ae2f967ce47a2c3f20df359
+-- whiteouts/env-config files:
+usr/src/app/.wh..env
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/e257968bae7934bdfdcf122391bfd45b9170c86223d4a611073bb2db4420b646
+-- whiteouts/env-config files:
+usr/src/app/.env
+-- hardgate matches:
+-- env file contents:
+--- blobs/sha256/e257968bae7934bdfdcf122391bfd45b9170c86223d4a611073bb2db4420b646 :: usr/src/app/.env
+GENERATE_SOURCEMAP=false
+REACT_APP_BASE_URL=https://data-visualiser.infyulabs.com
+
+### LAYER blobs/sha256/5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/52edd38cacc9241c1469ec1b7c5701477515bf06e20594a67c5d4be6e5d4a638
+-- whiteouts/env-config files:
+-- hardgate matches:
+Anthropic
+Claude
+vertex
+-- env file contents:
+ALL_DONE
