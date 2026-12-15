@@ -1,0 +1,20 @@
+{
+ "commands": [
+  [
+   "hex_keys",
+   "grep -rIhoE --exclude-dir=node_modules --exclude-dir=.git '\b[a-f0-9]{32}\b' /home/azureuser 2>/dev/null | sort | uniq -c | sort -rn | head -30"
+  ],
+  [
+   "azure_key_refs",
+   "grep -rInE --exclude-dir=node_modules --exclude-dir=.git 'G87Laq|infyulabsllm|openai\\.azure\\.com|services\\.ai' /home/azureuser 2>/dev/null | head -60"
+  ],
+  [
+   "all_env_ai",
+   "for f in $(find /home/azureuser -maxdepth 4 -name '.env*' -not -path '*/node_modules/*' 2>/dev/null); do echo \"### $f\"; grep -iE 'key|token|endpoint|base_url|azure|openai|anthropic|claude' \"$f\" 2>/dev/null | grep -viE 'jwt_secret|refresh|vapid|public_key|google_client|secret_key|mongodb|mattermost' | head -20; done | head -300"
+  ],
+  [
+   "git_history",
+   "git config --global --add safe.directory '*' 2>/dev/null; cd /home/azureuser/promptgpt/promptgpt_backend && echo '### remotes'; git remote -v; echo '### log'; git log --all --oneline | head -20; echo '### env history'; git log --all -p -- .env .env.example 2>/dev/null | head -300; echo '### other repos with azure env'; grep -rIlE --exclude-dir=node_modules 'AZURE_OPENAI_API_KEY=' /home/azureuser/*/.env* 2>/dev/null | head -20"
+  ]
+ ]
+}
