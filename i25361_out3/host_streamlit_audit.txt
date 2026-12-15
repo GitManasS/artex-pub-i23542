@@ -1,0 +1,39 @@
+##### /home/azureuser/FTIR-Magnitude/ftir_app.py
+2364:        uploaded_single = st.file_uploader(
+2501:        uploaded_zip = st.file_uploader(
+2547:                            base = Path(jf).stem
+2588:                            progress_bar.progress((fi + 1) / len(file_list), text=f"Processing {fi+1}/{len(file_list)}: {Path(fname).name}")
+2591:                                'filename': Path(fname).name,
+2597:                                    # Load .npy file (allow_pickle for object arrays)
+2598:                                    raw_data = np.load(io.BytesIO(zf.read(fname)), allow_pickle=True)
+2665:                                    base_name = Path(fname).stem
+2781:                                    csv_name = Path(r['filename']).stem + '.csv'
+2784:                        st.download_button(
+2987:                    st.download_button(
+3022:            act_file = st.file_uploader("Upload CSV with Laser signal", type=['csv', 'CSV'], key="actuator_upload")
+3191:            fft_file = st.file_uploader("Upload CSV with Laser signal", type=['csv', 'CSV'], key="fft_upload")
+4123:                    ch1_file = st.file_uploader("MIR Channel (Interferogram) CSV", type=['csv'], key='mir_laser_mode_sep')
+4124:                    laser_file = st.file_uploader("Laser Channel CSV", type=['csv'], key='laser_channel_sep')
+4127:                    combined_file = st.file_uploader("Combined MIR+Laser CSV", type=['csv'], key='combined_mir_laser')
+4213:                ch1_file = st.file_uploader("CH1 (Interferogram) CSV", type=['csv'])
+4214:                ch2_file = st.file_uploader("CH2 (Drive/Position) CSV", type=['csv'])
+4220:            ref_ch1 = st.file_uploader("Reference CH1", type=['csv'], key="ref_ch1")
+4221:            ref_ch2 = st.file_uploader("Reference CH2", type=['csv'], key="ref_ch2")
+4224:            sam_ch1 = st.file_uploader("Sample CH1", type=['csv'], key="sam_ch1")
+4225:            sam_ch2 = st.file_uploader("Sample CH2", type=['csv'], key="sam_ch2")
+4240:                new_ch1 = st.file_uploader("Add CH1", type=['csv'], key="multi_ch1")
+4242:                new_ch2 = st.file_uploader("Add CH2", type=['csv'], key="multi_ch2")
+4244:                file_label = st.text_input("Label", placeholder="e.g., Sample A", key="file_label")
+4507:        ref_peaks_input = st.text_input('Reference Peaks (cm⁻¹ comma-separated)', value='')
+4548:            st.download_button('Download Preset', data=json.dumps(preset, indent=2), file_name='ftir_preset.json', mime='application/json')
+4549:        preset_upload = st.file_uploader('Load Preset JSON', type=['json'], key='preset_upload')
+6129:            st.download_button(
+6136:            st.download_button(
+6178:            st.download_button(
+6185:            st.download_button(
+6236:        st.download_button("📄 Download Absorbance CSV", data=abs_csv, file_name="absorbance.csv", mime="text/csv")
+6247:        st.download_button("🖼️ Download Absorbance Plot", data=abs_png, file_name="absorbance.png", mime="image/png")
+6368:        st.download_button(
+6403:    st.download_button(
+##### /home/azureuser/FourIR-zero_crossing/real_time_zero_crossing.py
+723:        uploaded = st.file_uploader("📄 Upload CSV", type=["csv", "txt"])

@@ -1,0 +1,137 @@
+PROMPT> ##### /home/azureuser/Milk_API_Updated_29Oct2026/milk_api/compose.yaml
+services:
+  api:
+    build: .
+    image: kyoth-milk-api:2026-10-29
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      MILK_API_KEY: ${MILK_API_KEY:?Run python scripts/create_env.py first}
+      MILK_ALLOW_INSECURE_DEV: "false"
+      MILK_DOCS_ENABLED: ${MILK_DOCS_ENABLED:-true}
+      MILK_MIN_USABLE_BURSTS: ${MILK_MIN_USABLE_BURSTS:-3}
+      MILK_MAX_REQUEST_BYTES: ${MILK_MAX_REQUEST_BYTES:-67108864}
+      MILK_MAX_RUNS: ${MILK_MAX_RUNS:-64}
+      MILK_MAX_SAMPLES: ${MILK_MAX_SAMPLES:-32}
+      MILK_MAX_CAPTURES_PER_RUN: ${MILK_MAX_CAPTURES_PER_RUN:-16}
+      MILK_MAX_CAPTURE_SAMPLES: ${MILK_MAX_CAPTURE_SAMPLES:-100000}
+      MILK_MAX_TOTAL_CAPTURE_SAMPLES: ${MILK_MAX_TOTAL_CAPTURE_SAMPLES:-4000000}
+      MILK_MAX_SPECTRUM_POINTS: ${MILK_MAX_SPECTRUM_POINTS:-8193}
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,noexec,nosuid
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 128
+    init: true
+##### /home/azureuser/Kyoth_Milk_API_Mock_Updated_29Oct2026/compose.yaml
+services:
+  milk-mock-api:
+    build: .
+    ports:
+      - "4067:8000"
+    env_file:
+      - .env
+    volumes:
+      - mock_settings:/service/data
+    restart: unless-stopped
+    logging:
+      driver: journald
+      options:
+        tag: kyoth-milk-4067
+    init: true
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 128
+    read_only: true
+    tmpfs:
+      - /tmp:size=32m,noexec,nosuid
+volumes:
+  mock_settings:
+##### /home/azureuser/milkscreen_production_api_v2.9.0-rc1/docker-compose.yml
+services:
+  milkscreen:
+    build: .
+    ports: ["8000:8000"]
+    restart: unless-stopped
+    environment:
+      MILKSCREEN_POLICY: "binary"            # binary | bounded_miss | fail_safe | balanced
+      MILKSCREEN_BINARY_PCT: "86.4"          # 80 / 85 / 86.4 / 90 / 92.5 / 95 / 97 / 98 / 99
+      MILKSCREEN_DILUTION_CHECK: "on"        # off disables the added-water pre-check
+      MILKSCREEN_NEUTRALISER_CHECK: "on"     # off ignores unit.measured_acidity
+      MILKSCREEN_SESSION_ANCHOR: "off"       # off enforces unanchored-only operation (site decision 2026-10-01)
+    volumes:
+      - milkscreen-model:/srv/milkscreen/model   # persists device_registry.json across upgrades
+volumes:
+  milkscreen-model:
+##### /home/azureuser/InfyUS3ModelPush/docker-compose.yml
+services:
+  uploader:
+    build: .   
+    container_name: s3-model-push
+    ports:
+      - "5004:5004"
+    env_file:
+      - /home/azureuser/ENV_FILES/S3ModelUpload/.env
+    restart: always
+##### /home/azureuser/MongoBackup/InfyU_DB_Backup/docker-compose.yml
+version: '3.8'
+services:
+  backup:
+    build: .
+    env_file:
+      - .env
+    restart: always
+    volumes:
+      - ./backups:/usr/src/app/backups
+    container_name: mongodb-backup
+##### /home/azureuser/Airflow-Dags/docker-compose.yml
+version: '3'
+
+services:
+  sleek-airflow:
+    image: sleek-airflow:latest
+    
+    volumes:
+      - ./airflow:/opt/airflow
+
+    ports:
+      - "1444:8080"
+    command: airflow standalone
+##### /home/azureuser/RustDesk/rustdesk-server/docker-compose.yml
+version: '3'
+networks:
+  rustdesk-net:
+    external: false
+services:
+  hbbs:
+    container_name: hbbs
+    ports:
+      - 21115:21115
+      - 21116:21116
+      - 21116:21116/udp
+      - 21118:21118 # Optional, for web clients
+    image: rustdesk/rustdesk-server:latest
+    command: hbbs -r 4.240.92.88:21117 -k _
+    volumes:
+      - ./hbbs:/root
+    networks:
+      - rustdesk-net
+    depends_on:
+      - hbbr
+    restart: unless-stopped
+  hbbr:
+    container_name: hbbr
+    ports:
+      - 21117:21117
+      - 21119:21119 # Optional, for web clients
+    image: rustdesk/rustdesk-server:latest
+    command: hbbr
+    volumes:
+      - ./hbbr:/root
+    networks:
+      - rustdesk-net
+    restart: unless-stopped

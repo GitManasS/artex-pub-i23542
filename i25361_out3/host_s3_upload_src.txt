@@ -1,0 +1,173 @@
+PROMPT> ### s3-upload-portal server.js 1-110
+require('dotenv').config();
+const express = require('express');
+const cors = require('cors');
+const multer = require('multer');
+const path = require('path');
+const fs = require('fs');
+const { S3Client, ListObjectsV2Command } = require('@aws-sdk/client-s3');
+const { Upload } = require('@aws-sdk/lib-storage');
+
+const app = express();
+const PORT = process.env.PORT || 3000;
+
+// Configure AWS S3 Client
+const s3Client = new S3Client({
+    region: process.env.AWS_REGION || 'us-east-1',
+    credentials: {
+        accessKeyId: process.env.AWS_ACCESS_KEY_ID,
+        secretAccessKey: process.env.AWS_SECRET_ACCESS_KEY
+    }
+});
+
+const BUCKET_NAME = process.env.S3_BUCKET_NAME || 'ml-ops';
+const BASE_UPLOAD_PATH = process.env.S3_BASE_PATH || ''; // Base folder for all uploads
+const MAX_FILE_SIZE = 20 * 1024 * 1024 * 1024; // 20GB limit per file
+
+// Create temp upload directory
+const TEMP_DIR = path.join(__dirname, 'temp_uploads');
+if (!fs.existsSync(TEMP_DIR)) {
+    fs.mkdirSync(TEMP_DIR, { recursive: true });
+}
+
+// Middleware
+app.use(cors());
+app.use(express.json());
+app.use(express.static('public'));
+
+// Configure multer for DISK storage (required for large files)
+const storage = multer.diskStorage({
+    destination: (req, file, cb) => {
+        cb(null, TEMP_DIR);
+    },
+    filename: (req, file, cb) => {
+        // Use unique filename to avoid conflicts
+        const uniqueName = `${Date.now()}-${Math.random().toString(36).substr(2, 9)}-${file.originalname}`;
+        cb(null, uniqueName);
+    }
+});
+
+const upload = multer({ 
+    storage: storage,
+    limits: { fileSize: MAX_FILE_SIZE }
+});
+
+// Helper function to upload file to S3 using streaming multipart upload
+async function uploadToS3(filePath, s3Key, contentType) {
+    const fileStream = fs.createReadStream(filePath);
+    const fileSize = fs.statSync(filePath).size;
+    
+    const upload = new Upload({
+        client: s3Client,
+        params: {
+            Bucket: BUCKET_NAME,
+            Key: s3Key,
+            Body: fileStream,
+            ContentType: contentType
+        },
+        // Configure multipart upload
+        queueSize: 4, // Number of concurrent uploads
+        partSize: 10 * 1024 * 1024, // 10MB per part (minimum 5MB)
+        leavePartsOnError: false
+    });
+
+    // Track progress
+    upload.on('httpUploadProgress', (progress) => {
+        const percent = Math.round((progress.loaded / fileSize) * 100);
+        console.log(`📤 Uploading ${path.basename(s3Key)}: ${percent}%`);
+    });
+
+    await upload.done();
+    return { key: s3Key, size: fileSize };
+}
+
+// Helper function to clean up temp file
+function cleanupTempFile(filePath) {
+    try {
+        if (fs.existsSync(filePath)) {
+            fs.unlinkSync(filePath);
+        }
+    } catch (err) {
+        console.error('Error cleaning up temp file:', err);
+    }
+}
+
+// Serve the upload page
+app.get('/', (req, res) => {
+    res.sendFile(path.join(__dirname, 'public', 'index.html'));
+});
+
+// Upload single file
+app.post('/api/upload', upload.single('file'), async (req, res) => {
+    const tempFilePath = req.file?.path;
+    
+    try {
+        if (!req.file) {
+            return res.status(400).json({ error: 'No file provided' });
+        }
+
+        const filePath = req.body.path || '';
+        // Build the full key with base path
+        let key = req.file.originalname;
+### s3-upload-portal 180-240
+            success: failedCount === 0,
+            message: `${successCount} files uploaded successfully${failedCount > 0 ? `, ${failedCount} failed` : ''}`,
+            files: results
+        });
+    } catch (error) {
+        console.error('Upload error:', error);
+        res.status(500).json({ error: error.message });
+    } finally {
+        // Clean up any remaining temp files
+        tempFiles.forEach(cleanupTempFile);
+    }
+});
+
+// List files in bucket (optional - for verification)
+app.get('/api/files', async (req, res) => {
+    try {
+        const prefix = req.query.prefix || '';
+        
+        const command = new ListObjectsV2Command({
+            Bucket: BUCKET_NAME,
+            Prefix: prefix,
+            MaxKeys: 100
+        });
+
+        const response = await s3Client.send(command);
+        
+        res.json({
+            files: response.Contents || [],
+            bucket: BUCKET_NAME
+        });
+    } catch (error) {
+        console.error('List error:', error);
+        res.status(500).json({ error: error.message });
+    }
+});
+
+// Health check
+app.get('/api/health', (req, res) => {
+    res.json({ 
+        status: 'ok', 
+        bucket: BUCKET_NAME,
+        maxFileSize: formatBytes(MAX_FILE_SIZE)
+    });
+});
+
+// Helper function to format bytes
+function formatBytes(bytes) {
+    if (bytes === 0) return '0 B';
+    const k = 1024;
+    const sizes = ['B', 'KB', 'MB', 'GB', 'TB'];
+    const i = Math.floor(Math.log(bytes) / Math.log(k));
+    return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + ' ' + sizes[i];
+}
+
+// Error handling middleware for Multer errors
+app.use((err, req, res, next) => {
+    if (err instanceof multer.MulterError) {
+        if (err.code === 'LIMIT_FILE_SIZE') {
+            return res.status(400).json({ error: `File too large. Maximum size is ${formatBytes(MAX_FILE_SIZE)}` });
+        }
+        if (err.code === 'LIMIT_FILE_COUNT') {

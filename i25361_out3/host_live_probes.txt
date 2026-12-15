@@ -1,0 +1,56 @@
+### 3460 /api/files
+{"error":"User: arn:aws:iam::392306186034:user/app-s3-upload-portal is not authorized to perform: s3:ListBucket on resource: \"arn:aws:s3:::infyu-mlops-pipeline-data\" with an explicit deny in an identity-based policy: arn:aws:iam::aws:policy/AWSCompromisedKeyQuarantineV4"}
+HTTP 500
+
+### 3460 health
+{"status":"ok","bucket":"infyu-mlops-pipeline-data","maxFileSize":"20 GB"}
+HTTP 200
+
+### 7007 /sessions
+[{"session_id":"111111111111_sahil123_040826_174314","tag_id":"111111111111","userid":"sahil123","farmer":{"name":"F","mobile":"1111222111"},"status":"IN_PROGRESS","createdAt":"2026-08-04T12:13:14.958Z","completion":0,"isAnnotated":false},{"session_id":"111111111111_sahil123_040826_173931","tag_id":"111111111111","userid":"sahil123","farmer":{"name":"D","mobile":"1111111111"},"status":"IN_PROGRESS","createdAt":"2026-08-04T12:09:31.345Z","completion":0,"isAnnotated":false},{"session_id":"111111111111_sahil123_040826_173036","tag_id":"111111111111","userid":"sahil123","farmer":{"name":"7","mobile":"2222395922"},"status":"IN_PROGRESS","createdAt":"2026-08-04T12:00:36.612Z","completion":0,"isAnnotated":false},{"session_id":"111111111155_sahil123_040826_172800","tag_id":"111111111155","userid":"sahil123","farmer":{"name":"7","mobile":"2222395922"},"status":"IN_PROGRESS","createdAt":"2026-08-04T11:58:00.572Z","completion":0,"isAnnotated":false},{"session_id":"111111111155_sahil123_040826_171505","tag_id":"111111111155","userid":"sahil123","farmer":{"name":"G","mobile":"1111111111"},"status":"IN_PROGRESS","createdAt":"2026-08-04T11:45:05.219Z","completion":0,"isAnnotated":false},{"session_id":"111111111155_sahil123_040826_165711","tag_id":"111111111155","userid":"sahil123","farmer":{"name":"Rr","mobile":"9984251817"},"status":"IN_PROGRESS","createdAt":"2026-08-04T11:27:11.671Z","completion":0,"isAnnotated":false},{"session_id":"111111111166_sahil123_040826_155408","tag_id":"111111111166","userid":"sahil123","farmer":{"name":"Rr","mobile":"9984251817"},"status":"IN_PROGRESS","createdAt":"2026-08-04T10:24:08.739Z","completion":0,"isAnnotated":false},{"session_id":"111111111111_sahil123_040826_155206","tag_id":"111111111111","userid":"sahil123","farmer":{"name":"Rishabh","mobile":"1111111111"},"status":"IN_PROGRESS","createdAt":"2026-08-04T10:22:06.423Z","completion":0,"isAnnotated":false},{"session_id":"111111111155_sahil123_040826_145129","tag_id":"111111111155","userid":"sahil123","farmer":{"name":"Rr","mobile":"9999999999"},"status":"IN_PROGRESS","createdAt":"2026-08-04T09:21:29.376Z","completion":0,"isAnnotated":false},{"session_id":"390000000000_arsha_030826_172609","tag_id":"390000000000","userid":"arsha","farmer":{"name":"Ydhdbdnd","mobile":"9787575722"},"status":"IN_PROGRESS","createdAt":"2026-08-03T11:56:09.514Z","completion":0,"isAnnotated":false},{"session_id":"320000000000_arsha_030826_165226","tag_id":"320000000000","userid":"arsha","farmer":{"name":"Faghaja","mobile":"4845556999"},"status":"IN_PROGRESS","createdAt":"2026-08-03T11:22:26.241Z","completion":0,"isAnnotated":false},{"session_id":"230000000000_arsha_280726_164721","tag_id":"230000000000","userid":"arsha","farmer":{"name":"Tsgshsj","mobile":"2161818055"},"status":"IN_PROGRESS","createdAt":"2026-07-28T11:17:21.574Z","completion":0,"isAnnotated":false},{"session_id":"123456789012_sudhir_090726_110325","tag_id":"123456789012","userid":"sudhir","farmer":{"name":"Gshshbb","mobile":"5646888888"},"status":"IN_PROGRESS","createdAt":"2026-07-09T05:33:25.283Z","completion":0,"isAnnotated":false},{"session_id":"123456789012_sudhir_090726_105010","tag_id":"123456789012","userid":"sudhir","farmer":{"name":"Mahesh","mobile":"8889888888"},"status":"IN_PROGRESS","createdAt":"2026-07-09T05:20:10.626Z","completion":0,"isAnnotated":false},{"session_id":"958053680795_arsha_260626_153605","tag_id":"958053680795","userid":"arsha","farmer":{"name":"Arsha","mobile":"9548844845"},"status":"READY_FOR_ANNOTATION","createdAt":"2026-06-26T10:06:05.289Z","completion":100,"isAnnotated":false},{"session_id":"000000000111_arsha_260626_151553","tag_id":"000000000111","userid":"arsha","farmer":{"name":"Rishabh","mobile":"9118345472"},"status":"IN_PROGRESS","createdAt":"2026-06-26T09:45:53.759Z","completion":0,"isAnnotated":false},{"session_id":"123456789012_arsha_260626_104110","tag_id":"123456789012","userid":"arsha","farmer":{"name":"Arsha","mobile":"9548844845"},"status":"READY_FOR_ANNOTATION"
+### 7007 /users
+[{"_id":"6a0d3e9ae317b5fd81802a7f","name":"sudhir","phone_no":"95805 36807","place":"thaltej","userid":"sudhir","tag_id":["994847887825","123456789012"],"isdelete":false,"createdAt":"2026-05-20T04:54:50.998Z","updatedAt":"2026-06-26T05:02:35.602Z","__v":2},{"_id":"69cf88efc6a46ec1c3277b49","name":"YuvY","phone_no":"7486815086","place":"Ahmedabad","userid":"YuvY_19","tag_id":[],"isdelete":false,"createdAt":"2026-04-03T09:31:27.395Z","updatedAt":"2026-04-03T09:31:27.395Z","__v":0},{"_id":"69c3cf3ac6a46ec1c3275f3d","name":"Dinesh","phone_no":"9904219423","place":"Anand","userid":"dineshbhai","tag_id":["101535220218","106231193186","106120000883","101537780810","106236655610","340183020901","340147401481","340056809050","340129199125","340072808534","101535197695","106281693126","106995413888","106240326507","103110416816","106996012960","107296259982","105212884083","107296390440","106303964750","105666856145","106115094290","106115094288","106391215942","106397303811","106115093605","105623307080","107296600014","107296150097"],"isdelete":false,"createdAt":"2026-03-25T12:04:10.102Z","updatedAt":"2026-04-20T06:23:16.827Z","__v":29},{"_id":"69be27ff1696987664566901","name":"Ajaysih Jayntibhai Padhiyar ","phone_no":"7383385210","place":"Vadola","userid":"jayntibhai","tag_id":["101536757675","101534259556","106303964624","107296450195","105665359994","106303964544","106274660182","101536753557","340116803092","102349899733","106240319024","107296843068","340175894541","107296657908","107296528947","106303962707","106285012473","106560457934","107305379636","101533386445","106303964368","106555427685","107305686034","106348824501","100302799397","340116896890","107296669990","106158390250","107304732141","105156281306","105292428730","100301953758","340123862322","101532416146","107306030946","340092456373","106231485505","106351370775","340116864422","340116803957","105665359802","340090466660","101562268067"],"isdelete":false,"createdAt":"2026-03-21T05:09:19.657Z","updatedAt":"2026-04-06T06:57:52.335Z","__v":43},{"_id":"69be279316969876645668fd","name":"Parmar Jaydipsih jashbhai ","phone_no":"9265264940","place":" bhuvel","userid":"jashbhai","tag_id":[],"isdelete":false,"createdAt":"2026-03-21T05:07:31.931Z","updatedAt":"2026-03-21T05:07:31.931Z","__v":0},{"_id":"69be272f16969876645668f9","name":"Thakorbhai ramtubhai Thakor ","phone_no":"9727590711","place":"Raypura","userid":"thakorbhai","tag_id":["105181674428","105984204756","106303964750","107296450631","107296390440","340092329341","106995948011","106281693126","106995413888","107296259982","105212884083","106995401045","106240326507","103110416816","106996012960","106995320796","105666895220"],"isdelete":false,"createdAt":"2026-03-21T05:05:51.737Z","updatedAt":"2026-03-27T07:33:10.082Z","__v":17},{"_id":"69be260516969876645668f5","name":" Kiranbhai Ravjibhai patel ","phone_no":" 9913120563","place":"BANEJADA","userid":"kiranbhai","tag_id":["106115094290","105666856145","106397303811","1063912159
+### 7007 /health
+{"status":"ok","timestamp":"2026-12-15T06:29:33.951Z"}
+HTTP 200
+
+### 8238 health/docs
+{"success":true,"message":"Cattle Traits API is healthy","timestamp":"2026-12-15T06:29:33.960Z"}
+HTTP 200
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Redirecting</title>
+</head>
+<body>
+<pre>Redirecting to /api/v1/docs/</pre>
+</body>
+</html>
+
+HTTP 301
+
+### 6022 api
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0c4a6e" />
+    <title>App releases — Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/index-7-913agY.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-7yS3bvKs.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
+
+HTTP 200

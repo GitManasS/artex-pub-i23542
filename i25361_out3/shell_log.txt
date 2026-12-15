@@ -1,0 +1,17 @@
+/home/runner/work/artex-pub-i23542/artex-pub-i23542/i25279/i25279_shell.py:6: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  OUT={'intent':'i25279','phase':'generic_shell','checked_at':datetime.datetime.utcnow().isoformat()+'Z','errors':[],'shell':{},'summary':{}}
+{
+ "summary": {
+  "cmd_count": 7,
+  "labels": [
+   "flask_audit_a",
+   "flask_audit_b",
+   "fastapi_audit",
+   "streamlit_audit",
+   "compose_mounts",
+   "live_probes",
+   "s3_upload_src"
+  ]
+ },
+ "errors": []
+}

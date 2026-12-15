@@ -1,0 +1,32 @@
+##### /home/azureuser/webapp_scc/webapp_scc/app.py
+48:    This MUST exist in __main__ with this exact name to unpickle your SCC model.
+77:    if not os.path.exists(path):
+245:@app.route("/", methods=["GET"])
+249:@app.route("/health", methods=["GET"])
+259:@app.route("/scc", methods=["POST"])
+268:@app.route("/fat", methods=["POST"])
+##### /home/azureuser/webapp_onnx/webapp_onnx/app.py
+19:# sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+57:#         if os.path.exists(METADATA_PATH):
+58:#             with open(METADATA_PATH, 'r') as f:
+76:# @app.route('/')
+83:# @app.route('/predict', methods=['POST'])
+166:# @app.route('/history')
+175:# @app.route('/model_info')
+189:# @app.route('/health')
+331:        with open(METADATA_PATH, "r") as f:
+412:@app.route("/", methods=["GET"])
+421:@app.route("/api/v2/predict", methods=["POST"])
+443:@app.route("/history", methods=["GET"])
+452:@app.route("/model_info", methods=["GET"])
+460:@app.route("/health", methods=["GET"])
+##### /home/azureuser/Alcohol-Test/app.py
+21:@app.route('/predict_all', methods=['POST'])
+29:@app.route('/predict_top150', methods=['POST'])
+##### /home/azureuser/Alcohol-Test-UV-Version2/webapp/app.py
+116:@app.route("/api/health", methods=["GET"])
+120:        band = float(request.args.get("band", BORDERLINE_BAND))
+136:@app.route("/api/predict", methods=["POST"])
+206:@app.route("/api/predict-consignment", methods=["POST"])
+##### /home/azureuser/Alcohol-Test-UV-New/api.py
+91:@app.route("/", methods=["GET"])

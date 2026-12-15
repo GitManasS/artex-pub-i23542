@@ -1,0 +1,44 @@
+PROMPT> ##### /home/azureuser/milkscreen_production_api_v2.9.0-rc1/api/app.py
+5:from pydantic import BaseModel, Field
+28:class Control(BaseModel):
+31:class Session(BaseModel):
+37:class Unit(BaseModel):
+41:class PredictRequest(BaseModel):
+44:class BatchRequest(BaseModel):
+47:class PairedCalibration(BaseModel):
+54:class ControlCalibration(BaseModel):
+60:@app.get("/health")
+64:@app.get("/model_card")
+66:@app.get("/devices")
+68:@app.post("/qc/session")
+77:@app.post("/predict")
+83:@app.post("/predict_batch")
+92:@app.post("/calibrate/paired")
+100:@app.post("/calibrate/controls")
+##### /home/azureuser/grain-wheat-rice-old-model/grainspectra_deploy/api/app_v2.py
+20:from pydantic import BaseModel, Field, field_validator
+23:sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+37:class PredictRequest(BaseModel):
+54:class PredictResponse(BaseModel):
+67:@app.get("/health")
+72:@app.get("/capabilities")
+85:@app.get("/metadata")
+90:@app.post("/predict", response_model=PredictResponse)
+##### /home/azureuser/grain-wheat-rice-modelchnages/grainspectra_deploy/api/app_v2.py
+20:from pydantic import BaseModel, Field, field_validator
+23:sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+37:class PredictRequest(BaseModel):
+54:class PredictResponse(BaseModel):
+67:@app.get("/health")
+72:@app.get("/capabilities")
+85:@app.get("/metadata")
+90:@app.post("/predict", response_model=PredictResponse)
+##### /home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/api/app_v2.py
+20:from pydantic import BaseModel, Field, field_validator
+23:sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+43:class PredictRequest(BaseModel):
+61:class PredictResponse(BaseModel):
+81:@app.get("/health")
+86:@app.get("/capabilities")
+106:@app.get("/metadata")
+111:@app.post("/predict", response_model=PredictResponse)
