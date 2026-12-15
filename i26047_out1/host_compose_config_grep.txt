@@ -1,0 +1,14 @@
+PROMPT> --- /home/azureuser/RustDesk/rustdesk-server/docker-compose.yml
+--- /home/azureuser/community-frontend/node_modules/form-data/README.md.bak
+--- /home/azureuser/Airflow-Dags/docker-compose.yml
+--- /home/azureuser/milkscreen_production_api_v2.9.0-rc1/docker-compose.yml
+--- /home/azureuser/hrms-v2/frontend/node_modules/form-data/README.md.bak
+--- /home/azureuser/hrms-v2/frontend/node_modules/axios/node_modules/form-data/README.md.bak
+--- /home/azureuser/MongoBackup/InfyU_DB_Backup/docker-compose.yml
+--- /home/azureuser/INFYU_HRMS/HRMS-PORTAL-Frontened/node_modules/form-data/README.md.bak
+--- /home/azureuser/INFYU_HRMS/HRMS-PORTAL-Frontened/node_modules/axios/node_modules/form-data/README.md.bak
+--- /home/azureuser/.pm2/dump.pm2.bak
+--- /home/azureuser/hrms-v2-staging/frontend/node_modules/form-data/README.md.bak
+--- /home/azureuser/hrms-v2-staging/frontend/node_modules/axios/node_modules/form-data/README.md.bak
+--- /home/azureuser/InfyUS3ModelPush/docker-compose.yml
+--- /home/azureuser/WhiteBoard/InfyU_Whiteboard/docker-compose.yml
