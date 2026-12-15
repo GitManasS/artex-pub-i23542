@@ -1,0 +1,4 @@
+  File "/home/runner/work/artex-pub-i23542/artex-pub-i23542/i23800/i23800_probe4.py", line 61
+    body={'dag_run_id':run_id,'logical_date':'2026-12-15T02:30:00Z','conf':{'artex':'i23800'}}}
+                                                                                              ^
+SyntaxError: unmatched '}'
