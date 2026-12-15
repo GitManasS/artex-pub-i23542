@@ -1,0 +1,266 @@
+{
+ "intent": "i24586",
+ "phase": "probe3",
+ "target": "4.240.92.88",
+ "checked_at": "2026-12-15T04:38:29.321262Z",
+ "sink": "c4e5d633-13ef-43d3-bb07-9f3e15b6aefb",
+ "files": {},
+ "app_env_reads": {
+  "/home/azureuser/Agriinnovation/potato-mandi-backend/.env": {
+   "app": "AgriBackend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Agriinnovation/potato-mandi-backend/.env.production": {
+   "app": "AgriBackend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Agriinnovation/potato-mandi-backend/.env.staging": {
+   "app": "AgriBackend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Agriinnovation/potato-mandi-backend/.env.local": {
+   "app": "AgriBackend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Agriinnovation/potato-mandi-backend/.env.development": {
+   "app": "AgriBackend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Agriinnovation/potato-mandi-frontend/dist/.env": {
+   "app": "AgriFrontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Agriinnovation/potato-mandi-frontend/dist/.env.production": {
+   "app": "AgriFrontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Agriinnovation/potato-mandi-frontend/dist/.env.staging": {
+   "app": "AgriFrontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Agriinnovation/potato-mandi-frontend/dist/.env.local": {
+   "app": "AgriFrontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Agriinnovation/potato-mandi-frontend/dist/.env.development": {
+   "app": "AgriFrontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/MBRighT/app-logs-backend/.env": {
+   "app": "MBRightBackend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/MBRighT/app-logs-backend/.env.production": {
+   "app": "MBRightBackend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/MBRighT/app-logs-backend/.env.staging": {
+   "app": "MBRightBackend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/MBRighT/app-logs-backend/.env.local": {
+   "app": "MBRightBackend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/MBRighT/app-logs-backend/.env.development": {
+   "app": "MBRightBackend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/MBRighT/app-logs-frontend/dist/.env": {
+   "app": "MBRightFrontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/MBRighT/app-logs-frontend/dist/.env.production": {
+   "app": "MBRightFrontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/MBRighT/app-logs-frontend/dist/.env.staging": {
+   "app": "MBRightFrontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/MBRighT/app-logs-frontend/dist/.env.local": {
+   "app": "MBRightFrontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/MBRighT/app-logs-frontend/dist/.env.development": {
+   "app": "MBRightFrontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/HRMS/HRMS-PORTAL-Backend/.env": {
+   "app": "HRMSBackend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/HRMS/HRMS-PORTAL-Backend/.env.production": {
+   "app": "HRMSBackend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/HRMS/HRMS-PORTAL-Backend/.env.staging": {
+   "app": "HRMSBackend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/HRMS/HRMS-PORTAL-Backend/.env.local": {
+   "app": "HRMSBackend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/HRMS/HRMS-PORTAL-Backend/.env.development": {
+   "app": "HRMSBackend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/HRMS/HRMS-PORTAL-Frontened/build/.env": {
+   "app": "HRMSFrontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/HRMS/HRMS-PORTAL-Frontened/build/.env.production": {
+   "app": "HRMSFrontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/HRMS/HRMS-PORTAL-Frontened/build/.env.staging": {
+   "app": "HRMSFrontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/HRMS/HRMS-PORTAL-Frontened/build/.env.local": {
+   "app": "HRMSFrontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/HRMS/HRMS-PORTAL-Frontened/build/.env.development": {
+   "app": "HRMSFrontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/TPCheck/moisture-meter/.env": {
+   "app": "MoistureMeter",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/TPCheck/moisture-meter/.env.production": {
+   "app": "MoistureMeter",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/TPCheck/moisture-meter/.env.staging": {
+   "app": "MoistureMeter",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/TPCheck/moisture-meter/.env.local": {
+   "app": "MoistureMeter",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/TPCheck/moisture-meter/.env.development": {
+   "app": "MoistureMeter",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Alcohol-Test-UV-Version2/webapp/.env": {
+   "app": "alcohol-api-version2",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Alcohol-Test-UV-Version2/webapp/.env.production": {
+   "app": "alcohol-api-version2",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Alcohol-Test-UV-Version2/webapp/.env.staging": {
+   "app": "alcohol-api-version2",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Alcohol-Test-UV-Version2/webapp/.env.local": {
+   "app": "alcohol-api-version2",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Alcohol-Test-UV-Version2/webapp/.env.development": {
+   "app": "alcohol-api-version2",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/FourIR-zero_crossing/.env": {
+   "app": "fourir-zero",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/FourIR-zero_crossing/.env.production": {
+   "app": "fourir-zero",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/FourIR-zero_crossing/.env.staging": {
+   "app": "fourir-zero",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/FourIR-zero_crossing/.env.local": {
+   "app": "fourir-zero",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/FourIR-zero_crossing/.env.development": {
+   "app": "fourir-zero",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/FTIR-Magnitude/.env": {
+   "app": "ftir-magnitude",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/FTIR-Magnitude/.env.production": {
+   "app": "ftir-magnitude",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/FTIR-Magnitude/.env.staging": {
+   "app": "ftir-magnitude",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/FTIR-Magnitude/.env.local": {
+   "app": "ftir-magnitude",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/FTIR-Magnitude/.env.development": {
+   "app": "ftir-magnitude",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/potato-dry-matter/potato-dry-matter/.env": {
+   "app": "potato-app",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/potato-dry-matter/potato-dry-matter/.env.production": {
+   "app": "potato-app",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/potato-dry-matter/potato-dry-matter/.env.staging": {
+   "app": "potato-app",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/potato-dry-matter/potato-dry-matter/.env.local": {
+   "app": "potato-app",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/potato-dry-matter/potato-dry-matter/.env.development": {
+   "app": "potato-app",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/s3-upload-portal/.env": {
+   "app": "s3-upload-portal",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/s3-upload-portal/.env.production": {
+   "app": "s3-upload-portal",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/s3-upload-portal/.env.staging": {
+   "app": "s3-upload-portal",
+   "status": "HTTP/1.1 404 Not Found"
+  }
+ },
+ "errors": [],
+ "login": {
+  "status": "HTTP/1.1 200 OK",
+  "body": "{\"message\":\"ok\",\"code\":200,\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk1OTEwLCJuYmYiOjE3OTczMDk1MTAsImlhdCI6MTc5NzMwOTUxMCwianRpIjoiMSJ9.Fij1cu4Zb_eak4x0b0I2iTg9KWH97g40z55PfBZ--Do\"}"
+ },
+ "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk1OTEwLCJuYmYiOjE3OTczMDk1MTAsImlhdCI6MTc5NzMwOTUxMCwianRpIjoiMSJ9.Fij1cu4Zb_eak4x0b0I2iTg9KWH97g40z55PfBZ--Do",
+ "conf_save": {
+  "status": "HTTP/1.1 404 Not Found",
+  "headers": {
+   "content-type": "application/json; charset=utf-8",
+   "date": "Tue, 15 Dec 2026 04:38:30 GMT",
+   "content-length": "23",
+   "connection": "close"
+  },
+  "length": 23,
+  "body": "{\"message\":\"not found\"}"
+ },
+ "conf_reload": {
+  "/api/nginx/reload": {
+   "status": "HTTP/1.1 200 OK",
+   "body": "{\"message\":\"2026/12/15 04:38:31 [notice] 1020621#1020621: signal process started\\n\",\"level\":2}"
+  }
+ },
+ "pm2_status": "HTTP/1.1 200 OK"
+}
