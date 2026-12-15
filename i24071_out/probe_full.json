@@ -1,0 +1,355 @@
+{
+ "intent": "i24071",
+ "phase": "A-surface-map",
+ "checked_at": "2026-12-15T02:53:48.649119Z",
+ "http": {
+  "root": {
+   "status": 200,
+   "headers": {
+    "Server": "nginx/1.24.0 (Ubuntu)",
+    "Date": "Tue, 15 Dec 2026 02:53:49 GMT",
+    "Content-Type": "text/html",
+    "Content-Length": "793",
+    "Last-Modified": "Mon, 14 Dec 2026 05:21:05 GMT",
+    "Connection": "close",
+    "ETag": "\"6b1f7cc1-319\"",
+    "Accept-Ranges": "bytes"
+   },
+   "body": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"/><meta name=\"theme-color\" content=\"#000000\"/><link rel=\"manifest\" href=\"/manifest.json\"/><link rel=\"shortcut icon\" href=\"/favicon.ico\"/><link rel=\"apple-touch-icon\" sizes=\"76x76\" href=\"/apple-icon.png\"/><link href=\"https://fonts.googleapis.com/css?family=Montserrat:400,700,200\" rel=\"stylesheet\"/><link rel=\"stylesheet\" href=\"https://use.fontawesome.com/releases/v5.3.1/css/all.css\"/><title>InfyU Labs</title><script defer=\"defer\" src=\"/static/js/main.dd05aaa1.js\"></script><link href=\"/static/css/main.73d35747.css\" rel=\"stylesheet\"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id=\"root\"></div></body></html>",
+   "body_len": 793,
+   "url": "https://data-visualiser.infyulabs.com/"
+  },
+  "consignment_with_key": {
+   "status": 200,
+   "headers": {
+    "Server": "nginx/1.24.0 (Ubuntu)",
+    "Date": "Tue, 15 Dec 2026 02:53:51 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "408308",
+    "Connection": "close",
+    "X-Powered-By": "Express",
+    "Vary": "Origin",
+    "Access-Control-Allow-Credentials": "true",
+    "ETag": "W/\"63af4-gfQOIqlfv8CUWANJT/O0XVS+CiQ\""
+   },
+   "body": "{\"status\":1,\"message\":\"Consignments fetched successfully for device type: tpcheck\",\"consignments\":[{\"consignmentId\":\"20260630-30062026-scan-1-cottonoil-10\",\"machineId\":\"54:14:A7:EA:9D:B9\",\"scanName\":\"30062026-Scan-1\",\"sampleName\":null,\"commodity\":\"Cotton Seed\",\"sampleId\":\"sample_1782797570666\",\"testLabel\":10,\"Atal_testo_label\":null,\"spectrum\":[470,475,479,486,477,479,488,470,482,474,489,486,489,493,494,498,521,509,536,552,594,704,898,1335,2337,3747,3747,3747,3747,3747,3747,3747,3749,3746,3746,3746,3747,3746,3746,3747,3746,3746,3747,3017,2301,1813,1514,1279,1176,1076,1023,1003,938,940,893,849,795,759,754,751,739,763,751,748,760,747,724,737,714,707,714,700,722,703,708,733,718,703,743,701,738,710,761,756,741,780,790,768,797,803,806,814,821,820,844,848,864,827,826,829,827,819,827,813,840,822,802,801,782,792,784,782,754,749,729,746,725,712,706,705,738,727,717,731,725,729,722,712,698,693,669,689,667,666,654,644,641,620,618,620,604,598,603,581,586,590,551,553,541,553,535,520,532,527,514,516,504,507,516,506,513,504,481,502,481,472,497,474,480,480,463,472,471,460,473,460,475,475,470,456,464,449,463,453,453,455,452,467,436,457,470,449,466,461,448,461,462,448,457,442,461,449,456,455,448,447,457,448,443,449,441,466,464,466,444,431,448,443,448,466,457,439,454,452,443,450,453,464,444,437,454,436,450,446,451,456,435,450,446,436,449,466,439,455,456,441,469,458,451,464,446,451,444,440,465,448,450,450,437,474,442,441,460,447,437,431,456,449,439,464,441,454,459,461,435,457,449,455,452,451,443,447,458,442,452,432,461,447],\"createdAt\":\"2026-06-30T05:32:52.769Z\"},{\"consignmentId\":\"20260630-30062026-scan-1-cottonoil-10\",\"machineId\":\"54:14:A7:EA:9D:B9\",\"scanName\":\"30062026-Scan-1\",\"sampleName\":null,\"commodity\":\"Cotton Seed\",\"sampleId\":\"sample_1782797577535\",\"testLabel\":10,\"Atal_testo_label\":null,\"spectrum\":[455,461,467,470,462,462,471,455,465,460,467,470,476,482,481,480,509,498,523,543,592,712,934,1415,2538,4095,4095,4095,4095,4095,4095,4095,4095,4095,4095,4095,4095,4095,4095,4095,4095,4095,4095,3282,2498,1951,1615,1358,1243,1134,1087,1069,1004,1003,954,902,839,799,786,791,773,790,781,772,791,774,749,763,734,734,739,728,753,733,742,769,752,734,777,732,776,740,794,797,782,818,837,812,845,849,857,865,874,870,899,899,922,875,879,887,886,870,884,865,895,875,853,851,831,836,834,824,796,793,771,786,767,752,752,745,785,774,762,783,774,770,768,747,737,726,705,720,694,699,683,668,664,636,642,635,618,613,614,595,592,603,559,554,549,553,535,518,529,523,503,512,500,497,508,500,507,492,480,498,469,460,483,467,467,470,451,454,460,442,460,446,452,464,449,438,448,430,448,431,440,441,433,455,415,441,449,427,448,440,432,441,444,436,437,427,448,433,439,436,427,424,438,425,423,431,421,450,440,447,424,409,430,420,427,450,438,419,437,438,425,431,437,449,424,417,438,414,429,428,429,433,419,424,428,420,428,450,415,436,436,422,450,438,427,444,424,433,422,421,450,429,435,430,419,449,423,429,443,426,418,411,440,430,423,448,419,440,434,440,417,440,428,440,433,435,426,427,444,426,428,414,445,428],\"",
+   "body_len": 408308,
+   "url": "https://data-visualiser.infyulabs.com/api/commodity/getMl-Consigmentdata"
+  },
+  "consignment_no_key": {
+   "status": 403,
+   "headers": {
+    "Server": "nginx/1.24.0 (Ubuntu)",
+    "Date": "Tue, 15 Dec 2026 02:53:52 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "55",
+    "Connection": "close",
+    "X-Powered-By": "Express",
+    "Vary": "Origin",
+    "Access-Control-Allow-Credentials": "true",
+    "ETag": "W/\"37-dI/1hjV9afdpXjm9dFV7K+5ve84\""
+   },
+   "body": "{\"status\":0,\"message\":\"Forbidden: Invalid secret key.\"}",
+   "body_len": 55,
+   "url": "https://data-visualiser.infyulabs.com/api/commodity/getMl-Consigmentdata"
+  },
+  "config_probes_with_key": {
+   "GET /api/health": {
+    "status": 404,
+    "body_len": 149,
+    "error": null,
+    "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/health</pre>\n</body>\n</html>\n"
+   },
+   "GET /api/status": {
+    "status": 404,
+    "body_len": 149,
+    "error": null,
+    "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/status</pre>\n</body>\n</html>\n"
+   },
+   "GET /api/config": {
+    "status": 404,
+    "body_len": 149,
+    "error": null,
+    "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/config</pre>\n</body>\n</html>\n"
+   },
+   "GET /api/env": {
+    "status": 404,
+    "body_len": 146,
+    "error": null,
+    "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/env</pre>\n</body>\n</html>\n"
+   },
+   "GET /api/settings": {
+    "status": 404,
+    "body_len": 151,
+    "error": null,
+    "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/settings</pre>\n</body>\n</html>\n"
+   },
+   "GET /api/integrations": {
+    "status": 404,
+    "body_len": 155,
+    "error": null,
+    "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/integrations</pre>\n</body>\n</html>\n"
+   },
+   "GET /api/info": {
+    "status": 404,
+    "body_len": 147,
+    "error": null,
+    "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/info</pre>\n</body>\n</html>\n"
+   },
+   "GET /api/version": {
+    "status": 404,
+    "body_len": 150,
+    "error": null,
+    "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/version</pre>\n</body>\n</html>\n"
+   },
+   "GET /api/debug": {
+    "status": 404,
+    "body_len": 148,
+    "error": null,
+    "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/debug</pre>\n</body>\n</html>\n"
+   },
+   "GET /api/.env": {
+    "status": 404,
+    "body_len": 147,
+    "error": null,
+    "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/.env</pre>\n</body>\n</html>\n"
+   },
+   "GET /.env": {
+    "status": 200,
+    "body_len": 793,
+    "error": null,
+    "body": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"/><meta name=\"theme-color\" content=\"#000000\"/><link rel=\"manifest\" href=\"/manifest.json\"/><link rel=\"shortcut icon\" href=\"/favicon.ico\"/><link rel=\"apple-touch-icon\" sizes=\"76x76\" href=\"/apple-icon.png\"/><link href=\"https://fonts.googleapis.com/css?family=Montserrat:400,700,200\" rel=\"stylesheet\"/><link rel=\"stylesheet\" href=\"https://use.fontawesome.com/releases/v5.3.1/css/all.css\"/><title>InfyU Labs</title><script defer=\"defer\" src=\"/static/js/main.dd05aaa1.js\"></script><link href=\"/static/css/main.73d35747.css\" rel=\"stylesheet\"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id=\"root\"></div></body></html>"
+   },
+   "GET /env": {
+    "status": 200,
+    "body_len": 793,
+    "error": null,
+    "body": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"/><meta name=\"theme-color\" content=\"#000000\"/><link rel=\"manifest\" href=\"/manifest.json\"/><link rel=\"shortcut icon\" href=\"/favicon.ico\"/><link rel=\"apple-touch-icon\" sizes=\"76x76\" href=\"/apple-icon.png\"/><link href=\"https://fonts.googleapis.com/css?family=Montserrat:400,700,200\" rel=\"stylesheet\"/><link rel=\"stylesheet\" href=\"https://use.fontawesome.com/releases/v5.3.1/css/all.css\"/><title>InfyU Labs</title><script defer=\"defer\" src=\"/static/js/main.dd05aaa1.js\"></script><link href=\"/static/css/main.73d35747.css\" rel=\"stylesheet\"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id=\"root\"></div></body></html>"
+   },
+   "GET /config": {
+    "status": 200,
+    "body_len": 793,
+    "error": null,
+    "body": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"/><meta name=\"theme-color\" content=\"#000000\"/><link rel=\"manifest\" href=\"/manifest.json\"/><link rel=\"shortcut icon\" href=\"/favicon.ico\"/><link rel=\"apple-touch-icon\" sizes=\"76x76\" href=\"/apple-icon.png\"/><link href=\"https://fonts.googleapis.com/css?family=Montserrat:400,700,200\" rel=\"stylesheet\"/><link rel=\"stylesheet\" href=\"https://use.fontawesome.com/releases/v5.3.1/css/all.css\"/><title>InfyU Labs</title><script defer=\"defer\" src=\"/static/js/main.dd05aaa1.js\"></script><link href=\"/static/css/main.73d35747.css\" rel=\"stylesheet\"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id=\"root\"></div></body></html>"
+   },
+   "GET /server-status": {
+    "status": 200,
+    "body_len": 793,
+    "error": null,
+    "body": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"/><meta name=\"theme-color\" content=\"#000000\"/><link rel=\"manifest\" href=\"/manifest.json\"/><link rel=\"shortcut icon\" href=\"/favicon.ico\"/><link rel=\"apple-touch-icon\" sizes=\"76x76\" href=\"/apple-icon.png\"/><link href=\"https://fonts.googleapis.com/css?family=Montserrat:400,700,200\" rel=\"stylesheet\"/><link rel=\"stylesheet\" href=\"https://use.fontawesome.com/releases/v5.3.1/css/all.css\"/><title>InfyU Labs</title><script defer=\"defer\" src=\"/static/js/main.dd05aaa1.js\"></script><link href=\"/static/css/main.73d35747.css\" rel=\"stylesheet\"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id=\"root\"></div></body></html>"
+   },
+   "GET /actuator/env": {
+    "status": 200,
+    "body_len": 793,
+    "error": null,
+    "body": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"/><meta name=\"theme-color\" content=\"#000000\"/><link rel=\"manifest\" href=\"/manifest.json\"/><link rel=\"shortcut icon\" href=\"/favicon.ico\"/><link rel=\"apple-touch-icon\" sizes=\"76x76\" href=\"/apple-icon.png\"/><link href=\"https://fonts.googleapis.com/css?family=Montserrat:400,700,200\" rel=\"stylesheet\"/><link rel=\"stylesheet\" href=\"https://use.fontawesome.com/releases/v5.3.1/css/all.css\"/><title>InfyU Labs</title><script defer=\"defer\" src=\"/static/js/main.dd05aaa1.js\"></script><link href=\"/static/css/main.73d35747.css\" rel=\"stylesheet\"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id=\"root\"></div></body></html>"
+   },
+   "GET /api/v1/health": {
+    "status": 404,
+    "body_len": 152,
+    "error": null,
+    "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/v1/health</pre>\n</body>\n</html>\n"
+   },
+   "GET /api/commodity/device-types": {
+    "status": 404,
+    "body_len": 165,
+    "error": null,
+    "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/commodity/device-types</pre>\n</body>\n</html>\n"
+   },
+   "GET /api/commodity/getMl-Consigmentdata": {
+    "status": 404,
+    "body_len": 173,
+    "error": null,
+    "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/commodity/getMl-Consigmentdata</pre>\n</body>\n</html>\n"
+   }
+  }
+ },
+ "js": {
+  "script_urls": [
+   "https://data-visualiser.infyulabs.com/static/js/main.dd05aaa1.js"
+  ],
+  "bundles": [
+   {
+    "url": "https://data-visualiser.infyulabs.com/static/js/main.dd05aaa1.js",
+    "status": 200,
+    "body_len": 1871250,
+    "error": null,
+    "api_paths": [
+     "/api/agrinfinity-samplequality/analyze-sample",
+     "/api/agro-infinity",
+     "/api/agro-infinity/",
+     "/api/agro-infinity/absorption/",
+     "/api/agro-infinity/compare-consignments",
+     "/api/agro-infinity/dashboard-data",
+     "/api/agro-infinity/save-moisture/",
+     "/api/auth/add-employee",
+     "/api/auth/delete-employee/",
+     "/api/auth/edit-employee/",
+     "/api/auth/get-employees",
+     "/api/auth/status/",
+     "/api/average-testo-calc/tp-ground-internal/ref-info",
+     "/api/average-testo-calc/tp-ground-internal/ref-info/",
+     "/api/commodity/download-grain-spectra-ml",
+     "/api/milkocheck-client/readings/",
+     "/api/spectrum",
+     "/api/spectrum/",
+     "/api/spectrum/absorption-graph",
+     "/api/spectrum/consignment-compare",
+     "/api/spectrum/consignment/",
+     "/api/spectrum/consignmentwise-values/",
+     "/api/spectrum/dashboard",
+     "/api/spectrum/delete-consignment/",
+     "/api/spectrum/get-all-consignments",
+     "/api/spectrum/grain-client-consignments",
+     "/api/spectrum/grain-client-consignments/",
+     "/api/spectrum/grain-client-consignments/download-by-date",
+     "/api/spectrum/grain-client-scanners",
+     "/api/spectrum/parameter-comparison-excel",
+     "/api/spectrum/parameter-predictions-v3",
+     "/api/spectrum/reference-parameters/",
+     "/api/spectrum/spotwise-graph/",
+     "/api/spectrum/spotwise-values/",
+     "/api/spectrum/update-consignment-type/"
+    ],
+    "urls": [
+     "http://docs.oasis-open.org/ns/office/1.2/meta/",
+     "http://docs.oasis-open.org/ns/office/1.2/meta/pkg",
+     "http://fb.me/use-check-prop-types",
+     "http://localhost",
+     "http://macVmlSchemaUri",
+     "http://openoffice.org/2004/calc",
+     "http://openoffice.org/2004/office",
+     "http://openoffice.org/2004/writer",
+     "http://openoffice.org/2005/report",
+     "http://openoffice.org/2009/table",
+     "http://openoffice.org/2010/draw",
+     "http://purl.oclc.org/ooxml/officeDocument/relationships/worksheet",
+     "http://purl.oclc.org/ooxml/spreadsheetml/main",
+     "http://purl.org/dc/dcmitype/",
+     "http://purl.org/dc/elements/1.1/",
+     "http://purl.org/dc/terms/",
+     "http://schemas.microsoft.com/office/2006/relationships/vbaProject",
+     "http://schemas.microsoft.com/office/2006/relationships/xlExternalLinkPath/xlPathMissing",
+     "http://schemas.microsoft.com/office/2006/relationships/xlMacrosheet",
+     "http://schemas.microsoft.com/office/2014/relationships/chartEx",
+     "http://schemas.microsoft.com/office/2017/10/relationships/person",
+     "http://schemas.microsoft.com/office/2017/10/relationships/threadedComment",
+     "http://schemas.microsoft.com/office/excel/2006/2",
+     "http://schemas.microsoft.com/office/excel/2006/main",
+     "http://schemas.microsoft.com/office/spreadsheetml/2017/dynamicarray",
+     "http://schemas.microsoft.com/office/spreadsheetml/2017/richdata",
+     "http://schemas.microsoft.com/office/spreadsheetml/2018/threadedcomments",
+     "http://schemas.openxmlformats.org/drawingml/2006/main",
+     "http://schemas.openxmlformats.org/officeDocument/2006/custom-properties",
+     "http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes",
+     "http://schemas.openxmlformats.org/officeDocument/2006/extended-properties",
+     "http://schemas.openxmlformats.org/officeDocument/2006/relationships",
+     "http://schemas.openxmlformats.org/officeDocument/2006/relationships/chart",
+     "http://schemas.openxmlformats.org/officeDocument/2006/relationships/chartsheet",
+     "http://schemas.openxmlformats.org/officeDocument/2006/relationships/comments",
+     "http://schemas.openxmlformats.org/officeDocument/2006/relationships/custom-properties",
+     "http://schemas.openxmlformats.org/officeDocument/2006/relationships/customXml",
+     "http://schemas.openxmlformats.org/officeDocument/2006/relationships/customXmlProps",
+     "http://schemas.openxmlformats.org/officeDocument/2006/relationships/dialogsheet",
+     "http://schemas.openxmlformats.org/officeDocument/2006/relationships/drawing",
+     "http://schemas.openxmlformats.org/officeDocument/2006/relationships/extended-properties",
+     "http://schemas.openxmlformats.org/officeDocument/2006/relationships/externalLink",
+     "http://schemas.openxmlformats.org/officeDocument/2006/relationships/externalLinkPath",
+     "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+     "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image",
+     "http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument",
+     "http://schemas.openxmlformats.org/officeDocument/2006/relationships/sharedStrings",
+     "http://schemas.openxmlformats.org/officeDocument/2006/relationships/sheetMetadata",
+     "http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles",
+     "http://schemas.openxmlformats.org/officeDocument/2006/relationships/theme",
+     "http://schemas.openxmlformats.org/officeDocument/2006/relationships/vmlDrawing",
+     "http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet",
+     "http://schemas.openxmlformats.org/package/2006/content-types",
+     "http://schemas.openxmlformats.org/package/2006/metadata/core-properties",
+     "http://schemas.openxmlformats.org/package/2006/relationships",
+     "http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties",
+     "http://schemas.openxmlformats.org/spreadsheetml/2006/main",
+     "http://sheetjs.openxmlformats.org/officeDocument/2006/relationships/officeDocument",
+     "http://www.w3.org/1998/Math/MathML",
+     "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+     "http://www.w3.org/1999/xhtml",
+     "http://www.w3.org/1999/xlink",
+     "http://www.w3.org/2000/svg",
+     "http://www.w3.org/2001/XMLSchema",
+     "http://www.w3.org/2001/XMLSchema-instance",
+     "http://www.w3.org/2001/xml-events",
+     "http://www.w3.org/2002/xforms",
+     "http://www.w3.org/2003/g/data-view",
+     "http://www.w3.org/TR/REC-html40",
+     "http://www.w3.org/TR/css3-text/",
+     "http://www.w3.org/XML/1998/namespace",
+     "https://client-alcohol.infyulabs.com",
+     "https://data-visualiser.infyulabs.com",
+     "https://data-visualiser.infyulabs.com/api/auth/login",
+     "https://data-visualiser.infyulabs.com/api/milkocheckdatacollection/update-extra-info/",
+     "https://data-visualiser.infyulabs.com/api/testing-data?",
+     "https://data-visualiser.infyulabs.com/api/tpcheckcalc/tp-check/process",
+     "https://getbootstrap.com/docs/5.0/layout/gutters/",
+     "https://react.dev/errors/",
+     "https://stuk.github.io/jszip/documentation/howto/read_zip.html",
+     "https://tpcheck.infyulabs.com/"
+    ],
+    "hits": [
+     "Authorization",
+     "authorization",
+     "azure"
+    ],
+    "hit_context": [
+     "able:e=>null!=e&&ut(e,it)&&qt(e)},Zt=Kt.toObjectSet([\"age\",\"authorization\",\"content-length\",\"content-type\",\"etag\",\"expires\",\"from\",\"host\",\"if-modified-since\",\"if-u",
+     "ied-since\",\"last-modified\",\"location\",\"max-forwards\",\"proxy-authorization\",\"referer\",\"retry-after\",\"user-agent\"]),Qt=e=>{const t=Object.create(null);let n,r,a;retu",
+     "\"Content-Encoding\",\"Accept\",\"Accept-Encoding\",\"User-Agent\",\"Authorization\"]),Kt.reduceDescriptors(un.prototype,({value:e},t)=>{let n=t[0].toUpperCase()+t.slice(1);",
+     "icAuthUsername\")&&!0===a.encodeBasicAuthUsername;try{l.set(\"Authorization\",\"Basic \"+btoa((s?Er(t):t)+\":\"+(n?Er(n):\"\")))}catch(f){throw bn.from(f,bn.ERR_BAD_OPTION_",
+     "d)&&(h.username=\"\",h.password=\"\",t=h.href)}if(a&&(k.delete(\"authorization\"),k.set(\"Authorization\",\"Basic \"+btoa((z=(a.username||\"\")+\":\"+(a.password||\"\"),encodeURIC",
+     "ssword=\"\",t=h.href)}if(a&&(k.delete(\"authorization\"),k.set(\"Authorization\",\"Basic \"+btoa((z=(a.username||\"\")+\":\"+(a.password||\"\"),encodeURIComponent(z).replace(/%(",
+     "Item(\"authToken\");return t&&(t=t.replace(/\"/g,\"\"),e.headers.Authorization=`Bearer ${t}`),e},e=>Promise.reject(e));const bk={request:async(e,t,n={},r={})=>{try{retu",
+     "5792383,antiquewhite:16444375,aqua:65535,aquamarine:8388564,azure:15794175,beige:16119260,bisque:16770244,black:0,blanchedalmond:16772045,blue:255,blueviol"
+    ]
+   }
+  ]
+ },
+ "interesting": {},
+ "direct8085": {
+  "tcp": {
+   "connect": true
+  },
+  "root": {
+   "status": 404,
+   "headers": {
+    "X-Powered-By": "Express",
+    "Vary": "Origin",
+    "Access-Control-Allow-Credentials": "true",
+    "Content-Security-Policy": "default-src 'none'",
+    "X-Content-Type-Options": "nosniff",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "139",
+    "Date": "Tue, 15 Dec 2026 02:53:49 GMT",
+    "Connection": "close"
+   },
+   "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /</pre>\n</body>\n</html>\n",
+   "body_len": 139,
+   "url": "http://4.240.92.88:8085/"
+  },
+  "api_root": {
+   "status": 404,
+   "headers": {
+    "X-Powered-By": "Express",
+    "Vary": "Origin",
+    "Access-Control-Allow-Credentials": "true",
+    "Content-Security-Policy": "default-src 'none'",
+    "X-Content-Type-Options": "nosniff",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "143",
+    "Date": "Tue, 15 Dec 2026 02:53:50 GMT",
+    "Connection": "close"
+   },
+   "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/</pre>\n</body>\n</html>\n",
+   "body_len": 143,
+   "url": "http://4.240.92.88:8085/api/"
+  }
+ }
+}

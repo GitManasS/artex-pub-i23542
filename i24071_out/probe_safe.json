@@ -1,0 +1,196 @@
+{
+ "checked_at": "2026-12-15T02:53:48.649119Z",
+ "root": {
+  "status": 200,
+  "body_len": 793,
+  "error": null,
+  "headers": {
+   "Server": "nginx/1.24.0 (Ubuntu)",
+   "Date": "Tue, 15 Dec 2026 02:53:49 GMT",
+   "Content-Type": "text/html",
+   "Content-Length": "793",
+   "Last-Modified": "Mon, 14 Dec 2026 05:21:05 GMT",
+   "Connection": "close",
+   "ETag": "\"6b1f7cc1-319\"",
+   "Accept-Ranges": "bytes"
+  }
+ },
+ "script_urls": [
+  "https://data-visualiser.infyulabs.com/static/js/main.dd05aaa1.js"
+ ],
+ "direct8085": {
+  "tcp": {
+   "connect": true,
+   "error": null
+  },
+  "root": {
+   "status": 404,
+   "body_len": 139,
+   "error": null,
+   "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /</pre>\n</body>\n</html>\n"
+  },
+  "api_root": {
+   "status": 404,
+   "body_len": 143,
+   "error": null,
+   "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/</pre>\n</body>\n</html>\n"
+  }
+ },
+ "consignment_with_key": {
+  "status": 200,
+  "body_len": 408308,
+  "error": null,
+  "body_head": "{\"status\":1,\"message\":\"Consignments fetched successfully for device type: tpcheck\",\"consignments\":[{\"consignmentId\":\"20260630-30062026-scan-1-cottonoil-10\",\"machineId\":\"54:14:A7:EA:9D:B9\",\"scanName\":\"30062026-Scan-1\",\"sampleName\":null,\"commodity\":\"Cotton Seed\",\"sampleId\":\"sample_1782797570666\",\"testLabel\":10,\"Atal_testo_label\":null,\"spectrum\":[470,475,479,486,477,479,488,470,482,474,489,486,489,49"
+ },
+ "consignment_no_key": {
+  "status": 403,
+  "body_len": 55,
+  "error": null,
+  "body_head": "{\"status\":0,\"message\":\"Forbidden: Invalid secret key.\"}"
+ },
+ "config_probes": {
+  "GET /api/health": {
+   "status": 404,
+   "body_len": 149,
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/health</pre>\n</body>\n</html>\n"
+  },
+  "GET /api/status": {
+   "status": 404,
+   "body_len": 149,
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/status</pre>\n</body>\n</html>\n"
+  },
+  "GET /api/config": {
+   "status": 404,
+   "body_len": 149,
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/config</pre>\n</body>\n</html>\n"
+  },
+  "GET /api/env": {
+   "status": 404,
+   "body_len": 146,
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/env</pre>\n</body>\n</html>\n"
+  },
+  "GET /api/settings": {
+   "status": 404,
+   "body_len": 151,
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/settings</pre>\n</body>\n</html>\n"
+  },
+  "GET /api/integrations": {
+   "status": 404,
+   "body_len": 155,
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/integrations</pre>\n</body>\n</html>\n"
+  },
+  "GET /api/info": {
+   "status": 404,
+   "body_len": 147,
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/info</pre>\n</body>\n</html>\n"
+  },
+  "GET /api/version": {
+   "status": 404,
+   "body_len": 150,
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/version</pre>\n</body>\n</html>\n"
+  },
+  "GET /api/debug": {
+   "status": 404,
+   "body_len": 148,
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/debug</pre>\n</body>\n</html>\n"
+  },
+  "GET /api/.env": {
+   "status": 404,
+   "body_len": 147,
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/.env</pre>\n</body>\n</html>\n"
+  },
+  "GET /.env": {
+   "status": 200,
+   "body_len": 793,
+   "body_head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"/><meta name=\"theme-color\" content=\"#000000\"/><link rel=\""
+  },
+  "GET /env": {
+   "status": 200,
+   "body_len": 793,
+   "body_head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"/><meta name=\"theme-color\" content=\"#000000\"/><link rel=\""
+  },
+  "GET /config": {
+   "status": 200,
+   "body_len": 793,
+   "body_head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"/><meta name=\"theme-color\" content=\"#000000\"/><link rel=\""
+  },
+  "GET /server-status": {
+   "status": 200,
+   "body_len": 793,
+   "body_head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"/><meta name=\"theme-color\" content=\"#000000\"/><link rel=\""
+  },
+  "GET /actuator/env": {
+   "status": 200,
+   "body_len": 793,
+   "body_head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"/><meta name=\"theme-color\" content=\"#000000\"/><link rel=\""
+  },
+  "GET /api/v1/health": {
+   "status": 404,
+   "body_len": 152,
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/v1/health</pre>\n</body>\n</html>\n"
+  },
+  "GET /api/commodity/device-types": {
+   "status": 404,
+   "body_len": 165,
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/commodity/device-types</pre>\n</body>\n</html>\n"
+  },
+  "GET /api/commodity/getMl-Consigmentdata": {
+   "status": 404,
+   "body_len": 173,
+   "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/commodity/getMl-Consigmentdata</pre>\n</body>\n</html>\n"
+  }
+ },
+ "js_bundles": [
+  {
+   "url": "https://data-visualiser.infyulabs.com/static/js/main.dd05aaa1.js",
+   "status": 200,
+   "body_len": 1871250,
+   "error": null,
+   "api_paths": [
+    "/api/agrinfinity-samplequality/analyze-sample",
+    "/api/agro-infinity",
+    "/api/agro-infinity/",
+    "/api/agro-infinity/absorption/",
+    "/api/agro-infinity/compare-consignments",
+    "/api/agro-infinity/dashboard-data",
+    "/api/agro-infinity/save-moisture/",
+    "/api/auth/add-employee",
+    "/api/auth/delete-employee/",
+    "/api/auth/edit-employee/",
+    "/api/auth/get-employees",
+    "/api/auth/status/",
+    "/api/average-testo-calc/tp-ground-internal/ref-info",
+    "/api/average-testo-calc/tp-ground-internal/ref-info/",
+    "/api/commodity/download-grain-spectra-ml",
+    "/api/milkocheck-client/readings/",
+    "/api/spectrum",
+    "/api/spectrum/",
+    "/api/spectrum/absorption-graph",
+    "/api/spectrum/consignment-compare",
+    "/api/spectrum/consignment/",
+    "/api/spectrum/consignmentwise-values/",
+    "/api/spectrum/dashboard",
+    "/api/spectrum/delete-consignment/",
+    "/api/spectrum/get-all-consignments",
+    "/api/spectrum/grain-client-consignments",
+    "/api/spectrum/grain-client-consignments/",
+    "/api/spectrum/grain-client-consignments/download-by-date",
+    "/api/spectrum/grain-client-scanners",
+    "/api/spectrum/parameter-comparison-excel",
+    "/api/spectrum/parameter-predictions-v3",
+    "/api/spectrum/reference-parameters/",
+    "/api/spectrum/spotwise-graph/",
+    "/api/spectrum/spotwise-values/",
+    "/api/spectrum/update-consignment-type/"
+   ],
+   "urls": null,
+   "hits": [
+    "Authorization",
+    "authorization",
+    "azure"
+   ],
+   "hit_context": null
+  }
+ ],
+ "interesting": {}
+}
