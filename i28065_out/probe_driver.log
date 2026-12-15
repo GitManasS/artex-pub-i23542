@@ -1,5 +1,0 @@
-Traceback (most recent call last):
-  File "/home/runner/work/artex-pub-i23542/artex-pub-i23542/i28065/i28065_probe.py", line 5, in <module>
-    TARGET = os.environ.get('TARGET_IP', '4.240.92.88')
-             ^^
-NameError: name 'os' is not defined. Did you forget to import 'os'?
