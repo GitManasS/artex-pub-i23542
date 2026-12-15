@@ -1802,6 +1802,1258 @@
      "connection": "close"
     }
    }
+  },
+  "1415": {
+   "generic /health": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "",
+    "body_head": "d\r\n404 Not Found\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "date": "Tue, 15 Dec 2026 03:05:04 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "",
+    "body_head": "d\r\n404 Not Found\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "date": "Tue, 15 Dec 2026 03:05:05 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "",
+    "body_head": "d\r\n404 Not Found\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "date": "Tue, 15 Dec 2026 03:05:05 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "",
+    "body_head": "d\r\n404 Not Found\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "date": "Tue, 15 Dec 2026 03:05:06 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "",
+    "body_head": "d\r\n404 Not Found\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "date": "Tue, 15 Dec 2026 03:05:06 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "",
+    "body_head": "d\r\n404 Not Found\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "date": "Tue, 15 Dec 2026 03:05:07 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "",
+    "body_head": "d\r\n404 Not Found\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "date": "Tue, 15 Dec 2026 03:05:07 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "",
+    "body_head": "d\r\n404 Not Found\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "date": "Tue, 15 Dec 2026 03:05:08 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   }
+  },
+  "3002": {
+   "generic /health": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "HRMS",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"/infyu2.jpeg\" />\n    <!-- <link href=\"https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap\" rel=\"stylesheet\" /> -->\n\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"theme-color\" content=\"#000000\" />\n    <meta\n      name=\"description\"\n      content=\"Web site created using create-react-app\"\n    />\n    <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n    <!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/\n    -->\n    <link rel=\"manifest\" href=\"/manifest.json\" />\n    <!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\n      Only files inside the `public` folder can be referenced from the HTML.\n\n      Unlike \"/favicon.ico\" or \"favicon.ico\", \"/favicon.ico\" will\n      work correctly both with client-side routing and a non-root public URL.\n      Learn how to configure a non-root public URL by running `npm r",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "*",
+     "access-control-allow-headers": "*",
+     "content-type": "text/html; charset=utf-8",
+     "accept-ranges": "bytes",
+     "content-length": "1835",
+     "etag": "W/\"72b-E47YFl9wY69lH4jaSxNX6SOMW44\"",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:05:08 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "HRMS",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"/infyu2.jpeg\" />\n    <!-- <link href=\"https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap\" rel=\"stylesheet\" /> -->\n\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"theme-color\" content=\"#000000\" />\n    <meta\n      name=\"description\"\n      content=\"Web site created using create-react-app\"\n    />\n    <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n    <!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/\n    -->\n    <link rel=\"manifest\" href=\"/manifest.json\" />\n    <!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\n      Only files inside the `public` folder can be referenced from the HTML.\n\n      Unlike \"/favicon.ico\" or \"favicon.ico\", \"/favicon.ico\" will\n      work correctly both with client-side routing and a non-root public URL.\n      Learn how to configure a non-root public URL by running `npm r",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "*",
+     "access-control-allow-headers": "*",
+     "content-type": "text/html; charset=utf-8",
+     "accept-ranges": "bytes",
+     "content-length": "1835",
+     "etag": "W/\"72b-E47YFl9wY69lH4jaSxNX6SOMW44\"",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:05:09 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "HRMS",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"/infyu2.jpeg\" />\n    <!-- <link href=\"https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap\" rel=\"stylesheet\" /> -->\n\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"theme-color\" content=\"#000000\" />\n    <meta\n      name=\"description\"\n      content=\"Web site created using create-react-app\"\n    />\n    <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n    <!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/\n    -->\n    <link rel=\"manifest\" href=\"/manifest.json\" />\n    <!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\n      Only files inside the `public` folder can be referenced from the HTML.\n\n      Unlike \"/favicon.ico\" or \"favicon.ico\", \"/favicon.ico\" will\n      work correctly both with client-side routing and a non-root public URL.\n      Learn how to configure a non-root public URL by running `npm r",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "*",
+     "access-control-allow-headers": "*",
+     "content-type": "text/html; charset=utf-8",
+     "accept-ranges": "bytes",
+     "content-length": "1835",
+     "etag": "W/\"72b-E47YFl9wY69lH4jaSxNX6SOMW44\"",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:05:09 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "HRMS",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"/infyu2.jpeg\" />\n    <!-- <link href=\"https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap\" rel=\"stylesheet\" /> -->\n\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"theme-color\" content=\"#000000\" />\n    <meta\n      name=\"description\"\n      content=\"Web site created using create-react-app\"\n    />\n    <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n    <!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/\n    -->\n    <link rel=\"manifest\" href=\"/manifest.json\" />\n    <!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\n      Only files inside the `public` folder can be referenced from the HTML.\n\n      Unlike \"/favicon.ico\" or \"favicon.ico\", \"/favicon.ico\" will\n      work correctly both with client-side routing and a non-root public URL.\n      Learn how to configure a non-root public URL by running `npm r",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "*",
+     "access-control-allow-headers": "*",
+     "content-type": "text/html; charset=utf-8",
+     "accept-ranges": "bytes",
+     "content-length": "1835",
+     "etag": "W/\"72b-E47YFl9wY69lH4jaSxNX6SOMW44\"",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:05:10 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "HRMS",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"/infyu2.jpeg\" />\n    <!-- <link href=\"https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap\" rel=\"stylesheet\" /> -->\n\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"theme-color\" content=\"#000000\" />\n    <meta\n      name=\"description\"\n      content=\"Web site created using create-react-app\"\n    />\n    <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n    <!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/\n    -->\n    <link rel=\"manifest\" href=\"/manifest.json\" />\n    <!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\n      Only files inside the `public` folder can be referenced from the HTML.\n\n      Unlike \"/favicon.ico\" or \"favicon.ico\", \"/favicon.ico\" will\n      work correctly both with client-side routing and a non-root public URL.\n      Learn how to configure a non-root public URL by running `npm r",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "*",
+     "access-control-allow-headers": "*",
+     "content-type": "text/html; charset=utf-8",
+     "accept-ranges": "bytes",
+     "content-length": "1835",
+     "etag": "W/\"72b-E47YFl9wY69lH4jaSxNX6SOMW44\"",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:05:10 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "HRMS",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"/infyu2.jpeg\" />\n    <!-- <link href=\"https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap\" rel=\"stylesheet\" /> -->\n\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"theme-color\" content=\"#000000\" />\n    <meta\n      name=\"description\"\n      content=\"Web site created using create-react-app\"\n    />\n    <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n    <!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/\n    -->\n    <link rel=\"manifest\" href=\"/manifest.json\" />\n    <!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\n      Only files inside the `public` folder can be referenced from the HTML.\n\n      Unlike \"/favicon.ico\" or \"favicon.ico\", \"/favicon.ico\" will\n      work correctly both with client-side routing and a non-root public URL.\n      Learn how to configure a non-root public URL by running `npm r",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "*",
+     "access-control-allow-headers": "*",
+     "content-type": "text/html; charset=utf-8",
+     "accept-ranges": "bytes",
+     "content-length": "1835",
+     "etag": "W/\"72b-E47YFl9wY69lH4jaSxNX6SOMW44\"",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:05:11 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "HRMS",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"/infyu2.jpeg\" />\n    <!-- <link href=\"https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap\" rel=\"stylesheet\" /> -->\n\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"theme-color\" content=\"#000000\" />\n    <meta\n      name=\"description\"\n      content=\"Web site created using create-react-app\"\n    />\n    <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n    <!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/\n    -->\n    <link rel=\"manifest\" href=\"/manifest.json\" />\n    <!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\n      Only files inside the `public` folder can be referenced from the HTML.\n\n      Unlike \"/favicon.ico\" or \"favicon.ico\", \"/favicon.ico\" will\n      work correctly both with client-side routing and a non-root public URL.\n      Learn how to configure a non-root public URL by running `npm r",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "*",
+     "access-control-allow-headers": "*",
+     "content-type": "text/html; charset=utf-8",
+     "accept-ranges": "bytes",
+     "content-length": "1835",
+     "etag": "W/\"72b-E47YFl9wY69lH4jaSxNX6SOMW44\"",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:05:11 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "HRMS",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"/infyu2.jpeg\" />\n    <!-- <link href=\"https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap\" rel=\"stylesheet\" /> -->\n\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"theme-color\" content=\"#000000\" />\n    <meta\n      name=\"description\"\n      content=\"Web site created using create-react-app\"\n    />\n    <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n    <!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/\n    -->\n    <link rel=\"manifest\" href=\"/manifest.json\" />\n    <!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\n      Only files inside the `public` folder can be referenced from the HTML.\n\n      Unlike \"/favicon.ico\" or \"favicon.ico\", \"/favicon.ico\" will\n      work correctly both with client-side routing and a non-root public URL.\n      Learn how to configure a non-root public URL by running `npm r",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "*",
+     "access-control-allow-headers": "*",
+     "content-type": "text/html; charset=utf-8",
+     "accept-ranges": "bytes",
+     "content-length": "1835",
+     "etag": "W/\"72b-E47YFl9wY69lH4jaSxNX6SOMW44\"",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:05:12 GMT",
+     "connection": "close"
+    }
+   }
+  },
+  "3003": {
+   "generic /health": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "nginx/1.29.8",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "InfyU Track",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"utf-8\" />\n  <link rel=\"icon\" href=\"/favicon.png\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n  <meta name=\"theme-color\" content=\"#000000\" />\n  <meta name=\"description\" content=\"Web site created using Vite\" />\n  <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n  <link rel=\"manifest\" href=\"/manifest.json\" />\n  <link href=\"https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700\" rel=\"stylesheet\" />\n\n  <title>InfyU Track</title>\n  <script type=\"module\" crossorigin src=\"/assets/index-DCLtC1O9.js\"></script>\n  <link rel=\"stylesheet\" crossorigin href=\"/assets/index-BI6s7bQm.css\">\n</head>\n\n<body>\n  <noscript>You need to enable JavaScript to run this app.</noscript>\n  <div id=\"root\"></div>\n\n  <!-- Vite will automatically inject the bundled script here -->\n</body>\n\n</html>\n",
+    "headers": {
+     "server": "nginx/1.29.8",
+     "date": "Tue, 15 Dec 2026 03:05:12 GMT",
+     "content-type": "text/html",
+     "content-length": "876",
+     "last-modified": "Sat, 18 Apr 2026 13:29:03 GMT",
+     "connection": "close",
+     "etag": "\"69e3871f-36c\"",
+     "cache-control": "no-cache, no-store, must-revalidate",
+     "pragma": "no-cache",
+     "expires": "0",
+     "accept-ranges": "bytes"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "nginx/1.29.8",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "InfyU Track",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"utf-8\" />\n  <link rel=\"icon\" href=\"/favicon.png\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n  <meta name=\"theme-color\" content=\"#000000\" />\n  <meta name=\"description\" content=\"Web site created using Vite\" />\n  <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n  <link rel=\"manifest\" href=\"/manifest.json\" />\n  <link href=\"https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700\" rel=\"stylesheet\" />\n\n  <title>InfyU Track</title>\n  <script type=\"module\" crossorigin src=\"/assets/index-DCLtC1O9.js\"></script>\n  <link rel=\"stylesheet\" crossorigin href=\"/assets/index-BI6s7bQm.css\">\n</head>\n\n<body>\n  <noscript>You need to enable JavaScript to run this app.</noscript>\n  <div id=\"root\"></div>\n\n  <!-- Vite will automatically inject the bundled script here -->\n</body>\n\n</html>\n",
+    "headers": {
+     "server": "nginx/1.29.8",
+     "date": "Tue, 15 Dec 2026 03:05:13 GMT",
+     "content-type": "text/html",
+     "content-length": "876",
+     "last-modified": "Sat, 18 Apr 2026 13:29:03 GMT",
+     "connection": "close",
+     "etag": "\"69e3871f-36c\"",
+     "cache-control": "no-cache, no-store, must-revalidate",
+     "pragma": "no-cache",
+     "expires": "0",
+     "accept-ranges": "bytes"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "nginx/1.29.8",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "InfyU Track",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"utf-8\" />\n  <link rel=\"icon\" href=\"/favicon.png\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n  <meta name=\"theme-color\" content=\"#000000\" />\n  <meta name=\"description\" content=\"Web site created using Vite\" />\n  <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n  <link rel=\"manifest\" href=\"/manifest.json\" />\n  <link href=\"https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700\" rel=\"stylesheet\" />\n\n  <title>InfyU Track</title>\n  <script type=\"module\" crossorigin src=\"/assets/index-DCLtC1O9.js\"></script>\n  <link rel=\"stylesheet\" crossorigin href=\"/assets/index-BI6s7bQm.css\">\n</head>\n\n<body>\n  <noscript>You need to enable JavaScript to run this app.</noscript>\n  <div id=\"root\"></div>\n\n  <!-- Vite will automatically inject the bundled script here -->\n</body>\n\n</html>\n",
+    "headers": {
+     "server": "nginx/1.29.8",
+     "date": "Tue, 15 Dec 2026 03:05:13 GMT",
+     "content-type": "text/html",
+     "content-length": "876",
+     "last-modified": "Sat, 18 Apr 2026 13:29:03 GMT",
+     "connection": "close",
+     "etag": "\"69e3871f-36c\"",
+     "cache-control": "no-cache, no-store, must-revalidate",
+     "pragma": "no-cache",
+     "expires": "0",
+     "accept-ranges": "bytes"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "nginx/1.29.8",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "InfyU Track",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"utf-8\" />\n  <link rel=\"icon\" href=\"/favicon.png\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n  <meta name=\"theme-color\" content=\"#000000\" />\n  <meta name=\"description\" content=\"Web site created using Vite\" />\n  <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n  <link rel=\"manifest\" href=\"/manifest.json\" />\n  <link href=\"https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700\" rel=\"stylesheet\" />\n\n  <title>InfyU Track</title>\n  <script type=\"module\" crossorigin src=\"/assets/index-DCLtC1O9.js\"></script>\n  <link rel=\"stylesheet\" crossorigin href=\"/assets/index-BI6s7bQm.css\">\n</head>\n\n<body>\n  <noscript>You need to enable JavaScript to run this app.</noscript>\n  <div id=\"root\"></div>\n\n  <!-- Vite will automatically inject the bundled script here -->\n</body>\n\n</html>\n",
+    "headers": {
+     "server": "nginx/1.29.8",
+     "date": "Tue, 15 Dec 2026 03:05:14 GMT",
+     "content-type": "text/html",
+     "content-length": "876",
+     "last-modified": "Sat, 18 Apr 2026 13:29:03 GMT",
+     "connection": "close",
+     "etag": "\"69e3871f-36c\"",
+     "cache-control": "no-cache, no-store, must-revalidate",
+     "pragma": "no-cache",
+     "expires": "0",
+     "accept-ranges": "bytes"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "nginx/1.29.8",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "InfyU Track",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"utf-8\" />\n  <link rel=\"icon\" href=\"/favicon.png\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n  <meta name=\"theme-color\" content=\"#000000\" />\n  <meta name=\"description\" content=\"Web site created using Vite\" />\n  <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n  <link rel=\"manifest\" href=\"/manifest.json\" />\n  <link href=\"https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700\" rel=\"stylesheet\" />\n\n  <title>InfyU Track</title>\n  <script type=\"module\" crossorigin src=\"/assets/index-DCLtC1O9.js\"></script>\n  <link rel=\"stylesheet\" crossorigin href=\"/assets/index-BI6s7bQm.css\">\n</head>\n\n<body>\n  <noscript>You need to enable JavaScript to run this app.</noscript>\n  <div id=\"root\"></div>\n\n  <!-- Vite will automatically inject the bundled script here -->\n</body>\n\n</html>\n",
+    "headers": {
+     "server": "nginx/1.29.8",
+     "date": "Tue, 15 Dec 2026 03:05:14 GMT",
+     "content-type": "text/html",
+     "content-length": "876",
+     "last-modified": "Sat, 18 Apr 2026 13:29:03 GMT",
+     "connection": "close",
+     "etag": "\"69e3871f-36c\"",
+     "cache-control": "no-cache, no-store, must-revalidate",
+     "pragma": "no-cache",
+     "expires": "0",
+     "accept-ranges": "bytes"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "nginx/1.29.8",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "InfyU Track",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"utf-8\" />\n  <link rel=\"icon\" href=\"/favicon.png\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n  <meta name=\"theme-color\" content=\"#000000\" />\n  <meta name=\"description\" content=\"Web site created using Vite\" />\n  <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n  <link rel=\"manifest\" href=\"/manifest.json\" />\n  <link href=\"https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700\" rel=\"stylesheet\" />\n\n  <title>InfyU Track</title>\n  <script type=\"module\" crossorigin src=\"/assets/index-DCLtC1O9.js\"></script>\n  <link rel=\"stylesheet\" crossorigin href=\"/assets/index-BI6s7bQm.css\">\n</head>\n\n<body>\n  <noscript>You need to enable JavaScript to run this app.</noscript>\n  <div id=\"root\"></div>\n\n  <!-- Vite will automatically inject the bundled script here -->\n</body>\n\n</html>\n",
+    "headers": {
+     "server": "nginx/1.29.8",
+     "date": "Tue, 15 Dec 2026 03:05:15 GMT",
+     "content-type": "text/html",
+     "content-length": "876",
+     "last-modified": "Sat, 18 Apr 2026 13:29:03 GMT",
+     "connection": "close",
+     "etag": "\"69e3871f-36c\"",
+     "cache-control": "no-cache, no-store, must-revalidate",
+     "pragma": "no-cache",
+     "expires": "0",
+     "accept-ranges": "bytes"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "nginx/1.29.8",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "InfyU Track",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"utf-8\" />\n  <link rel=\"icon\" href=\"/favicon.png\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n  <meta name=\"theme-color\" content=\"#000000\" />\n  <meta name=\"description\" content=\"Web site created using Vite\" />\n  <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n  <link rel=\"manifest\" href=\"/manifest.json\" />\n  <link href=\"https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700\" rel=\"stylesheet\" />\n\n  <title>InfyU Track</title>\n  <script type=\"module\" crossorigin src=\"/assets/index-DCLtC1O9.js\"></script>\n  <link rel=\"stylesheet\" crossorigin href=\"/assets/index-BI6s7bQm.css\">\n</head>\n\n<body>\n  <noscript>You need to enable JavaScript to run this app.</noscript>\n  <div id=\"root\"></div>\n\n  <!-- Vite will automatically inject the bundled script here -->\n</body>\n\n</html>\n",
+    "headers": {
+     "server": "nginx/1.29.8",
+     "date": "Tue, 15 Dec 2026 03:05:15 GMT",
+     "content-type": "text/html",
+     "content-length": "876",
+     "last-modified": "Sat, 18 Apr 2026 13:29:03 GMT",
+     "connection": "close",
+     "etag": "\"69e3871f-36c\"",
+     "cache-control": "no-cache, no-store, must-revalidate",
+     "pragma": "no-cache",
+     "expires": "0",
+     "accept-ranges": "bytes"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "nginx/1.29.8",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "InfyU Track",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"utf-8\" />\n  <link rel=\"icon\" href=\"/favicon.png\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n  <meta name=\"theme-color\" content=\"#000000\" />\n  <meta name=\"description\" content=\"Web site created using Vite\" />\n  <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n  <link rel=\"manifest\" href=\"/manifest.json\" />\n  <link href=\"https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700\" rel=\"stylesheet\" />\n\n  <title>InfyU Track</title>\n  <script type=\"module\" crossorigin src=\"/assets/index-DCLtC1O9.js\"></script>\n  <link rel=\"stylesheet\" crossorigin href=\"/assets/index-BI6s7bQm.css\">\n</head>\n\n<body>\n  <noscript>You need to enable JavaScript to run this app.</noscript>\n  <div id=\"root\"></div>\n\n  <!-- Vite will automatically inject the bundled script here -->\n</body>\n\n</html>\n",
+    "headers": {
+     "server": "nginx/1.29.8",
+     "date": "Tue, 15 Dec 2026 03:05:16 GMT",
+     "content-type": "text/html",
+     "content-length": "876",
+     "last-modified": "Sat, 18 Apr 2026 13:29:03 GMT",
+     "connection": "close",
+     "etag": "\"69e3871f-36c\"",
+     "cache-control": "no-cache, no-store, must-revalidate",
+     "pragma": "no-cache",
+     "expires": "0",
+     "accept-ranges": "bytes"
+    }
+   }
+  },
+  "3007": {
+   "generic /health": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "nginx/1.27.5",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "404 Not Found",
+    "body_head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.27.5",
+     "date": "Tue, 15 Dec 2026 03:05:16 GMT",
+     "content-type": "text/html",
+     "content-length": "153",
+     "connection": "close"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "nginx/1.27.5",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "404 Not Found",
+    "body_head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.27.5",
+     "date": "Tue, 15 Dec 2026 03:05:17 GMT",
+     "content-type": "text/html",
+     "content-length": "153",
+     "connection": "close"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "nginx/1.27.5",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "404 Not Found",
+    "body_head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.27.5",
+     "date": "Tue, 15 Dec 2026 03:05:17 GMT",
+     "content-type": "text/html",
+     "content-length": "153",
+     "connection": "close"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "nginx/1.27.5",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "404 Not Found",
+    "body_head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.27.5",
+     "date": "Tue, 15 Dec 2026 03:05:18 GMT",
+     "content-type": "text/html",
+     "content-length": "153",
+     "connection": "close"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "nginx/1.27.5",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "404 Not Found",
+    "body_head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.27.5",
+     "date": "Tue, 15 Dec 2026 03:05:18 GMT",
+     "content-type": "text/html",
+     "content-length": "153",
+     "connection": "close"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "nginx/1.27.5",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "404 Not Found",
+    "body_head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.27.5",
+     "date": "Tue, 15 Dec 2026 03:05:19 GMT",
+     "content-type": "text/html",
+     "content-length": "153",
+     "connection": "close"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "nginx/1.27.5",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "404 Not Found",
+    "body_head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.27.5",
+     "date": "Tue, 15 Dec 2026 03:05:19 GMT",
+     "content-type": "text/html",
+     "content-length": "153",
+     "connection": "close"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": "nginx/1.27.5",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "404 Not Found",
+    "body_head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n",
+    "headers": {
+     "server": "nginx/1.27.5",
+     "date": "Tue, 15 Dec 2026 03:05:20 GMT",
+     "content-type": "text/html",
+     "content-length": "153",
+     "connection": "close"
+    }
+   }
+  },
+  "3010": {
+   "generic /health": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "HRMS",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"/infyu2.jpeg\" />\n    <!-- <link href=\"https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap\" rel=\"stylesheet\" /> -->\n\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"theme-color\" content=\"#000000\" />\n    <meta\n      name=\"description\"\n      content=\"Web site created using create-react-app\"\n    />\n    <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n    <!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/\n    -->\n    <link rel=\"manifest\" href=\"/manifest.json\" />\n    <!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\n      Only files inside the `public` folder can be referenced from the HTML.\n\n      Unlike \"/favicon.ico\" or \"favicon.ico\", \"/favicon.ico\" will\n      work correctly both with client-side routing and a non-root public URL.\n      Learn how to configure a non-root public URL by running `npm r",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "*",
+     "access-control-allow-headers": "*",
+     "content-type": "text/html; charset=utf-8",
+     "accept-ranges": "bytes",
+     "content-length": "1835",
+     "etag": "W/\"72b-E47YFl9wY69lH4jaSxNX6SOMW44\"",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:05:20 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "HRMS",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"/infyu2.jpeg\" />\n    <!-- <link href=\"https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap\" rel=\"stylesheet\" /> -->\n\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"theme-color\" content=\"#000000\" />\n    <meta\n      name=\"description\"\n      content=\"Web site created using create-react-app\"\n    />\n    <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n    <!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/\n    -->\n    <link rel=\"manifest\" href=\"/manifest.json\" />\n    <!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\n      Only files inside the `public` folder can be referenced from the HTML.\n\n      Unlike \"/favicon.ico\" or \"favicon.ico\", \"/favicon.ico\" will\n      work correctly both with client-side routing and a non-root public URL.\n      Learn how to configure a non-root public URL by running `npm r",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "*",
+     "access-control-allow-headers": "*",
+     "content-type": "text/html; charset=utf-8",
+     "accept-ranges": "bytes",
+     "content-length": "1835",
+     "etag": "W/\"72b-E47YFl9wY69lH4jaSxNX6SOMW44\"",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:05:21 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "HRMS",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"/infyu2.jpeg\" />\n    <!-- <link href=\"https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap\" rel=\"stylesheet\" /> -->\n\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"theme-color\" content=\"#000000\" />\n    <meta\n      name=\"description\"\n      content=\"Web site created using create-react-app\"\n    />\n    <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n    <!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/\n    -->\n    <link rel=\"manifest\" href=\"/manifest.json\" />\n    <!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\n      Only files inside the `public` folder can be referenced from the HTML.\n\n      Unlike \"/favicon.ico\" or \"favicon.ico\", \"/favicon.ico\" will\n      work correctly both with client-side routing and a non-root public URL.\n      Learn how to configure a non-root public URL by running `npm r",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "*",
+     "access-control-allow-headers": "*",
+     "content-type": "text/html; charset=utf-8",
+     "accept-ranges": "bytes",
+     "content-length": "1835",
+     "etag": "W/\"72b-E47YFl9wY69lH4jaSxNX6SOMW44\"",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:05:21 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "HRMS",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"/infyu2.jpeg\" />\n    <!-- <link href=\"https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap\" rel=\"stylesheet\" /> -->\n\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"theme-color\" content=\"#000000\" />\n    <meta\n      name=\"description\"\n      content=\"Web site created using create-react-app\"\n    />\n    <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n    <!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/\n    -->\n    <link rel=\"manifest\" href=\"/manifest.json\" />\n    <!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\n      Only files inside the `public` folder can be referenced from the HTML.\n\n      Unlike \"/favicon.ico\" or \"favicon.ico\", \"/favicon.ico\" will\n      work correctly both with client-side routing and a non-root public URL.\n      Learn how to configure a non-root public URL by running `npm r",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "*",
+     "access-control-allow-headers": "*",
+     "content-type": "text/html; charset=utf-8",
+     "accept-ranges": "bytes",
+     "content-length": "1835",
+     "etag": "W/\"72b-E47YFl9wY69lH4jaSxNX6SOMW44\"",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:05:22 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "HRMS",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"/infyu2.jpeg\" />\n    <!-- <link href=\"https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap\" rel=\"stylesheet\" /> -->\n\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"theme-color\" content=\"#000000\" />\n    <meta\n      name=\"description\"\n      content=\"Web site created using create-react-app\"\n    />\n    <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n    <!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/\n    -->\n    <link rel=\"manifest\" href=\"/manifest.json\" />\n    <!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\n      Only files inside the `public` folder can be referenced from the HTML.\n\n      Unlike \"/favicon.ico\" or \"favicon.ico\", \"/favicon.ico\" will\n      work correctly both with client-side routing and a non-root public URL.\n      Learn how to configure a non-root public URL by running `npm r",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "*",
+     "access-control-allow-headers": "*",
+     "content-type": "text/html; charset=utf-8",
+     "accept-ranges": "bytes",
+     "content-length": "1835",
+     "etag": "W/\"72b-E47YFl9wY69lH4jaSxNX6SOMW44\"",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:05:22 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "HRMS",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"/infyu2.jpeg\" />\n    <!-- <link href=\"https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap\" rel=\"stylesheet\" /> -->\n\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"theme-color\" content=\"#000000\" />\n    <meta\n      name=\"description\"\n      content=\"Web site created using create-react-app\"\n    />\n    <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n    <!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/\n    -->\n    <link rel=\"manifest\" href=\"/manifest.json\" />\n    <!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\n      Only files inside the `public` folder can be referenced from the HTML.\n\n      Unlike \"/favicon.ico\" or \"favicon.ico\", \"/favicon.ico\" will\n      work correctly both with client-side routing and a non-root public URL.\n      Learn how to configure a non-root public URL by running `npm r",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "*",
+     "access-control-allow-headers": "*",
+     "content-type": "text/html; charset=utf-8",
+     "accept-ranges": "bytes",
+     "content-length": "1835",
+     "etag": "W/\"72b-E47YFl9wY69lH4jaSxNX6SOMW44\"",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:05:23 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "HRMS",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"/infyu2.jpeg\" />\n    <!-- <link href=\"https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap\" rel=\"stylesheet\" /> -->\n\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"theme-color\" content=\"#000000\" />\n    <meta\n      name=\"description\"\n      content=\"Web site created using create-react-app\"\n    />\n    <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n    <!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/\n    -->\n    <link rel=\"manifest\" href=\"/manifest.json\" />\n    <!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\n      Only files inside the `public` folder can be referenced from the HTML.\n\n      Unlike \"/favicon.ico\" or \"favicon.ico\", \"/favicon.ico\" will\n      work correctly both with client-side routing and a non-root public URL.\n      Learn how to configure a non-root public URL by running `npm r",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "*",
+     "access-control-allow-headers": "*",
+     "content-type": "text/html; charset=utf-8",
+     "accept-ranges": "bytes",
+     "content-length": "1835",
+     "etag": "W/\"72b-E47YFl9wY69lH4jaSxNX6SOMW44\"",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:05:23 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "HRMS",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"/infyu2.jpeg\" />\n    <!-- <link href=\"https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap\" rel=\"stylesheet\" /> -->\n\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta name=\"theme-color\" content=\"#000000\" />\n    <meta\n      name=\"description\"\n      content=\"Web site created using create-react-app\"\n    />\n    <link rel=\"apple-touch-icon\" href=\"/logo192.png\" />\n    <!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/\n    -->\n    <link rel=\"manifest\" href=\"/manifest.json\" />\n    <!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\n      Only files inside the `public` folder can be referenced from the HTML.\n\n      Unlike \"/favicon.ico\" or \"favicon.ico\", \"/favicon.ico\" will\n      work correctly both with client-side routing and a non-root public URL.\n      Learn how to configure a non-root public URL by running `npm r",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "*",
+     "access-control-allow-headers": "*",
+     "content-type": "text/html; charset=utf-8",
+     "accept-ranges": "bytes",
+     "content-length": "1835",
+     "etag": "W/\"72b-E47YFl9wY69lH4jaSxNX6SOMW44\"",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:05:24 GMT",
+     "connection": "close"
+    }
+   }
+  },
+  "3122": {
+   "generic /health": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/3.0.3 Python/3.10.19",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"code\":404,\"error\":\"Not Found\"}\n",
+    "headers": {
+     "server": "Werkzeug/3.0.3 Python/3.10.19",
+     "date": "Tue, 15 Dec 2026 03:05:24 GMT",
+     "content-type": "application/json",
+     "content-length": "33",
+     "connection": "close"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/3.0.3 Python/3.10.19",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"code\":404,\"error\":\"Not Found\"}\n",
+    "headers": {
+     "server": "Werkzeug/3.0.3 Python/3.10.19",
+     "date": "Tue, 15 Dec 2026 03:05:25 GMT",
+     "content-type": "application/json",
+     "content-length": "33",
+     "connection": "close"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/3.0.3 Python/3.10.19",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"code\":404,\"error\":\"Not Found\"}\n",
+    "headers": {
+     "server": "Werkzeug/3.0.3 Python/3.10.19",
+     "date": "Tue, 15 Dec 2026 03:05:25 GMT",
+     "content-type": "application/json",
+     "content-length": "33",
+     "connection": "close"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/3.0.3 Python/3.10.19",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"code\":404,\"error\":\"Not Found\"}\n",
+    "headers": {
+     "server": "Werkzeug/3.0.3 Python/3.10.19",
+     "date": "Tue, 15 Dec 2026 03:05:26 GMT",
+     "content-type": "application/json",
+     "content-length": "33",
+     "connection": "close"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/3.0.3 Python/3.10.19",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"code\":404,\"error\":\"Not Found\"}\n",
+    "headers": {
+     "server": "Werkzeug/3.0.3 Python/3.10.19",
+     "date": "Tue, 15 Dec 2026 03:05:26 GMT",
+     "content-type": "application/json",
+     "content-length": "33",
+     "connection": "close"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/3.0.3 Python/3.10.19",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"code\":404,\"error\":\"Not Found\"}\n",
+    "headers": {
+     "server": "Werkzeug/3.0.3 Python/3.10.19",
+     "date": "Tue, 15 Dec 2026 03:05:27 GMT",
+     "content-type": "application/json",
+     "content-length": "33",
+     "connection": "close"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/3.0.3 Python/3.10.19",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"code\":404,\"error\":\"Not Found\"}\n",
+    "headers": {
+     "server": "Werkzeug/3.0.3 Python/3.10.19",
+     "date": "Tue, 15 Dec 2026 03:05:27 GMT",
+     "content-type": "application/json",
+     "content-length": "33",
+     "connection": "close"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "Werkzeug/3.0.3 Python/3.10.19",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"code\":404,\"error\":\"Not Found\"}\n",
+    "headers": {
+     "server": "Werkzeug/3.0.3 Python/3.10.19",
+     "date": "Tue, 15 Dec 2026 03:05:28 GMT",
+     "content-type": "application/json",
+     "content-length": "33",
+     "connection": "close"
+    }
+   }
+  },
+  "3460": {
+   "k8s /api": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "142",
+     "date": "Tue, 15 Dec 2026 03:05:29 GMT",
+     "connection": "close"
+    }
+   },
+   "k8s /apis": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /apis</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "143",
+     "date": "Tue, 15 Dec 2026 03:05:29 GMT",
+     "connection": "close"
+    }
+   },
+   "k8s /api/v1/namespaces": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/v1/namespaces</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "156",
+     "date": "Tue, 15 Dec 2026 03:05:29 GMT",
+     "connection": "close"
+    }
+   },
+   "k8s /healthz": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /healthz</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "146",
+     "date": "Tue, 15 Dec 2026 03:05:30 GMT",
+     "connection": "close"
+    }
+   }
+  },
+  "4066": {
+   "k8s /api": {
+    "status": "HTTP/1.1 401 Unauthorized",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"error\":{\"code\":\"unauthorized\",\"message\":\"Valid API credentials are required\"}}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:05:30 GMT",
+     "content-length": "80",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "k8s /apis": {
+    "status": "HTTP/1.1 401 Unauthorized",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"error\":{\"code\":\"unauthorized\",\"message\":\"Valid API credentials are required\"}}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:05:30 GMT",
+     "content-length": "80",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "k8s /api/v1/namespaces": {
+    "status": "HTTP/1.1 401 Unauthorized",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"error\":{\"code\":\"unauthorized\",\"message\":\"Valid API credentials are required\"}}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:05:31 GMT",
+     "content-length": "80",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "k8s /healthz": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"status\":\"ok\",\"service\":\"kyoth-milk-model-api\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:05:31 GMT",
+     "content-length": "48",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   }
+  },
+  "4067": {
+   "k8s /api": {
+    "status": "HTTP/1.1 401 Unauthorized",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"error\":{\"code\":\"unauthorized\",\"message\":\"Valid API credentials are required\"}}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:05:33 GMT",
+     "server": "uvicorn",
+     "content-length": "80",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "k8s /apis": {
+    "status": "HTTP/1.1 401 Unauthorized",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"error\":{\"code\":\"unauthorized\",\"message\":\"Valid API credentials are required\"}}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:05:34 GMT",
+     "server": "uvicorn",
+     "content-length": "80",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "k8s /api/v1/namespaces": {
+    "status": "HTTP/1.1 401 Unauthorized",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"error\":{\"code\":\"unauthorized\",\"message\":\"Valid API credentials are required\"}}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:05:34 GMT",
+     "server": "uvicorn",
+     "content-length": "80",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   },
+   "k8s /healthz": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "uvicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json",
+    "title": "",
+    "body_head": "{\"status\":\"ok\",\"service\":\"kyoth-milk-model-api\"}",
+    "headers": {
+     "date": "Tue, 15 Dec 2026 03:05:35 GMT",
+     "server": "uvicorn",
+     "content-length": "48",
+     "content-type": "application/json",
+     "connection": "close"
+    }
+   }
+  },
+  "5001": {
+   "generic /health": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:05:36 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:05:36 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:05:37 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:05:37 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:05:38 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:05:38 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:05:38 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:05:39 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   }
   }
  },
  "checkhost": {
@@ -1999,6 +3251,16 @@
   "sink:c9000:<HTTPError 429: 'Too Many Requests'>",
   "sink:c3002:<HTTPError 429: 'Too Many Requests'>",
   "sink:c21115:<HTTPError 429: 'Too Many Requests'>",
-  "sink:d1405:<HTTPError 429: 'Too Many Requests'>"
+  "sink:d1405:<HTTPError 429: 'Too Many Requests'>",
+  "sink:d1414:<HTTPError 429: 'Too many requests'>",
+  "sink:d1415:<HTTPError 429: 'Too many requests'>",
+  "sink:d3002:<HTTPError 429: 'Too many requests'>",
+  "sink:d3003:<HTTPError 429: 'Too many requests'>",
+  "sink:d3007:<HTTPError 429: 'Too many requests'>",
+  "sink:d3010:<HTTPError 429: 'Too many requests'>",
+  "sink:d3122:<HTTPError 429: 'Too many requests'>",
+  "sink:d3460:<HTTPError 429: 'Too many requests'>",
+  "sink:d4066:<HTTPError 429: 'Too many requests'>",
+  "sink:d4067:<HTTPError 429: 'Too many requests'>"
  ]
 }
