@@ -1,0 +1,11 @@
+{
+ "intent": "i27013",
+ "checked_at": "2026-12-15T12:41:17.097532+00:00",
+ "target": "4.240.92.88",
+ "steps": [],
+ "errors": [
+  "no Nginx UI token"
+ ],
+ "nginxui_login_status": "",
+ "nginxui_token_minted": false
+}
