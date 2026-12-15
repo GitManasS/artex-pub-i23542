@@ -1,0 +1,222 @@
+{
+ "intent": "i24586",
+ "phase": "probe10_aws",
+ "checked_at": "2026-12-15T05:11:01.266560Z",
+ "results": {
+  "AKIAVWV2FK4ZOJEJZCOP": {
+   "src": "/home/azureuser/hrms-v2/backend/.env",
+   "access_key": "AKIAVWV2FK4ZOJEJZCOP",
+   "secret_key": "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",
+   "sts": {
+    "Account": "392306186034",
+    "Arn": "arn:aws:iam::392306186034:user/app-hrms-production",
+    "UserId": "AIDAVWV2FK4ZJ52WV22HT"
+   },
+   "bedrock": {
+    "us-east-1": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-hrms-production is not authorized to perform: bedrock:ListFoundationModels with an explicit deny in an identity-based policy"
+    },
+    "us-west-2": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-hrms-production is not authorized to perform: bedrock:ListFoundationModels with an explicit deny in an identity-based policy"
+    },
+    "ap-south-1": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-hrms-production is not authorized to perform: bedrock:ListFoundationModels with an explicit deny in an identity-based policy"
+    }
+   }
+  },
+  "AKIAVWV2FK4ZLZ74W7Q5": {
+   "src": "/home/azureuser/hrms-v2/backend/.env",
+   "access_key": "AKIAVWV2FK4ZLZ74W7Q5",
+   "secret_key": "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",
+   "sts_error": "An error occurred (InvalidClientTokenId) when calling the GetCallerIdentity operation: The security token included in the request is invalid."
+  },
+  "AKIAVWV2FK4ZK7KUMSGO": {
+   "src": "/home/azureuser/hrms-v2-staging/backend/.env",
+   "access_key": "AKIAVWV2FK4ZK7KUMSGO",
+   "secret_key": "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",
+   "sts": {
+    "Account": "392306186034",
+    "Arn": "arn:aws:iam::392306186034:user/app-hrms-staging",
+    "UserId": "AIDAVWV2FK4ZBBJZJ4ECX"
+   },
+   "bedrock": {
+    "us-east-1": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-hrms-staging is not authorized to perform: bedrock:ListFoundationModels with an explicit deny in an identity-based policy"
+    },
+    "us-west-2": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-hrms-staging is not authorized to perform: bedrock:ListFoundationModels with an explicit deny in an identity-based policy"
+    },
+    "ap-south-1": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-hrms-staging is not authorized to perform: bedrock:ListFoundationModels with an explicit deny in an identity-based policy"
+    }
+   }
+  },
+  "AKIAVWV2FK4ZC7L3XOR3": {
+   "src": "/home/azureuser/s3-upload-portal/.env",
+   "access_key": "AKIAVWV2FK4ZC7L3XOR3",
+   "secret_key": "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",
+   "sts": {
+    "Account": "392306186034",
+    "Arn": "arn:aws:iam::392306186034:user/app-s3-upload-portal",
+    "UserId": "AIDAVWV2FK4ZE45OBX6B5"
+   },
+   "bedrock": {
+    "us-east-1": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-s3-upload-portal is not authorized to perform: bedrock:ListFoundationModels with an explicit deny in an identity-based policy"
+    },
+    "us-west-2": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-s3-upload-portal is not authorized to perform: bedrock:ListFoundationModels with an explicit deny in an identity-based policy"
+    },
+    "ap-south-1": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-s3-upload-portal is not authorized to perform: bedrock:ListFoundationModels with an explicit deny in an identity-based policy"
+    }
+   }
+  },
+  "AKIAVWV2FK4ZLS4YBTC5": {
+   "src": "/home/azureuser/auto-update-app/backend/.env",
+   "access_key": "AKIAVWV2FK4ZLS4YBTC5",
+   "secret_key": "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",
+   "sts": {
+    "Account": "392306186034",
+    "Arn": "arn:aws:iam::392306186034:user/app-auto-update",
+    "UserId": "AIDAVWV2FK4ZK4WFBL6LU"
+   },
+   "bedrock": {
+    "us-east-1": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-auto-update is not authorized to perform: bedrock:ListFoundationModels with an explicit deny in an identity-based policy"
+    },
+    "us-west-2": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-auto-update is not authorized to perform: bedrock:ListFoundationModels with an explicit deny in an identity-based policy"
+    },
+    "ap-south-1": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-auto-update is not authorized to perform: bedrock:ListFoundationModels with an explicit deny in an identity-based policy"
+    }
+   }
+  },
+  "AKIAVWV2FK4ZMKQDQ62C": {
+   "src": "/home/azureuser/MongoBackup/InfyU_DB_Backup/.env",
+   "access_key": "AKIAVWV2FK4ZMKQDQ62C",
+   "secret_key": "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",
+   "sts": {
+    "Account": "392306186034",
+    "Arn": "arn:aws:iam::392306186034:user/app-mongo-backup",
+    "UserId": "AIDAVWV2FK4ZLNIDBZYAL"
+   },
+   "bedrock": {
+    "us-east-1": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-mongo-backup is not authorized to perform: bedrock:ListFoundationModels with an explicit deny in an identity-based policy"
+    },
+    "us-west-2": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-mongo-backup is not authorized to perform: bedrock:ListFoundationModels with an explicit deny in an identity-based policy"
+    },
+    "ap-south-1": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-mongo-backup is not authorized to perform: bedrock:ListFoundationModels with an explicit deny in an identity-based policy"
+    }
+   }
+  },
+  "AKIAVWV2FK4ZL5PV3ETI": {
+   "src": "/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/.env",
+   "access_key": "AKIAVWV2FK4ZL5PV3ETI",
+   "secret_key": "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",
+   "sts": {
+    "Account": "392306186034",
+    "Arn": "arn:aws:iam::392306186034:user/app-smart-folder-sync",
+    "UserId": "AIDAVWV2FK4ZELROE3CRH"
+   },
+   "bedrock": {
+    "us-east-1": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-smart-folder-sync is not authorized to perform: bedrock:ListFoundationModels because no identity-based policy allows the bedrock:ListFoundationModels action"
+    },
+    "us-west-2": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-smart-folder-sync is not authorized to perform: bedrock:ListFoundationModels because no identity-based policy allows the bedrock:ListFoundationModels action"
+    },
+    "ap-south-1": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-smart-folder-sync is not authorized to perform: bedrock:ListFoundationModels because no identity-based policy allows the bedrock:ListFoundationModels action"
+    }
+   }
+  },
+  "AKIAVWV2FK4ZISJLGT6P": {
+   "src": "/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/.env",
+   "access_key": "AKIAVWV2FK4ZISJLGT6P",
+   "secret_key": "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",
+   "sts": {
+    "Account": "392306186034",
+    "Arn": "arn:aws:iam::392306186034:user/app-cattle-trait",
+    "UserId": "AIDAVWV2FK4ZHPGYAL5QC"
+   },
+   "bedrock": {
+    "us-east-1": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-cattle-trait is not authorized to perform: bedrock:ListFoundationModels because no identity-based policy allows the bedrock:ListFoundationModels action"
+    },
+    "us-west-2": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-cattle-trait is not authorized to perform: bedrock:ListFoundationModels because no identity-based policy allows the bedrock:ListFoundationModels action"
+    },
+    "ap-south-1": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-cattle-trait is not authorized to perform: bedrock:ListFoundationModels because no identity-based policy allows the bedrock:ListFoundationModels action"
+    }
+   }
+  },
+  "AKIAVWV2FK4ZJOVQCMGR": {
+   "src": "/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/.env",
+   "access_key": "AKIAVWV2FK4ZJOVQCMGR",
+   "secret_key": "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",
+   "sts_error": "An error occurred (InvalidClientTokenId) when calling the GetCallerIdentity operation: The security token included in the request is invalid."
+  },
+  "AKIAVWV2FK4ZHTB2EWHR": {
+   "src": "/home/azureuser/cattle-trait-client/Cow-traits-client-backend/.env",
+   "access_key": "AKIAVWV2FK4ZHTB2EWHR",
+   "secret_key": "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",
+   "sts": {
+    "Account": "392306186034",
+    "Arn": "arn:aws:iam::392306186034:user/app-cattle-client",
+    "UserId": "AIDAVWV2FK4ZJTN45HE2W"
+   },
+   "bedrock": {
+    "us-east-1": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-cattle-client is not authorized to perform: bedrock:ListFoundationModels because no identity-based policy allows the bedrock:ListFoundationModels action"
+    },
+    "us-west-2": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-cattle-client is not authorized to perform: bedrock:ListFoundationModels because no identity-based policy allows the bedrock:ListFoundationModels action"
+    },
+    "ap-south-1": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-cattle-client is not authorized to perform: bedrock:ListFoundationModels because no identity-based policy allows the bedrock:ListFoundationModels action"
+    }
+   }
+  },
+  "AKIAVWV2FK4ZOGNTUMPA": {
+   "src": "/home/azureuser/combined-client-webapp/backend/.env",
+   "access_key": "AKIAVWV2FK4ZOGNTUMPA",
+   "secret_key": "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",
+   "sts_error": "An error occurred (InvalidClientTokenId) when calling the GetCallerIdentity operation: The security token included in the request is invalid."
+  },
+  "AKIAVWV2FK4ZAYAYSLGQ": {
+   "src": "probe8_full.json docker",
+   "access_key": "AKIAVWV2FK4ZAYAYSLGQ",
+   "secret_key": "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",
+   "sts": {
+    "Account": "392306186034",
+    "Arn": "arn:aws:iam::392306186034:user/app-model-push",
+    "UserId": "AIDAVWV2FK4ZOXGI4IAPA"
+   },
+   "bedrock": {
+    "us-east-1": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-model-push is not authorized to perform: bedrock:ListFoundationModels with an explicit deny in an identity-based policy"
+    },
+    "us-west-2": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-model-push is not authorized to perform: bedrock:ListFoundationModels with an explicit deny in an identity-based policy"
+    },
+    "ap-south-1": {
+     "error": "An error occurred (AccessDeniedException) when calling the ListFoundationModels operation: User: arn:aws:iam::392306186034:user/app-model-push is not authorized to perform: bedrock:ListFoundationModels with an explicit deny in an identity-based policy"
+    }
+   }
+  },
+  "AKIAVWV2FK4ZPKPXXLGQ": {
+   "src": "probe2_full.json:/home/azureuser/ENV_FILES/InfyuTrack/backend/main.env",
+   "access_key": "AKIAVWV2FK4ZPKPXXLGQ",
+   "secret_key": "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",
+   "sts_error": "An error occurred (InvalidClientTokenId) when calling the GetCallerIdentity operation: The security token included in the request is invalid."
+  }
+ },
+ "errors": [],
+ "live_count": 9
+}
