@@ -7397,6 +7397,150 @@
      "connection": "close"
     }
    }
+  },
+  "8501": {
+   "consul /v1/status/leader": {
+    "err": "TimeoutError('_ssl.c:994: The handshake operation timed out')"
+   },
+   "consul /v1/catalog/services": {
+    "err": "TimeoutError('_ssl.c:994: The handshake operation timed out')"
+   },
+   "consul /v1/agent/self": {
+    "err": "TimeoutError('_ssl.c:994: The handshake operation timed out')"
+   },
+   "consul /v1/kv/?recurse=true": {
+    "err": "TimeoutError('_ssl.c:994: The handshake operation timed out')"
+   }
+  },
+  "8502": {
+   "consul /v1/status/leader": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "TornadoServer/6.5.2",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Streamlit",
+    "body_head": "<!--\n Copyright (c) Streamlit Inc. (2018-2022) Snowflake Inc. (2022-2025)\n\n Licensed under the Apache License, Version 2.0 (the \"License\");\n you may not use this file except in compliance with the License.\n You may obtain a copy of the License at\n\n     http://www.apache.org/licenses/LICENSE-2.0\n\n Unless required by applicable law or agreed to in writing, software\n distributed under the License is distributed on an \"AS IS\" BASIS,\n WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n See the License for the specific language governing permissions and\n limitations under the License.\n-->\n\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta\n      name=\"viewport\"\n      content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"\n    />\n    <link rel=\"shortcut icon\" href=\"./favicon.png\" />\n    <link\n      rel=\"preload\"\n      href=\"./static/media/SourceSansVF-Upright.ttf.BsWL4Kly.woff2\"\n      as=\"font\"\n      type=\"font/woff2\"\n      crossorigin\n    />\n\n    <title>Streamlit</title>\n\n    <!-- initialize window.prerenderReady to false and then set to true in React app when app is ready for indexing -->\n    <script>\n      window.prerenderRead",
+    "headers": {
+     "server": "TornadoServer/6.5.2",
+     "content-type": "text/html",
+     "date": "Tue, 15 Dec 2026 03:08:11 GMT",
+     "accept-ranges": "bytes",
+     "etag": "\"4d441a2df12d4f87f55712530d33120b11155bb6d446f470074103069e98193ae1dba9d5f04ccf10a2bb5ffd7be786feef089e9d40495c1bc69b62063cd228d7\"",
+     "last-modified": "Thu, 04 Dec 2025 09:35:37 GMT",
+     "cache-control": "no-cache",
+     "content-length": "1522",
+     "vary": "Accept-Encoding",
+     "connection": "close"
+    }
+   },
+   "consul /v1/catalog/services": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "TornadoServer/6.5.2",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Streamlit",
+    "body_head": "<!--\n Copyright (c) Streamlit Inc. (2018-2022) Snowflake Inc. (2022-2025)\n\n Licensed under the Apache License, Version 2.0 (the \"License\");\n you may not use this file except in compliance with the License.\n You may obtain a copy of the License at\n\n     http://www.apache.org/licenses/LICENSE-2.0\n\n Unless required by applicable law or agreed to in writing, software\n distributed under the License is distributed on an \"AS IS\" BASIS,\n WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n See the License for the specific language governing permissions and\n limitations under the License.\n-->\n\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta\n      name=\"viewport\"\n      content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"\n    />\n    <link rel=\"shortcut icon\" href=\"./favicon.png\" />\n    <link\n      rel=\"preload\"\n      href=\"./static/media/SourceSansVF-Upright.ttf.BsWL4Kly.woff2\"\n      as=\"font\"\n      type=\"font/woff2\"\n      crossorigin\n    />\n\n    <title>Streamlit</title>\n\n    <!-- initialize window.prerenderReady to false and then set to true in React app when app is ready for indexing -->\n    <script>\n      window.prerenderRead",
+    "headers": {
+     "server": "TornadoServer/6.5.2",
+     "content-type": "text/html",
+     "date": "Tue, 15 Dec 2026 03:08:12 GMT",
+     "accept-ranges": "bytes",
+     "etag": "\"4d441a2df12d4f87f55712530d33120b11155bb6d446f470074103069e98193ae1dba9d5f04ccf10a2bb5ffd7be786feef089e9d40495c1bc69b62063cd228d7\"",
+     "last-modified": "Thu, 04 Dec 2025 09:35:37 GMT",
+     "cache-control": "no-cache",
+     "content-length": "1522",
+     "vary": "Accept-Encoding",
+     "connection": "close"
+    }
+   },
+   "consul /v1/agent/self": {
+    "status": "HTTP/1.1 200 OK",
+    "server": "TornadoServer/6.5.2",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Streamlit",
+    "body_head": "<!--\n Copyright (c) Streamlit Inc. (2018-2022) Snowflake Inc. (2022-2025)\n\n Licensed under the Apache License, Version 2.0 (the \"License\");\n you may not use this file except in compliance with the License.\n You may obtain a copy of the License at\n\n     http://www.apache.org/licenses/LICENSE-2.0\n\n Unless required by applicable law or agreed to in writing, software\n distributed under the License is distributed on an \"AS IS\" BASIS,\n WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n See the License for the specific language governing permissions and\n limitations under the License.\n-->\n\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta\n      name=\"viewport\"\n      content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"\n    />\n    <link rel=\"shortcut icon\" href=\"./favicon.png\" />\n    <link\n      rel=\"preload\"\n      href=\"./static/media/SourceSansVF-Upright.ttf.BsWL4Kly.woff2\"\n      as=\"font\"\n      type=\"font/woff2\"\n      crossorigin\n    />\n\n    <title>Streamlit</title>\n\n    <!-- initialize window.prerenderReady to false and then set to true in React app when app is ready for indexing -->\n    <script>\n      window.prerenderRead",
+    "headers": {
+     "server": "TornadoServer/6.5.2",
+     "content-type": "text/html",
+     "date": "Tue, 15 Dec 2026 03:08:12 GMT",
+     "accept-ranges": "bytes",
+     "etag": "\"4d441a2df12d4f87f55712530d33120b11155bb6d446f470074103069e98193ae1dba9d5f04ccf10a2bb5ffd7be786feef089e9d40495c1bc69b62063cd228d7\"",
+     "last-modified": "Thu, 04 Dec 2025 09:35:37 GMT",
+     "cache-control": "no-cache",
+     "content-length": "1522",
+     "vary": "Accept-Encoding",
+     "connection": "close"
+    }
+   },
+   "consul /v1/kv/?recurse=true": {
+    "status": "HTTP/1.1 301 Moved Permanently",
+    "server": "TornadoServer/6.5.2",
+    "location": "/v1/kv?recurse=true",
+    "www_authenticate": null,
+    "content_type": "text/html; charset=UTF-8",
+    "title": "",
+    "body_head": "",
+    "headers": {
+     "server": "TornadoServer/6.5.2",
+     "content-type": "text/html; charset=UTF-8",
+     "date": "Tue, 15 Dec 2026 03:08:13 GMT",
+     "location": "/v1/kv?recurse=true",
+     "content-length": "0",
+     "vary": "Accept-Encoding",
+     "connection": "close"
+    }
+   }
+  },
+  "9000": {
+   "portainer /api/status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"message\":\"not found\"}",
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:08:13 GMT",
+     "content-length": "23",
+     "connection": "close"
+    }
+   },
+   "portainer /api/endpoints": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"message\":\"not found\"}",
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:08:14 GMT",
+     "content-length": "23",
+     "connection": "close"
+    }
+   },
+   "portainer /api/system/status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"message\":\"not found\"}",
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:08:14 GMT",
+     "content-length": "23",
+     "connection": "close"
+    }
+   }
   }
  },
  "checkhost": {
@@ -7640,6 +7784,9 @@
   "sink:d8238:<HTTPError 429: 'Too many requests'>",
   "sink:d8239:<HTTPError 429: 'Too many requests'>",
   "sink:d8240:<HTTPError 429: 'Too many requests'>",
-  "sink:d8241:<HTTPError 429: 'Too many requests'>"
+  "sink:d8241:<HTTPError 429: 'Too many requests'>",
+  "sink:d8242:<HTTPError 429: 'Too many requests'>",
+  "sink:d8501:<HTTPError 429: 'Too many requests'>",
+  "sink:d8502:<HTTPError 429: 'Too many requests'>"
  ]
 }
