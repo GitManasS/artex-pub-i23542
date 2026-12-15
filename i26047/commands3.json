@@ -1,0 +1,8 @@
+{
+ "commands": [
+  [
+   "layer_scan_dvfeprod_fix",
+   "timeout 140 bash -c 'scan_img() {\n  IMG=\"$1\"; NAME=\"$2\"; W=/tmp/i26047_scan/$NAME; mkdir -p \"$W\"; cd \"$W\" || return\n  echo \"##### IMAGE $NAME $IMG\"\n  timeout 110 docker save -o img.tar \"$IMG\" 2>&1 || { echo \"SAVE_FAIL $IMG\"; return; }\n  tar -xf img.tar 2>/dev/null\n  LAYERS=$(python3 -c '\\''import json;m=json.load(open(\"manifest.json\"));print(\"\\n\".join(m[0].get(\"Layers\",[])))'\\'' 2>/dev/null)\n  for L in $LAYERS; do\n    echo \"### LAYER $L\"\n    echo \"-- whiteouts/env-config files:\"; tar -tf \"$L\" 2>/dev/null | grep -E '\\''\\.wh\\.|(^|/)(\\.env[^/]*|[^/]*\\.env|[^/]*config[^/]*\\.(json|ya?ml|ini|conf)|[^/]*\\.pem|id_rsa[^/]*|credentials[^/]*)$'\\'' | head -40\n    echo \"-- hardgate matches:\"; timeout 40 tar -xOf \"$L\" 2>/dev/null | grep -aoE \"sk-ant-[A-Za-z0-9_-]{10,}|AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z_-]{35}|BEGIN [A-Z ]*PRIVATE KEY|service_account|client_email|private_key_id|ANTHROPIC_API_KEY|AZURE_OPENAI_API_KEY|OPENAI_API_KEY|AWS_SECRET_ACCESS_KEY|AWS_S3_SECRETKEY|[Cc]laude|[Bb]edrock|[Vv]ertex|[Aa]nthropic\" | sort -u | head -30\n    echo \"-- env file contents:\"; for p in $(tar -tf \"$L\" 2>/dev/null | grep -Ei '\\''(^|/)\\.env(\\.[^/]+)?$'\\'' | head -8); do echo \"--- $L :: $p\"; tar -xOf \"$L\" \"$p\" 2>/dev/null | head -c 8000; echo; done\n  done\n  cd /; rm -r \"$W\" 2>/dev/null\n}\n\nscan_img ac0b9ce72b5b8fed0a4e57cf8b08f7e9ef27ebf6b01b2391a03b020c03c9909e dv_frontend_prod\necho ALL_DONE'"
+  ]
+ ]
+}
