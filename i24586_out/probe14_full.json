@@ -1,0 +1,21 @@
+{
+ "intent": "i24586",
+ "phase": "probe14",
+ "target": "4.240.92.88",
+ "checked_at": "2026-12-15T05:20:18.154991Z",
+ "sink": "a57051ea-103f-494b-9bae-5d744b60f18f",
+ "errors": [],
+ "shell": {
+  "initial": "root@Infyu-Production:/run/nginx-ui# ",
+  "setup": "stty -echo; PS1='PROMPT> '\r\nPROMPT> ",
+  "jenkins_proc": "### ps\nUID          PID    PPID  C STIME TTY          TIME CMD\njenkins   813684       1  0 Dec14 ?        00:03:41 /usr/bin/java -Djava.awt.headless=true\n### cmdline\n/usr/bin/java -Djava.awt.headless=true -jar /usr/share/java/jenkins.war --webroot=/var/cache/jenkins/war --httpPort=8080 \n### environ\nJENKINS_HOME=/var/lib/jenkins\nUSER=jenkins\nHOME=/var/lib/jenkins\nLOGNAME=jenkins\nMEMORY_PRESSURE_WATCH=/sys/fs/cgroup/system.slice/jenkins.service/memory.pressure\nPWD=/var/lib/jenkins\n### cwd\n/var/lib/jenkins\n### jenkins dirs\ntotal 508\ndrwxr-xr-x  19 jenkins jenkins   4096 Dec 14 12:27 .\ndrwxr-xr-x  52 root    root      4096 Dec  7 10:43 ..\n-rw-------   1 jenkins jenkins    217 Nov 13  2025 .bash_history\ndrwxr-xr-x   4 jenkins jenkins   4096 Nov  7  2025 .cache\ndrwxr-xr-x   3 jenkins jenkins   4096 Apr 28  2025 .config\ndrwx------   3 jenkins jenkins   4096 Apr 28  2025 .docker\n-rw-r--r--   1 jenkins jenkins    889 Nov 10  2025 .gitconfig\ndrwxr-xr-x   3 jenkins jenkins   4096 Apr 28  2025 .groovy\ndrwxr-xr-x   3 jenkins jenkins   4096 Apr 28  2025 .java\n",
+  "basic_auth": "PROMPT> ### basic whoami\n<html>\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=ISO-8859-1\"/>\n<title>Error 401 Unauthorized</title>\n</head>\n<body><h2>HTTP ERROR 401 Unauthorized</h2>\n<table>\n<tr><th>URI:</th><td>/whoAmI</td></tr>\n<tr><th>STATUS:</th><td>401</td></tr>\n<tr><th>MESSAGE:</th><td>Unauthorized</td></tr>\n<tr><th>SERVLET:</th><td>Stapler</td></tr>\n</table>\n<hr/><a href=\"https://jetty.org/\">Powered by Jetty:// 12.0.19</a><hr/>\n\n</body>\n</html>\n\n### basic me\n<html>\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=ISO-8859-1\"/>\n<title>Error 401 Unauthorized</title>\n</head>\n<body><h2>HTTP ERROR 401 Unauthorized</h2>\n<table>\n<tr><th>URI:</th><td>/me/api/json</td></tr>\n<tr><th>STATUS:</th><td>401</td></tr>\n<tr><th>MESSAGE:</th><td>Unauthorized</td></tr>\n<tr><th>SERVLET:</th><td>Stapler</td></tr>\n</table>\n<hr/><a href=\"https://jetty.org/\">Powered by Jetty:// 12.0.19</a><hr/>\n\n</body>\n</html>\n\n### login form\ngrep: Unmatched [, [^, [:, [., or [=\n### loginError\n\n      \n      \n    \n    \n    <!DOCTYPE html><html lang=\"en\"><head resURL=\"/static/7bb448b0\" data-rooturl=\"\" data-resurl=\"/static/7bb448b0\" data-imagesurl=\"/static/7bb448b0/images\"><title>Sign in - Jenkins</title><meta name=\"ROBOTS\" content=\"NOFOLLOW\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><link rel=\"icon\" href=\"/static/7bb448b0/favicon.svg\" type=\"image/svg+xml\"><link sizes=\"any\" rel=\"alternate icon\" href=\"/static/7bb448b0/favicon.ico\"><link rel=\"stylesheet\" href=\"/st"
+ },
+ "logins": [
+  {
+   "status": "HTTP/1.1 200 OK",
+   "body": "{\"message\":\"ok\",\"code\":200,\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk4NDE5LCJuYmYiOjE3OTczMTIwMTksIml"
+  }
+ ],
+ "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk4NDE5LCJuYmYiOjE3OTczMTIwMTksImlhdCI6MTc5NzMxMjAxOSwianRpIjoiMSJ9.qYC5UEVQMfWpJsCvl5eTH1g99TpG_ws-bx8yL5yb-GM"
+}
