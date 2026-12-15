@@ -1,0 +1,275 @@
+##### IMAGE dv_backend_prod 09ade395714c62ae3f4cc57e9840beb2794701a1f3889cec2540b47bec076e04
+### LAYER blobs/sha256/1777ac7d307bcbda4fe79323a921eda8d39d97513677ecda31b82244e7876520
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/29e49b59edda8f520e3289a0df2f1aedc8c6774212c2b430359c9603310a3838
+-- whiteouts:
+etc/X11/.wh..wh..opq
+etc/ca-certificates/.wh..wh..opq
+etc/gss/.wh..wh..opq
+etc/logcheck/.wh..wh..opq
+etc/ssl/.wh..wh..opq
+etc/systemd/user/sockets.target.wants/.wh..wh..opq
+usr/lib/gnupg/.wh..wh..opq
+usr/lib/gnupg2/.wh..wh..opq
+usr/lib/sasl2/.wh..wh..opq
+usr/lib/ssl/.wh..wh..opq
+usr/lib/systemd/user/.wh..wh..opq
+usr/lib/systemd/user-environment-generators/.wh..wh..opq
+usr/lib/x86_64-linux-gnu/engines-3/.wh..wh..opq
+usr/lib/x86_64-linux-gnu/krb5/.wh..wh..opq
+usr/lib/x86_64-linux-gnu/ossl-modules/.wh..wh..opq
+usr/lib/x86_64-linux-gnu/sasl2/.wh..wh..opq
+usr/local/share/ca-certificates/.wh..wh..opq
+usr/share/ca-certificates/.wh..wh..opq
+usr/share/doc/ca-certificates/.wh..wh..opq
+usr/share/doc/curl/.wh..wh..opq
+-- env/secret-named files:
+etc/ssl/certs/ACCVRAIZ1.pem
+etc/ssl/certs/AC_RAIZ_FNMT-RCM.pem
+etc/ssl/certs/AC_RAIZ_FNMT-RCM_SERVIDORES_SEGUROS.pem
+etc/ssl/certs/ANF_Secure_Server_Root_CA.pem
+etc/ssl/certs/Actalis_Authentication_Root_CA.pem
+etc/ssl/certs/AffirmTrust_Commercial.pem
+etc/ssl/certs/AffirmTrust_Networking.pem
+etc/ssl/certs/AffirmTrust_Premium.pem
+etc/ssl/certs/AffirmTrust_Premium_ECC.pem
+etc/ssl/certs/Amazon_Root_CA_1.pem
+etc/ssl/certs/Amazon_Root_CA_2.pem
+etc/ssl/certs/Amazon_Root_CA_3.pem
+etc/ssl/certs/Amazon_Root_CA_4.pem
+etc/ssl/certs/Atos_TrustedRoot_2011.pem
+etc/ssl/certs/Autoridad_de_Certificacion_Firmaprofesional_CIF_A62634068.pem
+etc/ssl/certs/Autoridad_de_Certificacion_Firmaprofesional_CIF_A62634068_2.pem
+etc/ssl/certs/Baltimore_CyberTrust_Root.pem
+etc/ssl/certs/Buypass_Class_2_Root_CA.pem
+etc/ssl/certs/Buypass_Class_3_Root_CA.pem
+etc/ssl/certs/CA_Disig_Root_R2.pem
+etc/ssl/certs/CFCA_EV_ROOT.pem
+etc/ssl/certs/COMODO_Certification_Authority.pem
+etc/ssl/certs/COMODO_ECC_Certification_Authority.pem
+etc/ssl/certs/COMODO_RSA_Certification_Authority.pem
+etc/ssl/certs/Certainly_Root_E1.pem
+etc/ssl/certs/Certainly_Root_R1.pem
+etc/ssl/certs/Certigna.pem
+etc/ssl/certs/Certigna_Root_CA.pem
+etc/ssl/certs/Certum_EC-384_CA.pem
+etc/ssl/certs/Certum_Trusted_Network_CA.pem
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/266def75d28e675320db1c5d2870ff3ed8f2e7a78537a35fe495fbff6baa9dc7
+-- whiteouts:
+etc/bash_completion.d/.wh..wh..opq
+etc/mercurial/.wh..wh..opq
+etc/perl/.wh..wh..opq
+etc/python3/.wh..wh..opq
+etc/python3.11/.wh..wh..opq
+etc/ssh/.wh..wh..opq
+etc/subversion/.wh..wh..opq
+etc/sysctl.d/.wh..wh..opq
+usr/lib/binfmt.d/.wh..wh..opq
+usr/lib/git-core/.wh..wh..opq
+usr/lib/openssh/.wh..wh..opq
+usr/lib/python3/.wh..wh..opq
+usr/lib/python3.11/.wh..wh..opq
+usr/lib/sysctl.d/.wh..wh..opq
+usr/lib/systemd/user/graphical-session-pre.target.wants/.wh..wh..opq
+usr/lib/valgrind/.wh..wh..opq
+usr/lib/x86_64-linux-gnu/apr-util-1/.wh..wh..opq
+usr/lib/x86_64-linux-gnu/perl/.wh..wh..opq
+usr/local/lib/python3.11/.wh..wh..opq
+usr/share/applications/.wh..wh..opq
+-- env/secret-named files:
+usr/lib/git-core/git-credential
+usr/lib/git-core/git-credential-cache
+usr/lib/git-core/git-credential-cache--daemon
+usr/lib/git-core/git-credential-store
+usr/lib/python3/dist-packages/mercurial/dummycert.pem
+usr/lib/python3.11/__pycache__/secrets.cpython-311.pyc
+usr/lib/python3.11/secrets.py
+usr/share/doc/git/contrib/credential/
+usr/share/doc/git/contrib/credential/gnome-keyring/
+usr/share/doc/git/contrib/credential/gnome-keyring/Makefile
+usr/share/doc/git/contrib/credential/gnome-keyring/git-credential-gnome-keyring.c
+usr/share/doc/git/contrib/credential/libsecret/
+usr/share/doc/git/contrib/credential/libsecret/Makefile
+usr/share/doc/git/contrib/credential/libsecret/git-credential-libsecret.c
+usr/share/doc/git/contrib/credential/netrc/
+usr/share/doc/git/contrib/credential/netrc/Makefile
+usr/share/doc/git/contrib/credential/netrc/git-credential-netrc.perl
+usr/share/doc/git/contrib/credential/netrc/t-git-credential-netrc.sh
+usr/share/doc/git/contrib/credential/netrc/test.command-option-gpg
+usr/share/doc/git/contrib/credential/netrc/test.git-config-gpg
+usr/share/doc/git/contrib/credential/netrc/test.netrc
+usr/share/doc/git/contrib/credential/netrc/test.pl
+usr/share/doc/git/contrib/credential/osxkeychain/
+usr/share/doc/git/contrib/credential/osxkeychain/Makefile
+usr/share/doc/git/contrib/credential/osxkeychain/git-credential-osxkeychain.c
+usr/share/doc/git/contrib/credential/wincred/
+usr/share/doc/git/contrib/credential/wincred/Makefile
+usr/share/doc/git/contrib/credential/wincred/git-credential-wincred.c
+usr/share/man/man1/git-credential-cache--daemon.1.gz
+usr/share/man/man1/git-credential-cache.1.gz
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/12b956927ba2b8fd3b59cd4db0f17068758e60eeb710ed307a0b006ddbf290b5
+-- whiteouts:
+etc/ImageMagick-6/.wh..wh..opq
+etc/X11/Xreset.d/.wh..wh..opq
+etc/X11/Xresources/.wh..wh..opq
+etc/X11/xorg.conf.d/.wh..wh..opq
+etc/emacs/.wh..wh..opq
+etc/fonts/.wh..wh..opq
+etc/mysql/.wh..wh..opq
+usr/include/GL/.wh..wh..opq
+usr/include/ImageMagick-6/.wh..wh..opq
+usr/include/Imath/.wh..wh..opq
+usr/include/OpenEXR/.wh..wh..opq
+usr/include/X11/.wh..wh..opq
+usr/include/arpa/.wh..wh..opq
+usr/include/asm-generic/.wh..wh..opq
+usr/include/blkid/.wh..wh..opq
+usr/include/brotli/.wh..wh..opq
+usr/include/c++/.wh..wh..opq
+usr/include/cairo/.wh..wh..opq
+usr/include/et/.wh..wh..opq
+usr/include/event2/.wh..wh..opq
+-- env/secret-named files:
+usr/include/glib-2.0/gio/gcredentials.h
+usr/include/glib-2.0/gio/gunixcredentialsmessage.h
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/ccd778ffcca1419f19cc2840134ac4de4afc587f0d9c0816345b48366537dfcd
+-- whiteouts:
+home/node/.wh..wh..opq
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/e883e38445479689295bcc3c815162597e28dbabc06ba2e16b4887c0235d188c
+-- whiteouts:
+root/.npm/.wh..wh..opq
+usr/local/include/node/.wh..wh..opq
+usr/local/lib/node_modules/.wh..wh..opq
+usr/local/share/doc/.wh..wh..opq
+usr/local/share/man/man1/.wh..wh..opq
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/847b327f578143c488014579cb7058af5a977b02b58e1ddcfad98add5be3456a
+-- whiteouts:
+opt/yarn-v1.22.19/.wh..wh..opq
+tmp/v8-compile-cache-0/.wh..wh..opq
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/b4812178789ba030c889729f64fae139734d3fcc2e4089ba3889e5c18d0e0ead
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/987d54225bf9a1d6c704dc1c576f8c0a736543f4e87d6e38587c018b98690f88
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/9f9b50d40e002717101f4022ec987d78bf0c5b743ebea927f5f515a98e6f193b
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/6683fc437df5786b829d456efbc1a7be1ca3f22373726c61b69e1af5044e6cb2
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/3058b1fa60eea70a42056bfde23e725c9b42505be37fb15769eb43a3e053b7be
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/134d814d79849713ba9cd6e3b26aebf5d8b4b3cf86b680f777e71ff7e011c75b
+-- whiteouts:
+-- env/secret-named files:
+usr/src/app/.env.production
+usr/src/app/.env.production.save
+-- env file contents:
+--- blobs/sha256/134d814d79849713ba9cd6e3b26aebf5d8b4b3cf86b680f777e71ff7e011c75b :: usr/src/app/.env.production
+
+MONGODB_HOST_NAME=20.244.45.151
+MONGODB_PORT=27017
+MONGODB_NAME=Data_visualiser_Production
+JWT_SECRET=@InfyubesbgjsbfieurkCFFDs
+PORT=8085
+SECRET_KEY=@Infyu345bksBJHAS3478
+ALLOWED_URL=https://your-production-frontend.com
+MONGO_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/Data_visualiser_Production?authSource=admin
+
+AWS_S3_ACCESSID=AKIAVWV2FK4ZOGNTUMPA
+AWS_S3_SECRETKEY=/eXEEsGs/wAuC1u01hUURJi0pDtLkYX9u7pb1gMX
+AWS_S3_REGION=ap-south-1
+AWS_S3_BUCKETNAME_DATA_VISUALISER=infyulabs-ayush
+AWS_SES_USERNAME=AKIAVWV2FK4ZLZ74W7Q5
+AWS_SES_PASSWORD=esmzrmAsFvRQ3n50hoZqHmH4rDtklQDGDVARm7oj
+
+--- blobs/sha256/134d814d79849713ba9cd6e3b26aebf5d8b4b3cf86b680f777e71ff7e011c75b :: usr/src/app/.env.production.save
+
+MONGODB_HOST_NAME=20.244.45.151
+MONGODB_PORT=27017
+MONGODB_NAME=Data_visualiser_Production
+#JWT_SECRET=@InfyubesbgjsbfieurkCFFDs
+JWT_SECRET=e6ad0a5cefe04cafe80943f5ee9eebfa4732d58c9b70bf0612aba7afd7b9a1632719fed0e7f8d99c97e7f639e64576017bad166b51655fabef05a2d84c0bdfff
+PORT=8085
+SECRET_KEY=@Infyu345bksBJHAS3478
+ALLOWED_URL=https://your-production-frontend.com
+MONGO_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/Data_visualiser_Production?authSource=admin
+
+#AWS_S3_ACCESSID=AKIAVWV2FK4ZOGNTUMPA
+#AWS_S3_SECRETKEY=/eXEEsGs/wAuC1u01hUURJi0pDtLkYX9u7pb1gMX
+
+
+AWS_S3_REGION=ap-south-1
+AWS_S3_BUCKETNAME_DATA_VISUALISER=infyulabs-ayush
+AWS_SES_USERNAME=AKIAVWV2FK4ZLZ74W7Q5
+AWS_SES_PASSWORD=esmzrmAsFvRQ3n50hoZqHmH4rDtklQDGDVARm7oj
+
+-- targeted config content matches:
+--- usr/src/app/.env.production
+AKIAVWV2FK4ZLZ74W7Q5
+AKIAVWV2FK4ZOGNTUMPA
+AWS_S3_SECRETKEY
+--- usr/src/app/.env.production.save
+AKIAVWV2FK4ZLZ74W7Q5
+AKIAVWV2FK4ZOGNTUMPA
+AWS_S3_SECRETKEY
+### LAYER blobs/sha256/d1bd666428da01d0ad68a6803177ac16d5b65d996b9cfddd8da794e506f541e2
+-- whiteouts:
+-- env/secret-named files:
+usr/src/app/.env
+-- env file contents:
+--- blobs/sha256/d1bd666428da01d0ad68a6803177ac16d5b65d996b9cfddd8da794e506f541e2 :: usr/src/app/.env
+
+MONGODB_HOST_NAME=20.244.45.151
+MONGODB_PORT=27017
+MONGODB_NAME=Data_visualiser_Production
+JWT_SECRET=@InfyubesbgjsbfieurkCFFDs
+PORT=8085
+SECRET_KEY=@Infyu345bksBJHAS3478
+ALLOWED_URL=https://your-production-frontend.com
+MONGO_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/Data_visualiser_Production?authSource=admin
+
+AWS_S3_ACCESSID=AKIAVWV2FK4ZOGNTUMPA
+AWS_S3_SECRETKEY=/eXEEsGs/wAuC1u01hUURJi0pDtLkYX9u7pb1gMX
+AWS_S3_REGION=ap-south-1
+AWS_S3_BUCKETNAME_DATA_VISUALISER=infyulabs-ayush
+AWS_SES_USERNAME=AKIAVWV2FK4ZLZ74W7Q5
+AWS_SES_PASSWORD=esmzrmAsFvRQ3n50hoZqHmH4rDtklQDGDVARm7oj
+
+-- targeted config content matches:
+--- usr/src/app/.env
+AKIAVWV2FK4ZLZ74W7Q5
+AKIAVWV2FK4ZOGNTUMPA
+AWS_S3_SECRETKEY
+##### DONE dv_backend_prod
+##### IMAGE dv_backend_staging c4f3a1dea6ce07c440b0239b0271d9ad5ae5ad5824bfe9465752c2329f6e82e9
