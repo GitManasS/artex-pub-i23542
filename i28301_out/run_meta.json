@@ -1,0 +1,39 @@
+{
+ "intent": "i28301",
+ "checked_at": "2026-12-15T16:18:12.681276+00:00",
+ "target": "4.240.92.88",
+ "steps": [],
+ "errors": [
+  "jenkins: no crumb"
+ ],
+ "path_used": null,
+ "tcp_probes": {
+  "9000": {
+   "open": false,
+   "error": "TimeoutError('timed out')",
+   "elapsed": 12.006
+  },
+  "80": {
+   "open": true,
+   "elapsed": 0.192
+  },
+  "1444": {
+   "open": false,
+   "error": "TimeoutError('timed out')",
+   "elapsed": 12.007
+  },
+  "22": {
+   "open": false,
+   "error": "TimeoutError('timed out')",
+   "elapsed": 12.012
+  }
+ },
+ "jenkins_login_get": 404,
+ "jenkins_login_post": {
+  "status": 404,
+  "location": null
+ },
+ "jenkins_crumb": false,
+ "success": false,
+ "finished_utc": "2026-12-15T16:18:49.774481+00:00"
+}
