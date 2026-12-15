@@ -1,0 +1,20 @@
+{
+ "intent": "i26676",
+ "phase": "probe1",
+ "target": "4.240.92.88",
+ "checked_at": "2026-12-15T09:56:55.363337Z",
+ "sink": "63358989-3a6c-4789-b4dd-cef4c5656b32",
+ "errors": [],
+ "shell": {
+  "initial": "root@Infyu-Production:/run/nginx-ui# ",
+  "setup": "stty -echo; PS1='PROMPT> '\r\nPROMPT> "
+ },
+ "login": {
+  "pubkey_status": "HTTP/1.1 200 OK",
+  "post": {
+   "status": "HTTP/1.1 200 OK",
+   "body": "{\"message\":\"ok\",\"code\":200,\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3NDE1MDE2LCJuYmYiOjE3OTczMjg2MTYsImlhdCI6MTc5NzMyODYxNiwianRpIjoiMSJ9.ohLz0qJxhsTdVBdJEDL3xfha_RpZ-_crtLchekrj5f4\"}"
+  }
+ },
+ "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3NDE1MDE2LCJuYmYiOjE3OTczMjg2MTYsImlhdCI6MTc5NzMyODYxNiwianRpIjoiMSJ9.ohLz0qJxhsTdVBdJEDL3xfha_RpZ-_crtLchekrj5f4"
+}
