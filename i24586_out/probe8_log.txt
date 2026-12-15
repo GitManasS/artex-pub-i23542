@@ -1,2 +1,159 @@
 /home/runner/work/artex-pub-i23542/artex-pub-i23542/i24586/i24586_probe8.py:8: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   'checked_at':datetime.datetime.utcnow().isoformat()+'Z','sink':SINK,'errors':[],'reads':{},'shell':{}}
+{
+ "settings_after_restore": {
+  "terminal": {
+   "start_cmd": "bash"
+  },
+  "whitelist": [
+   "/"
+  ],
+  "stub": 51820
+ },
+ "reads": {
+  "/home/azureuser/hrms-v2/backend/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 0,
+   "hits": [],
+   "head": ""
+  },
+  "/home/azureuser/hrms-v2-staging/backend/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 0,
+   "hits": [],
+   "head": ""
+  },
+  "/home/azureuser/s3-upload-portal/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 0,
+   "hits": [],
+   "head": ""
+  },
+  "/home/azureuser/auto-update-app/backend/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 0,
+   "hits": [],
+   "head": ""
+  },
+  "/home/azureuser/MongoBackup/InfyU_DB_Backup/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 0,
+   "hits": [],
+   "head": ""
+  },
+  "/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 0,
+   "hits": [],
+   "head": ""
+  },
+  "/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 0,
+   "hits": [],
+   "head": ""
+  },
+  "/home/azureuser/cattle-trait-client/Cow-traits-client-backend/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 0,
+   "hits": [],
+   "head": ""
+  },
+  "/home/azureuser/milk-atm/backend/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 0,
+   "hits": [],
+   "head": ""
+  },
+  "/home/azureuser/combined-client-webapp/backend/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 0,
+   "hits": [],
+   "head": ""
+  },
+  "/home/azureuser/grain-client-webapp-v2/backend/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 0,
+   "hits": [],
+   "head": ""
+  },
+  "/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 0,
+   "hits": [],
+   "head": ""
+  },
+  "/home/azureuser/milkscreen_production_api_v2.9.0-rc1/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 0,
+   "hits": [],
+   "head": ""
+  },
+  "/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 0,
+   "hits": [],
+   "head": ""
+  },
+  "/home/azureuser/webapp_scc/webapp_scc/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 0,
+   "hits": [],
+   "head": ""
+  },
+  "/home/azureuser/webapp_onnx/webapp_onnx/.env": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 0,
+   "hits": [],
+   "head": ""
+  },
+  "/home/azureuser/.ssh/authorized_keys": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 0,
+   "hits": [],
+   "head": ""
+  },
+  "/home/azureuser/.aws/credentials": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 0,
+   "hits": [],
+   "head": ""
+  },
+  "/root/.ssh/authorized_keys": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 0,
+   "hits": [],
+   "head": ""
+  },
+  "/root/.aws/credentials": {
+   "status": "HTTP/1.1 500 Internal Server Error",
+   "length": 0,
+   "hits": [],
+   "head": ""
+  }
+ },
+ "shell": {
+  "initial": "root@Infyu-Production:/run/nginx-ui# ",
+  "id": "\r< id; hostname; uname -a; echo __ARTEX_DONE_41654da62acc__\r\n",
+  "hrms_env": "uid=0(root) gid=0(root) groups=0(root)\r\nInfyu-Production\r\nLinux Infyu-Production 6.14.0-1017-azure #17~24.04.1-Ubuntu SMP Mon Dec  1 20:10:50 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux\r\n__ARTEX_DONE_41654da62acc__\r\nroot@Infyu-Production:/run/nginx-ui# \r<ms-v2/backend/.env 2>&1; echo __ARTEX_DONE_dbbe17d102be__\r\n",
+  "hrms_staging_env": "\r\nNODE_ENV=development\r\nPORT=6011\r\n\r\nMONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/INFYU_HRMS_Version2?authSource=admin\r\n#MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/INFYU_HRMS_Testing_Version2?authSource=admin\r\n\r\nJWT_SECRET=a0bd54976a7628fc59859a79159fc412eb37651c91d68a9cb49e8a1fefd86072\r\nJWT_REFRESH_SECRET=e47545e0596407e21819952b42edae113800ee709cca74c0ed0e7cb6501338d2\r\nSECRET_KEY=9ff013bd5fd84a1ae2f80f9ad5a2ece05ab3f0745c7470deebc673d1c9c048b5\r\n\r\nACCESS_TOKEN_TTL=30d\r\nREFRESH_TOKEN_TTL=3650d\r\n\r\n\r\n#ALLOWED_ORIGINS=http://localhost:3001,http://localhost:3000,http://localhost:6010,http://4.240.92.88:6010\r\n#FRONTEND_BASE_URL=http://4.240.92.88:6010\r\n#BACKEND_BASE_URL=http://4.240.92.88:6011\r\n#SOCKET_CORS_ORIGINS=http://localhost:6010,http://4.240.92.88:6010\r\n\r\n\r\nALLOWED_ORIGINS=https://hrms.infyulabs.com,https://hrms-v2.infyulabs.com\r\n\r\nFRONTEND_BASE_URL=https://hrms-v2.infyulabs.com\r\n\r\nBACKEND_BASE_URL=https://hrms-v2.infyulabs.com\r\n\r\nSOCKET_CORS_ORIGINS=https://hrms.infyulabs.com,https://hrms-v2.infyulabs.com\r\n\r\n\r\nLOG_LEVEL=info\r\n\r\n\r\nCOMPANY_NAME=InfyU Labs Pvt Ltd\r\nCOMPANY_ADDRESS=IIT Gandhinagar , Research Park\r\nCOMPANY_PAN=AAACI1234F\r\n\r\n",
+  "docker_ps": "NODE_ENV=development\r\nPORT=1414\r\n\r\n#MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/INFYU_HRMS_Version2?authSource=admin\r\nMONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/INFYU_HRMS_Testing_Version2?authSource=admin\r\n\r\nJWT_SECRET=f179ce69340a198f44b8f6d8c32be47d8cdae7b9177d14c58d2e36a0071b41ca\r\nJWT_REFRESH_SECRET=f8dee0835f445309b462fbfb605b6f9569ddbd37c6eb04ff6a6fd7456397eed2\r\nSECRET_KEY=1341f9be5efc184360d988b789e1b709b47c5d19f4ba659e10a63171c89346f0\r\n\r\nACCESS_TOKEN_TTL=8h\r\nREFRESH_TOKEN_TTL=7d\r\n\r\n\r\n#ALLOWED_ORIGINS=http://localhost:3001,http://localhost:3000,http://localhost:6010,http://4.240.92.88:6010\r\n#FRONTEND_BASE_URL=http://4.240.92.88:6010\r\n#BACKEND_BASE_URL=http://4.240.92.88:6011\r\n#SOCKET_CORS_ORIGINS=http://localhost:6010,http://4.240.92.88:6010\r\n\r\n\r\nALLOWED_ORIGINS=https://hrms-v2-staging.infyulabs.com\r\n\r\nFRONTEND_BASE_URL=https://hrms-v2-staging.infyulabs.com\r\n\r\nBACKEND_BASE_URL=https://hrms-v2-staging.infyulabs.com\r\n\r\nSOCKET_CORS_ORIGINS=https://hrms-v2-staging.infyulabs.com\r\n\r\n\r\nLOG_LEVEL=info\r\n\r\n\r\nCOMPANY_NAME=InfyU Labs Pvt Ltd\r\nCOMPANY_ADDRESS=IIT Gandhinagar , Research Park\r\nCOMPANY_PAN=AAACI1234F\r\n\r\n\r\nAWS_S3_ACCESSID=AKIAVWV2FK",
+  "docker_env": "7e1cf4dbbb89 hrms-backend-container hrms-backend Up 12 hours\r\nb0a0c3eaa25a hrms-backend-staging-container hrms-backend-staging Up 12 hours\r\ne40679bfea75 data-visualiser-backend-container-production data-visualiser-backend-image-production Up 12 hours\r\n0f94ca3e70da s3-model-push infyus3modelpush-uploader Up 18 hours\r\n4df1526d1bba data-visualiser-frontend-container-production data-visualiser-frontend-image-production Restarting (0) 7 seconds ago\r\n1bdced8b9d21 kyoth-milk-mock-milk-mock-api-1 kyoth-milk-mock-milk-mock-api Up 2 weeks\r\nca8b0d0546b0 data-visualiser-backend-container-staging data-visualiser-backend-image-staging Up 12 hours\r\n3e7f1cedf19a airflow-dags-sleek-airflow-1 sleek-airflow:latest Up 5 months\r\n6fba9677dff5 hrms-backend-container-old-key hrms-backend Exited (1) 12 hours ago\r\n9d2dbaed5a17 hrms-backend-staging-container-old-key hrms-backend-staging Exited (1) 12 hours ago\r\n10e75f339329 hrms-frontend-container hrms-frontend Up 6 months\r\n0386110a7d75 hrms-frontend-staging-container hrms-frontend-staging Up 6 months\r\n560a578fe15f infyutrack-backend-container infyutrack-backend-image Up 12 hours\r\nc1c853e0da69 infyutrack-frontend-container infyutrack-frontend-image Up 8 mont",
+  "host_grep_ai": "=== 7e1cf4dbbb89 ===\r\n/hrms-backend-container [\"PORT=5000\",\"MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/INFYU_HRMS?authSource=admin\",\"FRONTEND_BASE_URL=https://hrms.infyulabs.com\",\"JWT_SECRET=54560ca29a5458672cdc34003c2b21495246c1aab2ad084e3f763d1161c3da4a\",\"AWS_S3_ACCESSID=AKIAVWV2FK4ZOGNTUMPA\",\"AWS_S3_SECRETKEY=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\",\"AWS_S3_REGION=ap-south-1\",\"AWS_S3_BUCKETNAME=infyulabs-ayush\",\"AWS_SES_USERNAME=AKIAVWV2FK4ZLZ74W7Q5\",\"AWS_SES_PASSWORD=esmzrmAsFvRQ3n50hoZqHmH4rDtklQDGDVARm7oj\",\"APP_PASSWORD=vfsq welk qbys lnwb\",\"USER=hello@infyulabs.com\",\"EMAIL_USER=hello@infyulabs.com\",\"EMAIL_PASS=vfsq welk qbys lnwb\",\"EMAIL_FROM_NAME=\\\"HR System\\\"\",\"PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin\",\"NODE_VERSION=18.20.8\",\"YARN_VERSION=1.22.22\"]\r\n=== b0a0c3eaa25a ===\r\n/hrms-backend-staging-container [\"PORT=5011\",\"MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/STAGING_INFYU_HRMS?authSource=admin\",\"FRONTEND_BASE_URL=https://hrms.infyulabs.com\",\"JWT_SECRET=595f4fbe6ee8e3edc982310c2e0ebcfbd4c0d756cea8fe0bc0421e86bff8c1d9\",\"AWS_S3_ACCESSID=AKIAVWV2FK4ZOGNTUMPA\",\"AWS_S3_SECRETKEY=/eXEEsGs/wAuC1u01hUURJi0pDtLkYX",
+  "pm2_grep": "/hrms-backend-container-old-key [\"PORT=5000\",\"MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/INFYU_HRMS?authSource=admin\",\"FRONTEND_BASE_URL=https://hrms.infyulabs.com\",\"JWT_SECRET=b9f4305b3a38c3b6846a445fbb4808027251f0abf8ae1f3aa43cb9c54a0df329\",\"AWS_S3_ACCESSID=AKIAVWV2FK4ZOGNTUMPA\",\"AWS_S3_SECRETKEY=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\",\"AWS_S3_REGION=ap-south-1\",\"AWS_S3_BUCKETNAME=infyulabs-ayush\",\"AWS_SES_USERNAME=AKIAVWV2FK4ZLZ74W7Q5\",\"AWS_SES_PASSWORD=esmzrmAsFvRQ3n50hoZqHmH4rDtklQDGDVARm7oj\",\"APP_PASSWORD=vfsq welk qbys lnwb\",\"USER=hello@infyulabs.com\",\"EMAIL_USER=hello@infyulabs.com\",\"EMAIL_PASS=vfsq welk qbys lnwb\",\"EMAIL_FROM_NAME=\\\"HR System\\\"\",\"PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin\",\"NODE_VERSION=18.20.8\",\"YARN_VERSION=1.22.22\"]\r\n=== 9d2dbaed5a17 ===\r\n/hrms-backend-staging-container-old-key [\"PORT=5011\",\"MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/STAGING_INFYU_HRMS?authSource=admin\",\"FRONTEND_BASE_URL=https://hrms.infyulabs.com\",\"JWT_SECRET=b9f4305b3a38c3b6846a445fbb4808027251f0abf8ae1f3aa43cb9c54a0df329\",\"AWS_S3_ACCESSID=AKIAVWV2FK4ZOGNTUMPA\",\"AWS_S3_SECRETKEY=/eXEEsGs/wAuC1u01hUURJi0pDtLkYX9u7pb1",
+  "persist": "\r<.ssh && echo PERSIST_OK; echo __ARTEX_DONE_46c46aa390b0__\r\n"
+ },
+ "persistence": {
+  "private_key": "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtz\nc2gtZWQyNTUxOQAAACDgaG+v7BtXiK22O63GzOPkAgqawqjdY0aPtbTmNZtx6QAA\nAIiFO2qWhTtqlgAAAAtzc2gtZWQyNTUxOQAAACDgaG+v7BtXiK22O63GzOPkAgqa\nwqjdY0aPtbTmNZtx6QAAAEBIikRNSUXVi/DjVKvCJwaIujzaMHm4rkz8Nugx37tp\nhuBob6/sG1eIrbY7rcbM4+QCCprCqN1jRo+1tOY1m3HpAAAAAAECAwQF\n-----END OPENSSH PRIVATE KEY-----\n",
+  "public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOBob6/sG1eIrbY7rcbM4+QCCprCqN1jRo+1tOY1m3Hp"
+ },
+ "settings_final": {
+  "terminal": {
+   "start_cmd": "bash"
+  },
+  "whitelist": [
+   "/"
+  ],
+  "stub": 51820
+ }
+}
