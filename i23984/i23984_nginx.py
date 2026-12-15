@@ -89,7 +89,8 @@ if TOK:
     endpoints=['/api/settings','/api/sites','/api/streams','/api/config','/api/system/backup',
                '/api/certificates','/api/users','/api/nginx/status','/api/dashboard',
                '/api/notifications','/api/system/info','/api/auth/info','/api/settings/server',
-               '/api/settings/app','/api/config/file','/api/system/backup/list']
+               '/api/settings/app','/api/config/file','/api/system/backup/list','/api/config_base_path',
+               '/api/configs','/api/config','/api/config_histories']
     for ep in endpoints:
         OUT['authed'][ep]={}
         for name,hdr in auth_variants.items():
@@ -97,13 +98,10 @@ if TOK:
             OUT['authed'][ep][name]={'status':r.get('status'),'body':(r.get('body') or r.get('body_b64') or '')[:8000],
                                      'length':r.get('length'),'headers':r.get('headers'),'err':r.get('err')}
             jsave()
-        # stop trying variants once one works
-        if any(v.get('status','').startswith('HTTP/1.1 200') for v in OUT['authed'][ep].values()):
-            break
     post_sink({'phase':'nginx_authed','summary':{ep:{k:v.get('status') for k,v in d.items()} for ep,d in OUT['authed'].items()}},'authed')
 # fetch JS chunks to discover config/site/backup endpoints (unauthenticated static)
 chunks=['/assets/config-CvWxSwok.js','/assets/ConfigList-izo0_NOD.js','/assets/ConfigEditor-0u6bkIv1.js',
-        '/assets/index-Ri3NQwwZ.js','/assets/BaseRouterView-Bre12A3G.js']
+        '/assets/index-Ri3NQwwZ.js','/assets/BaseRouterView-Bre12A3G.js','/assets/curd-BoucBPCG.js']
 for c in chunks:
     r=http('GET',c)
     OUT['chunks'][c]={'status':r.get('status'),'body':(r.get('body') or '')[:400000],'length':r.get('length')}
