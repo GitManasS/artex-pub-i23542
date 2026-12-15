@@ -1,0 +1,298 @@
+{
+ "checked_at": "2026-12-15T02:16:47.162275Z",
+ "token_status": 201,
+ "sink": "6a7875b9-18f8-4b56-9ce2-6a813cca2598",
+ "statuses": {
+  "/openapi.json": 200,
+  "/api/v2/openapi.json": 404,
+  "/api/v2/ui/openapi.json": 404,
+  "/openapi.yaml": 200,
+  "/api/v2/openapi.yaml": 404,
+  "OPTIONS /api/v2/dagSources/extract_api_data_to_local": 405,
+  "OPTIONS /api/v2/dags/extract_api_data_to_local": 405,
+  "OPTIONS /api/v2/connections": 405,
+  "OPTIONS /api/v2/dags/extract_api_data_to_local/dagRuns": 405,
+  "OPTIONS /api/v2/dags/extract_api_data_to_local/dagVersions": 405,
+  "OPTIONS /api/v2/variables": 405,
+  "OPTIONS /api/v2/dags/extract_api_data_to_local/details": 405
+ },
+ "openapi_source": "/openapi.json",
+ "paths": {
+  "/api/v2/assets": [
+   "get"
+  ],
+  "/api/v2/assets/aliases": [
+   "get"
+  ],
+  "/api/v2/assets/aliases/{asset_alias_id}": [
+   "get"
+  ],
+  "/api/v2/assets/events": [
+   "get",
+   "post"
+  ],
+  "/api/v2/assets/{asset_id}/materialize": [
+   "post"
+  ],
+  "/api/v2/assets/{asset_id}/queuedEvents": [
+   "delete",
+   "get"
+  ],
+  "/api/v2/assets/{asset_id}": [
+   "get"
+  ],
+  "/api/v2/dags/{dag_id}/assets/queuedEvents": [
+   "delete",
+   "get"
+  ],
+  "/api/v2/dags/{dag_id}/assets/{asset_id}/queuedEvents": [
+   "delete",
+   "get"
+  ],
+  "/api/v2/backfills": [
+   "get",
+   "post"
+  ],
+  "/api/v2/backfills/{backfill_id}": [
+   "get"
+  ],
+  "/api/v2/backfills/{backfill_id}/pause": [
+   "put"
+  ],
+  "/api/v2/backfills/{backfill_id}/unpause": [
+   "put"
+  ],
+  "/api/v2/backfills/{backfill_id}/cancel": [
+   "put"
+  ],
+  "/api/v2/backfills/dry_run": [
+   "post"
+  ],
+  "/api/v2/connections/{connection_id}": [
+   "delete",
+   "get",
+   "patch"
+  ],
+  "/api/v2/connections": [
+   "get",
+   "patch",
+   "post"
+  ],
+  "/api/v2/connections/test": [
+   "post"
+  ],
+  "/api/v2/connections/defaults": [
+   "post"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}": [
+   "delete",
+   "get",
+   "patch"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/upstreamAssetEvents": [
+   "get"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/clear": [
+   "post"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns": [
+   "get",
+   "post"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/wait": [
+   "get"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/list": [
+   "post"
+  ],
+  "/api/v2/dagSources/{dag_id}": [
+   "get"
+  ],
+  "/api/v2/dagStats": [
+   "get"
+  ],
+  "/api/v2/config": [
+   "get"
+  ],
+  "/api/v2/config/section/{section}/option/{option}": [
+   "get"
+  ],
+  "/api/v2/dagWarnings": [
+   "get"
+  ],
+  "/api/v2/dags": [
+   "get",
+   "patch"
+  ],
+  "/api/v2/dags/{dag_id}": [
+   "delete",
+   "get",
+   "patch"
+  ],
+  "/api/v2/dags/{dag_id}/details": [
+   "get"
+  ],
+  "/api/v2/dags/{dag_id}/favorite": [
+   "post"
+  ],
+  "/api/v2/dags/{dag_id}/unfavorite": [
+   "post"
+  ],
+  "/api/v2/eventLogs/{event_log_id}": [
+   "get"
+  ],
+  "/api/v2/eventLogs": [
+   "get"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/taskInstances/{task_id}/links": [
+   "get"
+  ],
+  "/api/v2/importErrors/{import_error_id}": [
+   "get"
+  ],
+  "/api/v2/importErrors": [
+   "get"
+  ],
+  "/api/v2/jobs": [
+   "get"
+  ],
+  "/api/v2/plugins": [
+   "get"
+  ],
+  "/api/v2/plugins/importErrors": [
+   "get"
+  ],
+  "/api/v2/pools/{pool_name}": [
+   "delete",
+   "get",
+   "patch"
+  ],
+  "/api/v2/pools": [
+   "get",
+   "patch",
+   "post"
+  ],
+  "/api/v2/providers": [
+   "get"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/taskInstances/{task_id}/xcomEntries/{xcom_key}": [
+   "delete",
+   "get",
+   "patch"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/taskInstances/{task_id}/xcomEntries": [
+   "get",
+   "post"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/taskInstances/{task_id}": [
+   "delete",
+   "get",
+   "patch"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/taskInstances/{task_id}/listMapped": [
+   "get"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/taskInstances/{task_id}/{map_index}/dependencies": [
+   "get"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/taskInstances/{task_id}/dependencies": [
+   "get"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/taskInstances/{task_id}/tries": [
+   "get"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/taskInstances/{task_id}/{map_index}/tries": [
+   "get"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/taskInstances/{task_id}/{map_index}": [
+   "get",
+   "patch"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/taskInstances": [
+   "get",
+   "patch"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/taskInstances/list": [
+   "post"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/taskInstances/{task_id}/tries/{task_try_number}": [
+   "get"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/taskInstances/{task_id}/{map_index}/tries/{task_try_number}": [
+   "get"
+  ],
+  "/api/v2/dags/{dag_id}/clearTaskInstances": [
+   "post"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/taskInstances/{task_id}/{map_index}/dry_run": [
+   "patch"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/taskInstances/{task_id}/dry_run": [
+   "patch"
+  ],
+  "/api/v2/dags/{dag_id}/tasks": [
+   "get"
+  ],
+  "/api/v2/dags/{dag_id}/tasks/{task_id}": [
+   "get"
+  ],
+  "/api/v2/variables/{variable_key}": [
+   "delete",
+   "get",
+   "patch"
+  ],
+  "/api/v2/variables": [
+   "get",
+   "patch",
+   "post"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/taskInstances/{task_id}/logs/{try_number}": [
+   "get"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/taskInstances/{task_id}/externalLogUrl/{try_number}": [
+   "get"
+  ],
+  "/api/v2/parseDagFile/{file_token}": [
+   "put"
+  ],
+  "/api/v2/dagTags": [
+   "get"
+  ],
+  "/api/v2/dags/{dag_id}/dagVersions/{version_number}": [
+   "get"
+  ],
+  "/api/v2/dags/{dag_id}/dagVersions": [
+   "get"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/taskInstances/{task_id}/{map_index}/hitlDetails": [
+   "get",
+   "patch"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/taskInstances/{task_id}/{map_index}/hitlDetails/tries/{try_number}": [
+   "get"
+  ],
+  "/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/hitlDetails": [
+   "get"
+  ],
+  "/api/v2/monitor/health": [
+   "get"
+  ],
+  "/api/v2/version": [
+   "get"
+  ],
+  "/api/v2/auth/login": [
+   "get"
+  ],
+  "/api/v2/auth/logout": [
+   "get"
+  ]
+ },
+ "path_count": 79,
+ "parse_errs": [
+  [
+   "/openapi.yaml",
+   "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
+   "<!doctype html>\n<html style=\"height: 100%\" dir=\"ltr\" lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <base href=\"/\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"./static/pin_32.png\" />\n    <met"
+  ]
+ ]
+}
