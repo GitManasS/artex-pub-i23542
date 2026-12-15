@@ -4354,6 +4354,1622 @@
      "transfer-encoding": "chunked"
     }
    }
+  },
+  "6010": {
+   "generic /health": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "InfyU HRMS",
+    "body_head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" type=\"image/png\" sizes=\"64x64\" href=\"/icon-64.png\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/icon-32.png\"/><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"/><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin/><link href=\"https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap\" rel=\"stylesheet\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><meta name=\"theme-color\" content=\"#6C50BF\"/><meta name=\"description\" content=\"InfyU HRMS \u2014 attendance, leave, payroll and team chat\"/><link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png\"/><meta name=\"apple-mobile-web-app-capable\" content=\"yes\"/><meta name=\"apple-mobile-web-app-status-bar-style\" content=\"default\"/><meta name=\"apple-mobile-web-app-title\" content=\"InfyU HRMS\"/><link rel=\"manifest\" href=\"/manifest.json\"/><title>InfyU HRMS</title><script defer=\"defer\" src=\"/static/js/main.2e2e85f5.js\"></script><link href=\"/static/css/main.23c2225c.css\" rel=\"stylesheet\"></head><body><noscript>You need to enable JavaS",
+    "headers": {
+     "content-length": "1268",
+     "content-disposition": "inline; filename=\"index.html\"",
+     "accept-ranges": "bytes",
+     "etag": "\"f5b79a734c71fee50690e6c747d1deb3d554d58c\"",
+     "content-type": "text/html; charset=utf-8",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:06:17 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "InfyU HRMS",
+    "body_head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" type=\"image/png\" sizes=\"64x64\" href=\"/icon-64.png\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/icon-32.png\"/><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"/><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin/><link href=\"https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap\" rel=\"stylesheet\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><meta name=\"theme-color\" content=\"#6C50BF\"/><meta name=\"description\" content=\"InfyU HRMS \u2014 attendance, leave, payroll and team chat\"/><link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png\"/><meta name=\"apple-mobile-web-app-capable\" content=\"yes\"/><meta name=\"apple-mobile-web-app-status-bar-style\" content=\"default\"/><meta name=\"apple-mobile-web-app-title\" content=\"InfyU HRMS\"/><link rel=\"manifest\" href=\"/manifest.json\"/><title>InfyU HRMS</title><script defer=\"defer\" src=\"/static/js/main.2e2e85f5.js\"></script><link href=\"/static/css/main.23c2225c.css\" rel=\"stylesheet\"></head><body><noscript>You need to enable JavaS",
+    "headers": {
+     "content-length": "1268",
+     "content-disposition": "inline; filename=\"index.html\"",
+     "accept-ranges": "bytes",
+     "etag": "\"f5b79a734c71fee50690e6c747d1deb3d554d58c\"",
+     "content-type": "text/html; charset=utf-8",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:06:17 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "InfyU HRMS",
+    "body_head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" type=\"image/png\" sizes=\"64x64\" href=\"/icon-64.png\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/icon-32.png\"/><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"/><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin/><link href=\"https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap\" rel=\"stylesheet\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><meta name=\"theme-color\" content=\"#6C50BF\"/><meta name=\"description\" content=\"InfyU HRMS \u2014 attendance, leave, payroll and team chat\"/><link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png\"/><meta name=\"apple-mobile-web-app-capable\" content=\"yes\"/><meta name=\"apple-mobile-web-app-status-bar-style\" content=\"default\"/><meta name=\"apple-mobile-web-app-title\" content=\"InfyU HRMS\"/><link rel=\"manifest\" href=\"/manifest.json\"/><title>InfyU HRMS</title><script defer=\"defer\" src=\"/static/js/main.2e2e85f5.js\"></script><link href=\"/static/css/main.23c2225c.css\" rel=\"stylesheet\"></head><body><noscript>You need to enable JavaS",
+    "headers": {
+     "content-length": "1268",
+     "content-disposition": "inline; filename=\"index.html\"",
+     "accept-ranges": "bytes",
+     "etag": "\"f5b79a734c71fee50690e6c747d1deb3d554d58c\"",
+     "content-type": "text/html; charset=utf-8",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:06:18 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "InfyU HRMS",
+    "body_head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" type=\"image/png\" sizes=\"64x64\" href=\"/icon-64.png\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/icon-32.png\"/><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"/><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin/><link href=\"https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap\" rel=\"stylesheet\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><meta name=\"theme-color\" content=\"#6C50BF\"/><meta name=\"description\" content=\"InfyU HRMS \u2014 attendance, leave, payroll and team chat\"/><link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png\"/><meta name=\"apple-mobile-web-app-capable\" content=\"yes\"/><meta name=\"apple-mobile-web-app-status-bar-style\" content=\"default\"/><meta name=\"apple-mobile-web-app-title\" content=\"InfyU HRMS\"/><link rel=\"manifest\" href=\"/manifest.json\"/><title>InfyU HRMS</title><script defer=\"defer\" src=\"/static/js/main.2e2e85f5.js\"></script><link href=\"/static/css/main.23c2225c.css\" rel=\"stylesheet\"></head><body><noscript>You need to enable JavaS",
+    "headers": {
+     "content-length": "1268",
+     "content-disposition": "inline; filename=\"index.html\"",
+     "accept-ranges": "bytes",
+     "etag": "\"f5b79a734c71fee50690e6c747d1deb3d554d58c\"",
+     "content-type": "text/html; charset=utf-8",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:06:18 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "InfyU HRMS",
+    "body_head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" type=\"image/png\" sizes=\"64x64\" href=\"/icon-64.png\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/icon-32.png\"/><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"/><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin/><link href=\"https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap\" rel=\"stylesheet\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><meta name=\"theme-color\" content=\"#6C50BF\"/><meta name=\"description\" content=\"InfyU HRMS \u2014 attendance, leave, payroll and team chat\"/><link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png\"/><meta name=\"apple-mobile-web-app-capable\" content=\"yes\"/><meta name=\"apple-mobile-web-app-status-bar-style\" content=\"default\"/><meta name=\"apple-mobile-web-app-title\" content=\"InfyU HRMS\"/><link rel=\"manifest\" href=\"/manifest.json\"/><title>InfyU HRMS</title><script defer=\"defer\" src=\"/static/js/main.2e2e85f5.js\"></script><link href=\"/static/css/main.23c2225c.css\" rel=\"stylesheet\"></head><body><noscript>You need to enable JavaS",
+    "headers": {
+     "content-length": "1268",
+     "content-disposition": "inline; filename=\"index.html\"",
+     "accept-ranges": "bytes",
+     "etag": "\"f5b79a734c71fee50690e6c747d1deb3d554d58c\"",
+     "content-type": "text/html; charset=utf-8",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:06:18 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "InfyU HRMS",
+    "body_head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" type=\"image/png\" sizes=\"64x64\" href=\"/icon-64.png\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/icon-32.png\"/><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"/><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin/><link href=\"https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap\" rel=\"stylesheet\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><meta name=\"theme-color\" content=\"#6C50BF\"/><meta name=\"description\" content=\"InfyU HRMS \u2014 attendance, leave, payroll and team chat\"/><link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png\"/><meta name=\"apple-mobile-web-app-capable\" content=\"yes\"/><meta name=\"apple-mobile-web-app-status-bar-style\" content=\"default\"/><meta name=\"apple-mobile-web-app-title\" content=\"InfyU HRMS\"/><link rel=\"manifest\" href=\"/manifest.json\"/><title>InfyU HRMS</title><script defer=\"defer\" src=\"/static/js/main.2e2e85f5.js\"></script><link href=\"/static/css/main.23c2225c.css\" rel=\"stylesheet\"></head><body><noscript>You need to enable JavaS",
+    "headers": {
+     "content-length": "1268",
+     "content-disposition": "inline; filename=\"index.html\"",
+     "accept-ranges": "bytes",
+     "etag": "\"f5b79a734c71fee50690e6c747d1deb3d554d58c\"",
+     "content-type": "text/html; charset=utf-8",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:06:19 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "InfyU HRMS",
+    "body_head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" type=\"image/png\" sizes=\"64x64\" href=\"/icon-64.png\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/icon-32.png\"/><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"/><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin/><link href=\"https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap\" rel=\"stylesheet\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><meta name=\"theme-color\" content=\"#6C50BF\"/><meta name=\"description\" content=\"InfyU HRMS \u2014 attendance, leave, payroll and team chat\"/><link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png\"/><meta name=\"apple-mobile-web-app-capable\" content=\"yes\"/><meta name=\"apple-mobile-web-app-status-bar-style\" content=\"default\"/><meta name=\"apple-mobile-web-app-title\" content=\"InfyU HRMS\"/><link rel=\"manifest\" href=\"/manifest.json\"/><title>InfyU HRMS</title><script defer=\"defer\" src=\"/static/js/main.2e2e85f5.js\"></script><link href=\"/static/css/main.23c2225c.css\" rel=\"stylesheet\"></head><body><noscript>You need to enable JavaS",
+    "headers": {
+     "content-length": "1268",
+     "content-disposition": "inline; filename=\"index.html\"",
+     "accept-ranges": "bytes",
+     "etag": "\"f5b79a734c71fee50690e6c747d1deb3d554d58c\"",
+     "content-type": "text/html; charset=utf-8",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:06:19 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "InfyU HRMS",
+    "body_head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" type=\"image/png\" sizes=\"64x64\" href=\"/icon-64.png\"/><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/icon-32.png\"/><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"/><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin/><link href=\"https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap\" rel=\"stylesheet\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><meta name=\"theme-color\" content=\"#6C50BF\"/><meta name=\"description\" content=\"InfyU HRMS \u2014 attendance, leave, payroll and team chat\"/><link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png\"/><meta name=\"apple-mobile-web-app-capable\" content=\"yes\"/><meta name=\"apple-mobile-web-app-status-bar-style\" content=\"default\"/><meta name=\"apple-mobile-web-app-title\" content=\"InfyU HRMS\"/><link rel=\"manifest\" href=\"/manifest.json\"/><title>InfyU HRMS</title><script defer=\"defer\" src=\"/static/js/main.2e2e85f5.js\"></script><link href=\"/static/css/main.23c2225c.css\" rel=\"stylesheet\"></head><body><noscript>You need to enable JavaS",
+    "headers": {
+     "content-length": "1268",
+     "content-disposition": "inline; filename=\"index.html\"",
+     "accept-ranges": "bytes",
+     "etag": "\"f5b79a734c71fee50690e6c747d1deb3d554d58c\"",
+     "content-type": "text/html; charset=utf-8",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:06:20 GMT",
+     "connection": "close"
+    }
+   }
+  },
+  "6011": {
+   "generic /health": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"status\":1,\"uptime\":41037.346430876,\"env\":\"development\"}",
+    "headers": {
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "cross-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "x-request-id": "1797303981124-75wl94",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "57",
+     "etag": "W/\"39-NScdPyFEcW0nz5RmrJoKXH3GAiE\"",
+     "date": "Tue, 15 Dec 2026 03:06:21 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /healthz</pre>\n</body>\n</html>\n",
+    "headers": {
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "cross-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "x-request-id": "1797303981555-930qz1",
+     "content-security-policy": "default-src 'none'",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "146",
+     "date": "Tue, 15 Dec 2026 03:06:21 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /status</pre>\n</body>\n</html>\n",
+    "headers": {
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "cross-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "x-request-id": "1797303981993-ott5co",
+     "content-security-policy": "default-src 'none'",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "145",
+     "date": "Tue, 15 Dec 2026 03:06:21 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"status\":0,\"message\":\"Route not found: GET /api/status\"}",
+    "headers": {
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "cross-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "x-request-id": "1797303982432-5k5y47",
+     "ratelimit-policy": "1000;w=900",
+     "ratelimit-limit": "1000",
+     "ratelimit-remaining": "999",
+     "ratelimit-reset": "900",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "57",
+     "etag": "W/\"39-cRZcBdwWVOcrL+CnwLYH7Q3eiPc\"",
+     "date": "Tue, 15 Dec 2026 03:06:22 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /version</pre>\n</body>\n</html>\n",
+    "headers": {
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "cross-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "x-request-id": "1797303982880-dighks",
+     "content-security-policy": "default-src 'none'",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "146",
+     "date": "Tue, 15 Dec 2026 03:06:22 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /_ping</pre>\n</body>\n</html>\n",
+    "headers": {
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "cross-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "x-request-id": "1797303983319-4ylmgi",
+     "content-security-policy": "default-src 'none'",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "144",
+     "date": "Tue, 15 Dec 2026 03:06:23 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /server-status</pre>\n</body>\n</html>\n",
+    "headers": {
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "cross-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "x-request-id": "1797303983758-5lmh92",
+     "content-security-policy": "default-src 'none'",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "152",
+     "date": "Tue, 15 Dec 2026 03:06:23 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /info</pre>\n</body>\n</html>\n",
+    "headers": {
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "cross-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "x-request-id": "1797303984196-us8g2h",
+     "content-security-policy": "default-src 'none'",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "143",
+     "date": "Tue, 15 Dec 2026 03:06:24 GMT",
+     "connection": "close"
+    }
+   }
+  },
+  "6018": {
+   "generic /health": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"status\":\"ok\"}",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "15",
+     "etag": "W/\"f-VaSQ4oDUiZblZNAEkkN+sX+q3Sg\"",
+     "date": "Tue, 15 Dec 2026 03:06:25 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"success\":false,\"error\":\"Route not found\"}",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "43",
+     "etag": "W/\"2b-4CN5TUeRrr6HBtAIJeAzOwFN1nM\"",
+     "date": "Tue, 15 Dec 2026 03:06:25 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"success\":false,\"error\":\"Route not found\"}",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "43",
+     "etag": "W/\"2b-4CN5TUeRrr6HBtAIJeAzOwFN1nM\"",
+     "date": "Tue, 15 Dec 2026 03:06:25 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"success\":false,\"error\":\"Route not found\"}",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "43",
+     "etag": "W/\"2b-4CN5TUeRrr6HBtAIJeAzOwFN1nM\"",
+     "date": "Tue, 15 Dec 2026 03:06:26 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"success\":false,\"error\":\"Route not found\"}",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "43",
+     "etag": "W/\"2b-4CN5TUeRrr6HBtAIJeAzOwFN1nM\"",
+     "date": "Tue, 15 Dec 2026 03:06:26 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"success\":false,\"error\":\"Route not found\"}",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "43",
+     "etag": "W/\"2b-4CN5TUeRrr6HBtAIJeAzOwFN1nM\"",
+     "date": "Tue, 15 Dec 2026 03:06:27 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"success\":false,\"error\":\"Route not found\"}",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "43",
+     "etag": "W/\"2b-4CN5TUeRrr6HBtAIJeAzOwFN1nM\"",
+     "date": "Tue, 15 Dec 2026 03:06:27 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"success\":false,\"error\":\"Route not found\"}",
+    "headers": {
+     "x-powered-by": "Express",
+     "access-control-allow-origin": "*",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "43",
+     "etag": "W/\"2b-4CN5TUeRrr6HBtAIJeAzOwFN1nM\"",
+     "date": "Tue, 15 Dec 2026 03:06:28 GMT",
+     "connection": "close"
+    }
+   }
+  },
+  "6019": {
+   "generic /health": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {
+     "accept-ranges": "bytes",
+     "date": "Tue, 15 Dec 2026 03:06:29 GMT",
+     "connection": "close",
+     "content-length": "0"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {
+     "accept-ranges": "bytes",
+     "date": "Tue, 15 Dec 2026 03:06:29 GMT",
+     "connection": "close",
+     "content-length": "0"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {
+     "accept-ranges": "bytes",
+     "date": "Tue, 15 Dec 2026 03:06:29 GMT",
+     "connection": "close",
+     "content-length": "0"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {
+     "accept-ranges": "bytes",
+     "date": "Tue, 15 Dec 2026 03:06:30 GMT",
+     "connection": "close",
+     "content-length": "0"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {
+     "accept-ranges": "bytes",
+     "date": "Tue, 15 Dec 2026 03:06:30 GMT",
+     "connection": "close",
+     "content-length": "0"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {
+     "accept-ranges": "bytes",
+     "date": "Tue, 15 Dec 2026 03:06:31 GMT",
+     "connection": "close",
+     "content-length": "0"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {
+     "accept-ranges": "bytes",
+     "date": "Tue, 15 Dec 2026 03:06:31 GMT",
+     "connection": "close",
+     "content-length": "0"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {
+     "accept-ranges": "bytes",
+     "date": "Tue, 15 Dec 2026 03:06:32 GMT",
+     "connection": "close",
+     "content-length": "0"
+    }
+   }
+  },
+  "6021": {
+   "generic /health": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"ok\":true}",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "access-control-expose-headers": "Content-Length,Content-Type",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "11",
+     "etag": "W/\"b-Ai2R8hgEarLmHKwesT1qcY913ys\"",
+     "date": "Tue, 15 Dec 2026 03:06:33 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /healthz</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "access-control-expose-headers": "Content-Length,Content-Type",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "146",
+     "date": "Tue, 15 Dec 2026 03:06:33 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /status</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "access-control-expose-headers": "Content-Length,Content-Type",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "145",
+     "date": "Tue, 15 Dec 2026 03:06:33 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/status</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "access-control-expose-headers": "Content-Length,Content-Type",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "149",
+     "date": "Tue, 15 Dec 2026 03:06:34 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /version</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "access-control-expose-headers": "Content-Length,Content-Type",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "146",
+     "date": "Tue, 15 Dec 2026 03:06:34 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /_ping</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "access-control-expose-headers": "Content-Length,Content-Type",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "144",
+     "date": "Tue, 15 Dec 2026 03:06:35 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /server-status</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "access-control-expose-headers": "Content-Length,Content-Type",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "152",
+     "date": "Tue, 15 Dec 2026 03:06:35 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Error",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /info</pre>\n</body>\n</html>\n",
+    "headers": {
+     "x-powered-by": "Express",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "access-control-expose-headers": "Content-Length,Content-Type",
+     "content-security-policy": "default-src 'none'",
+     "x-content-type-options": "nosniff",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "143",
+     "date": "Tue, 15 Dec 2026 03:06:36 GMT",
+     "connection": "close"
+    }
+   }
+  },
+  "6022": {
+   "generic /health": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "App releases \u2014 Admin",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, viewport-fit=cover\" />\n    <meta name=\"theme-color\" content=\"#0c4a6e\" />\n    <title>App releases \u2014 Admin</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script type=\"module\" crossorigin src=\"/assets/index-7-913agY.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-7yS3bvKs.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n",
+    "headers": {
+     "content-length": "804",
+     "content-disposition": "inline; filename=\"index.html\"",
+     "accept-ranges": "bytes",
+     "etag": "\"99095d87490771b7cf305a3d551060a1f7bcf535\"",
+     "content-type": "text/html; charset=utf-8",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:06:37 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "App releases \u2014 Admin",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, viewport-fit=cover\" />\n    <meta name=\"theme-color\" content=\"#0c4a6e\" />\n    <title>App releases \u2014 Admin</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script type=\"module\" crossorigin src=\"/assets/index-7-913agY.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-7yS3bvKs.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n",
+    "headers": {
+     "content-length": "804",
+     "content-disposition": "inline; filename=\"index.html\"",
+     "accept-ranges": "bytes",
+     "etag": "\"99095d87490771b7cf305a3d551060a1f7bcf535\"",
+     "content-type": "text/html; charset=utf-8",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:06:37 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "App releases \u2014 Admin",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, viewport-fit=cover\" />\n    <meta name=\"theme-color\" content=\"#0c4a6e\" />\n    <title>App releases \u2014 Admin</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script type=\"module\" crossorigin src=\"/assets/index-7-913agY.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-7yS3bvKs.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n",
+    "headers": {
+     "content-length": "804",
+     "content-disposition": "inline; filename=\"index.html\"",
+     "accept-ranges": "bytes",
+     "etag": "\"99095d87490771b7cf305a3d551060a1f7bcf535\"",
+     "content-type": "text/html; charset=utf-8",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:06:37 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "App releases \u2014 Admin",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, viewport-fit=cover\" />\n    <meta name=\"theme-color\" content=\"#0c4a6e\" />\n    <title>App releases \u2014 Admin</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script type=\"module\" crossorigin src=\"/assets/index-7-913agY.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-7yS3bvKs.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n",
+    "headers": {
+     "content-length": "804",
+     "content-disposition": "inline; filename=\"index.html\"",
+     "accept-ranges": "bytes",
+     "etag": "\"99095d87490771b7cf305a3d551060a1f7bcf535\"",
+     "content-type": "text/html; charset=utf-8",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:06:38 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "App releases \u2014 Admin",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, viewport-fit=cover\" />\n    <meta name=\"theme-color\" content=\"#0c4a6e\" />\n    <title>App releases \u2014 Admin</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script type=\"module\" crossorigin src=\"/assets/index-7-913agY.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-7yS3bvKs.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n",
+    "headers": {
+     "content-length": "804",
+     "content-disposition": "inline; filename=\"index.html\"",
+     "accept-ranges": "bytes",
+     "etag": "\"99095d87490771b7cf305a3d551060a1f7bcf535\"",
+     "content-type": "text/html; charset=utf-8",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:06:38 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "App releases \u2014 Admin",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, viewport-fit=cover\" />\n    <meta name=\"theme-color\" content=\"#0c4a6e\" />\n    <title>App releases \u2014 Admin</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script type=\"module\" crossorigin src=\"/assets/index-7-913agY.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-7yS3bvKs.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n",
+    "headers": {
+     "content-length": "804",
+     "content-disposition": "inline; filename=\"index.html\"",
+     "accept-ranges": "bytes",
+     "etag": "\"99095d87490771b7cf305a3d551060a1f7bcf535\"",
+     "content-type": "text/html; charset=utf-8",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:06:39 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "App releases \u2014 Admin",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, viewport-fit=cover\" />\n    <meta name=\"theme-color\" content=\"#0c4a6e\" />\n    <title>App releases \u2014 Admin</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script type=\"module\" crossorigin src=\"/assets/index-7-913agY.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-7yS3bvKs.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n",
+    "headers": {
+     "content-length": "804",
+     "content-disposition": "inline; filename=\"index.html\"",
+     "accept-ranges": "bytes",
+     "etag": "\"99095d87490771b7cf305a3d551060a1f7bcf535\"",
+     "content-type": "text/html; charset=utf-8",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:06:39 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "App releases \u2014 Admin",
+    "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, viewport-fit=cover\" />\n    <meta name=\"theme-color\" content=\"#0c4a6e\" />\n    <title>App releases \u2014 Admin</title>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <script type=\"module\" crossorigin src=\"/assets/index-7-913agY.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-7yS3bvKs.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n",
+    "headers": {
+     "content-length": "804",
+     "content-disposition": "inline; filename=\"index.html\"",
+     "accept-ranges": "bytes",
+     "etag": "\"99095d87490771b7cf305a3d551060a1f7bcf535\"",
+     "content-type": "text/html; charset=utf-8",
+     "vary": "Accept-Encoding",
+     "date": "Tue, 15 Dec 2026 03:06:40 GMT",
+     "connection": "close"
+    }
+   }
+  },
+  "6023": {
+   "generic /health": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"success\":false,\"message\":\"Route not found: /health\"}",
+    "headers": {
+     "content-security-policy": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests",
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "same-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "access-control-allow-origin": "http://4.240.92.88:6024",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "54",
+     "etag": "W/\"36-h/pj0klYfUWMVYTu+hLdMZIVdEU\"",
+     "date": "Tue, 15 Dec 2026 03:06:41 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"success\":false,\"message\":\"Route not found: /healthz\"}",
+    "headers": {
+     "content-security-policy": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests",
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "same-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "access-control-allow-origin": "http://4.240.92.88:6024",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "55",
+     "etag": "W/\"37-vYy1LSBJYbO8oym64srwmcFdhnY\"",
+     "date": "Tue, 15 Dec 2026 03:06:41 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"success\":false,\"message\":\"Route not found: /status\"}",
+    "headers": {
+     "content-security-policy": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests",
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "same-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "access-control-allow-origin": "http://4.240.92.88:6024",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "54",
+     "etag": "W/\"36-LgMgNr5C/TK8oBtq6193YtOrgHE\"",
+     "date": "Tue, 15 Dec 2026 03:06:41 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"success\":false,\"message\":\"Route not found: /api/status\"}",
+    "headers": {
+     "content-security-policy": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests",
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "same-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "access-control-allow-origin": "http://4.240.92.88:6024",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "x-ratelimit-limit": "200",
+     "x-ratelimit-remaining": "199",
+     "date": "Tue, 15 Dec 2026 03:06:42 GMT",
+     "x-ratelimit-reset": "1797304903",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "58",
+     "etag": "W/\"3a-t9xRTApFd47TInicUtB/XdxFOzQ\"",
+     "connection": "close"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"success\":false,\"message\":\"Route not found: /version\"}",
+    "headers": {
+     "content-security-policy": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests",
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "same-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "access-control-allow-origin": "http://4.240.92.88:6024",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "55",
+     "etag": "W/\"37-Nz/x74vb1qN4xdLdDQVCu1Vc+kg\"",
+     "date": "Tue, 15 Dec 2026 03:06:42 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"success\":false,\"message\":\"Route not found: /_ping\"}",
+    "headers": {
+     "content-security-policy": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests",
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "same-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "access-control-allow-origin": "http://4.240.92.88:6024",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "53",
+     "etag": "W/\"35-zORilHUPDg1WJDGcOUXYvV+Eut8\"",
+     "date": "Tue, 15 Dec 2026 03:06:43 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"success\":false,\"message\":\"Route not found: /server-status\"}",
+    "headers": {
+     "content-security-policy": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests",
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "same-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "access-control-allow-origin": "http://4.240.92.88:6024",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "61",
+     "etag": "W/\"3d-aViI6obbYl94R0oZMAUswRbLRew\"",
+     "date": "Tue, 15 Dec 2026 03:06:43 GMT",
+     "connection": "close"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"success\":false,\"message\":\"Route not found: /info\"}",
+    "headers": {
+     "content-security-policy": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests",
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "same-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "access-control-allow-origin": "http://4.240.92.88:6024",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "52",
+     "etag": "W/\"34-QJ+YeJUMuNjvhnDxt6+TFW2GbHc\"",
+     "date": "Tue, 15 Dec 2026 03:06:44 GMT",
+     "connection": "close"
+    }
+   }
+  },
+  "6024": {
+   "generic /health": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Smart Folder Sync",
+    "body_head": "2e3\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap\" rel=\"stylesheet\" />\n    <title>Smart Folder Sync</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-CJBbS3UZ.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DazccQ-d.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:06:45 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Smart Folder Sync",
+    "body_head": "2e3\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap\" rel=\"stylesheet\" />\n    <title>Smart Folder Sync</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-CJBbS3UZ.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DazccQ-d.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:06:45 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Smart Folder Sync",
+    "body_head": "2e3\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap\" rel=\"stylesheet\" />\n    <title>Smart Folder Sync</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-CJBbS3UZ.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DazccQ-d.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:06:45 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Smart Folder Sync",
+    "body_head": "2e3\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap\" rel=\"stylesheet\" />\n    <title>Smart Folder Sync</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-CJBbS3UZ.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DazccQ-d.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:06:46 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Smart Folder Sync",
+    "body_head": "2e3\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap\" rel=\"stylesheet\" />\n    <title>Smart Folder Sync</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-CJBbS3UZ.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DazccQ-d.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:06:46 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Smart Folder Sync",
+    "body_head": "2e3\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap\" rel=\"stylesheet\" />\n    <title>Smart Folder Sync</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-CJBbS3UZ.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DazccQ-d.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:06:47 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Smart Folder Sync",
+    "body_head": "2e3\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap\" rel=\"stylesheet\" />\n    <title>Smart Folder Sync</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-CJBbS3UZ.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DazccQ-d.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:06:47 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 200 OK",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html",
+    "title": "Smart Folder Sync",
+    "body_head": "2e3\r\n<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap\" rel=\"stylesheet\" />\n    <title>Smart Folder Sync</title>\n    <script type=\"module\" crossorigin src=\"/assets/index-CJBbS3UZ.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-DazccQ-d.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n\r\n0\r\n\r\n",
+    "headers": {
+     "content-type": "text/html",
+     "access-control-allow-origin": "*",
+     "access-control-allow-methods": "GET",
+     "date": "Tue, 15 Dec 2026 03:06:48 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    }
+   }
+  },
+  "7000": {
+   "generic /health": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:06:49 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   },
+   "generic /healthz": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:06:49 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   },
+   "generic /status": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:06:49 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   },
+   "generic /api/status": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:06:50 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   },
+   "generic /version": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:06:50 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   },
+   "generic /_ping": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:06:51 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   },
+   "generic /server-status": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:06:51 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   },
+   "generic /info": {
+    "status": "HTTP/1.1 404 NOT FOUND",
+    "server": "gunicorn",
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "text/html; charset=utf-8",
+    "title": "404 Not Found",
+    "body_head": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "headers": {
+     "server": "gunicorn",
+     "date": "Tue, 15 Dec 2026 03:06:52 GMT",
+     "connection": "close",
+     "content-type": "text/html; charset=utf-8",
+     "content-length": "207"
+    }
+   }
+  },
+  "7001": {
+   "weblogic /console/login/LoginForm.jsp": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"success\":false,\"message\":\"Route not found\",\"code\":\"NOT_FOUND\"}",
+    "headers": {
+     "content-security-policy": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests",
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "same-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "ratelimit-policy": "200;w=60",
+     "ratelimit-limit": "200",
+     "ratelimit-remaining": "199",
+     "ratelimit-reset": "60",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "64",
+     "etag": "W/\"40-G5Gon8H/lDVZTZz+qN/9d7Laxjo\"",
+     "date": "Tue, 15 Dec 2026 03:06:53 GMT",
+     "connection": "close"
+    }
+   },
+   "weblogic /console": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"success\":false,\"message\":\"Route not found\",\"code\":\"NOT_FOUND\"}",
+    "headers": {
+     "content-security-policy": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests",
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "same-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "ratelimit-policy": "200;w=60",
+     "ratelimit-limit": "200",
+     "ratelimit-remaining": "198",
+     "ratelimit-reset": "60",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "64",
+     "etag": "W/\"40-G5Gon8H/lDVZTZz+qN/9d7Laxjo\"",
+     "date": "Tue, 15 Dec 2026 03:06:53 GMT",
+     "connection": "close"
+    }
+   },
+   "weblogic /wls-wsat/CoordinatorPortType": {
+    "status": "HTTP/1.1 404 Not Found",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": "application/json; charset=utf-8",
+    "title": "",
+    "body_head": "{\"success\":false,\"message\":\"Route not found\",\"code\":\"NOT_FOUND\"}",
+    "headers": {
+     "content-security-policy": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests",
+     "cross-origin-opener-policy": "same-origin",
+     "cross-origin-resource-policy": "same-origin",
+     "origin-agent-cluster": "?1",
+     "referrer-policy": "no-referrer",
+     "strict-transport-security": "max-age=31536000; includeSubDomains",
+     "x-content-type-options": "nosniff",
+     "x-dns-prefetch-control": "off",
+     "x-download-options": "noopen",
+     "x-frame-options": "SAMEORIGIN",
+     "x-permitted-cross-domain-policies": "none",
+     "x-xss-protection": "0",
+     "vary": "Origin",
+     "access-control-allow-credentials": "true",
+     "ratelimit-policy": "200;w=60",
+     "ratelimit-limit": "200",
+     "ratelimit-remaining": "197",
+     "ratelimit-reset": "60",
+     "content-type": "application/json; charset=utf-8",
+     "content-length": "64",
+     "etag": "W/\"40-G5Gon8H/lDVZTZz+qN/9d7Laxjo\"",
+     "date": "Tue, 15 Dec 2026 03:06:53 GMT",
+     "connection": "close"
+    }
+   }
   }
  },
  "checkhost": {
@@ -4571,6 +6187,16 @@
   "sink:d5011:<HTTPError 429: 'Too many requests'>",
   "sink:d5111:<HTTPError 429: 'Too many requests'>",
   "sink:d5333:<HTTPError 429: 'Too many requests'>",
-  "sink:d5555:<HTTPError 429: 'Too many requests'>"
+  "sink:d5555:<HTTPError 429: 'Too many requests'>",
+  "sink:d6006:<HTTPError 429: 'Too many requests'>",
+  "sink:d6010:<HTTPError 429: 'Too many requests'>",
+  "sink:d6011:<HTTPError 429: 'Too many requests'>",
+  "sink:d6018:<HTTPError 429: 'Too many requests'>",
+  "sink:d6019:<HTTPError 429: 'Too many requests'>",
+  "sink:d6021:<HTTPError 429: 'Too many requests'>",
+  "sink:d6022:<HTTPError 429: 'Too many requests'>",
+  "sink:d6023:<HTTPError 429: 'Too many requests'>",
+  "sink:d6024:<HTTPError 429: 'Too many requests'>",
+  "sink:d7000:<HTTPError 429: 'Too many requests'>"
  ]
 }
