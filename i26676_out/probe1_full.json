@@ -7,7 +7,11 @@
  "errors": [],
  "shell": {
   "initial": "root@Infyu-Production:/run/nginx-ui# ",
-  "setup": "stty -echo; PS1='PROMPT> '\r\nPROMPT> "
+  "setup": "stty -echo; PS1='PROMPT> '\r\nPROMPT> ",
+  "verify": "uid=0(root) gid=0(root) groups=0(root)\nInfyu-Production\nTue Dec 15 09:57:01 UTC 2026\nVERIFY_OK\n",
+  "upload": "PROMPT> 4602 /tmp/i26676/enum.sh\n",
+  "run": "PROMPT> ENUM_RC=0\n193252 /tmp/i26676/bundle.b64\n193252 /tmp/i26676/bundle.b64\n338189 total\n### DONE\n",
+  "size": "PROMPT> 193252 /tmp/i26676/bundle.b64\n"
  },
  "login": {
   "pubkey_status": "HTTP/1.1 200 OK",
