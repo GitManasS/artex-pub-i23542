@@ -1,0 +1,12 @@
+name: pub-test
+on:
+  workflow_dispatch:
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - name: hi
+        run: |
+          echo HELLO_PUBLIC_RUNNER
+          date -u
+          curl -s -m 10 https://api.ipify.org; echo
