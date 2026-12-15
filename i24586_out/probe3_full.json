@@ -4,7 +4,34 @@
  "target": "4.240.92.88",
  "checked_at": "2026-12-15T04:38:29.321262Z",
  "sink": "c4e5d633-13ef-43d3-bb07-9f3e15b6aefb",
- "files": {},
+ "files": {
+  "/home/azureuser/Alcohol-Client-WebApp/Alcohol_Client_APP_Frontend/.env": {
+   "status": "HTTP/1.1 200 OK",
+   "length": 41,
+   "err": null,
+   "body": "REACT_APP_BASE_URL=\nNODE_ENV=production\n\n"
+  },
+  "/home/azureuser/MBRT_WEBAPP/MBRT_WEBAPP_BACKEND/.env": {
+   "status": "HTTP/1.1 200 OK",
+   "length": 106,
+   "err": null,
+   "body": "PORT=6005\nMONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/infyu_mbrtapp?authSource=admin\n",
+   "secret_hits": [
+    "MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/infyu_mbrtapp?authSource=admin"
+   ]
+  },
+  "/home/azureuser/promptgpt/promptgpt_backend/.env": {
+   "status": "HTTP/1.1 200 OK",
+   "length": 1039,
+   "err": null,
+   "body": "PORT=6018\nAZURE_OPENAI_API_KEY=G87LaqXQNgabgiivarTGVJMD3laBbfs1nAXBhC5VN27eiNgQFEF7JQQJ99BIAC77bzfXJ3w3AAABACOGdW7E\nAZURE_OPENAI_BASE_URL=https://infyulabsllm.openai.azure.com/openai/v1/\nAZURE_OPENAI_MODEL=gpt-4.1\nMAX_TOKENS=150\nMAX_HISTORY_MESSAGES=8\n\n\nRAG_ENABLED=true\nRAG_TOP_K=4\nRAG_MAX_CONTEXT_CHARS=6000\nRAG_CHUNK_SIZE=900\nRAG_CHUNK_OVERLAP=120\n\n\nMONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/?authSource=admin\nMONGODB_DB_NAME=promptgpt\n#MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/promptgpt?authSource=admin\nMONGODB_KNOWLEDGE_COLLECTION=knowledge_chunks\n\n# Azure: embedding *deployment* name (often not the same as the public model name)\nAZURE_EMBEDDING_DEPLOYMENT=text-embedding-3-small\n# RAG /ask tuning\nRAG_MONGO_TOP_K=5\nRAG_MONGO_MIN_SIMILARITY=0.22\nRAG_MONGO_MAX_DOCS_SCAN=20000\nRAG_MONGO_CURSOR_BATCH=500\nRAG_ASK_MAX_TOKENS=512\nRAG_INGEST_EMBED_BATCH=16\n\n# Example pricing controls (USD per 1K tokens). Update to your actual pricing.\nPROMPT_COST_PER_1K=0.01\nCOMPLETION_COST_PER_1K=0.03\n",
+   "secret_hits": [
+    "AZURE_OPENAI_API_KEY=G87LaqXQNgabgiivarTGVJMD3laBbfs1nAXBhC5VN27eiNgQFEF7JQQJ99BIAC77bzfXJ3w3AAABACOGdW7E",
+    "MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/?authSource=admin",
+    "MONGODB_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/promptgpt?authSource=admin"
+   ]
+  }
+ },
  "app_env_reads": {
   "/home/azureuser/Agriinnovation/potato-mandi-backend/.env": {
    "app": "AgriBackend",
@@ -236,6 +263,294 @@
   },
   "/home/azureuser/s3-upload-portal/.env.staging": {
    "app": "s3-upload-portal",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/s3-upload-portal/.env.local": {
+   "app": "s3-upload-portal",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/s3-upload-portal/.env.development": {
+   "app": "s3-upload-portal",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Alcohol-Test-UV-New/.env": {
+   "app": "AlcoholTestAPI",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Alcohol-Test-UV-New/.env.production": {
+   "app": "AlcoholTestAPI",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Alcohol-Test-UV-New/.env.staging": {
+   "app": "AlcoholTestAPI",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Alcohol-Test-UV-New/.env.local": {
+   "app": "AlcoholTestAPI",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Alcohol-Test-UV-New/.env.development": {
+   "app": "AlcoholTestAPI",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Alcohol-Test/.env": {
+   "app": "AlcoholTest",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Alcohol-Test/.env.production": {
+   "app": "AlcoholTest",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Alcohol-Test/.env.staging": {
+   "app": "AlcoholTest",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Alcohol-Test/.env.local": {
+   "app": "AlcoholTest",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Alcohol-Test/.env.development": {
+   "app": "AlcoholTest",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/.env": {
+   "app": "cattle-trait-backend",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/.env.production": {
+   "app": "cattle-trait-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/.env.staging": {
+   "app": "cattle-trait-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/.env.local": {
+   "app": "cattle-trait-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/.env.development": {
+   "app": "cattle-trait-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/CattleTraitFrontendApp/dist/.env": {
+   "app": "cattle-trait-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/CattleTraitFrontendApp/dist/.env.production": {
+   "app": "cattle-trait-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/CattleTraitFrontendApp/dist/.env.staging": {
+   "app": "cattle-trait-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/CattleTraitFrontendApp/dist/.env.local": {
+   "app": "cattle-trait-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/CattleTraitFrontendApp/dist/.env.development": {
+   "app": "cattle-trait-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/webapp_scc/webapp_scc/.env": {
+   "app": "webapp-scc",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/webapp_scc/webapp_scc/.env.production": {
+   "app": "webapp-scc",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/webapp_scc/webapp_scc/.env.staging": {
+   "app": "webapp-scc",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/webapp_scc/webapp_scc/.env.local": {
+   "app": "webapp-scc",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/webapp_scc/webapp_scc/.env.development": {
+   "app": "webapp-scc",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/webapp_onnx/webapp_onnx/.env": {
+   "app": "webapp-onnx",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/webapp_onnx/webapp_onnx/.env.production": {
+   "app": "webapp-onnx",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/webapp_onnx/webapp_onnx/.env.staging": {
+   "app": "webapp-onnx",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/webapp_onnx/webapp_onnx/.env.local": {
+   "app": "webapp-onnx",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/webapp_onnx/webapp_onnx/.env.development": {
+   "app": "webapp-onnx",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/Alcohol-Client-WebApp/Alcohol_Client_APP_Backend/.env": {
+   "app": "Alcohol_Client_APP_Backend",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/Alcohol-Client-WebApp/Alcohol_Client_APP_Backend/.env.production": {
+   "app": "Alcohol_Client_APP_Backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Alcohol-Client-WebApp/Alcohol_Client_APP_Backend/.env.staging": {
+   "app": "Alcohol_Client_APP_Backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Alcohol-Client-WebApp/Alcohol_Client_APP_Backend/.env.local": {
+   "app": "Alcohol_Client_APP_Backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Alcohol-Client-WebApp/Alcohol_Client_APP_Backend/.env.development": {
+   "app": "Alcohol_Client_APP_Backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Alcohol-Client-WebApp/Alcohol_Client_APP_Frontend/.env": {
+   "app": "Alcohol_Client_APP_Frontend",
+   "status": "HTTP/1.1 200 OK"
+  },
+  "/home/azureuser/Alcohol-Client-WebApp/Alcohol_Client_APP_Frontend/.env.production": {
+   "app": "Alcohol_Client_APP_Frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Alcohol-Client-WebApp/Alcohol_Client_APP_Frontend/.env.staging": {
+   "app": "Alcohol_Client_APP_Frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Alcohol-Client-WebApp/Alcohol_Client_APP_Frontend/.env.local": {
+   "app": "Alcohol_Client_APP_Frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Alcohol-Client-WebApp/Alcohol_Client_APP_Frontend/.env.development": {
+   "app": "Alcohol_Client_APP_Frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/TPC_Client_WebApp/TPC-CLIENT-WEBAPP_FRONTEND/dist/.env": {
+   "app": "tpc_clientwebapp_frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/TPC_Client_WebApp/TPC-CLIENT-WEBAPP_FRONTEND/dist/.env.production": {
+   "app": "tpc_clientwebapp_frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/TPC_Client_WebApp/TPC-CLIENT-WEBAPP_FRONTEND/dist/.env.staging": {
+   "app": "tpc_clientwebapp_frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/TPC_Client_WebApp/TPC-CLIENT-WEBAPP_FRONTEND/dist/.env.local": {
+   "app": "tpc_clientwebapp_frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/TPC_Client_WebApp/TPC-CLIENT-WEBAPP_FRONTEND/dist/.env.development": {
+   "app": "tpc_clientwebapp_frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/MBRT_WEBAPP/MBRT_WEBAPP_BACKEND/.env": {
+   "app": "mbrt-backend",
+   "status": "HTTP/1.1 200 OK"
+  },
+  "/home/azureuser/MBRT_WEBAPP/MBRT_WEBAPP_BACKEND/.env.production": {
+   "app": "mbrt-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/MBRT_WEBAPP/MBRT_WEBAPP_BACKEND/.env.staging": {
+   "app": "mbrt-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/MBRT_WEBAPP/MBRT_WEBAPP_BACKEND/.env.local": {
+   "app": "mbrt-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/MBRT_WEBAPP/MBRT_WEBAPP_BACKEND/.env.development": {
+   "app": "mbrt-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/MBRT_WEBAPP/MBRT_WEBAPP_FRONTEND/dist/.env": {
+   "app": "mbrt-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/MBRT_WEBAPP/MBRT_WEBAPP_FRONTEND/dist/.env.production": {
+   "app": "mbrt-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/MBRT_WEBAPP/MBRT_WEBAPP_FRONTEND/dist/.env.staging": {
+   "app": "mbrt-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/MBRT_WEBAPP/MBRT_WEBAPP_FRONTEND/dist/.env.local": {
+   "app": "mbrt-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/MBRT_WEBAPP/MBRT_WEBAPP_FRONTEND/dist/.env.development": {
+   "app": "mbrt-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/hrms-v2/backend/.env": {
+   "app": "hrms-v2-backend",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/hrms-v2/backend/.env.production": {
+   "app": "hrms-v2-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/hrms-v2/backend/.env.staging": {
+   "app": "hrms-v2-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/hrms-v2/backend/.env.local": {
+   "app": "hrms-v2-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/hrms-v2/backend/.env.development": {
+   "app": "hrms-v2-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/MongoBackup/InfyU_DB_Backup/.env": {
+   "app": "mongo-backup",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/MongoBackup/InfyU_DB_Backup/.env.production": {
+   "app": "mongo-backup",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/MongoBackup/InfyU_DB_Backup/.env.staging": {
+   "app": "mongo-backup",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/MongoBackup/InfyU_DB_Backup/.env.local": {
+   "app": "mongo-backup",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/MongoBackup/InfyU_DB_Backup/.env.development": {
+   "app": "mongo-backup",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/promptgpt/promptgpt_backend/.env": {
+   "app": "promptgpt-backend",
+   "status": "HTTP/1.1 200 OK"
+  },
+  "/home/azureuser/promptgpt/promptgpt_backend/.env.production": {
+   "app": "promptgpt-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/promptgpt/promptgpt_backend/.env.staging": {
+   "app": "promptgpt-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/promptgpt/promptgpt_backend/.env.local": {
+   "app": "promptgpt-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/promptgpt/promptgpt_backend/.env.development": {
+   "app": "promptgpt-backend",
    "status": "HTTP/1.1 404 Not Found"
   }
  },
