@@ -1,0 +1,78 @@
+### DATE
+Tue Dec 15 10:08:28 UTC 2026
+### DV STAGING STATE
+/data-visualiser-backend-container-staging state={"Status":"running","Running":true,"Paused":false,"Restarting":false,"OOMKilled":false,"Dead":false,"Pid":915705,"ExitCode":0,"Error":"","StartedAt":"2026-12-14T16:42:47.624783395Z","FinishedAt":"2026-12-14T16:42:47.444825559Z"} networks={"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"MacAddress":"e6:57:5f:ed:5d:38","DriverOpts":null,"GwPriority":0,"NetworkID":"f72d541d1aeccf439ca56ca11504af5fd92b8d48140df0c7c0d7793a57b8bca6","EndpointID":"73288d538d95ec143a488c2096a9f26ae4a669f09b6964d34c766a5a18cf1160","Gateway":"172.17.0.1","IPAddress":"172.17.0.3","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":null}} ports={"8084/tcp":[{"HostIp":"0.0.0.0","HostPort":"8084"},{"HostIp":"::","HostPort":"8084"}],"8085/tcp":null}
+### DV STAGING EXEC
+PID1=npm exec nodemon --legacy-watch server.js
+---
+  sl  local_address rem_address   st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode                                                     
+  sl  local_address                         remote_address                        st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode
+---
+### DV STAGING NSENTER
+State Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+nsenter_rc=0
+### DV STAGING CURLS
+--- http://172.17.0.3:8084/
+curl: (7) Failed to connect to 172.17.0.3 port 8084 after 0 ms: Couldn't connect to server
+
+--- http://172.17.0.3:8085/
+curl: (7) Failed to connect to 172.17.0.3 port 8085 after 0 ms: Couldn't connect to server
+
+--- http://127.0.0.1:8084/
+curl: (56) Recv failure: Connection reset by peer
+
+--- https://127.0.0.1:8084/
+curl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to 127.0.0.1:8084 
+
+--- http://127.0.0.1:8084/api/testing-data/
+curl: (56) Recv failure: Connection reset by peer
+
+--- http://127.0.0.1:8084/
+curl: (56) Recv failure: Connection reset by peer
+
+### DV STAGING HOST HEADER
+curl: (56) Recv failure: Connection reset by peer
+### DV STAGING ENV
+NODE_ENV=staging
+PORT=8085
+### AIRFLOW 8793 PROBES
+/ rc=0 bytes=22
+/docs rc=0 bytes=1006
+/redoc rc=0 bytes=888
+/openapi.json rc=0 bytes=75
+/health rc=0 bytes=22
+/api/v1/health rc=0 bytes=22
+/trigger_logs rc=0 bytes=22
+/trigger_logs/ rc=0 bytes=22
+/serve-logs rc=0 bytes=22
+/logs rc=0 bytes=22
+/api/v2/version rc=0 bytes=22
+/api/v2/monitor/health rc=0 bytes=22
+### AIRFLOW 8080 INTERNAL API
+--- /api/v2/version
+HTTP/1.1 200 OK
+date: Tue, 15 Dec 2026 10:08:28 GMT
+server: uvicorn
+content-length: 88
+content-type: application/json
+vary: Accept-Encoding
+
+{"version":"3.2.2","git_version":".dev0+cde4885818be51a6cdcfdf9275e100bf070025de.dirty"}--- /api/v2/monitor/health
+HTTP/1.1 200 OK
+date: Tue, 15 Dec 2026 10:08:28 GMT
+server: uvicorn
+content-length: 340
+content-type: application/json
+vary: Accept-Encoding
+
+{"metadatabase":{"status":"healthy"},"scheduler":{"status":"healthy","latest_scheduler_heartbeat":"2026-12-15T10:08:23.387092+00:00"},"triggerer":{"status":"unhealthy","latest_triggerer_heartbeat":"2026-10-04T07:32:38.967142+00:00"},"dag_processor":{"status":"unhealthy","latest_dag_processor_heartbeat":"2026-10-04T07:32:38.791161+00:00"}}--- /api/v2/dags?limit=5
+HTTP/1.1 401 Unauthorized
+date: Tue, 15 Dec 2026 10:08:29 GMT
+server: uvicorn
+content-length: 30
+content-type: application/json
+vary: Accept-Encoding
+
+{"detail":"Not authenticated"}### AIRFLOW ENV
+AIRFLOW__CORE__LOAD_EXAMPLES=false
+### BUNDLE
