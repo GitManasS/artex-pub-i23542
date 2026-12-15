@@ -1,0 +1,69 @@
+PROMPT> ### /home/azureuser/RustDesk/rustdesk-server
+### /home/azureuser/community-frontend
+### /home/azureuser/Alcohol-Test
+### /home/azureuser/community-backend
+### /home/azureuser/Airflow-Dags
+### /home/azureuser/auto-update-app/backend
+### /home/azureuser/auto-update-app/frontend
+### /home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-dekstop-agent
+### /home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Frontend
+### /home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend
+### /home/azureuser/CattleTraitFrontendApp
+### /home/azureuser/s3-upload-portal
+### /home/azureuser/milk-atm/backend
+### /home/azureuser/milk-atm/frontend
+### /home/azureuser/Alcohol-Client-WebApp/Alcohol_Client_APP_Frontend
+### /home/azureuser/Alcohol-Client-WebApp/Alcohol_Client_APP_Backend
+### /home/azureuser/FourIR-zero_crossing
+### /home/azureuser/cattle-trait-client/Cow-traits-client-frontend
+### /home/azureuser/cattle-trait-client/Cow-traits-client-backend
+ # Azure Blob (future)
+ AZURE_STORAGE_CONNECTION_STRING=
+ # Azure Blob (future)
+ AZURE_STORAGE_CONNECTION_STRING=
+ AZURE_STORAGE_CONTAINER=cattle-images
++# Azure Blob (future)
++AZURE_STORAGE_CONNECTION_STRING=
++AZURE_STORAGE_CONTAINER=cattle-images
+### /home/azureuser/Infyulabs-Website-New/Infyulabs-Website-New
+### /home/azureuser/hrms-v2/backend
+@@ -85,6 +85,15 @@ AZURE_OPENAI_DEPLOYMENT_BALANCED=
+ AZURE_OPENAI_ENDPOINT=                                  # https://<resource>.openai.azure.com
+ AZURE_OPENAI_API_VERSION=2024-10-21
++# OPENAI_API_KEY=sk-...
++# OPENAI_EMBEDDING_MODEL=text-embedding-3-small
++# AZURE_OPENAI_EMBEDDING_DEPLOYMENT=text-embedding-3-small
+ # Google, Azure AD, and Okta OAuth2 clients. Leave blank to disable SSO.
+ AZURE_TENANT_ID=
+### /home/azureuser/hrms-v2/frontend
+    REACT_APP_MAPS_CO_API_KEY (attendance geocoding) — both are used in src but were
+    Co-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>
++REACT_APP_MAPS_CO_API_KEY=
++# SECURITY: never put the Azure OpenAI / Anthropic / any LLM or DB key here.
+    Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+### /home/azureuser/ML_Moisture/ML_MoistureMeter
+### /home/azureuser/HRMS-PORTAL-Frontened
+### /home/azureuser/combined-client-webapp/backend
+### /home/azureuser/combined-client-webapp/frontend
+### /home/azureuser/TPC_Client_WebApp/TPC-CLIENT-WEBAPP_BACKEND
+### /home/azureuser/TPC_Client_WebApp/TPC-CLIENT-WEBAPP_FRONTEND
+### /home/azureuser/FTIR-Magnitude
+### /home/azureuser/MongoBackup/InfyU_DB_Backup
+### /home/azureuser/INFYU_HRMS/HRMS-PORTAL-Frontened
+### /home/azureuser/INFYU_HRMS/HRMS-PORTAL-Backend
+### /home/azureuser/.nvm
+### /home/azureuser/Alcohol-Test-UV-New
+### /home/azureuser/hrms-backend-staging
+    Adds three AI features gated behind ANTHROPIC_API_KEY. App works fully
+    - Default model: Claude Haiku 4.5 (cheapest capable)
+    - services/ai.js — Anthropic Messages API wrapper with caching, caps, logging
+    - .env.example: document ANTHROPIC_API_KEY, AI_MODEL_CHEAP, AI_MODEL_BALANCED,
+    Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
++# Anthropic API key for chatbot, OCR receipt scanning, letter drafter.
++# Get one at: https://console.anthropic.com
++# Cost posture: defaults to Claude Haiku (cheapest capable model). Per-user daily
+### /home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp
+### /home/azureuser/Grain_model_13_08_psom
+### /home/azureuser/grain-client-webapp-v2/backend
+### /home/azureuser/grain-client-webapp-v2/frontend
+### /home/azureuser/potato-dry-matter/potato-dry-matter
