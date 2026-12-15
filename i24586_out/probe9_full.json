@@ -1,0 +1,29 @@
+{
+ "intent": "i24586",
+ "phase": "probe9",
+ "target": "4.240.92.88",
+ "checked_at": "2026-12-15T05:03:42.123780Z",
+ "sink": "a4872acd-fd56-40dc-be26-038cb9cbc103",
+ "errors": [],
+ "shell": {
+  "initial": "root@Infyu-Production:/run/nginx-ui# ",
+  "setup": "stty -echo; PS1='PROMPT> '\r\nPROMPT> "
+ },
+ "reads": {},
+ "logins": [
+  {
+   "status": "HTTP/1.1 200 OK",
+   "body": "{\"message\":\"ok\",\"code\":200,\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk3NDIzLCJuYmYiOjE3OTczMTEwMjMsIml"
+  }
+ ],
+ "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk3NDIzLCJuYmYiOjE3OTczMTEwMjMsImlhdCI6MTc5NzMxMTAyMywianRpIjoiMSJ9.7RbPVYtngF7j2J-6Ro5hy5osa_sWQAzPTgxoxJHOAlk",
+ "settings_now": {
+  "terminal": {
+   "start_cmd": "bash"
+  },
+  "whitelist": [
+   "/"
+  ],
+  "stub": 51820
+ }
+}
