@@ -1,0 +1,282 @@
+/home/runner/work/artex-pub-i23542/artex-pub-i23542/i23984/i23984_probe3.py:7: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  'checked_at':datetime.datetime.utcnow().isoformat()+'Z','sink':SINK,
+{
+ "lfi_hits": [],
+ "raw_summary": {
+  "21118": [
+   {
+    "pl": "\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "PING\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "INFO\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "STATS\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "{\"type\":\"ping\"}\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "GET /_ping HTTP/1.0\r\n\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "SSH-2.0-artex_probe\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "\u0000\u0000\u0000\u0000",
+    "len": 0,
+    "text": ""
+   }
+  ],
+  "21119": [
+   {
+    "pl": "\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "PING\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "INFO\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "STATS\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "{\"type\":\"ping\"}\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "GET /_ping HTTP/1.0\r\n\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "SSH-2.0-artex_probe\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "\u0000\u0000\u0000\u0000",
+    "len": 0,
+    "text": ""
+   }
+  ],
+  "21116": [
+   {
+    "pl": "\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "PING\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "INFO\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "STATS\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "{\"type\":\"ping\"}\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "GET /_ping HTTP/1.0\r\n\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "SSH-2.0-artex_probe\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "\u0000\u0000\u0000\u0000",
+    "len": 0,
+    "text": ""
+   }
+  ],
+  "21115": [
+   {
+    "pl": "\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "PING\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "INFO\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "STATS\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "{\"type\":\"ping\"}\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "GET /_ping HTTP/1.0\r\n\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "SSH-2.0-artex_probe\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "\u0000\u0000\u0000\u0000",
+    "len": 0,
+    "text": ""
+   }
+  ],
+  "21117": [
+   {
+    "pl": "\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "PING\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "INFO\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "STATS\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "{\"type\":\"ping\"}\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "GET /_ping HTTP/1.0\r\n\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "SSH-2.0-artex_probe\r\n",
+    "len": 0,
+    "text": ""
+   },
+   {
+    "pl": "\u0000\u0000\u0000\u0000",
+    "len": 0,
+    "text": ""
+   }
+  ]
+ },
+ "nginx": {
+  "public_key": "-----BEGIN RSA PUBLIC KEY-----\nMIIBCgKCAQEAtmjfynh/0NY4V8pG2pAndl34+uE1+t+TqJywd6MvqXgADyXM5Swy\n3NaIRFyPyVnIJPFeKLfd63AVxPGcX8MZONqZu9FiHh45zDnWRjBbEqDuc0qFUn5g\nx0AGbh46wr400jt1FVmhgxInvQbAEbfgFk9D/PdH3Qj3m2lndRU8bRSQtDOk/b6H\nhlUu9ZYkcM5lJlz3/54Q0RIWNoSxAlIQzKgOFW0C97Bryo0odlBWkA/uBDcO1jCc\nHvDEp3qbmbBGbbUQ2KxYHktQvOALBDQI+EG+1Xzhr/Y6JtFEqE5E4PQXlBdeAxkE\nC5H2yfTMsj2zFDjQICw+n0j9cnNTU2PPBQIDAQAB\n-----END RSA PUBLIC KEY-----\n",
+  "attempts": [
+   {
+    "username": "infyu",
+    "password": "Infyu@123",
+    "resp": {
+     "status": "HTTP/1.1 406 Not Acceptable",
+     "body": "{\"scope\":\"validate\",\"code\":406,\"message\":\"Requested with wrong parameters\",\"errors\":{\"name\":\"required\"}}",
+     "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "date": "Tue, 15 Dec 2026 03:18:58 GMT",
+      "content-length": "104",
+      "connection": "close"
+     }
+    }
+   },
+   {
+    "username": "admin",
+    "password": "Infyu@123",
+    "resp": {
+     "status": "HTTP/1.1 406 Not Acceptable",
+     "body": "{\"scope\":\"validate\",\"code\":406,\"message\":\"Requested with wrong parameters\",\"errors\":{\"name\":\"required\"}}",
+     "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "date": "Tue, 15 Dec 2026 03:18:58 GMT",
+      "content-length": "104",
+      "connection": "close"
+     }
+    }
+   },
+   {
+    "username": "admin",
+    "password": "admin",
+    "resp": {
+     "status": "HTTP/1.1 406 Not Acceptable",
+     "body": "{\"scope\":\"validate\",\"code\":406,\"message\":\"Requested with wrong parameters\",\"errors\":{\"name\":\"required\"}}",
+     "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "date": "Tue, 15 Dec 2026 03:18:59 GMT",
+      "content-length": "104",
+      "connection": "close"
+     }
+    }
+   },
+   {
+    "username": "infyu",
+    "password": "Infyuadmin@963",
+    "resp": {
+     "status": "HTTP/1.1 406 Not Acceptable",
+     "body": "{\"scope\":\"validate\",\"code\":406,\"message\":\"Requested with wrong parameters\",\"errors\":{\"name\":\"required\"}}",
+     "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "date": "Tue, 15 Dec 2026 03:18:59 GMT",
+      "content-length": "104",
+      "connection": "close"
+     }
+    }
+   }
+  ],
+  "public_key_resp": {
+   "status": "HTTP/1.1 200 OK",
+   "body": "{\"public_key\":\"-----BEGIN RSA PUBLIC KEY-----\\nMIIBCgKCAQEAtmjfynh/0NY4V8pG2pAndl34+uE1+t+TqJywd6MvqXgADyXM5Swy\\n3NaIRFyPyVnIJPFeKLfd63AVxPGcX8MZONqZu9FiHh45zDnWRjBbEqDuc0qFUn5g\\nx0AGbh46wr400jt1FVmhgxInvQbAEbfgFk9D/PdH3Qj3m2lndRU8bRSQtDOk/b6H\\nhlUu9ZYkcM5lJlz3/54Q0RIWNoSxAlIQzKgOFW0C97Bryo0odlBWkA/uBDcO1jCc\\nHvDEp3qbmbBGbbUQ2KxYHktQvOALBDQI+EG+1Xzhr/Y6JtFEqE5E4PQXlBdeAxkE\\nC5H2yfTMsj2zFDjQICw+n0j9cnNTU2PPBQIDAQAB\\n-----END RSA PUBLIC KEY-----\\n\"}"
+  }
+ }
+}
