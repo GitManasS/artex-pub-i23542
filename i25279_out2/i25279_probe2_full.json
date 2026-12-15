@@ -5,7 +5,83 @@
  "errors": [],
  "shell": {
   "initial": "root@Infyu-Production:/run/nginx-ui# ",
-  "setup": "stty -echo; PS1='PROMPT> '\r\nPROMPT> "
+  "setup": "stty -echo; PS1='PROMPT> '\r\nPROMPT> ",
+  "local_azure": "### az cli\naz: command not found\n\n### azure dirs\n### token caches\n### env\n",
+  "waagent_identity": "### waagent files\ntotal 148\ndrwx------ 13 root root 4096 Dec 14 05:52 .\ndrwxr-xr-x 52 root root 4096 Dec  7 10:43 ..\n-r--------  1 root root 1282 Jun 24  2025 45DA6559240F06F5116B63B826FD3D49FE756BBC.crt\n-r--------  1 root root 1860 Jun 24  2025 45DA6559240F06F5116B63B826FD3D49FE756BBC.prv\n-r--------  1 root root 1067 Dec 12 02:19 8D7DC7A13363BA83768E043A4C6B956395535B69.crt\n-r--------  1 root root 1282 Dec 12 02:19 A79FF9BB0DC1CFE532F671577C67909F0C37C8E7.crt\n-r--------  1 root root 1860 Dec 12 02:19 A79FF9BB0DC1CFE532F671577C67909F0C37C8E7.prv\n-r--------  1 root root 5086 Dec 12 02:19 Certificates.p7m\n-r--------  1 root root 4209 Dec 12 02:19 Certificates.pem\n-r--------  1 root root 5259 Dec 12 02:19 Certificates.xml\n-rw-r--r--  1 root root   33 Dec 12 02:19 GoalState.1.xml\ndrwxr-xr-x  4 root root 4096 Apr 28  2025 Microsoft.Azure.ActiveDirectory.AADSSHLoginForLinux-1.0.3019.1\ndrwxr-xr-x  5 root root 4096 Dec 11 11:26 Microsoft.CPlat.Core.RunCommandHandlerLinux-1.3.28\ndrwxr-xr-x  5 root root 4096 Dec 15 05:05 Microsoft.CPlat.Core.RunCommandLinux-1.0.12\ndrwxr-xr-x  6 root root 4096 Dec 14 05:52 Microsoft.OSTCExtensions.VMAccessForLinux-1.5.25\n-rw-r--r--  1 root root   12 Dec 11 11:19 Protocol\n-rw-r--r--  1 root root  921 Dec 12 02:19 SharedConfig.xml\n-r--------  1 root root 1127 Dec 12 02:19 TransportCert.pem\n-r--------  1 root root 1704 Dec 12 02:19 TransportPrivate.pem\ndrwxr-xr-x  3 root root 4096 Dec 12 02:19 WALinuxAgent-2.16.0.2\n-rw-r--r--  1 root root   13 Dec 11 11:19 WireServerEndpoint\ndrwx------  2 root root 4096 Dec 15 05:40 events\n-rw-r--r--  1 root root   44 Dec 15 05:05 fast_track.json\ndrwxr-xr-x  3 root root 4096 Dec 15 05:05 history\n-rw-r--r--  1 root root   66 Apr 28  2025 initial_goal_state\ndrwxr-xr-x  3 root root 4096 Apr 28  2025 logcollector\n-rw-------  1 root root 2113 Dec 12 02:19 microsoft_root_certificate.pem\n-r--------  1 root root 1438 May 23  2025 ovf-env.xml\n-rw-r--r--  1 root root    2 Apr 28  2025 partition\n### identity refs\n### extension refs\n",
+  "config_refs": "PROMPT> ### config refs\n/home/azureuser/hrms-v2/frontend/node_modules/.cache/babel-loader/2f72a36bfa5d6ff8640159d235ff7388f34ca0fea99e085b639f56527d26c2ff.json\n/home/azureuser/hrms-v2/frontend/node_modules/.cache/babel-loader/4dc69e1e07d49007a7e795e7c6b414117900b86078f34494a10ca15cfc76f435.json\n/home/azureuser/hrms-v2/frontend/node_modules/.cache/babel-loader/f26f5c5af2b0a58716e3a6966e8e44d8cd5bd7a5c4fa2e7974b455f13adb0f6c.json\n/home/azureuser/promptgpt/promptgpt_backend/.env\n",
+  "mi_token_graph": "PROMPT> > {\"access_token\":\"eyJ0eXAiOiJKV1QiLCJub25jZSI6ImtPQ0VKZU4tLVl4SHdpaDYyLUpEb3hTcjRPcFloNlNVcHRVN0h5eERpS0UiLCJhbGciOiJSUzI1NiIsIng1dCI6InhIOURKSDNOMDg2QWdzOEpMNklRemVRaDFwOCIsImtpZCI6InhIOURKSDNOMDg2QWdzOEpMNklRemVRaDFwOCJ9.eyJhdWQiOiJodHRwczovL2dyYXBoLm1pY3Jvc29mdC5jb20vIiwiaXNzIjoiaHR0cHM6Ly9zdHMud2luZG93cy5uZXQvNGI5ZGE0ODYtNzI2Yy00MzA4LTgyOGQtZWU4MDY2NDUyOGJhLyIsImlhdCI6MTc5NzMxMjk5NCwibmJmIjoxNzk3MzEyOTk0LCJleHAiOjE3OTczOTk2OTQsImFjcnMiOlsicGZkciJdLCJhaW8iOiJBVFFBeS84ZUFBQUF6UDI2UXZTRVNNam53aUhNSllCY3VpSkU4dTBENjdta3RyZlFJU3hGNFVQbkw3UDlYTHRtOWhiTm1UZmxzeXVTIiwiYXBwX2Rpc3BsYXluYW1lIjoiSW5meXUtUHJvZHVjdGlvbiIsImFwcGlkIjoiMjc5OTdhNDUtNDBjNy00NjQ1LWJjNTUtMzQwMGMzZTZhYzQ1IiwiYXBwaWRhY3IiOiIyIiwiaWRwIjoiaHR0cHM6Ly9zdHMud2luZG93cy5uZXQvNGI5ZGE0ODYtNzI2Yy00MzA4LTgyOGQtZWU4MDY2NDUyOGJhLyIsImlkdHlwIjoiYXBwIiwib2lkIjoiYjAwYTQzYjctNWIyZi00YTRmLTg4NzgtZjAwYmI3MjlkMWEzIiwicmgiOiIxLkFGWUFocVNkUzJ4eUNFT0NqZTZBWmtVb3VnTUFBQUFBQUFBQXdBQUFBQUFBQUFBQUFBQldBQS4iLCJzdWIiOiJiMDBhNDNiNy01YjJmLTRhNGYtODg3OC1mMDBiYjcyOWQxYTMiLCJ0ZW5hbnRfcmVnaW9uX3Njb3BlIjoiQVMiLCJ0aWQiOiI0YjlkYTQ4Ni03MjZjLTQzMDgtODI4ZC1lZTgwNjY0NTI4YmEiLCJ1dGkiOiJVeXZ1YXZUTHVVNnE0QWZmemJBYUFBIiwidmVyIjoiMS4wIiwid2lkcyI6WyIwOTk3YTFkMC0wZDFkLTRhY2ItYjQwOC1kNWNhNzMxMjFlOTAiXSwieG1zX2FjdF9mY3QiOiIzIDkiLCJ4bXNfYXVkX2d1aWQiOiIwMDAwMDAwMy0wMDAwLTAwMDAtYzAwMC0wMDAwMDAwMDAwMDAiLCJ4bXNfZnRkIjoiRUNienNPd2k5Z1lUTC1BaXBmZ3k5dmlIQUVtSEtHWHE4MFo1akc4NXNOOEJhVzVrYVdGalpXNTBjbUZzTFdSemJYTSIsInhtc19pZHJlbCI6IjcgMjIiLCJ4bXNfcGZ0ZXhwIjoxNzk3NDg2MDk0LCJ4bXNfcmQiOiIwLjQyTGxZQkppREJNUzRlQVVFcWhjOXE3NG0td2FwMTBQdVl0NDlfSEpDb2x3Y0FnSk1ETkF3QUVvTFNUQ3dTMGt3SkkxNTVtYXViYkpKNk9sMzltUDd4RUVBQSIsInhtc19zdWJfZmN0IjoiMyA5IiwieG1zX3RjZHQiOjE2ODI5NjE5NzIsInhtc190bnRfZmN0IjoiMyA0In0.Dti9iEFKrxurM64wi6H668b9fZHE2GiKKHf-zP3QrWbUr5TWwJR9xEDuFMK7NWpXazX3NIV-1WhfaX5N-CDHM5T6_YE4Ta4ahac1zRDSqhpb02gA8Lu9kHFK7dI807HgvdOtBHC45NRir5L7IPRiw-HFeHaLIIQ1zAjOLypC8RKXMTFTZ3Pj_yLCawHaD_eWL5C6Kid6D8pwrtnZJVGW1Ojb67VRGyB3qPaJySmZmgsZko33wglnviz3uZNoqepvy3E7LrT9i1KUTkkHYveOqBp9bE7nDpQZbnX2l19gVelQ4sI1Rimyi0-kzUJCXL0vAcJ4cV70Cu0WVs70W9jNww\",\"client_id\":\"27997a45-40c7-4645-bc55-3400c3e6ac45\",\"expires_in\":\"86400\",\"expires_on\":\"1797399694\",\"ext_expires_in\":\"86399\",\"not_before\":\"1797312994\",\"resource\":\"https://graph.microsoft.com/\",\"token_type\":\"Bearer\"}\n__CURL_HTTP=200__",
+  "mi_token_cognitive": "PROMPT> > {\"access_token\":\"eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsIng1dCI6InhIOURKSDNOMDg2QWdzOEpMNklRemVRaDFwOCIsImtpZCI6InhIOURKSDNOMDg2QWdzOEpMNklRemVRaDFwOCJ9.eyJhdWQiOiJodHRwczovL2NvZ25pdGl2ZXNlcnZpY2VzLmF6dXJlLmNvbS8iLCJpc3MiOiJodHRwczovL3N0cy53aW5kb3dzLm5ldC80YjlkYTQ4Ni03MjZjLTQzMDgtODI4ZC1lZTgwNjY0NTI4YmEvIiwiaWF0IjoxNzk3MzEyOTk1LCJuYmYiOjE3OTczMTI5OTUsImV4cCI6MTc5NzM5OTY5NSwiYWlvIjoiQVRRQXkvOGVBQUFBelAyNlF2U0VTTWpud2lITUpZQmN1alJ1NWpad1VIcTN3c1J4cDZxejNFTFh5RzEwYVo2Z1dna0FzTVhlVEd0ZyIsImFwcGlkIjoiMjc5OTdhNDUtNDBjNy00NjQ1LWJjNTUtMzQwMGMzZTZhYzQ1IiwiYXBwaWRhY3IiOiIyIiwiaWRwIjoiaHR0cHM6Ly9zdHMud2luZG93cy5uZXQvNGI5ZGE0ODYtNzI2Yy00MzA4LTgyOGQtZWU4MDY2NDUyOGJhLyIsImlkdHlwIjoiYXBwIiwib2lkIjoiYjAwYTQzYjctNWIyZi00YTRmLTg4NzgtZjAwYmI3MjlkMWEzIiwicmgiOiIxLkFWWUFocVNkUzJ4eUNFT0NqZTZBWmtVb3VwQWlNWDNJS0R4SG9PMk9VM1NiYlcwQUFBQldBQS4iLCJzdWIiOiJiMDBhNDNiNy01YjJmLTRhNGYtODg3OC1mMDBiYjcyOWQxYTMiLCJ0aWQiOiI0YjlkYTQ4Ni03MjZjLTQzMDgtODI4ZC1lZTgwNjY0NTI4YmEiLCJ1dGkiOiJDUTkycGlTelVFLTRLQldkTkNRUkFBIiwidmVyIjoiMS4wIiwieG1zX2FjdF9mY3QiOiIzIDkiLCJ4bXNfYXVkX2d1aWQiOiI3ZDMxMjI5MC0yOGM4LTQ3M2MtYTBlZC04ZTUzNzQ5YjZkNmQiLCJ4bXNfZnRkIjoicVdQakduNTFRd0RLUjdEUm91NzhOcTR0Sno5MkNycXYwR19HbXlCOGtzY0JhVzVrYVdGalpXNTBjbUZzTFdSemJYTSIsInhtc19pZHJlbCI6IjcgMiIsInhtc19taXJpZCI6Ii9zdWJzY3JpcHRpb25zLzY0NDRmM2Q0LTIzYWUtNDQ2Ny05MDgxLTQ2M2JhNTc2N2RhYS9yZXNvdXJjZWdyb3Vwcy9JTkZZVV9QUk9EVUNUSU9OL3Byb3ZpZGVycy9NaWNyb3NvZnQuQ29tcHV0ZS92aXJ0dWFsTWFjaGluZXMvSW5meXUtUHJvZHVjdGlvbiIsInhtc19yZCI6IjAuQVVrQXR2OEtCUWdDRWdGV0VoUUlDUklRd052dmFvWng0MGE3Q2JYdTZWaXpieElVQ0FnU0VKQWlNWDNJS0R4SG9PMk9VM1NiYlcwU0ZBZ0xFaENIbjQwbnhUYlNFU0lBbUQ2N3NYekkiLCJ4bXNfc3ViX2ZjdCI6IjMgOSJ9.hUBrL_upFDrCjXjJ0k57gkaR_kdLrKlmdk9CsT8_pnqNMuxb45wh9YtcO-d0sUXNUCmRWq7r-bnwiylNaXi10NBWTFmIhhAQIUtvBGgiQpYtxEPN7AMaokzP1XZzUoAa8c1ArLbwxsoSbL50ju0FpFoLxPErQyZ2mwiLX6iWlXKjtaWuywu9QrtRWpS2eSD_8UiIt1jG-jOTRid_bKZxisAHrDR2j8NktAH-s1wSaAym5YSZ0F-OjZKcS99i6bpwQyM--hHVfRSLOGaWnPdWLMiLrMhuWNPDj-1UMhxJoKc8qQ61fYCT7BUrCwo0jMDOoaRXvmw1MUTdUXFWEHWSzw\",\"client_id\":\"27997a45-40c7-4645-bc55-3400c3e6ac45\",\"expires_in\":\"86400\",\"expires_on\":\"1797399695\",\"ext_expires_in\":\"86399\",\"not_before\":\"1797312995\",\"resource\":\"https://cognitiveservices.azure.com/\",\"token_type\":\"Bearer\"}\n__CURL_HTTP=200__"
  },
- "summary": {}
+ "summary": {
+  "mi_token_graph_http": [
+   "200"
+  ],
+  "graph_token_len": 2047,
+  "mi_token_cognitive_http": [
+   "200"
+  ],
+  "cognitive_token_len": 1956
+ },
+ "claims": {
+  "graph": {
+   "aud": "https://graph.microsoft.com/",
+   "iss": "https://sts.windows.net/4b9da486-726c-4308-828d-ee80664528ba/",
+   "iat": 1797312994,
+   "nbf": 1797312994,
+   "exp": 1797399694,
+   "acrs": [
+    "pfdr"
+   ],
+   "aio": "ATQAy/8eAAAAzP26QvSESMjnwiHMJYBcuiJE8u0D67mktrfQISxF4UPnL7P9XLtm9hbNmTflsyuS",
+   "app_displayname": "Infyu-Production",
+   "appid": "27997a45-40c7-4645-bc55-3400c3e6ac45",
+   "appidacr": "2",
+   "idp": "https://sts.windows.net/4b9da486-726c-4308-828d-ee80664528ba/",
+   "idtyp": "app",
+   "oid": "b00a43b7-5b2f-4a4f-8878-f00bb729d1a3",
+   "rh": "1.AFYAhqSdS2xyCEOCje6AZkUougMAAAAAAAAAwAAAAAAAAAAAAABWAA.",
+   "sub": "b00a43b7-5b2f-4a4f-8878-f00bb729d1a3",
+   "tenant_region_scope": "AS",
+   "tid": "4b9da486-726c-4308-828d-ee80664528ba",
+   "uti": "UyvuavTLuU6q4AffzbAaAA",
+   "ver": "1.0",
+   "wids": [
+    "0997a1d0-0d1d-4acb-b408-d5ca73121e90"
+   ],
+   "xms_act_fct": "3 9",
+   "xms_aud_guid": "00000003-0000-0000-c000-000000000000",
+   "xms_ftd": "ECbzsOwi9gYTL-Aipfgy9viHAEmHKGXq80Z5jG85sN8BaW5kaWFjZW50cmFsLWRzbXM",
+   "xms_idrel": "7 22",
+   "xms_pftexp": 1797486094,
+   "xms_rd": "0.42LlYBJiDBMS4eAUEqhc9q74m-wap10PuYt49_HJColwcAgJMDNAwAEoLSTCwS0kwJI155maubbJJ6Ol39mP7xEEAA",
+   "xms_sub_fct": "3 9",
+   "xms_tcdt": 1682961972,
+   "xms_tnt_fct": "3 4"
+  },
+  "cognitive": {
+   "aud": "https://cognitiveservices.azure.com/",
+   "iss": "https://sts.windows.net/4b9da486-726c-4308-828d-ee80664528ba/",
+   "iat": 1797312995,
+   "nbf": 1797312995,
+   "exp": 1797399695,
+   "aio": "ATQAy/8eAAAAzP26QvSESMjnwiHMJYBcujRu5jZwUHq3wsRxp6qz3ELXyG10aZ6gWgkAsMXeTGtg",
+   "appid": "27997a45-40c7-4645-bc55-3400c3e6ac45",
+   "appidacr": "2",
+   "idp": "https://sts.windows.net/4b9da486-726c-4308-828d-ee80664528ba/",
+   "idtyp": "app",
+   "oid": "b00a43b7-5b2f-4a4f-8878-f00bb729d1a3",
+   "rh": "1.AVYAhqSdS2xyCEOCje6AZkUoupAiMX3IKDxHoO2OU3SbbW0AAABWAA.",
+   "sub": "b00a43b7-5b2f-4a4f-8878-f00bb729d1a3",
+   "tid": "4b9da486-726c-4308-828d-ee80664528ba",
+   "uti": "CQ92piSzUE-4KBWdNCQRAA",
+   "ver": "1.0",
+   "xms_act_fct": "3 9",
+   "xms_aud_guid": "7d312290-28c8-473c-a0ed-8e53749b6d6d",
+   "xms_ftd": "qWPjGn51QwDKR7DRou78Nq4tJz92Crqv0G_GmyB8kscBaW5kaWFjZW50cmFsLWRzbXM",
+   "xms_idrel": "7 2",
+   "xms_mirid": "/subscriptions/6444f3d4-23ae-4467-9081-463ba5767daa/resourcegroups/INFYU_PRODUCTION/providers/Microsoft.Compute/virtualMachines/Infyu-Production",
+   "xms_rd": "0.AUkAtv8KBQgCEgFWEhQICRIQwNvvaoZx40a7CbXu6VizbxIUCAgSEJAiMX3IKDxHoO2OU3SbbW0SFAgLEhCHn40nxTbSESIAmD67sXzI",
+   "xms_sub_fct": "3 9"
+  }
+ }
 }

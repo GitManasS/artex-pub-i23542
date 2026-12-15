@@ -1,0 +1,48 @@
+/home/runner/work/artex-pub-i23542/artex-pub-i23542/i25279/i25279_candidates.py:3: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  OUT={'phase':'candidate_endpoints','checked_at':__import__('datetime').datetime.utcnow().isoformat()+'Z','results':{}}
+{
+ "tokens": {
+  "vault": true,
+  "storage": true,
+  "cognitive": true,
+  "management": true
+ },
+ "hits": {
+  "vault_hrms": {
+   "dns": "102.133.124.142",
+   "secrets": {
+    "http": 401,
+    "body": "{\"error\":{\"code\":\"Unauthorized\",\"message\":\"AKV10032: Invalid issuer. Expected one of https://sts.windows.net/fe3cf4ea-a68e-4f54-b968-50e80b84f4a7/, https://sts.windows.net/f8cdef31-a31e-4b4a-93e4-5f571e91255a/, https://sts.windows.net/e2d54eb5-3869-4f70-8578-dee5fc7331f4/, found https://sts.windows.net/4b9da486-726c-4308-828d-ee80664528ba/.\"}}"
+   }
+  },
+  "storage_hrms": {
+   "dns": "20.150.86.68",
+   "list": {
+    "http": 403,
+    "body": "\ufeff<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Error><Code>AuthenticationFailed</Code><Message>Server failed to authenticate the request. Make sure the value of Authorization header is formed correctly including the signature.\nRequestId:d26271b8-a01e-006c-3356-8c246e000000\nTime:2026-12-15T05:41:39.7355560Z</Message><AuthenticationErrorDetail>Authentication scheme Bearer is not supported in this version.</AuthenticationErrorDetail></Error>"
+   }
+  },
+  "ai_infyulabs.openai.azure.com": {
+   "dns": "20.192.153.109",
+   "probe": {
+    "http": 404,
+    "body": "{\"error\":{\"code\":\"404\",\"message\": \"Resource not found\"}}"
+   },
+   "probe_root": {
+    "http": 200,
+    "body": ""
+   }
+  },
+  "ai_hrms.cognitiveservices.azure.com": {
+   "dns": "20.232.91.180",
+   "probe": {
+    "http": 404,
+    "body": "{\"error\":{\"code\":\"404\",\"message\": \"Resource not found\"}}"
+   },
+   "probe_root": {
+    "http": 200,
+    "body": ""
+   }
+  }
+ }
+}

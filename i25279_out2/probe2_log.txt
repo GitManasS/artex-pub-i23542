@@ -2,3 +2,16 @@
   ('config_refs',"echo '### config refs'; grep -rilE --include='*.env' --include='*.json' --include='*.yaml' --include='*.yml' --include='*.conf' --include='*.config' 'vault\.azure\.net|openai\.azure\.com|cognitiveservices\.azure\.com|management\.azure\.com|AZURE_CLIENT_ID' /home/azureuser /opt /etc 2>/dev/null | head -30"),
 /home/runner/work/artex-pub-i23542/artex-pub-i23542/i25279/i25279_probe2.py:6: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   OUT={'intent':'i25279','phase':'probe2_local_identity','checked_at':datetime.datetime.utcnow().isoformat()+'Z','errors':[],'shell':{},'summary':{}}
+{
+ "summary": {
+  "mi_token_graph_http": [
+   "200"
+  ],
+  "graph_token_len": 2047,
+  "mi_token_cognitive_http": [
+   "200"
+  ],
+  "cognitive_token_len": 1956
+ },
+ "errors": []
+}

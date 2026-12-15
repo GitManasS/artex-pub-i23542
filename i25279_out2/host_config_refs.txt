@@ -1,0 +1,5 @@
+PROMPT> ### config refs
+/home/azureuser/hrms-v2/frontend/node_modules/.cache/babel-loader/2f72a36bfa5d6ff8640159d235ff7388f34ca0fea99e085b639f56527d26c2ff.json
+/home/azureuser/hrms-v2/frontend/node_modules/.cache/babel-loader/4dc69e1e07d49007a7e795e7c6b414117900b86078f34494a10ca15cfc76f435.json
+/home/azureuser/hrms-v2/frontend/node_modules/.cache/babel-loader/f26f5c5af2b0a58716e3a6966e8e44d8cd5bd7a5c4fa2e7974b455f13adb0f6c.json
+/home/azureuser/promptgpt/promptgpt_backend/.env
