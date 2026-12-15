@@ -1,0 +1,12 @@
+{
+ "commands": [
+  [
+   "db_dump_context",
+   "timeout 130 bash -c 'for f in /tmp/mongo_dump.json /tmp/mongo_dump.out /tmp/mongo_summary.json.gz /tmp/mongo_dump.json.gz /tmp/redis_queue_dump.json.gz; do [ -f \"$f\" ] || continue; echo \"=== $f\"; case \"$f\" in *.gz) gzip -dc \"$f\" 2>/dev/null;; *) cat \"$f\" 2>/dev/null;; esac | grep -aoE '\\''.{0,140}(sk-ant|anthropic|Claude|claude|AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z_-]{35}|service_account|client_email|private_key|bedrock|vertex).{0,220}'\\'' | head -25; done'"
+  ],
+  [
+   "container_writable_env",
+   "for c in e40679bfea75 ca8b0d0546b0 560a578fe15f 7e1cf4dbbb89 b0a0c3eaa25a; do echo \"=== $c $(docker inspect -f '{{.Name}}' $c 2>/dev/null)\"; timeout 20 docker exec $c sh -c 'for f in /usr/src/app/.env /usr/src/app/.env.production /usr/src/app/.env.staging /test/app/.env; do if [ -f \"$f\" ]; then echo \"--- $f\"; cat \"$f\"; fi; done' 2>&1 | head -120; done"
+  ]
+ ]
+}
