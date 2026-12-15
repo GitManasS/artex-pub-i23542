@@ -1,0 +1,46 @@
+PROMPT> ##### IMAGE infyu_db_backup 4c4e1379eabaf7f69515442ea22cf047447909f19139a7e0eb7799aaabf4d48a
+/dev/root       123G   86G   38G  70% /
+-- manifest:
+[{"Config":"blobs/sha256/4c4e1379eabaf7f69515442ea22cf047447909f19139a7e0eb7799aaabf4d48a","RepoTags":null,"Layers":["blobs/sha256/ace34d1d784c01e3f9d156687089e8f58f786e23ccd097bdbbf337d6d28b3783","blobs/sha256/206f13f5e3179e2addf8227aeed4c85cb94d95776d4cc2540f9e19c41914c43c","blobs/sha256/cd1cd7c2e57b8121f760e24ee1943adf4b9dea43ce5940b71f80ffdeace35f0e","blobs/sha256/9b95ddc8a1403d1f6fc68bd1ea2daa65a247c2a922a985dfce6aec5574be803a","blobs/sha256/e1e93a4fa4fdd7848ab14c10ec7ccf2f6e14d5fedb6b80edce58dad4de95a900","blobs/sha256/06f2bbd2e31c5d9d5f798a3fac15f0485114acb79516e7389da21be6ca29ef84","blobs/sha256/8ebf9115b7c9da48f81cd84446a32d94f3fe1b966316503f59540b9cbeb49f27","blobs/sha256/060c8a2351799b78b9b8ab3de6bd35b8c58bc123978a82f7f646e6c1eeaeebd3","blobs/sha256/f49f4d1b8f3f26a9524469bca76706c4400e9a552d6f57305d6c61933591084c","blobs/sha256/cdfbf8ffd4475548cfea9ddb76e409850a67e5a50c6093371c398697c86f266a"],"LayerSources":{"sha256:060c8a2351799b78b9b8ab3de6bd35b8c58bc123978a82f7f646e6c1eeaeebd3":{"mediaType":"application/vnd.oci.image.layer.v1.tar","size":128512,"digest":"sha256:060c8a2351799b78b9b8ab3de6bd35b8c58bc123978a82f7f646e6c1eeaeebd3"},"sha256:06f2bbd2e31c5d9d5f798a3fac15f0485114acb79516e7389da21be6ca29ef84":{"mediaType":"application/vnd.oci.image.layer.v1.tar","size":161309696,"digest":"sha256:06f2bbd2e31c5d9d5f798a3fac15f0485114acb79516e7389da21be6ca29ef84"},"sha256:206f13f5e3179e2addf8227aeed4c85cb94d95776d4cc2540f9e19c41914c43c":{"mediaType":"application/vnd.oci.ima
+### LAYER blobs/sha256/ace34d1d784c01e3f9d156687089e8f58f786e23ccd097bdbbf337d6d28b3783
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/206f13f5e3179e2addf8227aeed4c85cb94d95776d4cc2540f9e19c41914c43c
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/cd1cd7c2e57b8121f760e24ee1943adf4b9dea43ce5940b71f80ffdeace35f0e
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/9b95ddc8a1403d1f6fc68bd1ea2daa65a247c2a922a985dfce6aec5574be803a
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/e1e93a4fa4fdd7848ab14c10ec7ccf2f6e14d5fedb6b80edce58dad4de95a900
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/06f2bbd2e31c5d9d5f798a3fac15f0485114acb79516e7389da21be6ca29ef84
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/8ebf9115b7c9da48f81cd84446a32d94f3fe1b966316503f59540b9cbeb49f27
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/060c8a2351799b78b9b8ab3de6bd35b8c58bc123978a82f7f646e6c1eeaeebd3
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/f49f4d1b8f3f26a9524469bca76706c4400e9a552d6f57305d6c61933591084c
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+### LAYER blobs/sha256/cdfbf8ffd4475548cfea9ddb76e409850a67e5a50c6093371c398697c86f266a
+-- whiteouts/env-config files:
+-- hardgate matches:
+-- env file contents:
+##### IMAGE infyzer_ml 071e46a4b224a8223264de2a6c183d0b395ebd547e0b8c99e2ee0005f0e56fde
+/dev/root       123G   88G   36G  71% /
