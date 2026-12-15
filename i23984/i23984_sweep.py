@@ -74,28 +74,50 @@ def connect_sweep():
             q.task_done()
     threads=[threading.Thread(target=worker) for _ in range(700)]
     for t in threads: t.start()
+    done_evt=threading.Event()
+    def monitor():
+        while not done_evt.is_set():
+            time.sleep(25)
+            with lock:
+                OUT['connect_progress']={'tested':len(results),
+                    'open_so_far':sorted(p for p,v in results.items() if v['open'])}
+            jsave()
+    mon=threading.Thread(target=monitor,daemon=True); mon.start()
     q.join()
+    done_evt.set()
     for t in threads: t.join()
     opens=[p for p,v in results.items() if v['open']]
-    # retry timed-out ports once with longer timeout (closed=RST came back already)
-    retry=[p for p,v in results.items() if (not v['open']) and v['err'] and 'timed out' in v['err']]
-    OUT['connect_timeouts']=len(retry)
+    OUT['connect_open_pass1']=sorted(opens)
+    OUT['connect_timeouts']=sum(1 for v in results.values() if (not v['open']) and v['err'] and 'timed out' in v['err'])
+    jsave()
+    # bounded retry: only masscan-open, known, <1024, and a primitive-port list.
+    # full-range pass1 already distinguishes open(connect) vs closed(RST) vs filtered(timeout);
+    # retrying all ~65k filtered timeouts would exceed the job budget.
+    INTERESTING={21,25,53,110,135,139,143,389,445,465,587,636,993,995,1080,1194,1433,1521,
+        1723,2049,2181,2375,2376,2379,2380,3128,3306,3389,4369,5432,5601,5672,5900,5984,
+        5985,5986,6380,6443,7001,7002,7199,8000,8001,8008,8009,8081,8082,8083,8084,8086,
+        8088,8090,8161,8443,8500,8501,8888,9000,9001,9042,9090,9092,9200,9300,9443,9999,
+        10250,10255,11211,15672,27017,27018,28017,50000,50070,61616}
+    retry=sorted(set(OUT['masscan_open']) | KNOWN | INTERESTING | {p for p in range(1,1024)
+                     if results.get(p,{}).get('err') and 'timed out' in results[p]['err']})
+    OUT['retry_ports']=retry
     q2=queue.Queue()
     for p in retry: q2.put(p)
     def worker2():
         while True:
             try: p=q2.get_nowait()
             except Exception: return
-            ok,elapsed,err=tcp_connect(p,7.0)
+            ok,elapsed,err=tcp_connect(p,6.0)
             with lock:
-                if ok: opens.append(p)
+                if ok and p not in opens: opens.append(p)
                 results[p]={'open':ok,'elapsed':elapsed,'err':err,'retry':True}
             q2.task_done()
-    threads=[threading.Thread(target=worker2) for _ in range(300)]
+    threads=[threading.Thread(target=worker2) for _ in range(400)]
     for t in threads: t.start()
     q2.join()
     for t in threads: t.join()
     OUT['connect_open']=sorted(set(opens))
+    jsave()
     # control: verify known-open set from this vantage
     for p in sorted(KNOWN):
         ok,elapsed,err=tcp_connect(p,8.0)
