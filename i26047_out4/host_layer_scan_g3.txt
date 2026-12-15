@@ -1,0 +1,89 @@
+PROMPT> ##### IMAGE hrms_backend 7b3ab4ec692c07c744dd268a390d49be8770004509c118d678572d0c6ff3c8d7
+### LAYER blobs/sha256/08000c18d16dadf9553d747a58cf44023423a9ab010aab96cf263d2216b8b350
+-- whiteouts:
+-- env/secret-named files:
+etc/ssl/cert.pem
+etc/ssl1.1/cert.pem
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/0b1f26057bd0491a50f56fd7f2983bd3ad478511f12fff2b361a97c50cb5828b
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/f3b40b0cdb1caad1db11b8589c814f85b3e69f3ed33f64a686e465e74a47c9f0
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/82140d9a70a706b719632fec8e4d083419fc62159f94afec80dcabc52e0ed0d2
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/e18f361ec6a1774b0d59b41db8439e7226daa39c90d71c4db926c185b2fc9003
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/c48129ffd8d65dbeca62a1f8554b4df6024e8bcac8dd64e122e54fd23554f330
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/f2e6b28188dc3b27d2e668537c8d79c36baa648a048189032ee0663437edbcb8
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/d067431050a50c9319a30b3fc115cf98a1896e46bec8692aca0f560b7d71a803
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+##### DONE hrms_backend
+##### IMAGE hrms_backend_staging d5b5ec2ad0bd64ef3946f627633461537cfa2d9a53c9cbe1ce05fc939d68cd17
+### LAYER blobs/sha256/08000c18d16dadf9553d747a58cf44023423a9ab010aab96cf263d2216b8b350
+-- whiteouts:
+-- env/secret-named files:
+etc/ssl/cert.pem
+etc/ssl1.1/cert.pem
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/0b1f26057bd0491a50f56fd7f2983bd3ad478511f12fff2b361a97c50cb5828b
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/f3b40b0cdb1caad1db11b8589c814f85b3e69f3ed33f64a686e465e74a47c9f0
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/82140d9a70a706b719632fec8e4d083419fc62159f94afec80dcabc52e0ed0d2
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/e18f361ec6a1774b0d59b41db8439e7226daa39c90d71c4db926c185b2fc9003
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/c48129ffd8d65dbeca62a1f8554b4df6024e8bcac8dd64e122e54fd23554f330
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/f2e6b28188dc3b27d2e668537c8d79c36baa648a048189032ee0663437edbcb8
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+### LAYER blobs/sha256/cd79f2c21a8bad6ac386ecb8d5b530e54da75783640f6dcbd4ef6586d8cb9e2e
+-- whiteouts:
+-- env/secret-named files:
+-- env file contents:
+-- targeted config content matches:
+##### DONE hrms_backend_staging
+ALL_DONE
