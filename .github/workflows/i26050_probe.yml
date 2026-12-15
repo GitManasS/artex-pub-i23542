@@ -1,0 +1,33 @@
+name: i26050-promptgpt-fp
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Probe PromptGPT 6018
+        shell: bash
+        run: |
+          set +e
+          OUT=i26050_fingerprint.txt
+          {
+            echo "date: $(date -u +%FT%TZ)"
+            echo '=== TCP ==='
+            timeout 10 bash -c 'echo > /dev/tcp/4.240.92.88/6018'; echo "tcp_rc=$?"
+            for P in / /api/health /api/ask /api/chat /api/knowledge/ingest /favicon.ico; do
+              echo "=== GET http://4.240.92.88:6018$P ==="
+              curl -sS -i --connect-timeout 8 --max-time 20 "http://4.240.92.88:6018$P"
+              echo
+            done
+            echo '=== POST empty/json probes ==='
+            for P in /api/health /api/ask /api/chat /api/knowledge/ingest; do
+              echo "=== POST http://4.240.92.88:6018$P ==="
+              curl -sS -i --connect-timeout 8 --max-time 20 -X POST -H 'Content-Type: application/json' --data '{}' "http://4.240.92.88:6018$P"
+              echo
+            done
+          } 2>&1 | tee "$OUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: i26050-fingerprint
+          path: i26050_fingerprint.txt
+          retention-days: 7
