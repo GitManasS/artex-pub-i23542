@@ -1,0 +1,159 @@
+/home/runner/work/artex-pub-i23542/artex-pub-i23542/i24586/i24586_probe4.py:7: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  'checked_at':datetime.datetime.utcnow().isoformat()+'Z','sink':SINK,
+{
+ "whitelist_save": {
+  "status": "HTTP/1.1 404 Not Found",
+  "body": "{\"message\":\"not found\"}"
+ },
+ "effective_whitelist": null,
+ "reads": {
+  "/home/azureuser/hrms-v2/backend/.env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "length": 0,
+   "hits": [],
+   "head": "",
+   "error": null
+  },
+  "/home/azureuser/hrms-v2-staging/backend/.env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "length": 0,
+   "hits": [],
+   "head": "",
+   "error": null
+  },
+  "/home/azureuser/s3-upload-portal/.env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "length": 0,
+   "hits": [],
+   "head": "",
+   "error": null
+  },
+  "/home/azureuser/auto-update-app/backend/.env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "length": 0,
+   "hits": [],
+   "head": "",
+   "error": null
+  },
+  "/home/azureuser/MongoBackup/InfyU_DB_Backup/.env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "length": 0,
+   "hits": [],
+   "head": "",
+   "error": null
+  },
+  "/home/azureuser/Drive-smart_folder_sync/Drive-smart_folder_sync-Backend/.env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "length": 0,
+   "hits": [],
+   "head": "",
+   "error": null
+  },
+  "/home/azureuser/CattleTraitBackendApp/CattleTraitBackendApp/.env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "length": 0,
+   "hits": [],
+   "head": "",
+   "error": null
+  },
+  "/home/azureuser/cattle-trait-client/Cow-traits-client-backend/.env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "length": 0,
+   "hits": [],
+   "head": "",
+   "error": null
+  },
+  "/home/azureuser/milk-atm/backend/.env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "length": 0,
+   "hits": [],
+   "head": "",
+   "error": null
+  },
+  "/home/azureuser/combined-client-webapp/backend/.env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "length": 0,
+   "hits": [],
+   "head": "",
+   "error": null
+  },
+  "/home/azureuser/grain-client-webapp-v2/backend/.env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "length": 0,
+   "hits": [],
+   "head": "",
+   "error": null
+  },
+  "/home/azureuser/grainspectra_deploy_21-08/grainspectra_deploy/.env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "length": 0,
+   "hits": [],
+   "head": "",
+   "error": null
+  },
+  "/home/azureuser/milkscreen_production_api_v2.9.0-rc1/.env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "length": 0,
+   "hits": [],
+   "head": "",
+   "error": null
+  },
+  "/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/.env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "length": 0,
+   "hits": [],
+   "head": "",
+   "error": null
+  },
+  "/home/azureuser/webapp_scc/webapp_scc/.env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "length": 0,
+   "hits": [],
+   "head": "",
+   "error": null
+  },
+  "/home/azureuser/webapp_onnx/webapp_onnx/.env": {
+   "status": "HTTP/1.1 404 Not Found",
+   "length": 0,
+   "hits": [],
+   "head": "",
+   "error": null
+  },
+  "/home/azureuser/.ssh/authorized_keys": {
+   "status": "HTTP/1.1 404 Not Found",
+   "length": 0,
+   "hits": [],
+   "head": "",
+   "error": null
+  },
+  "/home/azureuser/.aws/credentials": {
+   "status": "HTTP/1.1 404 Not Found",
+   "length": 0,
+   "hits": [],
+   "head": "",
+   "error": null
+  },
+  "/root/.ssh/authorized_keys": {
+   "status": "HTTP/1.1 404 Not Found",
+   "length": 0,
+   "hits": [],
+   "head": "",
+   "error": null
+  },
+  "/root/.aws/credentials": {
+   "status": "HTTP/1.1 404 Not Found",
+   "length": 0,
+   "hits": [],
+   "head": "",
+   "error": null
+  },
+  "/etc/nginx/nginx.conf": {
+   "status": "HTTP/1.1 404 Not Found",
+   "length": 0,
+   "hits": [],
+   "head": "",
+   "error": null
+  }
+ },
+ "restored": null
+}
