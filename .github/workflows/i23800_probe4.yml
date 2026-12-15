@@ -1,0 +1,27 @@
+name: i23800-airflow-probe4
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: install itsdangerous
+        run: pip install itsdangerous
+      - name: probe4
+        run: python3 i23800/i23800_probe4.py 2>&1 | tee i23800_out/probe4_log.txt
+      - name: commit
+        if: always()
+        run: |
+          git config user.name artex
+          git config user.email artex@local
+          mkdir -p i23800_out
+          git add i23800_out || true
+          git commit -m "i23800 airflow phase D" || true
+          for i in 1 2 3 4 5 6; do git pull --rebase origin main || true; git push && break; sleep 6; done
