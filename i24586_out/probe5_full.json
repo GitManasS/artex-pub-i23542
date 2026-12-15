@@ -1,0 +1,182 @@
+{
+ "intent": "i24586",
+ "phase": "probe5",
+ "target": "4.240.92.88",
+ "checked_at": "2026-12-15T04:46:44.188355Z",
+ "sink": "8ecb8c1f-65fd-45bb-ad4b-b6ae5b89d336",
+ "errors": [],
+ "login": {
+  "status": "HTTP/1.1 200 OK",
+  "body": "{\"message\":\"ok\",\"code\":200,\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk2NDA1LCJuYmYiOjE3OTczMTAwMDUsImlhdCI6MTc5NzMxMDAwNSwianRpIjoiMSJ9.NJ9olpdSjw-7QVivZeBw3SvV13CbygVPyKhyfGnFHbw\"}"
+ },
+ "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk2NDA1LCJuYmYiOjE3OTczMTAwMDUsImlhdCI6MTc5NzMxMDAwNSwianRpIjoiMSJ9.NJ9olpdSjw-7QVivZeBw3SvV13CbygVPyKhyfGnFHbw",
+ "settings": {
+  "status": "HTTP/1.1 200 OK",
+  "body": "{\"app\":{\"page_size\":10,\"jwt_secret\":\"a3ad7b33-1ffb-4ccf-a2fc-f6cd55f10129\"},\"auth\":{\"ip_white_list\":null,\"ban_threshold_minutes\":10,\"max_attempts\":10},\"casdoor\":{\"endpoint\":\"\",\"external_url\":\"\",\"client_id\":\"\",\"client_secret\":\"\",\"certificate_path\":\"\",\"organization\":\"\",\"application\":\"\",\"redirect_uri\":\"\"},\"cert\":{\"email\":\"deependra@infyulabs.com\",\"ca_dir\":\"\",\"renewal_interval\":7,\"recursive_nameservers\":[],\"http_challenge_port\":\"9180\"},\"database\":{\"name\":\"database\"},\"http\":{\"github_proxy\":\"\",\"insecure_skip_verify\":false},\"logrotate\":{\"enabled\":false,\"cmd\":\"logrotate /etc/logrotate.d/nginx\",\"interval\":1440},\"nginx\":{\"access_log_path\":\"/var/log/nginx/access.log\",\"error_log_path\":\"/var/log/nginx/error.log\",\"log_dir_white_list\":null,\"config_dir\":\"/etc/nginx\",\"config_path\":\"\",\"pid_path\":\"/run/nginx.pid\",\"test_config_cmd\":\"\",\"reload_cmd\":\"nginx -s reload\",\"restart_cmd\":\"start-stop-daemon --stop --quiet --oknodo --retry=TERM/30/KILL/5 --pidfile /run/nginx.pid \\u0026\\u0026 nginx\",\"stub_status_port\":51820,\"container_name\":\"\"},\"node\":{\"name\":\"\",\"secret\":\"b213252e-1de0-4be1-a557-837d90d11b42\",\"skip_installation\":false,\"demo\":false,\"icp_number\":\"\",\"public_security_number\":\"\"},\"openai\":{\"base_url\":\"\",\"token\":\"\",\"proxy\":\"\",\"model\":\"\",\"api_type\":\"OPEN_AI\",\"enable_code_completion\":false,\"code_completion_model\":\"\"},\"server\":{\"host\":\"0.0.0.0\",\"port\":9000,\"run_mode\":\"release\",\"base_url\":\"\",\"enable_https\":false,\"ssl_cert\":\"\",\"ssl_key\":\"\"},\"terminal\":{\"start_cmd\":\"login\"},\"webauthn\":{\"rp_display_name\":\"\",\"rpid\":\"\",\"rp_origins\":null}}"
+ },
+ "settings_json": {
+  "app": {
+   "page_size": 10,
+   "jwt_secret": "a3ad7b33-1ffb-4ccf-a2fc-f6cd55f10129"
+  },
+  "auth": {
+   "ip_white_list": null,
+   "ban_threshold_minutes": 10,
+   "max_attempts": 10
+  },
+  "casdoor": {
+   "endpoint": "",
+   "external_url": "",
+   "client_id": "",
+   "client_secret": "",
+   "certificate_path": "",
+   "organization": "",
+   "application": "",
+   "redirect_uri": ""
+  },
+  "cert": {
+   "email": "deependra@infyulabs.com",
+   "ca_dir": "",
+   "renewal_interval": 7,
+   "recursive_nameservers": [],
+   "http_challenge_port": "9180"
+  },
+  "database": {
+   "name": "database"
+  },
+  "http": {
+   "github_proxy": "",
+   "insecure_skip_verify": false
+  },
+  "logrotate": {
+   "enabled": false,
+   "cmd": "logrotate /etc/logrotate.d/nginx",
+   "interval": 1440
+  },
+  "nginx": {
+   "access_log_path": "/var/log/nginx/access.log",
+   "error_log_path": "/var/log/nginx/error.log",
+   "log_dir_white_list": null,
+   "config_dir": "/etc/nginx",
+   "config_path": "",
+   "pid_path": "/run/nginx.pid",
+   "test_config_cmd": "",
+   "reload_cmd": "nginx -s reload",
+   "restart_cmd": "start-stop-daemon --stop --quiet --oknodo --retry=TERM/30/KILL/5 --pidfile /run/nginx.pid && nginx",
+   "stub_status_port": 51820,
+   "container_name": ""
+  },
+  "node": {
+   "name": "",
+   "secret": "b213252e-1de0-4be1-a557-837d90d11b42",
+   "skip_installation": false,
+   "demo": false,
+   "icp_number": "",
+   "public_security_number": ""
+  },
+  "openai": {
+   "base_url": "",
+   "token": "",
+   "proxy": "",
+   "model": "",
+   "api_type": "OPEN_AI",
+   "enable_code_completion": false,
+   "code_completion_model": ""
+  },
+  "server": {
+   "host": "0.0.0.0",
+   "port": 9000,
+   "run_mode": "release",
+   "base_url": "",
+   "enable_https": false,
+   "ssl_cert": "",
+   "ssl_key": ""
+  },
+  "terminal": {
+   "start_cmd": "login"
+  },
+  "webauthn": {
+   "rp_display_name": "",
+   "rpid": "",
+   "rp_origins": null
+  }
+ },
+ "endpoints": {
+  "GET /api/system/info": {
+   "status": "HTTP/1.1 404 Not Found",
+   "body": "{\"message\":\"not found\"}"
+  },
+  "GET /api/system/version": {
+   "status": "HTTP/1.1 404 Not Found",
+   "body": "{\"message\":\"not found\"}"
+  },
+  "GET /api/version": {
+   "status": "HTTP/1.1 404 Not Found",
+   "body": "{\"message\":\"not found\"}"
+  },
+  "GET /api/install": {
+   "status": "HTTP/1.1 200 OK",
+   "body": "{\"lock\":true,\"timeout\":false}"
+  },
+  "GET /api/nginx/status": {
+   "status": "HTTP/1.1 200 OK",
+   "body": "{\"level\":-1,\"message\":\"\",\"running\":true}"
+  },
+  "GET /api/settings/protected": {
+   "status": "HTTP/1.1 404 Not Found",
+   "body": "{\"message\":\"not found\"}"
+  },
+  "GET /api/nginx/logs": {
+   "status": "HTTP/1.1 404 Not Found",
+   "body": "{\"message\":\"not found\"}"
+  },
+  "GET /api/nginx_logs": {
+   "status": "HTTP/1.1 200 OK",
+   "body": "{\"data\":[{\"path\":\"/var/log/nginx/access.log\",\"type\":\"access\",\"name\":\"access.log\"},{\"path\":\"/var/log/nginx/error.log\",\"type\":\"error\",\"name\":\"error.log\"}]}"
+  },
+  "GET /api/nginx_log/page": {
+   "status": "HTTP/1.1 404 Not Found",
+   "body": "{\"message\":\"not found\"}"
+  },
+  "GET /api/nginx_log/entries": {
+   "status": "HTTP/1.1 404 Not Found",
+   "body": "{\"message\":\"not found\"}"
+  },
+  "POST /api/settings/nginx": {
+   "status": "HTTP/1.1 404 Not Found",
+   "body": "{\"message\":\"not found\"}"
+  },
+  "POST /api/settings": {
+   "status": "HTTP/1.1 406 Not Acceptable",
+   "body": "{\"scope\":\"validate\",\"code\":406,\"message\":\"Requested with wrong parameters\",\"errors\":{\"auth\":{\"ban_threshold_minutes\":\"min\",\"max_attempts\":\"min\"},\"cert\":{\"renewal_interval\":\"min\"}}}"
+  },
+  "POST /api/nginx_log/page": {
+   "status": "HTTP/1.1 404 Not Found",
+   "body": "{\"message\":\"not found\"}"
+  },
+  "POST /api/nginx_log": {
+   "status": "HTTP/1.1 200 OK",
+   "body": "21f51\r\n{\"content\":\"35.188.69.123 - - [15/Dec/2026:00:00:40 +0000] \\\"GET / HTTP/1.1\\\" 301 178 \\\"-\\\" \\\"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; KeenableBot/1.0; +https://keenable.ai/bot)\\\"\\n4.240.92.88 - - [15/Dec/2026:00:00:40 +0000] \\\"GET /api/average-testo-calc/replica-tri-spectrum-data-by-role?page=1\\u0026limit=50 HTTP/1.1\\\" 200 61982 \\\"-\\\" \\\"node-fetch/1.0 (+https://github.com/bitinn/node-fetch)\\\"\\n4.240.92.88 - - [15/Dec/2026:00:00:40 +0000] \\\"GET /api/app-update/config"
+  },
+  "POST /api/nginx/log/page": {
+   "status": "HTTP/1.1 404 Not Found",
+   "body": "{\"message\":\"not found\"}"
+  },
+  "POST /api/nginx/logs": {
+   "status": "HTTP/1.1 404 Not Found",
+   "body": "{\"message\":\"not found\"}"
+  },
+  "POST /api/log/page": {
+   "status": "HTTP/1.1 404 Not Found",
+   "body": "{\"message\":\"not found\"}"
+  },
+  "POST /api/logs/page": {
+   "status": "HTTP/1.1 404 Not Found",
+   "body": "{\"message\":\"not found\"}"
+  },
+  "POST /api/nginx_logs/page": {
+   "status": "HTTP/1.1 404 Not Found",
+   "body": "{\"message\":\"not found\"}"
+  }
+ }
+}
