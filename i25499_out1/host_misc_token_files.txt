@@ -1,0 +1,140 @@
+PROMPT> ### token-like files
+/root/i13037_azure_loot/kv_community-keyvault_secrets.json
+/root/i13037_azure_loot/arm_token.txt
+/root/i13037_azure_loot/kv_token.txt
+/root/i13037_azure_loot/cog_token.txt
+/root/i13037_azure_loot/graph_token.txt
+/root/i13037_azure_loot/kv_sleek_secrets.json
+/root/i13037_azure_loot/kv_hrms-keyvault_secrets.json
+/root/i13037_azure_loot/kv_hrms-dev_secrets.json
+/root/i13037_azure_loot/kv_hrms_secrets.json
+/root/i13037_azure_loot/kv_community_secrets.json
+/root/i13037_azure_loot/appconfig_token.txt
+/root/incident-evidence-2026-12-14-reentry/i13037_azure_loot/kv_community-keyvault_secrets.json
+/root/incident-evidence-2026-12-14-reentry/i13037_azure_loot/arm_token.txt
+/root/incident-evidence-2026-12-14-reentry/i13037_azure_loot/kv_token.txt
+/root/incident-evidence-2026-12-14-reentry/i13037_azure_loot/cog_token.txt
+/root/incident-evidence-2026-12-14-reentry/i13037_azure_loot/graph_token.txt
+/root/incident-evidence-2026-12-14-reentry/i13037_azure_loot/kv_sleek_secrets.json
+/root/incident-evidence-2026-12-14-reentry/i13037_azure_loot/kv_hrms-keyvault_secrets.json
+/root/incident-evidence-2026-12-14-reentry/i13037_azure_loot/kv_hrms-dev_secrets.json
+/root/incident-evidence-2026-12-14-reentry/i13037_azure_loot/kv_hrms_secrets.json
+/root/incident-evidence-2026-12-14-reentry/i13037_azure_loot/kv_community_secrets.json
+/root/incident-evidence-2026-12-14-reentry/i13037_azure_loot/appconfig_token.txt
+/root/incident-evidence-2026-12-14-reentry/tmp/artex_signin/signin_token.json
+/root/incident-evidence-2026-12-14-reentry/jenkins/users/infyu_8359320766439972523/apiTokenStats.xml
+/root/incident-evidence-2026-12-14-reentry/jenkins/i14588_tokens.txt
+/root/incident-evidence-2026-12-14/jenkins_users/infyu_8359320766439972523/apiTokenStats.xml
+/root/incident-evidence-2026-12-14/artex_signin/signin_token.json
+/root/.docker/.token_seed.lock
+/root/.docker/.token_seed
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/utils/token.js
+/home/azureuser/cattle-trait-client/Cow-traits-client-backend/models/RefreshToken.js
+/home/azureuser/hrms-v2/backend/models/GoogleCalendarToken.js
+/home/azureuser/hrms-v2/backend/models/TwoFactorSecret.js
+/home/azureuser/hrms-v2/backend/models/OfferSignToken.js
+/home/azureuser/.docker/.token_seed.lock
+/home/azureuser/.docker/.token_seed
+/home/azureuser/hrms-v2-staging/backend/models/TwoFactorSecret.js
+/home/azureuser/hrms-v2-staging/backend/models/OfferSignToken.js
+### root listing
+/home/azureuser:
+total 3464
+drwxrwxrwx 74 azureuser azureuser    4096 Dec 14 13:05 .
+drwxr-xr-x  4 root      root         4096 Apr 28  2025 ..
+-rw-------  1 azureuser azureuser   53435 Dec 14 13:05 .bash_history
+-rw-r--r--  1 azureuser azureuser     220 Mar 31  2024 .bash_logout
+-rw-r--r--  1 azureuser azureuser    3968 Aug 10 11:17 .bashrc
+drwx------  8 azureuser azureuser    4096 Jul  4 10:59 .cache
+drwxrwxr-x  5 azureuser azureuser    4096 Jul  4 10:59 .config
+drwx------  3 azureuser azureuser    4096 Apr 29  2025 .docker
+-rw-rw-r--  1 azureuser azureuser     425 May 14  2026 .gitconfig
+-rw-------  1 azureuser azureuser      20 Dec 14 10:41 .lesshst
+drwxrwxr-x  5 azureuser azureuser    4096 Oct 10  2025 .local
+drwxrwxr-x  7 azureuser azureuser    4096 Jul 22 04:46 .npm
+drwxrwxr-x  8 azureuser azureuser    4096 Aug 10 11:17 .nvm
+drwxrwxr-x  5 azureuser azureuser    4096 Dec 13 06:58 .pm2
+-rw-r--r--  1 azureuser azureuser     807 Mar 31  2024 .profile
+drwx------  2 azureuser azureuser    4096 Dec  3 08:59 .ssh
+drwxrwxr-x  2 azureuser azureuser    4096 Sep 26  2025 .streamlit
+-rw-r--r--  1 azureuser azureuser       0 Apr 28  2025 .sudo_as_admin_successful
+-rw-rw-r--  1 azureuser azureuser     164 Apr 28  2025 .wget-hsts
+drwxrwxr-x  4 azureuser azureuser    4096 Jul  2 09:54 Airflow-Dags
+drwxr-xr-x  4 azureuser azureuser    4096 Feb  6  2026 Alcohol-Client-WebApp
+drwxrwxr-x  5 azureuser azureuser    4096 Dec 25  2025 Alcohol-Test
+drwxrwxr-x 12 azureuser azureuser    4096 Dec 14 10:48 Alcohol-Test-UV-New
+drwxr-xr-x  2 jenkins   jenkins      4096 Dec 14 10:48 Alcohol-Test-UV-New@tmp
+drwxrwxr-x  4 azureuser azureuser    4096 Nov 10  2025 Alcohol-Test-UV-Version2
+drwxrwxr-x  3 azureuser azureuser    4096 Jan  7  2026 CattleTraitBackendApp
+drwxrwxr-x  7 azureuser azureuser    4096 Sep 18 07:23 CattleTraitFrontendApp
+drwxrwxr-x  4 azureuser azureuser    4096 Dec 14 05:21 Data-Visualiser
+drwxr-xr-x  2 root      root         4096 Jul  2 06:36 Downloads
+drwxrwxr-x  5 azureuser azureuser    4096 Jun  8  2026 Drive-smart_folder_sync
+drwxrwxrwx  9 azureuser azureuser    4096 Apr 29  2026 ENV_FILES
+-rw-r--r--  1 root      root          375 Jan  7  2026 EXIT
+drwxrwxr-x  5 azureuser azureuser    4096 Mar 21  2026 FTIR-Magnitude
+drwxrwxr-x  6 azureuser azureuser    4096 Dec  4  2025 FourIR-zero_crossing
+drwxrwxr-x  9 azureuser azureuser    4096 Aug 13 05:00 Grain_model_13_08_psom
+drwxrwxr-x  5 azureuser azureuser    4096 Apr 17  2026 HRMS-PORTAL-Frontened
+drwxrwxr-x  4 azureuser azureuser    4096 Jul 17  2025 INFYU_HRMS
+-rwx------  1 azureuser azureuser   17430 Mar 31  2026 InAppCampaign.js
+drwxrwxr-x  4 azureuser azureuser    4096 Sep 15  2025 InfyUS3ModelPush
+drwxrwxr-x  3 azureuser azureuser    4096 Jun  6  2026 Infyulabs-Website-New
+drwxr-xr-x  4 azureuser azureuser    4096 Dec  4  2025 Infyzer_ML
+drwxrwxr-x  7 azureuser azureuser    4096 Oct 29 12:26 Kyoth_Milk_API_Mock_Updated_29Oct2026
+-rw-r--r--  1 azureuser azureuser 1143967 Oct 29 09:35 Kyoth_Milk_API_Mock_Updated_29Oct2026.zip
+drwxrwxr-x  8 azureuser azureuser    4096 Oct 29 10:27 Kyoth_Milk_API_Mock_backup_before_CaptureQC_20261029T102702Z
+-rw-r--r--  1 azureuser azureuser 1171399 Oct 29 10:27 Kyoth_Milk_Mock_API_CaptureQC_Fix_29Oct2026.zip
+-rwx------  1 azureuser azureuser    1158 Mar 31  2026 LiveSegmentUsers.js
+drwxrwxr-x  4 azureuser azureuser    4096 Feb 26  2026 MBRT_WEBAPP
+drwxrwxr-x  3 azureuser azureuser    4096 Aug 26  2025 ML_Moisture
+drwxrwxr-x  8 azureuser azureuser    4096 Jul 13 04:49 ML_TPCheck_Cotton_pipeline
+drwxrwxr-x  3 azureuser azureuser    4096 Oct 29 09:39 Milk_API_Updated_29Oct2026
+drwxrwxr-x  3 azureuser azureuser    4096 Apr 30  2025 MongoBackup
+drwxrwxr-x  3 azureuser azureuser    4096 Sep 12 10:19 Mustard Oil Model
+-rwx------  1 azureuser azureuser   16917 Mar 31  2026 PushCampaign.js
+-rwx------  1 azureuser azureuser    1990 Mar 31  2026 PushCampaignSchedules.js
+drwxrwxr-x  3 azureuser azureuser    4096 Jun  2  2025 RustDesk
+drwxrwxr-x  4 azureuser azureuser    4096 Feb 24  2026 TPC_Client_WebApp
+drwxrwxr-x  3 azureuser azureuser    4096 Apr 29  2025 WhiteBoard
+-rw-rw-r--  1 azureuser azureuser   82268 Oct 24 05:24 alcohol_discovery_20261024_052344.txt
+drwxrwxr-x  4 azureuser azureuser    4096 May 12  2026 auto-update-app
+-rwx------  1 azureuser azureuser   26429 Apr 13  2026 buildNotificationPayload.js
+-rwx------  1 azureuser azureuser   34170 Mar 31  2026 campaignProcessor.js
+-rwx------  1 azureuser azureuser   15169 Mar 31  2026 campaignStatusManager.js
+drwxrwxr-x  4 azureuser azureuser    4096 Aug 10 11:02 cattle-trait-client
+-rw-r--r--  1 azureuser azureuser    2143 Mar 30  2026 check_campaign2.js
+-rw-r--r--  1 azureuser azureuser     747 Mar 30  2026 check_campaign3.js
+-rw-r--r--  1 azureuser azureuser    2896 Mar 30  2026 check_campaign4.js
+-rw-r--r--  1 azureuser azureuser    1779 Mar 30  2026 check_campaign5.js
+-rw-r--r--  1 azureuser azureuser    1821 Mar 30  2026 check_campaign6.js
+-rw-r--r--  1 azureuser azureuser    2556 Mar 30  2026 check_campaign7.js
+drwxrwxr-x  3 azureuser azureuser    4096 Oct 16 13:16 client-side-grain-wheat_rice_latest
+drwxrwxr-x  4 azureuser azureuser    4096 Sep 30 09:46 combined-client-webapp
+drwxrwxr-x 10 azureuser azureuser    4096 Jan  3  2026 community-backend
+drwxr-xr-x  8 azureuser azureuser    4096 Jul  7 10:30 community-frontend
+drwxrwxr-x  3 azureuser azureuser    4096 Jul  6 16:58 deploy_g
+-rwx------  1 azureuser azureuser  146503 Mar 30  2026 emailCampaignController.js
+drwx------  3 azureuser azureuser    4096 Mar 31  2026 frontend_dist
+drwxrwxr-x  4 azureuser azureuser    4096 Oct  7 09:06 grain-client-webapp-v2
+drwx------  3 azureuser azureuser    4096 Oct 29 06:56 grain-wheat-rice-modelchnages
+drwx------  3 azureuser azureuser    4096 Oct 29 05:03 grain-wheat-rice-old-model
+drwxrwxr-x  3 azureuser azureuser    4096 Oct 16 11:50 grain_deploy_16-10-rice_wheat
+drwxrwxr-x  3 azureuser azureuser    4096 Aug 21 07:16 grainspectra_deploy_21-08
+drwxrwxr-x  3 azureuser azureuser    4096 Sep 24 07:01 grainspectra_jowar_model
+drwxrwxr-x  9 azureuser azureuser    4096 Apr 25  2026 hrms-backend-staging
+drwxrwxr-x  5 azureuser azureuser    4096 Apr 25  2026 hrms-frontend-staging
+drwxr-xr-x  4 azureuser azureuser    4096 Apr 29  2026 hrms-v2
+drwxrwxr-x  4 azureuser azureuser    4096 Jul  1 04:21 hrms-v2-staging
+-rwx------  1 azureuser azureuser   73779 Mar 31  2026 inAppCampaignController.js
+-rwx------  1 azureuser azureuser   57680 Mar 31  2026 inAppController.js
+drwxr-xr-x  3 root      root         4096 Jul 22  2025 infyutrack-frontend
+-rw-rw-r--  1 azureuser azureuser    3171 Apr 28  2025 jenkins.io.key
+drwxrwxr-x  2 azureuser azureuser    4096 Nov 27 19:14 kyoth_api_examples
+drwxrwxr-x  2 azureuser azureuser    4096 Nov 27 20:00 kyoth_compare
+drwxrwxr-x  2 azureuser azureuser    4096 Oct 29 12:26 kyoth_logs
+-rwx------  1 azureuser azureuser   23643 Mar 30  2026 liveSegmentController.js
+-rwx------  1 azureuser azureuser    8666 Mar 31  2026 liveSegmentProcessor.js
+drwxrwxr-x  4 azureuser azureuser    4096 Sep 25 09:18 milk-atm
+drwx------ 13 azureuser azureuser    4096 Oct 24 05:35 milkscreen_production_api_v2.9.0-rc1
+-rwx------  1 azureuser azureuser    9416 Mar 31  2026 personalization.js

@@ -1,0 +1,15 @@
+PROMPT> --- /root/.gitconfig
+[safe]
+	directory = /home/azureuser/community-frontend
+--- /home/azureuser/.gitconfig
+[filter "lfs"]
+	required = true
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+[safe]
+	directory = /home/azureuser/Alcohol-Test-UV-New
+	directory = /var/lib/jenkins/workspace/Data-Visualiser-Backend
+	directory = /var/lib/jenkins/workspace/InfyuTrack-Frontend
+	directory = /var/lib/jenkins/workspace/InfyuTrack-Backend
+	directory = /var/lib/jenkins/workspace/InfyuTrack-Frontend

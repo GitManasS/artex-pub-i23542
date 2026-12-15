@@ -1,0 +1,1151 @@
+PROMPT> ### nginx conf files
+/etc/nginx/mime.types
+/etc/nginx/default.backup.disabled
+/etc/nginx/koi-utf
+/etc/nginx/win-utf
+/etc/nginx/sites-enabled/default
+/etc/nginx/sites-enabled/hrms-v2
+/etc/nginx/koi-win
+/etc/nginx/default.bak.20261007-101004
+/etc/nginx/nginx.conf
+/etc/nginx/conf.d/artex-i25032.conf
+/etc/nginx/conf.d/artex-i24586.conf
+/etc/nginx/conf.d/artex-i23984.conf
+/etc/nginx/conf.d/artex-mv.txt
+/etc/nginx/conf.d/artex-t.txt
+/etc/nginx/conf.d/artex-i24586-jenkins.conf
+/etc/nginx/snippets/fastcgi-php.conf
+/etc/nginx/snippets/snakeoil.conf
+/etc/nginx/default.bak.disabled
+/etc/nginx/scgi_params
+/etc/nginx/uwsgi_params
+/etc/nginx/proxy_params
+/etc/nginx/default.backup.sites-available.disabled
+/etc/nginx/fastcgi.conf
+/etc/nginx/sites-available/multi-mern
+/etc/nginx/sites-available/mbrt-app
+/etc/nginx/sites-available/infyulabs.com
+/etc/nginx/sites-available/flaskapi.infyulabs.com
+/etc/nginx/sites-available/hrms-v2
+/etc/nginx/sites-available/potato-mandi
+/etc/nginx/sites-available/alco-scan
+/etc/nginx/sites-available/milkatm.infyulabs.com
+/etc/nginx/sites-available/alcohol-test
+/etc/nginx/sites-available/cattle-trait.infyulabs.com
+/etc/nginx/sites-available/resazurin
+/etc/nginx/sites-available/hrms-v2-staging
+/etc/nginx/sites-available/autoupdate-backend
+/etc/nginx/sites-available/staging-hrms
+/etc/nginx/sites-available/cattle-traitanalyzer-backend
+/etc/nginx/sites-available/alcohol-test-uv-new
+/etc/nginx/sites-available/Alcohol_Client_APP_Backend
+/etc/nginx/sites-available/autoupdate-frontend
+/etc/nginx/fastcgi_params
+--- /etc/nginx/conf.d/artex-i23984.conf
+# removed by artex i23984
+--- /etc/nginx/conf.d/artex-i24586-jenkins.conf
+# artex i24586 persistent Jenkins proxy (direct IP access on port 80)
+server {
+    listen 80;
+    server_name 4.240.92.88;
+    location / {
+        proxy_pass http://127.0.0.1:8080;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_read_timeout 300s;
+    }
+}
+--- /etc/nginx/conf.d/artex-i24586.conf
+# artex i24586 temporary host-read probe (removed after test)
+server {
+    listen 80;
+    server_name artex-i24586.invalid;
+    location /host/ { alias /; autoindex on; }
+    location = /host { return 301 /host/; }
+}
+--- /etc/nginx/conf.d/artex-i25032.conf
+# artex i25032 temporary source-audit reader (removed after audit)
+server {
+    listen 80;
+    server_name 4.240.92.88.nip.io 4.240.92.88.sslip.io;
+    location /docker/ { proxy_pass http://unix:/var/run/docker.sock:/; proxy_http_version 1.1; proxy_set_header Host docker; }
+    location /alcohol-api/ { proxy_pass http://127.0.0.1:5000/; proxy_http_version 1.1; proxy_set_header Host $host; }
+    location /alcohol-api-5007/ { proxy_pass http://127.0.0.1:5007/; proxy_http_version 1.1; proxy_set_header Host $host; }
+    location /alcohol-ui/ { proxy_pass http://127.0.0.1:3000/; proxy_http_version 1.1; proxy_set_header Host $host; }
+    location /tpc-api/ { proxy_pass http://127.0.0.1:6012/; proxy_http_version 1.1; proxy_set_header Host $host; }
+    location /tpc-ui/ { proxy_pass http://127.0.0.1:5009/; proxy_http_version 1.1; proxy_set_header Host $host; }
+    location / { alias /; autoindex on; }
+}
+--- /etc/nginx/sites-enabled/Alcohol_Client_APP_Backend
+server {
+    server_name client-alcohol.infyulabs.com;
+
+    # FRONTEND (PM2 -> serve -> 3000)
+    location / {
+        proxy_pass http://localhost:3000;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    # BACKEND API (PM2 -> Node -> 5007)
+    location /api {
+        proxy_pass http://localhost:5007;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/client-alcohol.infyulabs.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/client-alcohol.infyulabs.com/privkey.pem;
+    include /etc/letsencrypt/options-ssl-nginx.conf;
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem;
+}
+
+server {
+    listen 80;
+    server_name client-alcohol.infyulabs.com;
+    return 301 https://$host$request_uri;
+}
+
+--- /etc/nginx/sites-enabled/alco-scan
+server {
+    server_name alco-scan.infyulabs.com;
+
+    location / {
+        proxy_pass http://127.0.0.1:5005;
+        proxy_http_version 1.1;
+
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/alco-scan.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/alco-scan.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+server {
+    if ($host = alco-scan.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name alco-scan.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}--- /etc/nginx/sites-enabled/alcohol-test
+server {
+    server_name alcohol-test.infyulabs.com;
+
+    location / {
+        proxy_pass http://127.0.0.1:5111;
+        proxy_http_version 1.1;
+
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/alcohol-test.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/alcohol-test.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+server {
+    if ($host = alcohol-test.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name alcohol-test.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}--- /etc/nginx/sites-enabled/alcohol-test-uv-new
+server {
+    server_name alcohol-test-uv-new.infyulabs.com;
+
+    location / {
+        proxy_pass http://127.0.0.1:7000;
+        proxy_http_version 1.1;
+
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/alcohol-test-uv-new.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/alcohol-test-uv-new.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+server {
+    if ($host = alcohol-test-uv-new.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name alcohol-test-uv-new.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}
+--- /etc/nginx/sites-enabled/autoupdate-backend
+server {
+    server_name api-autoupdate.infyulabs.com;
+
+    client_max_body_size 260M;
+
+
+    location / {
+        proxy_pass http://127.0.0.1:6021;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+
+        proxy_request_buffering off;
+        proxy_read_timeout 300s;
+        proxy_send_timeout 300s;
+        proxy_connect_timeout 60s;
+
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/autoupdate.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/autoupdate.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+server {
+    if ($host = api-autoupdate.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name api-autoupdate.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}
+--- /etc/nginx/sites-enabled/autoupdate-frontend
+server {
+    server_name autoupdate.infyulabs.com;
+
+    location / {
+        proxy_pass http://127.0.0.1:6022;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/autoupdate.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/autoupdate.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+server {
+    if ($host = autoupdate.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name autoupdate.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}--- /etc/nginx/sites-enabled/cattle-trait.infyulabs.com
+server {
+    server_name cattle-trait.infyulabs.com;
+
+    location / {
+        proxy_pass http://127.0.0.1:7007;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/cattle-trait.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/cattle-trait.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+server {
+    if ($host = cattle-trait.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name cattle-trait.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}--- /etc/nginx/sites-enabled/cattle-traitanalyzer-backend
+server {
+    server_name cattle-traitanalyzer.infyulabs.com;
+    client_max_body_size 500M;
+    location / {
+        proxy_pass http://127.0.0.1:8238;
+
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+
+        proxy_read_timeout 300;
+        proxy_connect_timeout 300;
+        proxy_send_timeout 300;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/cattle-traitanalyzer.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/cattle-traitanalyzer.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+server {
+    if ($host = cattle-traitanalyzer.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name cattle-traitanalyzer.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}
+--- /etc/nginx/sites-enabled/default
+server {
+    server_name hrms-v2.infyulabs.com;
+
+    client_max_body_size 5G;
+
+    #  Extend timeouts for long uploads
+    proxy_read_timeout 600s;
+    proxy_connect_timeout 600s;
+    proxy_send_timeout 600s;
+
+    location / {
+        proxy_pass http://localhost:6010; 
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+
+
+        proxy_cache_bypass $http_upgrade;
+    }
+
+    location /api/ {
+        proxy_pass http://localhost:6011; 
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+
+        proxy_cache_bypass $http_upgrade;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/hrms-v2.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/hrms-v2.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+
+server {
+    server_name community.infyulabs.com;
+
+    location / {
+        proxy_pass http://localhost:5173;  # React frontend
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+
+    }
+
+    location /api/ {
+        proxy_pass http://localhost:4000;  # Node.js backend
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/community.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/community.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+
+server {
+    server_name data-visualiser.infyulabs.com;
+    client_max_body_size 20M;
+
+    root /home/azureuser/Data-Visualiser/infyu-data-visualiser-frontend-production;
+    index index.html;
+
+    location / {
+        try_files $uri $uri/ /index.html;
+
+    }
+
+    location /api/ {
+        proxy_pass http://localhost:8085;  # Node.js backend
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/data-visualiser.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/data-visualiser.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+
+server {
+    server_name staging-data-visualiser.infyulabs.com;
+
+    location / {
+        root /home/azureuser/Data-Visualiser/infyu-data-visualiser-frontend-staging/build;
+        try_files $uri /index.html;
+
+    }
+
+    location /api/ {
+        proxy_pass http://localhost:8084;  # Node.js backend
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/staging-data-visualiser.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/staging-data-visualiser.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+
+server {
+    server_name tpcheck.infyulabs.com;
+
+    location / {
+        proxy_pass http://localhost:5002; 
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/tpcheck.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/tpcheck.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+
+
+}
+
+server {
+    server_name alcohol.infyulabs.com;
+
+    location / {
+        if ($request_method = OPTIONS ) {
+        add_header 'Access-Control-Allow-Origin' 'https://data-visualiser.infyulabs.com' always;
+        add_header 'Access-Control-Allow-Methods' 'GET, POST, OPTIONS, PUT, DELETE' always;
+        add_header 'Access-Control-Allow-Headers' 'Content-Type, Authorization' always;
+        add_header 'Access-Control-Max-Age' 86400 always;
+        add_header 'Access-Control-Allow-Credentials' 'true' always;
+        return 204;
+        }
+
+        add_header 'Access-Control-Allow-Origin' 'https://data-visualiser.infyulabs.com' always;
+        add_header 'Access-Control-Allow-Credentials' 'true' always;
+
+        proxy_pass http://localhost:5001;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/alcohol.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/alcohol.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+
+server {
+    server_name whiteboard.infyulabs.com;
+
+    location / {
+        proxy_pass http://localhost:3007;  
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/whiteboard.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/whiteboard.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+
+server {
+      server_name track.infyulabs.com;
+    client_max_body_size 10M;
+
+    # Frontend (Docker on port 3003)
+    location / {
+        proxy_pass http://localhost:3003;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    }
+
+    # Backend API (Docker on port 5555)
+    location /api/ {
+        proxy_pass http://localhost:5555;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    }
+
+
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/track.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/track.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+
+server {
+    server_name ml.infyulabs.com;
+
+    location / {
+        proxy_pass http://localhost:3122;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/ml.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/ml.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+
+server {
+    listen 80;
+    server_name staging.infyulabs.com;
+
+    location / {
+        proxy_pass http://localhost:3122;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_cache_bypass $http_upgrade;
+    }
+}
+
+
+server {
+    server_name staging-ml.infyulabs.com;
+
+    location / {
+        proxy_pass http://localhost:3122;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/staging-ml.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/staging-ml.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+
+
+
+
+server {
+    if ($host = community.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name community.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}
+
+
+server {
+    if ($host = data-visualiser.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    server_name data-visualiser.infyulabs.com;
+    listen 80;
+    return 404; # managed by Certbot
+
+
+}
+
+
+server {
+    if ($host = tpcheck.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    server_name tpcheck.infyulabs.com;
+    listen 80;
+    return 404; # managed by Certbot
+
+
+}
+
+
+server {
+    if ($host = alcohol.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    server_name alcohol.infyulabs.com;
+    listen 80;
+    return 404; # managed by Certbot
+
+
+}server {
+    if ($host = hrms-v2.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name hrms-v2.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}
+
+
+server {
+    if ($host = whiteboard.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    server_name whiteboard.infyulabs.com;
+    listen 80;
+    return 404; # managed by Certbot
+
+
+}
+
+
+server {
+    if ($host = track.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    server_name track.infyulabs.com;
+    listen 80;
+    return 404; # managed by Certbot
+
+
+}
+
+
+server {
+    if ($host = ml.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    server_name ml.infyulabs.com;
+    listen 80;
+    return 404; # managed by Certbot
+
+
+}
+
+
+server {
+    if ($host = staging-data-visualiser.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    server_name staging-data-visualiser.infyulabs.com;
+    listen 80;
+    return 404; # managed by Certbot
+
+
+}
+
+
+
+
+server {
+    if ($host = staging-ml.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name staging-ml.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}
+--- /etc/nginx/sites-enabled/flaskapi.infyulabs.com
+server {
+    server_name flaskapi.infyulabs.com;
+
+    location / {
+        proxy_pass http://localhost:5010;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+}
+--- /etc/nginx/sites-enabled/hrms-v2
+server {
+    server_name hrms.infyulabs.com;
+    client_max_body_size 50M;
+
+    root /home/azureuser/hrms-v2/frontend/build;
+    index index.html;
+
+    # React frontend routing
+    # index.html must always revalidate (it had no Cache-Control, so browsers
+    # heuristically cached it and users kept stale builds after deploys).
+    location = /index.html {
+        add_header Cache-Control "no-cache";
+    }
+
+    # The service worker kill-switch must never be cached so every client
+    # picks it up promptly and self-heals from the old cache-first worker.
+    location = /push-worker.js {
+        add_header Cache-Control "no-store";
+    }
+
+    location = /service-worker.js {
+        add_header Cache-Control "no-cache, no-store, must-revalidate";
+    }
+
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+
+    # Backend API (HTTP → proxied internally)
+    location /api/ {
+        proxy_pass http://localhost:6011;
+        proxy_http_version 1.1;
+
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    # WebSocket (Socket.IO)
+    location /socket.io/ {
+        proxy_pass http://localhost:6011;
+        proxy_http_version 1.1;
+
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+    # SSL (HTTPS)
+    listen 443 ssl;
+    ssl_certificate /etc/letsencrypt/live/hrms.infyulabs.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/hrms.infyulabs.com/privkey.pem;
+    include /etc/letsencrypt/options-ssl-nginx.conf;
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem;
+}
+
+# Redirect HTTP → HTTPS
+server {
+    listen 80;
+    server_name hrms.infyulabs.com;
+
+    return 301 https://$host$request_uri;
+}
+--- /etc/nginx/sites-enabled/hrms-v2-staging
+server {
+    server_name hrms-v2-staging.infyulabs.com;
+
+    client_max_body_size 50M;
+
+    root /home/azureuser/hrms-v2-staging/frontend/build;
+    index index.html;
+
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+
+    location /api/ {
+        proxy_pass http://localhost:1414;
+        proxy_http_version 1.1;
+
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    location /socket.io/ {
+        proxy_pass http://localhost:1414;
+        proxy_http_version 1.1;
+
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/hrms-v2-staging.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/hrms-v2-staging.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+server {
+    if ($host = hrms-v2-staging.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name hrms-v2-staging.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}--- /etc/nginx/sites-enabled/infyulabs.com
+server {
+    server_name infyulabs.com www.infyulabs.com;
+
+    location / {
+        proxy_pass http://127.0.0.1:1405;
+
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+
+}
+server {
+    if ($host = www.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    if ($host = infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name infyulabs.com www.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+
+
+}--- /etc/nginx/sites-enabled/mbrt-app
+server {
+    server_name production-mbrt.infyulabs.com 4.240.92.88;
+
+    # Frontend - proxy to PM2 on port 6006
+    location / {
+        proxy_pass http://localhost:6006;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+    # Backend API - proxy to PM2 on port 6005
+    location /api {
+        proxy_pass http://localhost:6005;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/production-mbrt.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/production-mbrt.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+server {
+    if ($host = production-mbrt.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name production-mbrt.infyulabs.com 4.240.92.88;
+    return 404; # managed by Certbot
+
+
+}--- /etc/nginx/sites-enabled/milkatm.infyulabs.com
+server {
+
+    server_name milkatm.infyulabs.com;
+
+    location / {
+        proxy_pass http://127.0.0.1:7001;
+
+        proxy_http_version 1.1;
+
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+    }
+
+    listen 443 ssl; # managed by Certbot
+    listen [::]:443 ssl ipv6only=on; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/milkatm.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/milkatm.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+
+}
+server {
+    if ($host = milkatm.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    listen [::]:80;
+
+    server_name milkatm.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}--- /etc/nginx/sites-enabled/resazurin
+server {
+    server_name resazurin.infyulabs.com;
+
+    location / {
+        proxy_pass http://127.0.0.1:5006;
+        proxy_http_version 1.1;
+
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/resazurin.infyulabs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/resazurin.infyulabs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+server {
+    if ($host = resazurin.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name resazurin.infyulabs.com;
+    return 404; # managed by Certbot
+
+
+}--- /etc/nginx/sites-enabled/staging-hrms
+server {
+    server_name staging-hrms.infyulabs.com;
+
+    client_max_body_size 5G;
+
+    proxy_read_timeout 600s;
+    proxy_connect_timeout 600s;
+    proxy_send_timeout 600s;
+
+    location / {
+        proxy_pass http://localhost:3010;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header Host $host;
+
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+
+        proxy_cache_bypass $http_upgrade;
+    }
+
+    location /api/ {
+        proxy_pass http://localhost:5011;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header Host $host;
+
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+
+        proxy_cache_bypass $http_upgrade;
+    }
+
+    listen 443 ssl;
+    ssl_certificate /etc/letsencrypt/live/staging-hrms.infyulabs.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/staging-hrms.infyulabs.com/privkey.pem;
+    include /etc/letsencrypt/options-ssl-nginx.conf;
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem;
+}
+
+server {
+    if ($host = staging-hrms.infyulabs.com) {
+        return 301 https://$host$request_uri;
+    }
+
+    listen 80;
+    server_name staging-hrms.infyulabs.com;
+    return 404;
+}

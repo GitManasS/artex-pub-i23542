@@ -1,0 +1,101 @@
+PROMPT> ### /etc/environment
+PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin"
+### systemd Environment
+/etc/systemd/system/pm2-root.service:12:Environment=PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin:/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin
+/etc/systemd/system/pm2-root.service:13:Environment=PM2_HOME=/root/.pm2
+/etc/systemd/system/snap.certbot.renew.service:10:EnvironmentFile=-/etc/environment
+/etc/systemd/system/flaskapp.service:9:Environment="PATH=/home/azureuser/Alcohol-Test-UV/Alcohol-Test-UV/venv/bin"
+/etc/systemd/system/palmoil.service:9:Environment="PATH=/home/azureuser/Alcohol-Test-UV-New/venv/bin"
+/etc/systemd/system/pm2-azureuser.service:12:Environment=PATH=/home/azureuser/Alcohol-Test/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/bin:/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin
+/etc/systemd/system/pm2-azureuser.service:13:Environment=PM2_HOME=/home/azureuser/.pm2
+/lib/systemd/system/xfs_scrub@.service:23:Environment=SERVICE_MODE=1
+/lib/systemd/system/cron.service:7:EnvironmentFile=-/etc/default/cron
+/lib/systemd/system/systemd-pcrextend@.service:18:Environment=LISTEN_FDNAMES=varlink
+/lib/systemd/system/mdmonitor-oneshot.service:13:EnvironmentFile=-/etc/default/mdadm
+/lib/systemd/system/snapd.service:19:EnvironmentFile=-/etc/environment
+/lib/systemd/system/snapd.service:20:EnvironmentFile=-/var/lib/snapd/environment/snapd.conf
+/lib/systemd/system/snapd.failure.service:7:EnvironmentFile=-/var/lib/snapd/environment/snapd.conf
+/lib/systemd/system/emergency.service:20:Environment=HOME=/root
+/lib/systemd/system/mdcheck_continue.service:15:Environment="MDADM_CHECK_DURATION=6 hours"
+/lib/systemd/system/lvm2-lvmpolld.service:14:Environment=SD_ACTIVATION=1
+/lib/systemd/system/dm-event.service:13:Environment=SD_ACTIVATION=1
+/lib/systemd/system/lvm2-monitor.service:13:Environment=LVM_SUPPRESS_LOCKING_FAILURE_MESSAGES=1
+/lib/systemd/system/systemd-sysext@.service:19:Environment=LISTEN_FDNAMES=varlink
+/lib/systemd/system/networkd-dispatcher.service:11:EnvironmentFile=-/etc/default/%p
+/lib/systemd/system/nvmf-connect@.service:15:Environment="CONNECT_ARGS=%i"
+/lib/systemd/system/usb_modeswitch@.service:10:Environment="TMPDIR=/run"
+/lib/systemd/system/mdcheck_start.service:15:Environment="MDADM_CHECK_DURATION=6 hours"
+/lib/systemd/system/xfs_scrub_all.service:14:Environment=SERVICE_MODE=1
+/lib/systemd/system/rescue.service:19:Environment=HOME=/root
+/lib/systemd/system/snapd.autoimport.service:12:EnvironmentFile=-/var/lib/snapd/environment/snapd.conf
+/lib/systemd/system/fwupd.service:19:Environment="GLIBC_TUNABLES=glibc.cpu.hwcaps=SHSTK"
+/lib/systemd/system/snapd.snap-repair.service:11:EnvironmentFile=-/etc/environment
+/lib/systemd/system/snapd.snap-repair.service:12:Environment=SNAP_REPAIR_FROM_TIMER=1
+/lib/systemd/system/snapd.snap-repair.service:13:EnvironmentFile=-/var/lib/snapd/environment/snapd.conf
+/lib/systemd/system/snapd.apparmor.service:27:EnvironmentFile=-/etc/environment
+/lib/systemd/system/snapd.apparmor.service:28:EnvironmentFile=-/var/lib/snapd/environment/snapd.conf
+/lib/systemd/system/e2scrub_all.service:10:Environment=SERVICE_MODE=1
+/lib/systemd/system/chrony.service:12:EnvironmentFile=-/etc/default/chrony
+/lib/systemd/system/debug-shell.service:19:Environment=TERM=linux
+/lib/systemd/system/e2scrub_reap.service:19:Environment=SERVICE_MODE=1
+/lib/systemd/system/fail2ban.service:9:Environment="PYTHONNOUSERSITE=1"
+/lib/systemd/system/fail2ban.service:19:Environment="PYTHONNOUSERSITE=yes"
+/lib/systemd/system/e2scrub@.service:18:Environment=SERVICE_MODE=1
+/lib/systemd/system/friendly-recovery.service:10:Environment=HOME=/root
+/lib/systemd/system/jenkins.service:40:Environment="JENKINS_HOME=/var/lib/jenkins"
+/lib/systemd/system/jenkins.service:47:Environment="JENKINS_WEBROOT=%C/jenkins/war"
+/lib/systemd/system/jenkins.service:59:Environment="JAVA_OPTS=-Djava.awt.headless=true"
+/lib/systemd/system/jenkins.service:72:Environment="JENKINS_PORT=8080"
+/lib/systemd/system/xfs_scrub_fail@.service:12:Environment=EMAIL_ADDR=root
+/lib/systemd/system/ssh.service:8:EnvironmentFile=-/etc/default/ssh
+### cron
+# /etc/crontab: system-wide crontab
+# Unlike any other crontab you don't have to run the `crontab'
+# command to install the new version when you edit this file
+# and files in /etc/cron.d. These files also have username fields,
+# that none of the other crontabs do.
+
+SHELL=/bin/sh
+# You can also override PATH, but by default, newer versions inherit it from the environment
+#PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
+# Example of job definition:
+# .---------------- minute (0 - 59)
+# |  .------------- hour (0 - 23)
+# |  |  .---------- day of month (1 - 31)
+# |  |  |  .------- month (1 - 12) OR jan,feb,mar,apr ...
+# |  |  |  |  .---- day of week (0 - 6) (Sunday=0 or 7) OR sun,mon,tue,wed,thu,fri,sat
+# |  |  |  |  |
+# *  *  *  *  * user-name command to be executed
+17 *	* * *	root	cd / && run-parts --report /etc/cron.hourly
+25 6	* * *	root	test -x /usr/sbin/anacron || { cd / && run-parts --report /etc/cron.daily; }
+47 6	* * 7	root	test -x /usr/sbin/anacron || { cd / && run-parts --report /etc/cron.weekly; }
+52 6	1 * *	root	test -x /usr/sbin/anacron || { cd / && run-parts --report /etc/cron.monthly; }
+#
+/etc/cron.d/e2scrub_all:1:30 3 * * 0 root test -e /run/systemd/system || SERVICE_MODE=1 /usr/lib/x86_64-linux-gnu/e2fsprogs/e2scrub_all_cron
+/etc/cron.d/e2scrub_all:2:10 3 * * * root test -e /run/systemd/system || SERVICE_MODE=1 /sbin/e2scrub_all -A -r
+/etc/cron.d/certbot:1:# /etc/cron.d/certbot: crontab entries for the certbot package
+/etc/cron.d/certbot:2:#
+/etc/cron.d/certbot:3:# Upstream recommends attempting renewal twice a day
+/etc/cron.d/certbot:4:#
+/etc/cron.d/certbot:5:# Eventually, this will be an opportunity to validate certificates
+/etc/cron.d/certbot:6:# haven't been revoked, etc.  Renewal will only occur if expiration
+/etc/cron.d/certbot:7:# is within 30 days.
+/etc/cron.d/certbot:8:#
+/etc/cron.d/certbot:9:# Important Note!  This cronjob will NOT be executed if you are
+/etc/cron.d/certbot:10:# running systemd as your init system.  If you are running systemd,
+/etc/cron.d/certbot:11:# the cronjob.timer function takes precedence over this cronjob.  For
+/etc/cron.d/certbot:12:# more details, see the systemd.timer manpage, or use systemctl show
+/etc/cron.d/certbot:13:# certbot.timer.
+/etc/cron.d/certbot:14:SHELL=/bin/sh
+/etc/cron.d/certbot:15:PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin
+/etc/cron.d/certbot:17:0 */12 * * * root test -x /usr/bin/certbot -a \! -d /run/systemd/system && perl -e 'sleep int(rand(43200))' && certbot -q renew --no-random-sleep-on-renew
+/etc/cron.d/sysstat:1:# The first element of the path is a directory where the debian-sa1
+/etc/cron.d/sysstat:2:# script is located
+/etc/cron.d/sysstat:3:PATH=/usr/lib/sysstat:/usr/sbin:/usr/sbin:/usr/bin:/sbin:/bin
+/etc/cron.d/sysstat:5:# Activity reports every 10 minutes everyday
+/etc/cron.d/sysstat:6:5-55/10 * * * * root command -v debian-sa1 > /dev/null && debian-sa1 1 1
+/etc/cron.d/sysstat:8:# Additional run at 23:59 to rotate the statistics file
+/etc/cron.d/sysstat:9:59 23 * * * root command -v debian-sa1 > /dev/null && debian-sa1 60 2
+/etc/cron.d/.placeholder:1:# DO NOT EDIT OR REMOVE
+/etc/cron.d/.placeholder:2:# This file is a simple placeholder to keep dpkg from removing this directory

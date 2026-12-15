@@ -1,0 +1,278 @@
+PROMPT> ### ps
+root         726  0.1  0.3 1373252 52608 ?       Ssl   2025 708:12 /usr/local/bin/nginx-ui --config /usr/local/etc/nginx-ui/app.ini
+root        1967  0.0  0.0   9524   388 ?        Ss    2025   0:00 nginx: master process nginx -g daemon off;
+message+    2567  0.0  0.0   9988  1056 ?        S     2025   0:09 nginx: worker process
+message+    2568  0.0  0.0   9988  1060 ?        S     2025   0:10 nginx: worker process
+message+    2569  0.0  0.0   9988  1052 ?        S     2025   0:10 nginx: worker process
+message+    2570  0.0  0.0   9988  1056 ?        S     2025   0:08 nginx: worker process
+www-data 1012808  0.0  0.1  40236 24256 ?        S    03:52   0:00 nginx: worker process is shutting down
+www-data 1014027  0.0  0.1  40236 27112 ?        S    03:57   0:00 nginx: worker process is shutting down
+root     1025296  0.1  0.0      0     0 ?        Z    05:00   0:09 [nginx-ui] <defunct>
+www-data 1033652  0.0  0.1  40492 27656 ?        S    05:43   0:00 nginx: worker process
+www-data 1033653  0.0  0.1  40492 28152 ?        S    05:43   0:00 nginx: worker process
+www-data 1033654  0.0  0.1  40492 27596 ?        S    05:43   0:00 nginx: worker process
+www-data 1033655  0.0  0.1  40492 28108 ?        S    05:43   0:01 nginx: worker process
+root     1036209  0.2  0.6 1372164 105512 ?      Sl   05:58   0:09 /usr/local/bin/nginx-ui --config /usr/local/etc/nginx-ui/app.ini
+root     3882532  0.0  0.0  27604 12372 ?        Ss   Dec09   0:01 nginx: master process /usr/sbin/nginx -g daemon on; master_process on;
+root     4112864  0.0  0.0  10344   276 ?        Ss   Apr18   0:00 nginx: master process nginx -g daemon off;
+message+ 4112940  0.0  0.0  10808  1068 ?        S    Apr18   0:06 nginx: worker process
+message+ 4112941  0.0  0.0  10808  1084 ?        S    Apr18   0:06 nginx: worker process
+message+ 4112942  0.0  0.0  10808  1084 ?        S    Apr18   0:06 nginx: worker process
+message+ 4112943  0.0  0.0  10808  1084 ?        S    Apr18   0:06 nginx: worker process
+### find nginx-ui files
+/etc/systemd/system/nginx-ui.service
+/etc/systemd/system/multi-user.target.wants/nginx-ui.service
+/usr/local/bin/nginx-ui
+/usr/local/etc/nginx-ui
+### app.ini
+--- /usr/local/etc/nginx-ui/app.ini
+[app]
+PageSize  = 10
+JwtSecret = a3ad7b33-1ffb-4ccf-a2fc-f6cd55f10129
+
+[server]
+Host        = 0.0.0.0
+Port        = 9000
+RunMode     = release
+BaseUrl     = 
+EnableHTTPS = false
+SSLCert     = 
+SSLKey      = 
+
+[cert]
+HTTPChallengePort    = 9180
+RecursiveNameservers = 
+Email                = deependra@infyulabs.com
+CADir                = 
+RenewalInterval      = 7
+
+[terminal]
+StartCmd = bash
+
+[database]
+Name = database
+
+[log]
+EnableFileLog = false
+Dir           = 
+MaxSize       = 0
+MaxAge        = 0
+MaxBackups    = 0
+Compress      = false
+
+[auth]
+IPWhiteList         = 
+BanThresholdMinutes = 10
+MaxAttempts         = 10
+
+[casdoor]
+Endpoint        = 
+ExternalUrl     = 
+ClientId        = 
+ClientSecret    = 
+CertificatePath = 
+Organization    = 
+Application     = 
+RedirectUri     = 
+
+[cluster]
+Node = 
+
+[crypto]
+Secret = a55a7bb4ed6b84b9cf4b44af3dc713326d89f5b3c0d45298958233748b11a44f
+
+[http]
+GithubProxy        = 
+InsecureSkipVerify = false
+
+[logrotate]
+Enabled  = false
+CMD      = logrotate /etc/logrotate.d/nginx
+Interval = 1440
+
+[nginx]
+AccessLogPath   = /var/log/nginx/access.log
+ErrorLogPath    = /var/log/nginx/error.log
+LogDirWhiteList = /home/azureuser,/var/lib/docker,/etc,/root
+ConfigDir       = /etc/nginx
+ConfigPath      = 
+PIDPath         = /run/nginx.pid
+TestConfigCmd   = 
+ReloadCmd       = nginx -s reload
+RestartCmd      = start-stop-daemon --stop --quiet --oknodo --retry=TERM/30/KILL/5 --pidfile /run/nginx.pid && nginx
+StubStatusPort  = 51820
+ContainerName   = 
+
+[node]
+Name                 = 
+Secret               = b213252e-1de0-4be1-a557-837d90d11b42
+SkipInstallation     = false
+Demo                 = false
+ICPNumber            = 
+PublicSecurityNumber = 
+
+[openai]
+BaseUrl              = 
+Token                = 
+Proxy                = 
+Model                = 
+APIType              = OPEN_AI
+EnableCodeCompletion = false
+CodeCompletionModel  = 
+
+[webauthn]
+RPDisplayName = 
+RPID          = 
+RPOrigins     = 
+### nginx-ui db
+--- /usr/local/etc/nginx-ui/database.db
+SQLite format 3
+indexidx_streams_deleted_atstreams
+CREATE INDEX `idx_streams_deleted_at` ON `streams`(`deleted_at`)_
+indexidx_streams_pathstreams
+CREATE UNIQUE INDEX `idx_streams_path` ON `streams`(`path`)
+%tablestreamsstreams
+CREATE TABLE `streams` (`id` integer PRIMARY KEY AUTOINCREMENT,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`path` text,`advanced` numeric,`env_group_id` integer,`sync_node_ids` text)b
+indexidx_sites_deleted_atsites
+CREATE INDEX `idx_sites_deleted_at` ON `sites`(`deleted_at`)V
+{indexidx_sites_pathsites
+CREATE UNIQUE INDEX `idx_sites_path` ON `sites`(`path`)
+!tablesitessites
+CREATE TABLE `sites` (`id` integer PRIMARY KEY AUTOINCREMENT,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`path` text,`advanced` numeric,`env_group_id` integer,`sync_node_ids` text)v
+indexidx_env_groups_deleted_atenv_groups
+CREATE INDEX `idx_env_groups_deleted_at` ON `env_groups`(`deleted_at`)
+otableenv_groupsenv_groups
+CREATE TABLE `env_groups` (`id` integer PRIMARY KEY AUTOINCREMENT,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`name` text,`sync_node_ids` text,`order_id` integer DEFAULT 0,`post_sync_action` text DEFAULT "reload_nginx")_
+tablechat_gpt_logschat_gpt_logs
+CREATE TABLE `chat_gpt_logs` (`name` text,`content` text)b
+indexidx_certs_deleted_atcerts
+CREATE INDEX `idx_certs_deleted_at` ON `certs`(`deleted_at`)
+;tablecertscerts
+CREATE TABLE `certs` (`id` integer PRIMARY KEY AUTOINCREMENT,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`name` text,`domains` text[],`filename` text,`ssl_certificate_path` text,`ssl_certificate_key_path` text,`auto_cert` integer,`challenge_method` text,`dns_credential_id` integer,`acme_user_id` integer,`key_type` text,`log` text,`resource` text,`sync_node_ids` text,`must_staple` numeric,`lego_disable_cname_support` numeric,`revoke_old` numeric)v
+indexidx_acme_users_deleted_atacme_users
+CREATE INDEX `idx_acme_users_deleted_at` ON `acme_users`(`deleted_at`)
+wtableacme_usersacme_users
+CREATE TABLE `acme_users` (`id` integer PRIMARY KEY AUTOINCREMENT,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`name` text,`email` text,`ca_dir` text,`registration` text,`key` text,`proxy` text,`register_on_startup` numeric)
+-indexidx_dns_credentials_deleted_atdns_credentials
+CREATE INDEX `idx_dns_credentials_deleted_at` ON `dns_credentials`(`deleted_at`)
+stabledns_credentialsdns_credentials
+CREATE TABLE `dns_credentials` (`id` integer PRIMARY KEY AUTOINCREMENT,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`name` text,`config` text,`provider` text)}
+Atableauth_tokensauth_tokens	CREATE TABLE `auth_tokens` (`user_id` integer,`token` text,`expired_at` integer DEFAULT 0)b
+indexidx_users_deleted_atusers
+CREATE INDEX `idx_users_deleted_at` ON `users`(`deleted_at`)
+Otableusersusers
+CREATE TABLE `users` (`id` integer PRIMARY KEY AUTOINCREMENT,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`name` text,`password` text,`status` numeric DEFAULT true,`otp_secret` blob,`recovery_codes` text)
+)indexidx_config_backups_deleted_atconfig_backups
+CREATE INDEX `idx_config_backups_deleted_at` ON `config_backups`(`deleted_at`)P
+Ytablesqlite_sequencesqlite_sequence
+CREATE TABLE sqlite_sequence(name,seq)
+stableconfig_backupsconfig_backups
+CREATE TABLE `config_backups` (`id` integer PRIMARY KEY AUTOINCREMENT,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`name` text,`filepath` text,`content` text)X
+}tablemigrationsmigrations
+CREATE TABLE `migrations` (`id` text,PRIMARY KEY (`id`))3
+indexsqlite_autoindex_migrations_1migrations
+)20250405000002
+)20250405000001
++202505120000001
+20250405000002
+20250405000001
++	202505120000001
+92026-12-15 03:57:33.814703954+00:002026-12-15 03:57:33.814703954+00:00artex-i23984.conf/etc/nginx/conf.d/artex-i23984.conf# artex i23984 temporary host-read probe (removed after test)
+server {
+    listen 80;
+    server_name artex-i23984.invalid;
+    location /hrms/ { alias /home/azureuser/hrms-v2/backend/; autoindex on; }
+    location /host/ { alias /; autoindex on; }
+    location /docker/ {
+        proxy_pass http://unix:/var/run/docker.sock:/;
+        proxy_http_version 1.1;
+        proxy_set_header Host docker;
+    }
+%I#2026-12-15 03:57:32.118952576+00:002026-12-15 03:57:32.118952576+00:00artex-mv.txt/etc/nginx/conf.d/artex-mv.txtartex-mv-1
+/SA2026-12-15 03:57:06.947980928+00:002026-12-15 03:57:06.947980928+00:00artex-i23984.conf/etc/nginx/conf.d/artex-i23984.conf# removed by artex i23984
+2026-12-15 03:46:53.809867585+00:002026-12-15 03:46:53.809867585+00:00artex-i23984.conf/etc/nginx/conf.d/artex-i23984.conf# artex i23984 temporary host-read probe (removed after test)
+server {
+    listen 80;
+    server_name artex-i23984.invalid;
+    location /hrms/ {
+        alias /home/azureuser/hrms-v2/backend/;
+        autoindex on;
+    }
+    location /host/ {
+        alias /;
+        autoindex off;
+    }
+    location /docker/ {
+        proxy_pass http://unix:/var/run/docker.sock:/;
+        proxy_http_version 1.1;
+        proxy_set_header Host docker;
+    }
+configs
+	config
+config_backups
+!	acme_users	
+users
+U2025-05-29 06:32:28.401281351+00:002025-05-29 06:32:28.401281351+00:00ankit$2a$10$aoQJbzXcNJ1YjczDPSO61uSAKj5ZHzIImUAF6JqqIAUJ7wTjpTmIe_
+U2025-05-29 04:26:21.182664366+00:002025-05-29 04:26:21.182664366+00:00infyu$2a$10$ZWbDrQz6UX08jlZtggEWGOOBwImHwDVwj.Ta0s98clZqSayTMqRKK
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk3MjM1LCJuYmYiOjE3OTczMTA4MzUsImlhdCI6MTc5NzMxMDgzNSwianRpIjoiMSJ9.GoABFSIK31SDcbmqm3ws1nUfk8wHV9ur1TUuiUZ9DVMk"
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk3MjIwLCJuYmYiOjE3OTczMTA4MjAsImlhdCI6MTc5NzMxMDgyMCwianRpIjoiMSJ9.1_U9u_nvLQ5_jk6GE2_9vfe6r9rJTtroSRffIqQnWIwk"
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk3MDE5LCJuYmYiOjE3OTczMTA2MTksImlhdCI6MTc5NzMxMDYxOSwianRpIjoiMSJ9.kGLeWNBx3VWF22OkL6DZZREDqDADhU7z-_ANOC1OOoYk"
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk2NTExLCJuYmYiOjE3OTczMTAxMTEsImlhdCI6MTc5NzMxMDExMSwianRpIjoiMSJ9.UGfHMU8_uEKxl1J0_VUpTfeCsehGuKI7pxYvJYY6nKYk"
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk2NDA1LCJuYmYiOjE3OTczMTAwMDUsImlhdCI6MTc5NzMxMDAwNSwianRpIjoiMSJ9.NJ9olpdSjw-7QVivZeBw3SvV13CbygVPyKhyfGnFHbwk"
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk2Mjg5LCJuYmYiOjE3OTczMDk4ODksImlhdCI6MTc5NzMwOTg4OSwianRpIjoiMSJ9.wd9APOxtZDRWhBqCl2AOsnjxYtA362y6DyzKAZxO52wk"
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk1OTEwLCJuYmYiOjE3OTczMDk1MTAsImlhdCI6MTc5NzMwOTUxMCwianRpIjoiMSJ9.Fij1cu4Zb_eak4x0b0I2iTg9KWH97g40z55PfBZ--Dok"
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk1NzE3LCJuYmYiOjE3OTczMDkzMTcsImlhdCI6MTc5NzMwOTMxNywianRpIjoiMSJ9.G1g95ufnI-ir0WSVVdqqubzYchnf_oDMXkABCbqFzG0k"
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3Mzk1MzIzLCJuYmYiOjE3OTczMDg5MjMsImlhdCI6MTc5NzMwODkyMywianRpIjoiMSJ9.5w7AUU63my2mpPgsjwDOfD6iKTeNPvs9izAsFED6yl0k"
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3MzkzNDI2LCJuYmYiOjE3OTczMDcwMjYsImlhdCI6MTc5NzMwNzAyNiwianRpIjoiMSJ9.LdbtXzsfYVT251OUJxziO1Qtl--CuyudDZLe_VAvM-Uk"
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3MzkzMTIxLCJuYmYiOjE3OTczMDY3MjEsImlhdCI6MTc5NzMwNjcyMSwianRpIjoiMSJ9.nnEQGUR9n3zPWmujjYAOK7yPRY8PQlhpmwRk7rD3z0Yk"
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3MzkyNzkxLCJuYmYiOjE3OTczMDYzOTEsImlhdCI6MTc5NzMwNjM5MSwianRpIjoiMSJ9.YnPZRYe75LD3XEfmNHwtH3xk6zyDWMmPISHl7pnMd8Ek"	
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3MzkyNTIyLCJuYmYiOjE3OTczMDYxMjIsImlhdCI6MTc5NzMwNjEyMiwianRpIjoiMSJ9.iBubove6t3TpThU597yqkTvaL_mfJPJAjfVGYhdiYz8k"
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3MzkyMjYxLCJuYmYiOjE3OTczMDU4NjEsImlhdCI6MTc5NzMwNTg2MSwianRpIjoiMSJ9.-GVpJ3sf6RwQKnLvhda7TU1xZFoGgH6Y3urBpBAZ41ok"
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3MzkyMDU5LCJuYmYiOjE3OTczMDU2NTksImlhdCI6MTc5NzMwNTY1OSwianRpIjoiMSJ9.Gd_Y_XC1NJU99UYtbRyweIBMATNlX6w3OMZVbGhtEPwk"
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3MzkxMjgyLCJuYmYiOjE3OTczMDQ4ODIsImlhdCI6MTc5NzMwNDg4MiwianRpIjoiMSJ9.M9Uk0Ybt92eozlG0mRGE5t2GZTboIPLrn75f_
+2025-11-13 09:05:22.772775713+00:002025-11-13 09:05:22.772775713+00:00System Initial Userdeependra@infyulabs.comhttps://acme-v02.api.letsencrypt.org/directory{"body":{"status":"valid"},"uri":"https://acme-v02.api.letsencrypt.org/acme/acct/2797095056"}{"X":67767275839523650655093248392452439001036695299608735924169772508801087461921,"Y":113561726533422103679914389505832698617250532412577777664039653511410487725111,"D":97586741524641924957158224757292412508809553419593807562296000933824915564297}
+/etc/nginx/sites-available/staging-hrms'!
+/etc/nginx/sites-available/resazurin* 
+/etc/nginx/sites-available/potato-mandi(
+/etc/nginx/sites-available/multi-mern3
+/etc/nginx/sites-available/milkatm.infyulabs.com&
+/etc/nginx/sites-available/mbrt-app+
+/etc/nginx/sites-available/infyulabs.com-
+/etc/nginx/sites-available/hrms-v2-staging%
+/etc/nginx/sites-available/hrms-v24
+/etc/nginx/sites-available/flaskapi.infyulabs.com:
+/etc/nginx/sites-available/cattle-traitanalyzer-backend8
+/etc/nginx/sites-available/cattle-trait.infyulabs.com1
+/etc/nginx/sites-available/autoupdate-frontend0
+/etc/nginx/sites-available/autoupdate-backend1
+/etc/nginx/sites-available/alcohol-test-uv-new*
+/etc/nginx/sites-available/alcohol-test'
+/etc/nginx/sites-available/alco-scan
+/etc/nginx/win-utf
+/etc/nginx/uwsgi_params
+/etc/nginx/scgi_params
+/etc/nginx/proxy_params
+/etc/nginx/mime.types
+/etc/nginx/koi-win
+/etc/nginx/koi-utf
+/etc/nginx/fastcgi_params
+/etc/nginx/fastcgi.conf"
+/etc/nginx/default.bak.disabled5
+/etc/nginx/default.backup.sites-available.disabled%
+/etc/nginx/default.backup.disabled!
+/etc/nginx/conf.d/artex-mv.txt&
+/etc/nginx/conf.d/artex-i23984.conf)
+/etc/nginx/default.bak.20261007-1010048
+/etc/nginx/sites-available/Alcohol_Client_APP_Backend
+/etc/nginx/nginx.conf
+!tableenvironmentsenvironments
+CREATE TABLE `environments` (`id` integer PRIMARY KEY AUTOINCREMENT,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`name` text,`url` text,`token` text,`enabled` numeric DEFAULT false)j
+indexidx_streams_deleted_atstreams
+CREATE INDEX `idx_streams_deleted_at` ON `streams`(`deleted_at`)_
+indexidx_streams_pathstreams
+CREATE UNIQUE INDEX `idx_streams_path` ON `streams`(`path`)
+%tablestreamsstreams
+CREATE TABLE `streams` (`id` integer PRIMARY KEY AUTOINCREMENT,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`path` text,`advanced` numeric,`env_group_id` integer,`sync_node_ids` text)b
+indexidx_sites_deleted_atsites
+CREATE INDEX `idx_sites_deleted_at` ON `sites`(`deleted_at`)V
+{indexidx_sites_pathsites
