@@ -58,7 +58,7 @@ if token:
         jsave(OUT)
     # trigger welcome_dag with custom run_id (valid pattern, harmless) to test execution + run_id control
     run_id='manual__2026-12-15T02:30:00+00:00'
-    body={'dag_run_id':run_id,'logical_date':'2026-12-15T02:30:00Z','conf':{'artex':'i23800'}}}
+    body={'dag_run_id':run_id,'logical_date':'2026-12-15T02:30:00Z','conf':{'artex':'i23800'}}
     OUT['trigger']['welcome']=http('POST','/api/v2/dags/welcome_dag/dagRuns',body=body,token=token)
     jsave(OUT)
     # try a traversal-shaped run_id (may be rejected)
