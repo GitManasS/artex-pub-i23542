@@ -1,0 +1,75 @@
+{
+ "https_unknown_example": {
+  "status": 200,
+  "len": 531,
+  "headers": {
+   "Server": "nginx/1.24.0 (Ubuntu)",
+   "Date": "Tue, 15 Dec 2026 13:05:49 GMT",
+   "Content-Type": "text/html; charset=utf-8",
+   "Transfer-Encoding": "chunked",
+   "Connection": "keep-alive",
+   "Content-Disposition": "inline; filename=\"index.html\"",
+   "ETag": "W/\"1ae7d8e77414cbaff1e6a8a0fda651ab3c415bca\"",
+   "Vary": "Accept-Encoding",
+   "Content-Encoding": "gzip"
+  },
+  "scripts": [
+   "/static/js/main.c7211ef3.js"
+  ],
+  "title": [
+   "Alcohol Client Dashboard"
+  ],
+  "assets": [
+   {
+    "src": "/static/js/main.c7211ef3.js",
+    "status": 200,
+    "len": 713718,
+    "head": "/*! For license information please see main.c7211ef3.js.LICENSE.txt */\n(()=>{var e={8210(e,t,n){var r;!function(){\"use strict\";var o,i=1e9,a={precision:20,rounding:4,toExpNeg:-7,toExpPos:21,LN10:\"2.302585092994045684017991454684364207601101488628772976033327900967572609677352480235997205089598298341"
+   }
+  ]
+ },
+ "https_4_240_92_88": {
+  "status": 200,
+  "len": 667,
+  "headers": {
+   "Server": "nginx/1.24.0 (Ubuntu)",
+   "Date": "Tue, 15 Dec 2026 13:05:50 GMT",
+   "Content-Type": "text/html",
+   "Transfer-Encoding": "chunked",
+   "Connection": "keep-alive",
+   "Access-Control-Allow-Origin": "*",
+   "Access-Control-Allow-Methods": "GET",
+   "Content-Encoding": "gzip"
+  },
+  "scripts": [
+   "/assets/index-B9oJ_Xq3.js"
+  ],
+  "title": [
+   "MBRT WebApp"
+  ],
+  "assets": [
+   {
+    "src": "/assets/index-B9oJ_Xq3.js",
+    "status": 200,
+    "len": 201891,
+    "head": "function ud(e,t){for(var n=0;n<t.length;n++){const r=t[n];if(typeof r!=\"string\"&&!Array.isArray(r)){for(const l in r)if(l!==\"default\"&&!(l in e)){const i=Object.getOwnPropertyDescriptor(r,l);i&&Object.defineProperty(e,l,i.get?i:{enumerable:!0,get:()=>r[l]})}}}return Object.freeze(Object.defineProper"
+   }
+  ]
+ },
+ "http_production-mbrt_infyulabs_com": {
+  "status": 301,
+  "len": 178,
+  "headers": {
+   "Server": "nginx/1.24.0 (Ubuntu)",
+   "Date": "Tue, 15 Dec 2026 13:05:52 GMT",
+   "Content-Type": "text/html",
+   "Content-Length": "178",
+   "Connection": "keep-alive",
+   "Location": "https://production-mbrt.infyulabs.com/"
+  },
+  "scripts": [],
+  "title": [
+   "301 Moved Permanently"
+  ]
+ }
+}
