@@ -1,0 +1,16 @@
+{
+ "intent": "i25279",
+ "phase": "generic_shell",
+ "checked_at": "2026-12-15T06:03:57.356584Z",
+ "errors": [],
+ "shell": {
+  "initial": "root@Infyu-Production:/run/nginx-ui# ",
+  "setup": "stty -echo; PS1='PROMPT> '\r\nPROMPT> ",
+  "results": {
+   "hex_keys": ""
+  }
+ },
+ "summary": {
+  "cmd_count": 4
+ }
+}
