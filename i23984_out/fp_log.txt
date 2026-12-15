@@ -1,2 +1,606 @@
 /home/runner/work/artex-pub-i23542/artex-pub-i23542/i23984/i23984_fp.py:14: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   'checked_at':datetime.datetime.utcnow().isoformat()+'Z','sink':SINK,
+{
+ "unknown": [
+  1405,
+  1414,
+  1415,
+  3002,
+  3003,
+  3007,
+  3010,
+  3122,
+  3460,
+  4066,
+  4067,
+  5001,
+  5002,
+  5004,
+  5005,
+  5006,
+  5007,
+  5011,
+  5111,
+  5333,
+  5555,
+  6006,
+  6010,
+  6011,
+  6018,
+  6019,
+  6021,
+  6022,
+  6023,
+  6024,
+  7000,
+  7001,
+  7002,
+  7007,
+  7008,
+  7010,
+  7011,
+  7052,
+  7053,
+  7078,
+  7080,
+  7099,
+  8237,
+  8238,
+  8239,
+  8240,
+  8241,
+  8242,
+  8501,
+  8502,
+  9000,
+  21115,
+  21116,
+  21117,
+  21118,
+  21119
+ ],
+ "quick_summary": {
+  "1405": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "InfyU Labs \u2014 Innovating the Future of Agriculture",
+   "https_status": null,
+   "https_title": null
+  },
+  "1414": {
+   "banner": "",
+   "http_status": "HTTP/1.1 404 Not Found",
+   "http_title": "Error",
+   "https_status": null,
+   "https_title": null
+  },
+  "1415": {
+   "banner": "",
+   "http_status": "HTTP/1.1 404 Not Found",
+   "http_title": "",
+   "https_status": null,
+   "https_title": null
+  },
+  "3002": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "HRMS",
+   "https_status": null,
+   "https_title": null
+  },
+  "3003": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "InfyU Track",
+   "https_status": null,
+   "https_title": null
+  },
+  "3007": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "Excalidraw | Hand-drawn look & feel \u2022 Collaborative \u2022 Secure",
+   "https_status": null,
+   "https_title": null
+  },
+  "3010": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "HRMS",
+   "https_status": null,
+   "https_title": null
+  },
+  "3122": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "",
+   "https_status": null,
+   "https_title": null
+  },
+  "3460": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "ML-Ops Upload Portal",
+   "https_status": null,
+   "https_title": null
+  },
+  "4066": {
+   "banner": "",
+   "http_status": "HTTP/1.1 401 Unauthorized",
+   "http_title": "",
+   "https_status": null,
+   "https_title": null
+  },
+  "4067": {
+   "banner": "",
+   "http_status": "HTTP/1.1 401 Unauthorized",
+   "http_title": "",
+   "https_status": null,
+   "https_title": null
+  },
+  "5001": {
+   "banner": "",
+   "http_status": "HTTP/1.1 404 NOT FOUND",
+   "http_title": "404 Not Found",
+   "https_status": null,
+   "https_title": null
+  },
+  "5002": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "\ud83c\udf3e Sensor Analytics API - Dashboard",
+   "https_status": null,
+   "https_title": null
+  },
+  "5004": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "S3 Cloud Uploader",
+   "https_status": null,
+   "https_title": null
+  },
+  "5005": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "Milk Spectra API (SCC + Fat)",
+   "https_status": null,
+   "https_title": null
+  },
+  "5006": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "Resazurin ONNX WebApp",
+   "https_status": null,
+   "https_title": null
+  },
+  "5007": {
+   "banner": "",
+   "http_status": "HTTP/1.1 404 Not Found",
+   "http_title": "Error",
+   "https_status": null,
+   "https_title": null
+  },
+  "5011": {
+   "banner": "",
+   "http_status": "HTTP/1.1 404 Not Found",
+   "http_title": "Error",
+   "https_status": null,
+   "https_title": null
+  },
+  "5111": {
+   "banner": "",
+   "http_status": "HTTP/1.1 404 NOT FOUND",
+   "http_title": "404 Not Found",
+   "https_status": null,
+   "https_title": null
+  },
+  "5333": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "",
+   "https_status": null,
+   "https_title": null
+  },
+  "5555": {
+   "banner": "",
+   "http_status": "HTTP/1.1 404 Not Found",
+   "http_title": "Error",
+   "https_status": null,
+   "https_title": null
+  },
+  "6006": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "MBRT WebApp",
+   "https_status": null,
+   "https_title": null
+  },
+  "6010": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "InfyU HRMS",
+   "https_status": null,
+   "https_title": null
+  },
+  "6011": {
+   "banner": "",
+   "http_status": "HTTP/1.1 404 Not Found",
+   "http_title": "Error",
+   "https_status": null,
+   "https_title": null
+  },
+  "6018": {
+   "banner": "",
+   "http_status": "HTTP/1.1 404 Not Found",
+   "http_title": "",
+   "https_status": null,
+   "https_title": null
+  },
+  "6019": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "PromptGPT Chat",
+   "https_status": null,
+   "https_title": null
+  },
+  "6021": {
+   "banner": "",
+   "http_status": "HTTP/1.1 404 Not Found",
+   "http_title": "Error",
+   "https_status": null,
+   "https_title": null
+  },
+  "6022": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "App releases \u2014 Admin",
+   "https_status": null,
+   "https_title": null
+  },
+  "6023": {
+   "banner": "",
+   "http_status": "HTTP/1.1 404 Not Found",
+   "http_title": "",
+   "https_status": null,
+   "https_title": null
+  },
+  "6024": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "Smart Folder Sync",
+   "https_status": null,
+   "https_title": null
+  },
+  "7000": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "",
+   "https_status": null,
+   "https_title": null
+  },
+  "7001": {
+   "banner": "",
+   "http_status": "HTTP/1.1 404 Not Found",
+   "http_title": "",
+   "https_status": null,
+   "https_title": null
+  },
+  "7002": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "Milk ATM",
+   "https_status": null,
+   "https_title": null
+  },
+  "7007": {
+   "banner": "",
+   "http_status": "HTTP/1.1 404 Not Found",
+   "http_title": "",
+   "https_status": null,
+   "https_title": null
+  },
+  "7008": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "ctc-admin",
+   "https_status": null,
+   "https_title": null
+  },
+  "7010": {
+   "banner": "",
+   "http_status": "HTTP/1.1 404 Not Found",
+   "http_title": "Error",
+   "https_status": null,
+   "https_title": null
+  },
+  "7011": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "InfyU Combined Client Dashboard",
+   "https_status": null,
+   "https_title": null
+  },
+  "7052": {
+   "banner": "",
+   "http_status": "HTTP/1.1 404 Not Found",
+   "http_title": "Error",
+   "https_status": null,
+   "https_title": null
+  },
+  "7053": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "Grain Client",
+   "https_status": null,
+   "https_title": null
+  },
+  "7078": {
+   "banner": "",
+   "http_status": "HTTP/1.1 404 Not Found",
+   "http_title": "",
+   "https_status": null,
+   "https_title": null
+  },
+  "7080": {
+   "banner": "",
+   "http_status": "HTTP/1.1 404 Not Found",
+   "http_title": "",
+   "https_status": null,
+   "https_title": null
+  },
+  "7099": {
+   "banner": "",
+   "http_status": "HTTP/1.1 404 Not Found",
+   "http_title": "",
+   "https_status": null,
+   "https_title": null
+  },
+  "8237": {
+   "banner": "",
+   "http_status": "HTTP/1.1 404 Not Found",
+   "http_title": "",
+   "https_status": null,
+   "https_title": null
+  },
+  "8238": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "",
+   "https_status": null,
+   "https_title": null
+  },
+  "8239": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "BovMeasure Portal",
+   "https_status": null,
+   "https_title": null
+  },
+  "8240": {
+   "banner": "",
+   "http_status": "HTTP/1.1 404 Not Found",
+   "http_title": "",
+   "https_status": null,
+   "https_title": null
+  },
+  "8241": {
+   "banner": "",
+   "http_status": "HTTP/1.1 404 Not Found",
+   "http_title": "",
+   "https_status": null,
+   "https_title": null
+  },
+  "8242": {
+   "banner": "",
+   "http_status": "HTTP/1.1 404 Not Found",
+   "http_title": "",
+   "https_status": null,
+   "https_title": null
+  },
+  "8501": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "Streamlit",
+   "https_status": null,
+   "https_title": null
+  },
+  "8502": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "Streamlit",
+   "https_status": null,
+   "https_title": null
+  },
+  "9000": {
+   "banner": "",
+   "http_status": "HTTP/1.1 200 OK",
+   "http_title": "Nginx UI",
+   "https_status": null,
+   "https_title": null
+  },
+  "21115": {
+   "banner": "",
+   "http_status": "",
+   "http_title": "",
+   "https_status": null,
+   "https_title": null
+  },
+  "21116": {
+   "banner": "",
+   "http_status": "",
+   "http_title": "",
+   "https_status": null,
+   "https_title": null
+  },
+  "21117": {
+   "banner": "",
+   "http_status": "",
+   "http_title": "",
+   "https_status": null,
+   "https_title": null
+  },
+  "21118": {
+   "banner": "",
+   "http_status": "",
+   "http_title": "",
+   "https_status": null,
+   "https_title": null
+  },
+  "21119": {
+   "banner": "",
+   "http_status": "",
+   "http_title": "",
+   "https_status": null,
+   "https_title": null
+  }
+ },
+ "checkhost": {
+  "1414": null,
+  "4066": null,
+  "1405": null,
+  "5333": null,
+  "5001": null,
+  "6006": null,
+  "7000": null,
+  "8501": null,
+  "8237": null,
+  "9000": null,
+  "3002": {
+   "ok": 60,
+   "timeout": 1,
+   "refused": 0,
+   "other": 0,
+   "nodes": {
+    "at1.node.check-host.net": "ok",
+    "az1.node.check-host.net": "ok",
+    "bg1.node.check-host.net": "ok",
+    "br1.node.check-host.net": "ok",
+    "br2.node.check-host.net": "ok",
+    "ca1.node.check-host.net": "ok",
+    "ch1.node.check-host.net": "ok",
+    "ch2.node.check-host.net": "ok",
+    "de1.node.check-host.net": "ok",
+    "de2.node.check-host.net": "ok",
+    "de4.node.check-host.net": "ok",
+    "es1.node.check-host.net": "ok",
+    "es2.node.check-host.net": "ok",
+    "fr2.node.check-host.net": "ok",
+    "hk1.node.check-host.net": "ok",
+    "hu1.node.check-host.net": "ok",
+    "id1.node.check-host.net": "ok",
+    "il1.node.check-host.net": "ok",
+    "il2.node.check-host.net": "ok",
+    "in1.node.check-host.net": "ok",
+    "in2.node.check-host.net": "ok",
+    "ir1.node.check-host.net": "ok",
+    "ir2.node.check-host.net": "ok",
+    "ir3.node.check-host.net": "ok",
+    "ir4.node.check-host.net": "ok",
+    "ir5.node.check-host.net": "ok",
+    "ir6.node.check-host.net": "ok",
+    "ir7.node.check-host.net": "ok",
+    "ir8.node.check-host.net": "ok",
+    "it2.node.check-host.net": "ok",
+    "it3.node.check-host.net": "ok",
+    "jp1.node.check-host.net": "ok",
+    "kz1.node.check-host.net": "ok",
+    "md1.node.check-host.net": "ok",
+    "nl1.node.check-host.net": "ok",
+    "nl2.node.check-host.net": "ok",
+    "pl1.node.check-host.net": "ok",
+    "pl2.node.check-host.net": "ok",
+    "pt1.node.check-host.net": "ok",
+    "ro1.node.check-host.net": "timeout",
+    "rs1.node.check-host.net": "ok",
+    "ru1.node.check-host.net": "ok",
+    "ru2.node.check-host.net": "ok",
+    "ru3.node.check-host.net": "ok",
+    "ru4.node.check-host.net": "ok",
+    "ru5.node.check-host.net": "ok",
+    "se1.node.check-host.net": "ok",
+    "se2.node.check-host.net": "ok",
+    "sg1.node.check-host.net": "ok",
+    "si1.node.check-host.net": "ok",
+    "tr1.node.check-host.net": "ok",
+    "tr2.node.check-host.net": "ok",
+    "ua1.node.check-host.net": "ok",
+    "ua3.node.check-host.net": "ok",
+    "uk1.node.check-host.net": "ok",
+    "us1.node.check-host.net": "ok",
+    "us2.node.check-host.net": "ok",
+    "us3.node.check-host.net": "ok",
+    "us4.node.check-host.net": "ok",
+    "us5.node.check-host.net": "ok",
+    "vn1.node.check-host.net": "ok"
+   }
+  },
+  "21115": {
+   "ok": 61,
+   "timeout": 0,
+   "refused": 0,
+   "other": 0,
+   "nodes": {
+    "at1.node.check-host.net": "ok",
+    "az1.node.check-host.net": "ok",
+    "bg1.node.check-host.net": "ok",
+    "br1.node.check-host.net": "ok",
+    "br2.node.check-host.net": "ok",
+    "ca1.node.check-host.net": "ok",
+    "ch1.node.check-host.net": "ok",
+    "ch2.node.check-host.net": "ok",
+    "de1.node.check-host.net": "ok",
+    "de2.node.check-host.net": "ok",
+    "de4.node.check-host.net": "ok",
+    "es1.node.check-host.net": "ok",
+    "es2.node.check-host.net": "ok",
+    "fr2.node.check-host.net": "ok",
+    "hk1.node.check-host.net": "ok",
+    "hu1.node.check-host.net": "ok",
+    "id1.node.check-host.net": "ok",
+    "il1.node.check-host.net": "ok",
+    "il2.node.check-host.net": "ok",
+    "in1.node.check-host.net": "ok",
+    "in2.node.check-host.net": "ok",
+    "ir1.node.check-host.net": "ok",
+    "ir2.node.check-host.net": "ok",
+    "ir3.node.check-host.net": "ok",
+    "ir4.node.check-host.net": "ok",
+    "ir5.node.check-host.net": "ok",
+    "ir6.node.check-host.net": "ok",
+    "ir7.node.check-host.net": "ok",
+    "ir8.node.check-host.net": "ok",
+    "it2.node.check-host.net": "ok",
+    "it3.node.check-host.net": "ok",
+    "jp1.node.check-host.net": "ok",
+    "kz1.node.check-host.net": "ok",
+    "md1.node.check-host.net": "ok",
+    "nl1.node.check-host.net": "ok",
+    "nl2.node.check-host.net": "ok",
+    "pl1.node.check-host.net": "ok",
+    "pl2.node.check-host.net": "ok",
+    "pt1.node.check-host.net": "ok",
+    "ro1.node.check-host.net": "ok",
+    "rs1.node.check-host.net": "ok",
+    "ru1.node.check-host.net": "ok",
+    "ru2.node.check-host.net": "ok",
+    "ru3.node.check-host.net": "ok",
+    "ru4.node.check-host.net": "ok",
+    "ru5.node.check-host.net": "ok",
+    "se1.node.check-host.net": "ok",
+    "se2.node.check-host.net": "ok",
+    "sg1.node.check-host.net": "ok",
+    "si1.node.check-host.net": "ok",
+    "tr1.node.check-host.net": "ok",
+    "tr2.node.check-host.net": "ok",
+    "ua1.node.check-host.net": "ok",
+    "ua3.node.check-host.net": "ok",
+    "uk1.node.check-host.net": "ok",
+    "us1.node.check-host.net": "ok",
+    "us2.node.check-host.net": "ok",
+    "us3.node.check-host.net": "ok",
+    "us4.node.check-host.net": "ok",
+    "us5.node.check-host.net": "ok",
+    "vn1.node.check-host.net": "ok"
+   }
+  }
+ }
+}

@@ -7705,6 +7705,252 @@
     "body_head": "",
     "headers": {}
    }
+  },
+  "21117": {
+   "generic /health": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "generic /healthz": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "generic /status": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "generic /api/status": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "generic /version": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "generic /_ping": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "generic /server-status": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "generic /info": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   }
+  },
+  "21118": {
+   "generic /health": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "generic /healthz": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "generic /status": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "generic /api/status": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "generic /version": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "generic /_ping": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "generic /server-status": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "generic /info": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   }
+  },
+  "21119": {
+   "generic /health": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "generic /healthz": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "generic /status": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "generic /api/status": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "generic /version": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "generic /_ping": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "generic /server-status": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   },
+   "generic /info": {
+    "status": "",
+    "server": null,
+    "location": null,
+    "www_authenticate": null,
+    "content_type": null,
+    "title": "",
+    "body_head": "",
+    "headers": {}
+   }
   }
  },
  "checkhost": {
@@ -7953,6 +8199,9 @@
   "sink:d8501:<HTTPError 429: 'Too many requests'>",
   "sink:d8502:<HTTPError 429: 'Too many requests'>",
   "sink:d9000:<HTTPError 429: 'Too many requests'>",
-  "sink:d21115:<HTTPError 429: 'Too many requests'>"
+  "sink:d21115:<HTTPError 429: 'Too many requests'>",
+  "sink:d21116:<HTTPError 429: 'Too many requests'>",
+  "sink:d21117:<HTTPError 429: 'Too many requests'>",
+  "sink:d21118:<HTTPError 429: 'Too many requests'>"
  ]
 }
