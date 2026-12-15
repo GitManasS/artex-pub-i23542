@@ -4,10 +4,100 @@
  "token": true,
  "login": {
   "status": "HTTP/1.1 200 OK",
-  "body": "{\"message\":\"ok\",\"code\":200,\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3MzkyMDU5LCJuYmYiOjE3OTczMDU2NTksImlhdCI6MTc5NzMwNTY1OSwianRpIjoiMSJ9.Gd_Y_XC1NJU99UYtbRyweIBMATNlX6w3OMZVbGhtEPw\"}"
+  "body": "{\"message\":\"ok\",\"code\":200,\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3MzkyMjYxLCJuYmYiOjE3OTczMDU4NjEsImlhdCI6MTc5NzMwNTg2MSwianRpIjoiMSJ9.-GVpJ3sf6RwQKnLvhda7TU1xZFoGgH6Y3urBpBAZ41o\"}"
  },
  "authed": {
   "/api/settings": {
+   "raw": "HTTP/1.1 200 OK",
+   "bearer": "HTTP/1.1 403 Forbidden",
+   "x": "HTTP/1.1 403 Forbidden"
+  },
+  "/api/sites": {
+   "raw": "HTTP/1.1 200 OK",
+   "bearer": "HTTP/1.1 403 Forbidden",
+   "x": "HTTP/1.1 403 Forbidden"
+  },
+  "/api/streams": {
+   "raw": "HTTP/1.1 500 Internal Server Error",
+   "bearer": "HTTP/1.1 403 Forbidden",
+   "x": "HTTP/1.1 403 Forbidden"
+  },
+  "/api/config": {
+   "raw": "HTTP/1.1 404 Not Found",
+   "bearer": "HTTP/1.1 404 Not Found",
+   "x": "HTTP/1.1 404 Not Found"
+  },
+  "/api/system/backup": {
+   "raw": "HTTP/1.1 200 OK",
+   "bearer": "HTTP/1.1 403 Forbidden",
+   "x": "HTTP/1.1 403 Forbidden"
+  },
+  "/api/certificates": {
+   "raw": "HTTP/1.1 404 Not Found",
+   "bearer": "HTTP/1.1 404 Not Found",
+   "x": "HTTP/1.1 404 Not Found"
+  },
+  "/api/users": {
+   "raw": "HTTP/1.1 200 OK",
+   "bearer": "HTTP/1.1 403 Forbidden",
+   "x": "HTTP/1.1 403 Forbidden"
+  },
+  "/api/nginx/status": {
+   "raw": "HTTP/1.1 200 OK",
+   "bearer": "HTTP/1.1 403 Forbidden",
+   "x": "HTTP/1.1 403 Forbidden"
+  },
+  "/api/dashboard": {
+   "raw": "HTTP/1.1 404 Not Found",
+   "bearer": "HTTP/1.1 404 Not Found",
+   "x": "HTTP/1.1 404 Not Found"
+  },
+  "/api/notifications": {
+   "raw": "HTTP/1.1 200 OK",
+   "bearer": "HTTP/1.1 403 Forbidden",
+   "x": "HTTP/1.1 403 Forbidden"
+  },
+  "/api/system/info": {
+   "raw": "HTTP/1.1 404 Not Found",
+   "bearer": "HTTP/1.1 404 Not Found",
+   "x": "HTTP/1.1 404 Not Found"
+  },
+  "/api/auth/info": {
+   "raw": "HTTP/1.1 404 Not Found",
+   "bearer": "HTTP/1.1 404 Not Found",
+   "x": "HTTP/1.1 404 Not Found"
+  },
+  "/api/settings/server": {
+   "raw": "HTTP/1.1 404 Not Found",
+   "bearer": "HTTP/1.1 404 Not Found",
+   "x": "HTTP/1.1 404 Not Found"
+  },
+  "/api/settings/app": {
+   "raw": "HTTP/1.1 404 Not Found",
+   "bearer": "HTTP/1.1 404 Not Found",
+   "x": "HTTP/1.1 404 Not Found"
+  },
+  "/api/config/file": {
+   "raw": "HTTP/1.1 404 Not Found",
+   "bearer": "HTTP/1.1 404 Not Found",
+   "x": "HTTP/1.1 404 Not Found"
+  },
+  "/api/system/backup/list": {
+   "raw": "HTTP/1.1 404 Not Found",
+   "bearer": "HTTP/1.1 404 Not Found",
+   "x": "HTTP/1.1 404 Not Found"
+  },
+  "/api/config_base_path": {
+   "raw": "HTTP/1.1 200 OK",
+   "bearer": "HTTP/1.1 403 Forbidden",
+   "x": "HTTP/1.1 403 Forbidden"
+  },
+  "/api/configs": {
+   "raw": "HTTP/1.1 200 OK",
+   "bearer": "HTTP/1.1 403 Forbidden",
+   "x": "HTTP/1.1 403 Forbidden"
+  },
+  "/api/config_histories": {
    "raw": "HTTP/1.1 200 OK",
    "bearer": "HTTP/1.1 403 Forbidden",
    "x": "HTTP/1.1 403 Forbidden"
@@ -18,6 +108,7 @@
   "/assets/ConfigList-izo0_NOD.js": "HTTP/1.1 200 OK",
   "/assets/ConfigEditor-0u6bkIv1.js": "HTTP/1.1 200 OK",
   "/assets/index-Ri3NQwwZ.js": "HTTP/1.1 200 OK",
-  "/assets/BaseRouterView-Bre12A3G.js": "HTTP/1.1 200 OK"
+  "/assets/BaseRouterView-Bre12A3G.js": "HTTP/1.1 200 OK",
+  "/assets/curd-BoucBPCG.js": "HTTP/1.1 200 OK"
  }
 }

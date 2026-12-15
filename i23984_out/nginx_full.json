@@ -2,21 +2,22 @@
  "intent": "i23984",
  "phase": "nginx",
  "target": "4.240.92.88",
- "checked_at": "2026-12-15T03:34:18.717439Z",
- "sink": "58166057-b446-4c48-98e6-82d52ffb0fd2",
+ "checked_at": "2026-12-15T03:37:40.431863Z",
+ "sink": "29cf84bc-6a28-45ae-8fdd-9c534487d246",
  "login": {
   "status": "HTTP/1.1 200 OK",
-  "body": "{\"message\":\"ok\",\"code\":200,\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3MzkyMDU5LCJuYmYiOjE3OTczMDU2NTksImlhdCI6MTc5NzMwNTY1OSwianRpIjoiMSJ9.Gd_Y_XC1NJU99UYtbRyweIBMATNlX6w3OMZVbGhtEPw\"}"
+  "body": "{\"message\":\"ok\",\"code\":200,\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3MzkyMjYxLCJuYmYiOjE3OTczMDU4NjEsImlhdCI6MTc5NzMwNTg2MSwianRpIjoiMSJ9.-GVpJ3sf6RwQKnLvhda7TU1xZFoGgH6Y3urBpBAZ41o\"}"
  },
  "authed": {
   "/api/settings": {
    "raw": {
     "status": "HTTP/1.1 200 OK",
-    "body": "",
-    "length": 0,
+    "body": "{\"app\":{\"page_size\":10,\"jwt_secret\":\"a3ad7b33-1ffb-4ccf-a2fc-f6cd55f10129\"},\"auth\":{\"ip_white_list\":null,\"ban_threshold_minutes\":10,\"max_attempts\":10},\"casdoor\":{\"endpoint\":\"\",\"external_url\":\"\",\"client_id\":\"\",\"client_secret\":\"\",\"certificate_path\":\"\",\"organization\":\"\",\"application\":\"\",\"redirect_uri\":\"\"},\"cert\":{\"email\":\"deependra@infyulabs.com\",\"ca_dir\":\"\",\"renewal_interval\":7,\"recursive_nameservers\":[],\"http_challenge_port\":\"9180\"},\"database\":{\"name\":\"database\"},\"http\":{\"github_proxy\":\"\",\"insecure_skip_verify\":false},\"logrotate\":{\"enabled\":false,\"cmd\":\"logrotate /etc/logrotate.d/nginx\",\"interval\":1440},\"nginx\":{\"access_log_path\":\"/var/log/nginx/access.log\",\"error_log_path\":\"/var/log/nginx/error.log\",\"log_dir_white_list\":null,\"config_dir\":\"/etc/nginx\",\"config_path\":\"\",\"pid_path\":\"/run/nginx.pid\",\"test_config_cmd\":\"\",\"reload_cmd\":\"nginx -s reload\",\"restart_cmd\":\"start-stop-daemon --stop --quiet --oknodo --retry=TERM/30/KILL/5 --pidfile /run/nginx.pid \\u0026\\u0026 nginx\",\"stub_status_port\":51820,\"container_name\":\"\"},\"node\":{\"name\":\"\",\"secret\":\"b213252e-1de0-4be1-a557-837d90d11b42\",\"skip_installation\":false,\"demo\":false,\"icp_number\":\"\",\"public_security_number\":\"\"},\"openai\":{\"base_url\":\"\",\"token\":\"\",\"proxy\":\"\",\"model\":\"\",\"api_type\":\"OPEN_AI\",\"enable_code_completion\":false,\"code_completion_model\":\"\"},\"server\":{\"host\":\"0.0.0.0\",\"port\":9000,\"run_mode\":\"release\",\"base_url\":\"\",\"enable_https\":false,\"ssl_cert\":\"\",\"ssl_key\":\"\"},\"terminal\":{\"start_cmd\":\"login\"},\"webauthn\":{\"rp_display_name\":\"\",\"rpid\":\"\",\"rp_origins\":null}}",
+    "length": 1534,
     "headers": {
-     "date": "Tue, 15 Dec 2026 03:34:20 GMT",
-     "content-length": "0",
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:41 GMT",
+     "content-length": "1534",
      "connection": "close"
     },
     "err": null
@@ -27,7 +28,7 @@
     "length": 34,
     "headers": {
      "content-type": "application/json; charset=utf-8",
-     "date": "Tue, 15 Dec 2026 03:34:20 GMT",
+     "date": "Tue, 15 Dec 2026 03:37:42 GMT",
      "content-length": "34",
      "connection": "close"
     },
@@ -39,7 +40,700 @@
     "length": 34,
     "headers": {
      "content-type": "application/json; charset=utf-8",
-     "date": "Tue, 15 Dec 2026 03:34:21 GMT",
+     "date": "Tue, 15 Dec 2026 03:37:42 GMT",
+     "content-length": "34",
+     "connection": "close"
+    },
+    "err": null
+   }
+  },
+  "/api/sites": {
+   "raw": {
+    "status": "HTTP/1.1 200 OK",
+    "body": "104c\r\n{\"data\":[{\"name\":\"Alcohol_Client_APP_Backend\",\"content\":\"\",\"modified_at\":\"2026-02-06T06:32:27.820767045Z\",\"size\":1058,\"is_dir\":false,\"env_group_id\":0,\"status\":\"enabled\",\"dir\":\"\",\"urls\":[\"http://client-alcohol.infyulabs.com\"],\"sync_overwrite\":false},{\"name\":\"alco-scan\",\"content\":\"\",\"modified_at\":\"2026-01-30T10:22:37.348107487Z\",\"size\":976,\"is_dir\":false,\"env_group_id\":0,\"status\":\"enabled\",\"dir\":\"\",\"urls\":[\"http://alco-scan.infyulabs.com\"],\"sync_overwrite\":false},{\"name\":\"alcohol-test\",\"content\":\"\",\"modified_at\":\"2026-01-29T09:43:27.619042068Z\",\"size\":991,\"is_dir\":false,\"env_group_id\":0,\"status\":\"enabled\",\"dir\":\"\",\"urls\":[\"http://alcohol-test.infyulabs.com\"],\"sync_overwrite\":false},{\"name\":\"alcohol-test-uv-new\",\"content\":\"\",\"modified_at\":\"2026-03-12T12:45:20.986542369Z\",\"size\":1027,\"is_dir\":false,\"env_group_id\":0,\"status\":\"enabled\",\"dir\":\"\",\"urls\":[\"http://alcohol-test-uv-new.infyulabs.com\"],\"sync_overwrite\":false},{\"name\":\"autoupdate-backend\",\"content\":\"\",\"modified_at\":\"2026-07-13T09:55:21.737642572Z\",\"size\":1303,\"is_dir\":false,\"env_group_id\":0,\"status\":\"enabled\",\"dir\":\"\",\"urls\":[\"http://api-autoupdate.infyulabs.com\"],\"sync_overwrite\":false},{\"name\":\"autoupdate-frontend\",\"content\":\"\",\"modified_at\":\"2026-07-09T10:14:33.508085829Z\",\"size\":1117,\"is_dir\":false,\"env_group_id\":0,\"status\":\"enabled\",\"dir\":\"\",\"urls\":[\"http://autoupdate.infyulabs.com\"],\"sync_overwrite\":false},{\"name\":\"cattle-trait.infyulabs.com\",\"content\":\"\",\"modified_at\":\"2026-01-07T09:35:50.267743151Z\",\"size\":990,\"is_dir\":false,\"env_group_id\":0,\"status\":\"enabled\",\"dir\":\"\",\"urls\":[\"http://cattle-trait.infyulabs.com\"],\"sync_overwrite\":false},{\"name\":\"cattle-traitanalyzer-backend\",\"content\":\"\",\"modified_at\":\"2026-08-10T11:37:14.961719447Z\",\"size\":1257,\"is_dir\":false,\"env_group_id\":0,\"status\":\"enabled\",\"dir\":\"\",\"urls\":[\"http://cattle-traitanalyzer.infyulabs.com\"],\"sync_overwrite\":false},{\"name\":\"flaskapi.infyulabs.com\",\"content\":\"\",\"modified_at\":\"2025-08-19T03:59:35.99912835Z\",\"size\":323,\"is_dir\":false,\"env_group_id\":0,\"status\":\"enabled\",\"dir\":\"\",\"urls\":[\"http://flaskapi.infyulabs.com\"],\"sync_overwrite\":false},{\"name\":\"hrms-v2\",\"content\":\"\",\"modified_at\":\"2026-07-04T09:43:34.479541295Z\",\"size\":1840,\"is_dir\":false,\"env_group_id\":0,\"status\":\"enabled\",\"dir\":\"\",\"urls\":[\"http://hrms.infyulabs.com\"],\"sync_overwrite\":false},{\"name\":\"hrms-v2-staging\",\"content\":\"\",\"modified_at\":\"2026-07-01T06:16:51.781648716Z\",\"size\":1471,\"is_dir\":false,\"env_group_id\":0,\"status\":\"enabled\",\"dir\":\"\",\"urls\":[\"http://hrms-v2-staging.infyulabs.com\"],\"sync_overwrite\":false},{\"name\":\"infyulabs.com\",\"content\":\"\",\"modified_at\":\"2026-06-12T11:09:00.029066063Z\",\"size\":1077,\"is_dir\":false,\"env_group_id\":0,\"status\":\"enabled\",\"dir\":\"\",\"urls\":[\"http://infyulabs.com\",\"http://www.infyulabs.com\"],\"sync_overwrite\":false},{\"name\":\"mbrt-app\",\"content\":\"\",\"modified_at\":\"2026-02-26T20:01:09.706330751Z\",\"size\":1700,\"is_dir\":false,\"env_group_id\":0,\"status\":\"enabled\",\"dir\":\"\",\"urls\":[\"http://4.240.92.88\",\"http://production-mbrt.infyulabs.com\"],\"sync_overwrite\":false},{\"name\":\"milkatm.infyulabs.com\",\"content\":\"\",\"modified_at\":\"2026-09-26T05:41:34.05875978Z\",\"size\":1144,\"is_dir\":false,\"env_group_id\":0,\"status\":\"enabled\",\"dir\":\"\",\"urls\":[\"http://milkatm.infyulabs.com\"],\"sync_overwrite\":false},{\"name\":\"multi-mern\",\"content\":\"\",\"modified_at\":\"2025-07-15T11:51:51.294647102Z\",\"size\":643,\"is_dir\":false,\"env_group_id\":0,\"status\":\"disabled\",\"dir\":\"\",\"urls\":[\"http://potatomandi.infyulabs.com\",\"http://anotherapp.yourdomain.com\"],\"sync_overwrite\":false},{\"name\":\"potato-mandi\",\"content\":\"\",\"modified_at\":\"2025-07-15T11:29:26.892058901Z\",\"size\":677,\"is_dir\":false,\"env_group_id\":0,\"status\":\"disabled\",\"dir\":\"\",\"urls\":[\"http://potatomandi.infyulabs.com\"],\"sync_overwrite\":false},{\"name\":\"resazurin\",\"content\":\"\",\"modified_at\":\"2026-01-30T12:21:32.70972377Z\",\"size\":976,\"is_dir\":false,\"env_group_id\":0,\"status\":\"enabled\",\"dir\":\"\",\"urls\":[\"http://resazurin.infyulabs.com\"],\"sync_overwrite\":false},{\"name\":\"staging-hrms\",\"content\":\"\",\"modified_at\":\"2026-04-28T04:47:13.645183437Z\",\"size\":1445,\"is_dir\":false,\"env_group_id\":0,\"status\":\"enabled\",\"dir\":\"\",\"urls\":[\"http://staging-hrms.infyulabs.com\"],\"sync_overwrite\":false}]}\r\n0\r\n\r\n",
+    "length": 4185,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:42 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    },
+    "err": null
+   },
+   "bearer": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "body": "{\"message\":\"Authorization failed\"}",
+    "length": 34,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:43 GMT",
+     "content-length": "34",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "x": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "body": "{\"message\":\"Authorization failed\"}",
+    "length": 34,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:43 GMT",
+     "content-length": "34",
+     "connection": "close"
+    },
+    "err": null
+   }
+  },
+  "/api/streams": {
+   "raw": {
+    "status": "HTTP/1.1 500 Internal Server Error",
+    "body": "{\"scope\":\"stream\",\"code\":50005,\"message\":\"read dir failed: {0}\",\"params\":[\"open /etc/nginx/streams-available: no such file or directory\"]}",
+    "length": 138,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:43 GMT",
+     "content-length": "138",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "bearer": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "body": "{\"message\":\"Authorization failed\"}",
+    "length": 34,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:44 GMT",
+     "content-length": "34",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "x": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "body": "{\"message\":\"Authorization failed\"}",
+    "length": 34,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:44 GMT",
+     "content-length": "34",
+     "connection": "close"
+    },
+    "err": null
+   }
+  },
+  "/api/config": {
+   "raw": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:38:03 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "bearer": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:38:03 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "x": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:38:04 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   }
+  },
+  "/api/system/backup": {
+   "raw": {
+    "status": "HTTP/1.1 200 OK",
+    "body": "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",
+    "length": 38183,
+    "headers": {
+     "accept-ranges": "bytes",
+     "cache-control": "must-revalidate",
+     "content-description": "File Transfer",
+     "content-disposition": "attachment; filename=backup-20261215-033746.zip",
+     "content-length": "38183",
+     "content-transfer-encoding": "binary",
+     "content-type": "application/zip",
+     "expires": "0",
+     "last-modified": "Tue, 15 Dec 2026 03:37:46 GMT",
+     "pragma": "public",
+     "x-backup-security": "puKXvAW40TXOya0Vsi8/Nm8ACwo2cXBy7u2P0IQ5dk4=:SGZKuV3jDR8b+Rp9XHeItA==",
+     "date": "Tue, 15 Dec 2026 03:37:46 GMT",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "bearer": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "body": "{\"message\":\"Authorization failed\"}",
+    "length": 34,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:47 GMT",
+     "content-length": "34",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "x": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "body": "{\"message\":\"Authorization failed\"}",
+    "length": 34,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:47 GMT",
+     "content-length": "34",
+     "connection": "close"
+    },
+    "err": null
+   }
+  },
+  "/api/certificates": {
+   "raw": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:47 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "bearer": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:48 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "x": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:48 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   }
+  },
+  "/api/users": {
+   "raw": {
+    "status": "HTTP/1.1 200 OK",
+    "body": "{\"data\":[{\"id\":2,\"created_at\":\"2025-05-29T06:32:28.401281351Z\",\"updated_at\":\"2025-05-29T06:32:28.401281351Z\",\"name\":\"ankit\",\"status\":true,\"enabled_2fa\":false},{\"id\":1,\"created_at\":\"2025-05-29T04:26:21.182664366Z\",\"updated_at\":\"2025-05-29T04:26:21.182664366Z\",\"name\":\"infyu\",\"status\":true,\"enabled_2fa\":false}],\"pagination\":{\"total\":2,\"per_page\":10,\"current_page\":1,\"total_pages\":1}}",
+    "length": 382,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:49 GMT",
+     "content-length": "382",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "bearer": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "body": "{\"message\":\"Authorization failed\"}",
+    "length": 34,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:49 GMT",
+     "content-length": "34",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "x": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "body": "{\"message\":\"Authorization failed\"}",
+    "length": 34,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:49 GMT",
+     "content-length": "34",
+     "connection": "close"
+    },
+    "err": null
+   }
+  },
+  "/api/nginx/status": {
+   "raw": {
+    "status": "HTTP/1.1 200 OK",
+    "body": "{\"level\":-1,\"message\":\"\",\"running\":true}",
+    "length": 40,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:50 GMT",
+     "content-length": "40",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "bearer": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "body": "{\"message\":\"Authorization failed\"}",
+    "length": 34,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:50 GMT",
+     "content-length": "34",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "x": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "body": "{\"message\":\"Authorization failed\"}",
+    "length": 34,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:51 GMT",
+     "content-length": "34",
+     "connection": "close"
+    },
+    "err": null
+   }
+  },
+  "/api/dashboard": {
+   "raw": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:51 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "bearer": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:51 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "x": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:52 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   }
+  },
+  "/api/notifications": {
+   "raw": {
+    "status": "HTTP/1.1 200 OK",
+    "body": "{\"data\":[],\"pagination\":{\"total\":0,\"per_page\":10,\"current_page\":1,\"total_pages\":0}}",
+    "length": 83,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:52 GMT",
+     "content-length": "83",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "bearer": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "body": "{\"message\":\"Authorization failed\"}",
+    "length": 34,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:53 GMT",
+     "content-length": "34",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "x": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "body": "{\"message\":\"Authorization failed\"}",
+    "length": 34,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:53 GMT",
+     "content-length": "34",
+     "connection": "close"
+    },
+    "err": null
+   }
+  },
+  "/api/system/info": {
+   "raw": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:53 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "bearer": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:54 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "x": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:54 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   }
+  },
+  "/api/auth/info": {
+   "raw": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:55 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "bearer": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:55 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "x": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:55 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   }
+  },
+  "/api/settings/server": {
+   "raw": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:56 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "bearer": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:56 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "x": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:57 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   }
+  },
+  "/api/settings/app": {
+   "raw": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:57 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "bearer": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:57 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "x": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:58 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   }
+  },
+  "/api/config/file": {
+   "raw": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:58 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "bearer": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:59 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "x": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:59 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   }
+  },
+  "/api/system/backup/list": {
+   "raw": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:37:59 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "bearer": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:38:00 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "x": {
+    "status": "HTTP/1.1 404 Not Found",
+    "body": "{\"message\":\"not found\"}",
+    "length": 23,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:38:00 GMT",
+     "content-length": "23",
+     "connection": "close"
+    },
+    "err": null
+   }
+  },
+  "/api/config_base_path": {
+   "raw": {
+    "status": "HTTP/1.1 200 OK",
+    "body": "{\"base_path\":\"/etc/nginx\"}",
+    "length": 26,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:38:01 GMT",
+     "content-length": "26",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "bearer": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "body": "{\"message\":\"Authorization failed\"}",
+    "length": 34,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:38:01 GMT",
+     "content-length": "34",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "x": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "body": "{\"message\":\"Authorization failed\"}",
+    "length": 34,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:38:01 GMT",
+     "content-length": "34",
+     "connection": "close"
+    },
+    "err": null
+   }
+  },
+  "/api/configs": {
+   "raw": {
+    "status": "HTTP/1.1 200 OK",
+    "body": "d20\r\n{\"data\":[{\"name\":\"conf.d\",\"content\":\"\",\"modified_at\":\"2025-03-31T18:38:37Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.backup.disabled\",\"content\":\"\",\"modified_at\":\"2025-08-13T10:51:46.695031086Z\",\"size\":10903,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.backup.sites-available.disabled\",\"content\":\"\",\"modified_at\":\"2025-07-10T01:52:05.694375657Z\",\"size\":13133,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.bak.20261007-101004\",\"content\":\"\",\"modified_at\":\"2026-10-07T10:10:04.902445496Z\",\"size\":12347,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"default.bak.disabled\",\"content\":\"\",\"modified_at\":\"2025-09-10T11:50:36.437786393Z\",\"size\":10345,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"fastcgi.conf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":1125,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"fastcgi_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":1055,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"koi-utf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":2837,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"koi-win\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":2223,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"mime.types\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":5465,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"modules-available\",\"content\":\"\",\"modified_at\":\"2025-03-31T18:38:37Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"modules-enabled\",\"content\":\"\",\"modified_at\":\"2025-03-31T18:38:37Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"nginx.conf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":1446,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"proxy_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":180,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"scgi_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":636,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"sites-available\",\"content\":\"\",\"modified_at\":\"2026-11-21T06:26:54.357222734Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"sites-enabled\",\"content\":\"\",\"modified_at\":\"2026-09-26T05:39:21.030741634Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"snippets\",\"content\":\"\",\"modified_at\":\"2026-11-21T06:26:54.369682638Z\",\"size\":4096,\"is_dir\":true,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"uwsgi_params\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":664,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false},{\"name\":\"win-utf\",\"content\":\"\",\"modified_at\":\"2023-11-30T22:32:47Z\",\"size\":3071,\"is_dir\":false,\"env_group_id\":0,\"status\":\"\",\"dir\":\"\",\"sync_overwrite\":false}]}\r\n0\r\n\r\n",
+    "length": 3372,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:38:02 GMT",
+     "connection": "close",
+     "transfer-encoding": "chunked"
+    },
+    "err": null
+   },
+   "bearer": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "body": "{\"message\":\"Authorization failed\"}",
+    "length": 34,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:38:02 GMT",
+     "content-length": "34",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "x": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "body": "{\"message\":\"Authorization failed\"}",
+    "length": 34,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:38:03 GMT",
+     "content-length": "34",
+     "connection": "close"
+    },
+    "err": null
+   }
+  },
+  "/api/config_histories": {
+   "raw": {
+    "status": "HTTP/1.1 200 OK",
+    "body": "{\"data\":[],\"pagination\":{\"total\":0,\"per_page\":10,\"current_page\":1,\"total_pages\":0}}",
+    "length": 83,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:38:04 GMT",
+     "content-length": "83",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "bearer": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "body": "{\"message\":\"Authorization failed\"}",
+    "length": 34,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:38:05 GMT",
+     "content-length": "34",
+     "connection": "close"
+    },
+    "err": null
+   },
+   "x": {
+    "status": "HTTP/1.1 403 Forbidden",
+    "body": "{\"message\":\"Authorization failed\"}",
+    "length": 34,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "date": "Tue, 15 Dec 2026 03:38:05 GMT",
      "content-length": "34",
      "connection": "close"
     },
@@ -72,6 +766,11 @@
    "status": "HTTP/1.1 200 OK",
    "body": "import{_ as o}from\"./_plugin-vue_export-helper-DlAUqK2U.js\";import{O as r,M as t,Y as c}from\"./index-H9RTEFtI.js\";import\"./ace-editor-DWFZK64z.js\";const n={};function s(_,a){const e=c(\"RouterView\");return t(),r(e)}const f=o(n,[[\"render\",s]]);export{f as default};\n",
    "length": 264
+  },
+  "/assets/curd-BoucBPCG.js": {
+   "status": "HTTP/1.1 200 OK",
+   "body": "var o=Object.defineProperty;var a=(i,t,e)=>t in i?o(i,t,{enumerable:!0,configurable:!0,writable:!0,value:e}):i[t]=e;var r=(i,t,e)=>a(i,typeof t!=\"symbol\"?t+\"\":t,e);import{h as s}from\"./index-D0HtBZ_C.js\";class d{constructor(t){r(this,\"baseUrl\");r(this,\"get_list\",this._get_list.bind(this));r(this,\"get\",this._get.bind(this));r(this,\"save\",this._save.bind(this));r(this,\"import\",this._import.bind(this));r(this,\"import_check\",this._import_check.bind(this));r(this,\"destroy\",this._destroy.bind(this));r(this,\"recover\",this._recover.bind(this));r(this,\"update_order\",this._update_order.bind(this));r(this,\"batch_save\",this._batch_save.bind(this));r(this,\"batch_destroy\",this._batch_destroy.bind(this));r(this,\"batch_recover\",this._batch_recover.bind(this));this.baseUrl=t}_get_list(t=null){return s.get(this.baseUrl,{params:t})}_get(t=null,e={}){return s.get(this.baseUrl+(t?`/${encodeURIComponent(t)}`:\"\"),{params:e})}_save(t=null,e={},h=void 0){return s.post(this.baseUrl+(t?`/${encodeURIComponent(t)}`:\"\"),e,h)}_import_check(t,e={}){return s.post(`${this.baseUrl}/import_check`,t,{headers:{\"Content-Type\":\"multipart/form-data;charset=UTF-8\"},...e})}_import(t,e={}){return s.post(`${this.baseUrl}/import`,t,e)}_destroy(t=null,e={}){return s.delete(`${this.baseUrl}/${encodeURIComponent(t)}`,{params:e})}_recover(t=null){return s.patch(`${this.baseUrl}/${encodeURIComponent(t)}`)}_update_order(t){return s.post(`${this.baseUrl}/order`,t)}_batch_save(t,e){return s.put(this.baseUrl,{ids:t,data:e})}_batch_destroy(t,e={}){return s.delete(this.baseUrl,{params:e,data:{ids:t}})}_batch_recover(t){return s.patch(this.baseUrl,{data:{ids:t}})}}export{d as C};\n",
+   "length": 1651
   }
  },
  "errors": [],
@@ -80,5 +779,5 @@
   "body": "{\"public_key\":\"-----BEGIN RSA PUBLIC KEY-----\\nMIIBCgKCAQEAwcOzVb6COtEifA34mXe38nYHJwajVdL5yM6Pc/Y2Gvp9f/3b581e\\n+rIAv/lKBmsM6w0VqDU6wP+ID6pY1H8Yp5cOciR+G/WF1VyDbuxFOJPdD/025klU\\nd3cDuN7sFh7+GLSCEkrf4L/lNKNDMvfVJeopHAejoMc+blkUi5tRh27dXW/SnXfm\\nyH9oCMPBpfMrS/Ulm5NxtO39IpGCukUfLgRvszOvtVdIxMRFWPPyTdbR/kt8YfZU\\nagYP9PY2YXoOKAa1LCDLs5dPOE9u1fv9+PUSVIznYcPoCTRuZILGGA3ayPWxoWvE\\ngguBWwVlXYNoiqzggf4SKzGux4EhLlTKuwIDAQAB\\n-----END RSA PUBLIC KEY-----\\n\"}"
  },
  "token_present": true,
- "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3MzkyMDU5LCJuYmYiOjE3OTczMDU2NTksImlhdCI6MTc5NzMwNTY1OSwianRpIjoiMSJ9.Gd_Y_XC1NJU99UYtbRyweIBMATNlX6w3OMZVbGhtEPw"
+ "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiaW5meXUiLCJ1c2VyX2lkIjoxLCJpc3MiOiJOZ2lueCBVSSIsInN1YiI6ImluZnl1IiwiZXhwIjoxNzk3MzkyMjYxLCJuYmYiOjE3OTczMDU4NjEsImlhdCI6MTc5NzMwNTg2MSwianRpIjoiMSJ9.-GVpJ3sf6RwQKnLvhda7TU1xZFoGgH6Y3urBpBAZ41o"
 }
