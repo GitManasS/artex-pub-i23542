@@ -1,0 +1,259 @@
+{
+ "intent": "i25029",
+ "phase": "mbrt-ml-sink-check",
+ "checked_at": "2026-12-15T05:07:19.830586Z",
+ "probes": {
+  "GET /console": {
+   "status": 404,
+   "headers": {
+    "Server": "gunicorn",
+    "Date": "Tue, 15 Dec 2026 05:07:20 GMT",
+    "Connection": "close",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "207"
+   },
+   "body": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+   "body_len": 207
+  },
+  "GET /.env": {
+   "status": 404,
+   "headers": {
+    "Server": "gunicorn",
+    "Date": "Tue, 15 Dec 2026 05:07:20 GMT",
+    "Connection": "close",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "207"
+   },
+   "body": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+   "body_len": 207
+  },
+  "GET /.env.example": {
+   "status": 404,
+   "headers": {
+    "Server": "gunicorn",
+    "Date": "Tue, 15 Dec 2026 05:07:21 GMT",
+    "Connection": "close",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "207"
+   },
+   "body": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+   "body_len": 207
+  },
+  "GET /static/": {
+   "status": 404,
+   "headers": {
+    "Server": "gunicorn",
+    "Date": "Tue, 15 Dec 2026 05:07:21 GMT",
+    "Connection": "close",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "207"
+   },
+   "body": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+   "body_len": 207
+  },
+  "GET /api": {
+   "status": 404,
+   "headers": {
+    "Server": "gunicorn",
+    "Date": "Tue, 15 Dec 2026 05:07:21 GMT",
+    "Connection": "close",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "207"
+   },
+   "body": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+   "body_len": 207
+  },
+  "GET /api/": {
+   "status": 404,
+   "headers": {
+    "Server": "gunicorn",
+    "Date": "Tue, 15 Dec 2026 05:07:22 GMT",
+    "Connection": "close",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "207"
+   },
+   "body": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+   "body_len": 207
+  },
+  "GET /openapi.json": {
+   "status": 404,
+   "headers": {
+    "Server": "gunicorn",
+    "Date": "Tue, 15 Dec 2026 05:07:22 GMT",
+    "Connection": "close",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "207"
+   },
+   "body": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+   "body_len": 207
+  },
+  "GET /swagger.json": {
+   "status": 404,
+   "headers": {
+    "Server": "gunicorn",
+    "Date": "Tue, 15 Dec 2026 05:07:23 GMT",
+    "Connection": "close",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "207"
+   },
+   "body": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+   "body_len": 207
+  },
+  "GET /mbrt": {
+   "status": 404,
+   "headers": {
+    "Server": "gunicorn",
+    "Date": "Tue, 15 Dec 2026 05:07:23 GMT",
+    "Connection": "close",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "207"
+   },
+   "body": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+   "body_len": 207
+  },
+  "GET /mbrt/": {
+   "status": 404,
+   "headers": {
+    "Server": "gunicorn",
+    "Date": "Tue, 15 Dec 2026 05:07:24 GMT",
+    "Connection": "close",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "207"
+   },
+   "body": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+   "body_len": 207
+  },
+  "GET /predict": {
+   "status": 404,
+   "headers": {
+    "Server": "gunicorn",
+    "Date": "Tue, 15 Dec 2026 05:07:24 GMT",
+    "Connection": "close",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "207"
+   },
+   "body": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+   "body_len": 207
+  },
+  "GET /health": {
+   "status": 404,
+   "headers": {
+    "Server": "gunicorn",
+    "Date": "Tue, 15 Dec 2026 05:07:25 GMT",
+    "Connection": "close",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "207"
+   },
+   "body": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+   "body_len": 207
+  },
+  "GET /server": {
+   "status": 404,
+   "headers": {
+    "Server": "gunicorn",
+    "Date": "Tue, 15 Dec 2026 05:07:25 GMT",
+    "Connection": "close",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "207"
+   },
+   "body": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+   "body_len": 207
+  },
+  "GET /config": {
+   "status": 404,
+   "headers": {
+    "Server": "gunicorn",
+    "Date": "Tue, 15 Dec 2026 05:07:25 GMT",
+    "Connection": "close",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "207"
+   },
+   "body": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+   "body_len": 207
+  },
+  "GET /debug": {
+   "status": 404,
+   "headers": {
+    "Server": "gunicorn",
+    "Date": "Tue, 15 Dec 2026 05:07:26 GMT",
+    "Connection": "close",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "207"
+   },
+   "body": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+   "body_len": 207
+  },
+  "GET /admin": {
+   "status": 404,
+   "headers": {
+    "Server": "gunicorn",
+    "Date": "Tue, 15 Dec 2026 05:07:26 GMT",
+    "Connection": "close",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "207"
+   },
+   "body": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+   "body_len": 207
+  },
+  "GET /robots.txt": {
+   "status": 404,
+   "headers": {
+    "Server": "gunicorn",
+    "Date": "Tue, 15 Dec 2026 05:07:27 GMT",
+    "Connection": "close",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "207"
+   },
+   "body": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+   "body_len": 207
+  },
+  "GET /.git/config": {
+   "status": 404,
+   "headers": {
+    "Server": "gunicorn",
+    "Date": "Tue, 15 Dec 2026 05:07:27 GMT",
+    "Connection": "close",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "207"
+   },
+   "body": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+   "body_len": 207
+  },
+  "POST /mbrt/8min malformed-json": {
+   "status": 400,
+   "headers": {
+    "Server": "gunicorn",
+    "Date": "Tue, 15 Dec 2026 05:07:28 GMT",
+    "Connection": "close",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "167"
+   },
+   "body": "<!doctype html>\n<html lang=en>\n<title>400 Bad Request</title>\n<h1>Bad Request</h1>\n<p>The browser (or proxy) sent a request that this server could not understand.</p>\n",
+   "body_len": 167
+  },
+  "POST /mbrt/8min wrong-shape": {
+   "status": 400,
+   "headers": {
+    "Server": "gunicorn",
+    "Date": "Tue, 15 Dec 2026 05:07:28 GMT",
+    "Connection": "close",
+    "Content-Type": "application/json",
+    "Content-Length": "56"
+   },
+   "body": "{\"error\":\"x has only 1 minutes. Minimum required is 8\"}\n",
+   "body_len": 56
+  },
+  "POST /mbrt/20min traversal-ish id": {
+   "status": 400,
+   "headers": {
+    "Server": "gunicorn",
+    "Date": "Tue, 15 Dec 2026 05:07:29 GMT",
+    "Connection": "close",
+    "Content-Type": "application/json",
+    "Content-Length": "78"
+   },
+   "body": "{\"error\":\"../../../../etc/passwd has only 1 minutes. Minimum required is 20\"}\n",
+   "body_len": 78
+  }
+ }
+}
