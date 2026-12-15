@@ -1,0 +1,23 @@
+PROMPT> ##### IMAGE kyoth_milk_mock 59830117358b03c3d1d22fdc9f7f3c9ed3b018303d3eff07030ccf2a1acdf3ac
+### LAYER blobs/sha256/a5d6d345f6afa08d7c31272055746d60a838b290bfcc82c0a23e8e984d61a933
+-- whiteouts:
+### LAYER blobs/sha256/fab99bd4639aec48a77ec4d2e3564c0907e0e1e962bbf773219a0b503a168955
+-- whiteouts:
+### LAYER blobs/sha256/bca572b9549074f7cbc5f2d9d29f589038ff21c5f68cef2965167a33f177a9c0
+-- whiteouts:
+### LAYER blobs/sha256/cae4cb2b5e819765b847e67faa443b377607452f2ec949d142cad15d9d7ea0b3
+-- whiteouts:
+### LAYER blobs/sha256/e60afe53b483ff50e140dbdd2b140ff34233f534a007a8029a75fda02f06fb9b
+-- whiteouts:
+### LAYER blobs/sha256/f62d14c770e15d0a60d45849403b038be7848a540242cc87f58b5217dc6c0516
+-- whiteouts:
+### LAYER blobs/sha256/95fb5037c6033fed6939764883f8b9415ca0fcd7850b75c37c10047f1124bbcb
+-- whiteouts:
+### LAYER blobs/sha256/5f65cd1fa5bf8a8e406be4389ddff3c210675f10d61dd3203555169e6a464fd4
+-- whiteouts:
+### LAYER blobs/sha256/933d1b464e8145789222c55f53f384dde14d85dafae589d8ad4f81842f36b4fe
+-- whiteouts:
+### LAYER blobs/sha256/0e4343fd0d5b118b83bc491249d16284eed64ebc57da2c49a4ac44b2b64c3105
+-- whiteouts:
+##### DONE kyoth_milk_mock
+ALL_DONE
