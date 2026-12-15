@@ -1,0 +1,7 @@
+/home/runner/work/artex-pub-i23542/artex-pub-i23542/i26047/i26047_shell.py:6: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  OUT={'intent':'i26047','phase':'generic_shell','checked_at':datetime.datetime.utcnow().isoformat()+'Z','errors':[],'shell':{},'summary':{}}
+Traceback (most recent call last):
+  File "/home/runner/work/artex-pub-i23542/artex-pub-i23542/i26047/i26047_shell.py", line 92, in <module>
+    spec=json.load(open(CMDFILE))
+                   ^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'i26047/commands7.json'
