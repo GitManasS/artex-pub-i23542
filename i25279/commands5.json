@@ -1,6 +1,20 @@
-{"commands": [
- ["pm2_logs", "echo '### pm2 list'; pm2 jlist 2>/dev/null | python3 -c 'import sys,json; d=json.load(sys.stdin); [print(x.get("name"),x.get("pm2_env",{}).get("status"),x.get("pm2_env",{}).get("pm_out_log_path"),x.get("pm2_env",{}).get("pm_err_log_path")) for x in d]' 2>/dev/null | head -40; echo '### promptgpt logs'; for f in $(pm2 jlist 2>/dev/null | python3 -c 'import sys,json; d=json.load(sys.stdin); [print(x.get("pm2_env",{}).get("pm_err_log_path") or "",x.get("pm2_env",{}).get("pm_out_log_path") or "") for x in d if "promptgpt" in (x.get("name") or "").lower()]'); do echo \"## $f\"; tail -n 60 \"$f\" 2>/dev/null; done | tail -120"],
- ["promptgpt_routes", "echo '### routes'; grep -nE 'app\.(get|post|put|delete)|router\.(get|post|put|delete)' /home/azureuser/promptgpt/promptgpt_backend/server.js 2>/dev/null | head -40; echo '### root'; curl -s -m 10 http://127.0.0.1:6018/ -w '\nHTTP %{http_code}\n' | head -c 1000; echo '### health'; curl -s -m 10 http://127.0.0.1:6018/health -w '\nHTTP %{http_code}\n' | head -c 1000; echo '### proc env'; tr '\\0' '\\n' < /proc/554420/environ 2>/dev/null | grep -iE 'azure|openai|port' | head -20"],
- ["openai_service", "echo '### openai service'; sed -n '1,120p' /home/azureuser/promptgpt/promptgpt_backend/services/openai.service.js 2>/dev/null; echo '### config'; cat /home/azureuser/promptgpt/promptgpt_backend/config/openai.config.js 2>/dev/null"],
- ["key_bearer_test", "KEY='G87LaqXQNgabgiivarTGVJMD3laBbfs1nAXBhC5VN27eiNgQFEF7JQQJ99BIAC77bzfXJ3w3AAABACOGdW7E'; echo '### bearer'; curl -sS --noproxy '*' -m 25 -H \"Authorization: Bearer $KEY\" 'https://infyulabsllm.openai.azure.com/openai/v1/models' -w '\nHTTP %{http_code}\n' | head -c 800; echo '### regional southindia models'; curl -sS --noproxy '*' -m 25 -H \"api-key: $KEY\" 'https://southindia.api.cognitive.microsoft.com/openai/v1/models' -w '\nHTTP %{http_code}\n' | head -c 800; echo '### regional openai deployments'; curl -sS --noproxy '*' -m 25 -H \"api-key: $KEY\" 'https://southindia.api.cognitive.microsoft.com/openai/deployments?api-version=2024-10-21' -w '\nHTTP %{http_code}\n' | head -c 800"]
-]}
+{
+ "commands": [
+  [
+   "pm2_logs",
+   "echo '### pm2 list'; pm2 jlist 2>/dev/null | python3 -c 'import sys,json; d=json.load(sys.stdin); [print(x.get(\"name\"),x.get(\"pm2_env\",{}).get(\"status\"),x.get(\"pm2_env\",{}).get(\"pm_out_log_path\"),x.get(\"pm2_env\",{}).get(\"pm_err_log_path\")) for x in d]' 2>/dev/null | head -40; echo '### promptgpt logs'; for f in $(pm2 jlist 2>/dev/null | python3 -c 'import sys,json; d=json.load(sys.stdin); [print(x.get(\"pm2_env\",{}).get(\"pm_err_log_path\") or \"\",x.get(\"pm2_env\",{}).get(\"pm_out_log_path\") or \"\") for x in d if \"promptgpt\" in (x.get(\"name\") or \"\").lower()]'); do echo \"## $f\"; tail -n 60 \"$f\" 2>/dev/null; done | tail -120"
+  ],
+  [
+   "promptgpt_routes",
+   "echo '### routes'; grep -nE 'app\\.(get|post|put|delete)|router\\.(get|post|put|delete)' /home/azureuser/promptgpt/promptgpt_backend/server.js 2>/dev/null | head -40; echo '### root'; curl -s -m 10 http://127.0.0.1:6018/ -w '\nHTTP %{http_code}\n' | head -c 1000; echo '### health'; curl -s -m 10 http://127.0.0.1:6018/health -w '\nHTTP %{http_code}\n' | head -c 1000; echo '### proc env'; tr '\\0' '\\n' < /proc/554420/environ 2>/dev/null | grep -iE 'azure|openai|port' | head -20"
+  ],
+  [
+   "openai_service",
+   "echo '### openai service'; sed -n '1,120p' /home/azureuser/promptgpt/promptgpt_backend/services/openai.service.js 2>/dev/null; echo '### config'; cat /home/azureuser/promptgpt/promptgpt_backend/config/openai.config.js 2>/dev/null"
+  ],
+  [
+   "key_bearer_test",
+   "KEY='G87LaqXQNgabgiivarTGVJMD3laBbfs1nAXBhC5VN27eiNgQFEF7JQQJ99BIAC77bzfXJ3w3AAABACOGdW7E'; echo '### bearer'; curl -sS --noproxy '*' -m 25 -H \"Authorization: Bearer $KEY\" 'https://infyulabsllm.openai.azure.com/openai/v1/models' -w '\nHTTP %{http_code}\n' | head -c 800; echo '### regional southindia models'; curl -sS --noproxy '*' -m 25 -H \"api-key: $KEY\" 'https://southindia.api.cognitive.microsoft.com/openai/v1/models' -w '\nHTTP %{http_code}\n' | head -c 800; echo '### regional openai deployments'; curl -sS --noproxy '*' -m 25 -H \"api-key: $KEY\" 'https://southindia.api.cognitive.microsoft.com/openai/deployments?api-version=2024-10-21' -w '\nHTTP %{http_code}\n' | head -c 800"
+  ]
+ ]
+}
