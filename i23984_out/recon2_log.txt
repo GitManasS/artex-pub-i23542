@@ -1,0 +1,218 @@
+/home/runner/work/artex-pub-i23542/artex-pub-i23542/i23984/i23984_recon2.py:7: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  'checked_at':datetime.datetime.utcnow().isoformat()+'Z','sink':SINK,'results':{},'errors':[]}
+{
+ "count": 32,
+ "summary": {
+  "9000 /api/settings/backup": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 23,
+   "err": null,
+   "hints": []
+  },
+  "9000 /api/backup/list": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 23,
+   "err": null,
+   "hints": []
+  },
+  "9000 /assets/version-CE4Oxyea.js": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 86,
+   "err": null,
+   "hints": []
+  },
+  "9000 /assets/install-antJJDzP.js": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 1275,
+   "err": null,
+   "hints": [
+    "/install"
+   ]
+  },
+  "9000 /api/nginx/backup": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 23,
+   "err": null,
+   "hints": []
+  },
+  "9000 /api/backup": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 23,
+   "err": null,
+   "hints": []
+  },
+  "9000 /api/system/backup": {
+   "status": "HTTP/1.1 403 Forbidden",
+   "len": 34,
+   "err": null,
+   "hints": []
+  },
+  "9000 /assets/Install-DYYXArki.js": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 7640,
+   "err": null,
+   "hints": [
+    "/login"
+   ]
+  },
+  "9000 /assets/index-D0HtBZ_C.js": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 191007,
+   "err": null,
+   "hints": [
+    "/2fa_secure_session/otp",
+    "/2fa_secure_session/passkey",
+    "/2fa_secure_session/status",
+    "/2fa_status",
+    "/crypto/public_key",
+    "/login"
+   ]
+  },
+  "9000 /api/login": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 23,
+   "err": null,
+   "hints": []
+  },
+  "9000 /api/install": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 29,
+   "err": null,
+   "hints": []
+  },
+  "9000 /login": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 23,
+   "err": null,
+   "hints": []
+  },
+  "9000 /api/auth/login": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 23,
+   "err": null,
+   "hints": []
+  },
+  "9000 /api/settings": {
+   "status": "HTTP/1.1 403 Forbidden",
+   "len": 34,
+   "err": null,
+   "hints": []
+  },
+  "9000 /api/system/info": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 23,
+   "err": null,
+   "hints": []
+  },
+  "9000 /api/nginx/config": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 23,
+   "err": null,
+   "hints": []
+  },
+  "9000 /assets/index-H9RTEFtI.js": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 452263,
+   "err": null,
+   "hints": [
+    "/certificates/list",
+    "/dashboard",
+    "/dashboard/server",
+    "/install",
+    "/login",
+    "/sites/list",
+    "/workspace"
+   ]
+  },
+  "3460 /api/files": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 28672,
+   "err": null,
+   "hints": []
+  },
+  "3460 /api/list": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 147,
+   "err": null,
+   "hints": []
+  },
+  "3460 /files": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 144,
+   "err": null,
+   "hints": []
+  },
+  "3460 /uploads": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 146,
+   "err": null,
+   "hints": []
+  },
+  "3460 /api/upload-multiple": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 158,
+   "err": null,
+   "hints": []
+  },
+  "3460 /api/info": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 147,
+   "err": null,
+   "hints": []
+  },
+  "3460 /api/uploads": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 150,
+   "err": null,
+   "hints": []
+  },
+  "3460 /api/health": {
+   "status": "HTTP/1.1 200 OK",
+   "len": 74,
+   "err": null,
+   "hints": []
+  },
+  "5004 /files": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 144,
+   "err": null,
+   "hints": []
+  },
+  "5004 /list": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 143,
+   "err": null,
+   "hints": []
+  },
+  "5004 /uploads": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 146,
+   "err": null,
+   "hints": []
+  },
+  "5004 /api/files": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 148,
+   "err": null,
+   "hints": []
+  },
+  "5004 /api/upload": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 149,
+   "err": null,
+   "hints": []
+  },
+  "5004 /upload-multiple": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 154,
+   "err": null,
+   "hints": []
+  },
+  "5004 /api/list": {
+   "status": "HTTP/1.1 404 Not Found",
+   "len": 147,
+   "err": null,
+   "hints": []
+  }
+ }
+}
