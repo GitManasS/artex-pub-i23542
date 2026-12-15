@@ -51,6 +51,22 @@
    "secret_hits": [
     "API_KEY=69eb4eed138cf453098986elo60550e"
    ]
+  },
+  "/home/azureuser/TPC_Client_WebApp/TPC-CLIENT-WEBAPP_BACKEND/.env": {
+   "status": "HTTP/1.1 200 OK",
+   "length": 84,
+   "err": null,
+   "body": "PORT=6012\nNODE_ENV=production\nTPCHECK_CLIENT_API_BASE=https://tpcheck.infyulabs.com\n"
+  },
+  "/home/azureuser/community-backend/.env": {
+   "status": "HTTP/1.1 200 OK",
+   "length": 403,
+   "err": null,
+   "body": "NODE_ENV=production\nMONGO_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/CommunityDB?authSource=admin\nJWT_SECRET=62b697f967e0e52197caf7d20a6bcbda08e55706d00df36ead0d9e1e419ed724\nSESSION_SECRET=testing \nPORT=4000 \nCORS_URL=https://community.infyulabs.com\nUSER_EXPIRE=333600 \nPASSWORD_HASH_STRING=4wDud4nZg3f)+c`<%-x>]^W~?Ed\\d\\VD98')w}7b\".![_5WMX{N7>_H>NC(RZax,?D3b>~-6*'={8\\jy%+\"D&>HxEK~kAg2Y=\n",
+   "secret_hits": [
+    "JWT_SECRET=62b697f967e0e52197caf7d20a6bcbda08e55706d00df36ead0d9e1e419ed724",
+    "MONGO_URI=mongodb://admin:adminPassword123@20.244.45.151:27017/CommunityDB?authSource=admin"
+   ]
   }
  },
  "app_env_reads": {
@@ -865,6 +881,298 @@
   "/home/azureuser/Mustard Oil Model/grainspectra_mustard_deploy/grainspectra_mustard_deploy/.env.staging": {
    "app": "Mustard Oil Model",
    "status": "HTTP/1.1 400 Bad Request"
+  },
+  "/home/azureuser/Mustard Oil Model/grainspectra_mustard_deploy/grainspectra_mustard_deploy/.env.local": {
+   "app": "Mustard Oil Model",
+   "status": "HTTP/1.1 400 Bad Request"
+  },
+  "/home/azureuser/Mustard Oil Model/grainspectra_mustard_deploy/grainspectra_mustard_deploy/.env.development": {
+   "app": "Mustard Oil Model",
+   "status": "HTTP/1.1 400 Bad Request"
+  },
+  "/home/azureuser/TPC_Client_WebApp/TPC-CLIENT-WEBAPP_BACKEND/.env": {
+   "app": "tpc_clientwebapp_backend",
+   "status": "HTTP/1.1 200 OK"
+  },
+  "/home/azureuser/TPC_Client_WebApp/TPC-CLIENT-WEBAPP_BACKEND/.env.production": {
+   "app": "tpc_clientwebapp_backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/TPC_Client_WebApp/TPC-CLIENT-WEBAPP_BACKEND/.env.staging": {
+   "app": "tpc_clientwebapp_backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/TPC_Client_WebApp/TPC-CLIENT-WEBAPP_BACKEND/.env.local": {
+   "app": "tpc_clientwebapp_backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/TPC_Client_WebApp/TPC-CLIENT-WEBAPP_BACKEND/.env.development": {
+   "app": "tpc_clientwebapp_backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/milk-atm/frontend/dist/.env": {
+   "app": "milk-atm-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/milk-atm/frontend/dist/.env.production": {
+   "app": "milk-atm-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/milk-atm/frontend/dist/.env.staging": {
+   "app": "milk-atm-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/milk-atm/frontend/dist/.env.local": {
+   "app": "milk-atm-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/milk-atm/frontend/dist/.env.development": {
+   "app": "milk-atm-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/milk-atm/backend/.env": {
+   "app": "milk-atm-backend",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/milk-atm/backend/.env.production": {
+   "app": "milk-atm-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/milk-atm/backend/.env.staging": {
+   "app": "milk-atm-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/milk-atm/backend/.env.local": {
+   "app": "milk-atm-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/milk-atm/backend/.env.development": {
+   "app": "milk-atm-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/grain-client-webapp-v2/backend/.env": {
+   "app": "grain-client-backend-webapp-latest",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/grain-client-webapp-v2/backend/.env.production": {
+   "app": "grain-client-backend-webapp-latest",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/grain-client-webapp-v2/backend/.env.staging": {
+   "app": "grain-client-backend-webapp-latest",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/grain-client-webapp-v2/backend/.env.local": {
+   "app": "grain-client-backend-webapp-latest",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/grain-client-webapp-v2/backend/.env.development": {
+   "app": "grain-client-backend-webapp-latest",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/grain-client-webapp-v2/frontend/dist/.env": {
+   "app": "grain-client-frontend-webapp-latest",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/grain-client-webapp-v2/frontend/dist/.env.production": {
+   "app": "grain-client-frontend-webapp-latest",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/grain-client-webapp-v2/frontend/dist/.env.staging": {
+   "app": "grain-client-frontend-webapp-latest",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/grain-client-webapp-v2/frontend/dist/.env.local": {
+   "app": "grain-client-frontend-webapp-latest",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/grain-client-webapp-v2/frontend/dist/.env.development": {
+   "app": "grain-client-frontend-webapp-latest",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Infyzer_ML/demo-server/demo/.env": {
+   "app": "Infyzer_ML",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Infyzer_ML/demo-server/demo/.env.production": {
+   "app": "Infyzer_ML",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Infyzer_ML/demo-server/demo/.env.staging": {
+   "app": "Infyzer_ML",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Infyzer_ML/demo-server/demo/.env.local": {
+   "app": "Infyzer_ML",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/Infyzer_ML/demo-server/demo/.env.development": {
+   "app": "Infyzer_ML",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/combined-client-webapp/backend/.env": {
+   "app": "combined-client-webapp-backend",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/combined-client-webapp/backend/.env.production": {
+   "app": "combined-client-webapp-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/combined-client-webapp/backend/.env.staging": {
+   "app": "combined-client-webapp-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/combined-client-webapp/backend/.env.local": {
+   "app": "combined-client-webapp-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/combined-client-webapp/backend/.env.development": {
+   "app": "combined-client-webapp-backend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/combined-client-webapp/frontend/dist/.env": {
+   "app": "combined-client-webapp-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/combined-client-webapp/frontend/dist/.env.production": {
+   "app": "combined-client-webapp-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/combined-client-webapp/frontend/dist/.env.staging": {
+   "app": "combined-client-webapp-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/combined-client-webapp/frontend/dist/.env.local": {
+   "app": "combined-client-webapp-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/combined-client-webapp/frontend/dist/.env.development": {
+   "app": "combined-client-webapp-frontend",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/client-side-grain-wheat_rice_latest/client_site_api-56a1ee02/client_site_api/.env": {
+   "app": "client-side-grain-wheat-rice-latest",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/client-side-grain-wheat_rice_latest/client_site_api-56a1ee02/client_site_api/.env.production": {
+   "app": "client-side-grain-wheat-rice-latest",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/client-side-grain-wheat_rice_latest/client_site_api-56a1ee02/client_site_api/.env.staging": {
+   "app": "client-side-grain-wheat-rice-latest",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/client-side-grain-wheat_rice_latest/client_site_api-56a1ee02/client_site_api/.env.local": {
+   "app": "client-side-grain-wheat-rice-latest",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/client-side-grain-wheat_rice_latest/client_site_api-56a1ee02/client_site_api/.env.development": {
+   "app": "client-side-grain-wheat-rice-latest",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/milkscreen_production_api_v2.9.0-rc1/.env": {
+   "app": "milkscreen-production_v2.9.0-rc1",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/milkscreen_production_api_v2.9.0-rc1/.env.production": {
+   "app": "milkscreen-production_v2.9.0-rc1",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/milkscreen_production_api_v2.9.0-rc1/.env.staging": {
+   "app": "milkscreen-production_v2.9.0-rc1",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/milkscreen_production_api_v2.9.0-rc1/.env.local": {
+   "app": "milkscreen-production_v2.9.0-rc1",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/milkscreen_production_api_v2.9.0-rc1/.env.development": {
+   "app": "milkscreen-production_v2.9.0-rc1",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/grain-wheat-rice-old-model/grainspectra_deploy/.env": {
+   "app": "grain-wheat-rice-old-model",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/grain-wheat-rice-old-model/grainspectra_deploy/.env.production": {
+   "app": "grain-wheat-rice-old-model",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/grain-wheat-rice-old-model/grainspectra_deploy/.env.staging": {
+   "app": "grain-wheat-rice-old-model",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/grain-wheat-rice-old-model/grainspectra_deploy/.env.local": {
+   "app": "grain-wheat-rice-old-model",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/grain-wheat-rice-old-model/grainspectra_deploy/.env.development": {
+   "app": "grain-wheat-rice-old-model",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/grain-wheat-rice-modelchnages/grainspectra_deploy/.env": {
+   "app": "grain-wheat-rice-modelchnages",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/grain-wheat-rice-modelchnages/grainspectra_deploy/.env.production": {
+   "app": "grain-wheat-rice-modelchnages",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/grain-wheat-rice-modelchnages/grainspectra_deploy/.env.staging": {
+   "app": "grain-wheat-rice-modelchnages",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/grain-wheat-rice-modelchnages/grainspectra_deploy/.env.local": {
+   "app": "grain-wheat-rice-modelchnages",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/grain-wheat-rice-modelchnages/grainspectra_deploy/.env.development": {
+   "app": "grain-wheat-rice-modelchnages",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/.env": {
+   "app": "Milk_API_Updated_29Oct2026",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/.env.production": {
+   "app": "Milk_API_Updated_29Oct2026",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/.env.staging": {
+   "app": "Milk_API_Updated_29Oct2026",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/.env.local": {
+   "app": "Milk_API_Updated_29Oct2026",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/Milk_API_Updated_29Oct2026/milk_api/.env.development": {
+   "app": "Milk_API_Updated_29Oct2026",
+   "status": "HTTP/1.1 403 Forbidden"
+  },
+  "/home/azureuser/community-backend/.env": {
+   "app": "extra",
+   "status": "HTTP/1.1 200 OK"
+  },
+  "/home/azureuser/community-backend/.env.local": {
+   "app": "extra",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/infyutrack-frontend/.env": {
+   "app": "extra",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/infyutrack/.env": {
+   "app": "extra",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/InfyUS3ModelPush/InfyUS3ModelPush/.env": {
+   "app": "extra",
+   "status": "HTTP/1.1 404 Not Found"
+  },
+  "/home/azureuser/production_api/.env": {
+   "app": "extra",
+   "status": "HTTP/1.1 404 Not Found"
   }
  },
  "errors": [],
